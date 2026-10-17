@@ -1,0 +1,44 @@
+[
+  {
+    "cycle": "C3",
+    "k": 3,
+    "delta_degree": 0,
+    "num_terms": 1,
+    "all_coefficients_nonnegative": true
+  },
+  {
+    "cycle": "C4",
+    "k": 4,
+    "delta_degree": 0,
+    "num_terms": 1,
+    "all_coefficients_nonnegative": true
+  },
+  {
+    "cycle": "C5",
+    "k": 5,
+    "delta_degree": 0,
+    "num_terms": 1,
+    "all_coefficients_nonnegative": true
+  },
+  {
+    "cycle": "C6",
+    "k": 6,
+    "delta_degree": 0,
+    "num_terms": 1,
+    "all_coefficients_nonnegative": true
+  },
+  {
+    "cycle": "C7",
+    "k": 7,
+    "delta_degree": 0,
+    "num_terms": 1,
+    "all_coefficients_nonnegative": true
+  },
+  {
+    "cycle": "C8",
+    "k": 8,
+    "delta_degree": 0,
+    "num_terms": 1,
+    "all_coefficients_nonnegative": true
+  }
+]

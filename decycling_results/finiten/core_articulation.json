@@ -1,0 +1,26 @@
+{
+ "2.5": {
+  "trials": 40,
+  "frac_with_articulation": 0.1,
+  "mean_ap_given_nonempty": 1.0,
+  "core_size_mean": 1306.025
+ },
+ "3.0": {
+  "trials": 40,
+  "frac_with_articulation": 0.05,
+  "mean_ap_given_nonempty": 1.0,
+  "core_size_mean": 1540.35
+ },
+ "4.0": {
+  "trials": 40,
+  "frac_with_articulation": 0.05,
+  "mean_ap_given_nonempty": 1.0,
+  "core_size_mean": 1802.625
+ },
+ "6.0": {
+  "trials": 40,
+  "frac_with_articulation": 0.0,
+  "mean_ap_given_nonempty": 0.0,
+  "core_size_mean": 1964.975
+ }
+}

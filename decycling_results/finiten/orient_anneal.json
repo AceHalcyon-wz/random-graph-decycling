@@ -1,0 +1,22 @@
+{
+ "runs": [
+  {
+   "n": 20000,
+   "c": 3.0,
+   "seed": 1,
+   "n_core": 15454,
+   "corehd_k": 2822,
+   "corehd_k_n": 0.1411,
+   "orient0_phi": 2822,
+   "orient0_phi_n": 0.1411,
+   "anneal_phi": 2822,
+   "anneal_phi_n": 0.1411,
+   "anneal_phi_core": 0.1826064449333506,
+   "corehd_forest_ok": true,
+   "verify_ok": true,
+   "verify_maxcyc": 1,
+   "verify_ncyc": 17178,
+   "seconds": 0.32068920135498047
+  }
+ ]
+}

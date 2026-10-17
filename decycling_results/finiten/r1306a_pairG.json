@@ -1,0 +1,107 @@
+{
+ "pos": 7346,
+ "neg": 12422,
+ "zero": 5432,
+ "pos_examples": {
+  "(7, 0)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "2531281/705600"
+  ],
+  "(7, 2)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "599807/3951360"
+  ],
+  "(7, 3)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "78218333/19756800"
+  ],
+  "(7, 5)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "2722201/705600"
+  ],
+  "(7, 6)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "4773/31360"
+  ],
+  "(7, 8)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "555259/3951360"
+  ],
+  "(7, 9)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "25218941/6585600"
+  ],
+  "(7, 11)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "81461/1975680"
+  ],
+  "(7, 12)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "316261/5268480"
+  ],
+  "(7, 13)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "107088619/26342400"
+  ],
+  "(10, 0)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "2531281/705600"
+  ],
+  "(10, 2)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "599807/3951360"
+  ],
+  "(10, 3)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "78218333/19756800"
+  ],
+  "(10, 5)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "2722201/705600"
+  ],
+  "(10, 6)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "4773/31360"
+  ],
+  "(10, 8)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "555259/3951360"
+  ],
+  "(10, 9)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "25218941/6585600"
+  ],
+  "(10, 11)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "81461/1975680"
+  ],
+  "(10, 12)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "316261/5268480"
+  ],
+  "(10, 13)": [
+   "1/4",
+   "[Fraction(5, 7), Fraction(5, 6), Fraction(10, 7), Fraction(3, 5)]",
+   "107088619/26342400"
+  ]
+ }
+}

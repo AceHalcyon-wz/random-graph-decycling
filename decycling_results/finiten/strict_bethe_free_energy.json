@@ -1,0 +1,431 @@
+{
+ "trees": [
+  {
+   "graph": "path4",
+   "beta": 2.5,
+   "phi": 0.6343652852514999,
+   "exact_phi": 0.6343652852515393,
+   "diff": -3.941291737419306e-14
+  },
+  {
+   "graph": "star5",
+   "beta": 2.5,
+   "phi": 0.751886997528614,
+   "exact_phi": 0.7518869975286812,
+   "diff": -6.716849298982197e-14
+  },
+  {
+   "graph": "path7",
+   "beta": 2.5,
+   "phi": 0.9791501910065022,
+   "exact_phi": 0.9791501910065762,
+   "diff": -7.394085344003543e-14
+  }
+ ],
+ "cyclic": [
+  {
+   "graph": "C3",
+   "n": 3,
+   "E0": 0,
+   "theta_strict": 7.813047874449808e-06,
+   "theta_code": -0.4511681241368226,
+   "converged": false,
+   "phis": [
+    -0.09592491456191965,
+    -0.006807334209653959,
+    -6.292885808445448e-05,
+    -7.813047874449808e-06
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "C4",
+   "n": 4,
+   "E0": 0,
+   "theta_strict": 1.0417236333326585e-05,
+   "theta_code": -0.3476487186352146,
+   "converged": false,
+   "phis": [
+    -0.12789988608233216,
+    -0.009076445612862472,
+    -8.390513745659689e-05,
+    -1.0417236333326585e-05
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "C6",
+   "n": 6,
+   "E0": 0,
+   "theta_strict": 1.5626056748319073e-05,
+   "theta_code": -0.6368135341463648,
+   "converged": false,
+   "phis": [
+    -0.1918498291238393,
+    -0.013614668419279496,
+    -0.00012585771455553285,
+    -1.5626056748319073e-05
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "C8",
+   "n": 8,
+   "E0": 0,
+   "theta_strict": 2.0834761285115633e-05,
+   "theta_code": -0.5830433054245914,
+   "converged": false,
+   "phis": [
+    -0.2557997721655738,
+    -0.018152891225639678,
+    -0.00016781028685741717,
+    -2.0834761285115633e-05
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "K4",
+   "n": 4,
+   "E0": 1,
+   "theta_strict": NaN,
+   "theta_code": 0.748607675489323,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "K23",
+   "n": 5,
+   "E0": 1,
+   "theta_strict": NaN,
+   "theta_code": 0.1798202085262013,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "theta_L2",
+   "n": 8,
+   "E0": 1,
+   "theta_strict": NaN,
+   "theta_code": 0.36686808976997687,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "theta_L3",
+   "n": 11,
+   "E0": 1,
+   "theta_strict": NaN,
+   "theta_code": 0.2813771007970083,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er8_0",
+   "n": 8,
+   "E0": 1,
+   "theta_strict": NaN,
+   "theta_code": 0.766511476895632,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er8_1",
+   "n": 8,
+   "E0": 1,
+   "theta_strict": NaN,
+   "theta_code": 0.17495967178209693,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er8_2",
+   "n": 8,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 0.5027077434795232,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er8_3",
+   "n": 8,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 1.4668388890288497,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er10_0",
+   "n": 10,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 1.9999999994394448,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er10_1",
+   "n": 10,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 0.5102888085701903,
+   "converged": true,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er10_2",
+   "n": 10,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 1.6602115064965886,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er10_3",
+   "n": 10,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 1.0444736780309332,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er12_0",
+   "n": 12,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 1.9727928826351686,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er12_1",
+   "n": 12,
+   "E0": 3,
+   "theta_strict": NaN,
+   "theta_code": 1.1572543688415018,
+   "converged": true,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er12_2",
+   "n": 12,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 1.8027136370607026,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  },
+  {
+   "graph": "er12_3",
+   "n": 12,
+   "E0": 2,
+   "theta_strict": NaN,
+   "theta_code": 1.5834156897811686,
+   "converged": false,
+   "phis": [
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ],
+   "betas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ]
+  }
+ ],
+ "summary": {
+  "strict_viol": 20,
+  "code_viol": 0
+ }
+}

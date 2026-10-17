@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "task": "min-delta dichotomy (R588)",
+    "date": "2026-09-07"
+  },
+  "cases": {
+    "K23": {
+      "n": 5,
+      "min_delta": 2,
+      "B": 2,
+      "note": "base theta"
+    },
+    "vchain_k4": {
+      "n": 14,
+      "min_delta": 2,
+      "B": 7,
+      "note": "gap=Theta(n) regime"
+    },
+    "vchain_k8": {
+      "n": 26,
+      "min_delta": 2,
+      "B": 11,
+      "note": "gap=Theta(n) regime"
+    },
+    "ring_k4": {
+      "n": 16,
+      "min_delta": 2,
+      "B": 4,
+      "note": "gap=Theta(n) regime"
+    },
+    "ring_k8": {
+      "n": 32,
+      "min_delta": 2,
+      "B": 8,
+      "note": "gap=Theta(n) regime"
+    },
+    "K6": {
+      "n": 6,
+      "min_delta": 3,
+      "B": 6,
+      "note": "gap=Theta(n) regime"
+    },
+    "K10": {
+      "n": 10,
+      "min_delta": 3,
+      "B": 10,
+      "note": "gap=Theta(n) regime"
+    },
+    "grid_5x5": {
+      "n": 25,
+      "min_delta": 2,
+      "B": 21,
+      "note": "gap=O(1) regime"
+    },
+    "grid_9x9": {
+      "n": 81,
+      "min_delta": 2,
+      "B": 77,
+      "note": "gap=O(1) regime"
+    }
+  }
+}

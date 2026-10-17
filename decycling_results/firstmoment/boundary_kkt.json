@@ -1,0 +1,46 @@
+[
+ {
+  "c": 3.0,
+  "alpha": 0.87,
+  "f_grid": 0.0002898994571763902,
+  "f_grid_reported": 0.0002898994571763902,
+  "active": {
+   "n_box_active": 15,
+   "box_slack_min": 0.0,
+   "cap_slack_rel": 0.0001720274895505065,
+   "stub_slack_rel": 0.4369007086063557,
+   "cap_active": false,
+   "bp_frac": 0.36574019074249814,
+   "gamma_mass": 0.7462750541172467,
+   "delta_d": 0.16072186912105274
+  },
+  "n_dirs": 60,
+  "max_gain_random": 0.0,
+  "max_gain_slsqp": 0.0,
+  "improved": null,
+  "verdict": "PASS",
+  "secs": 4.4
+ },
+ {
+  "c": 3.0,
+  "alpha": 0.8,
+  "f_grid": 0.31674747114885304,
+  "f_grid_reported": 0.31674747114896185,
+  "active": {
+   "n_box_active": 11,
+   "box_slack_min": 7.418595212412444e-31,
+   "cap_slack_rel": 0.06468372073608793,
+   "stub_slack_rel": 0.5335309448005282,
+   "cap_active": false,
+   "bp_frac": 0.37264885773717965,
+   "gamma_mass": 0.66068655407057,
+   "delta_d": 0.22258710590188507
+  },
+  "n_dirs": 60,
+  "max_gain_random": 0.0,
+  "max_gain_slsqp": 0.0,
+  "improved": null,
+  "verdict": "PASS",
+  "secs": 6.5
+ }
+]

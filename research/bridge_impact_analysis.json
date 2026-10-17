@@ -1,0 +1,26 @@
+[
+  {
+    "graph": "C5",
+    "has_bridges": false,
+    "num_bridges": 0,
+    "phi": 1
+  },
+  {
+    "graph": "C4+tail",
+    "has_bridges": true,
+    "num_bridges": 1,
+    "phi": 1
+  },
+  {
+    "graph": "K5",
+    "has_bridges": false,
+    "num_bridges": 0,
+    "phi": 3
+  },
+  {
+    "graph": "P5",
+    "has_bridges": true,
+    "num_bridges": 4,
+    "phi": 0
+  }
+]

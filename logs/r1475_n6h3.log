@@ -1,0 +1,13 @@
+== R1475 missing-cell anatomy (n=6, maxH=3) ==
+    B1 916
+    B2 254
+    B3 74
+   -- B3 types --
+     ('sep', 'sep', 'gab', 'gab')             32
+     ('sep', 'ab', 'gab', 'gab')              16
+     ('sep', 'ux', 'gab', 'gab')              10
+     ('sep', 'ga', 'gab', 'gab')              8
+     ('sep', 'gb', 'gab', 'gab')              8
+   -- B3 block sequences (a__b path) --
+     agb                  74
+   -- B3 non-T one-step moves -- {'none': 26, "['S1', 'S2']": 32, "['S2']": 8, "['S1']": 8}

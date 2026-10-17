@@ -1,0 +1,45 @@
+gate: bad = 0
+n=7 connected graphs: 853  weight-sets: 3
+  ... 20/853 graphs done, hits=0, elapsed=1s
+  ... 40/853 graphs done, hits=0, elapsed=1s
+  ... 60/853 graphs done, hits=0, elapsed=2s
+  ... 80/853 graphs done, hits=0, elapsed=4s
+  ... 100/853 graphs done, hits=0, elapsed=5s
+  ... 120/853 graphs done, hits=0, elapsed=7s
+  ... 140/853 graphs done, hits=0, elapsed=10s
+  ... 160/853 graphs done, hits=0, elapsed=12s
+  ... 180/853 graphs done, hits=0, elapsed=15s
+  ... 200/853 graphs done, hits=0, elapsed=18s
+  ... 220/853 graphs done, hits=0, elapsed=21s
+  ... 240/853 graphs done, hits=0, elapsed=26s
+  ... 260/853 graphs done, hits=0, elapsed=32s
+  ... 280/853 graphs done, hits=0, elapsed=37s
+  ... 300/853 graphs done, hits=0, elapsed=43s
+  ... 320/853 graphs done, hits=0, elapsed=48s
+  ... 340/853 graphs done, hits=0, elapsed=54s
+  ... 360/853 graphs done, hits=0, elapsed=61s
+  ... 380/853 graphs done, hits=0, elapsed=71s
+  ... 400/853 graphs done, hits=0, elapsed=81s
+  ... 420/853 graphs done, hits=0, elapsed=91s
+  ... 440/853 graphs done, hits=0, elapsed=101s
+  ... 460/853 graphs done, hits=0, elapsed=111s
+  ... 480/853 graphs done, hits=0, elapsed=122s
+  ... 500/853 graphs done, hits=0, elapsed=137s
+  ... 520/853 graphs done, hits=0, elapsed=153s
+  ... 540/853 graphs done, hits=0, elapsed=171s
+  ... 560/853 graphs done, hits=0, elapsed=189s
+  ... 580/853 graphs done, hits=0, elapsed=208s
+  ... 600/853 graphs done, hits=0, elapsed=226s
+  ... 620/853 graphs done, hits=0, elapsed=247s
+  ... 640/853 graphs done, hits=0, elapsed=274s
+  ... 660/853 graphs done, hits=0, elapsed=305s
+  ... 680/853 graphs done, hits=0, elapsed=335s
+  ... 700/853 graphs done, hits=0, elapsed=368s
+  ... 720/853 graphs done, hits=0, elapsed=406s
+  ... 740/853 graphs done, hits=0, elapsed=454s
+  ... 760/853 graphs done, hits=0, elapsed=502s
+  ... 780/853 graphs done, hits=0, elapsed=560s
+  ... 800/853 graphs done, hits=0, elapsed=633s
+  ... 820/853 graphs done, hits=0, elapsed=701s
+  ... 840/853 graphs done, hits=0, elapsed=764s
+hits: 0  saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1292c_scan7_3w.json

@@ -1,0 +1,10 @@
+== R1371: G1 ok 368 fail 0; EXACT-gate ok 368 fail 0; V-range [-1, 0, 1, 2]; bucket-sum<0: 0 (min bucket-sum 0); demand 65066, unmatched 0, deficit buckets 0 ==
+   per-etype (exact_ok / total): {'touch_g': (81, 81), 'C_ab': (20, 20), 'B_touch_ab': (158, 158), 'touch_y': (93, 93), 'A_plain': (16, 16)}
+   V-table (f-type x F'-type):
+     ux       {0}     {0}     {0}     {0}     {0}
+     gab      {0}     {0}     {0}     {0}    {-1}
+     ga       {0}     {0}     {1}     {1}     {0}
+     gb       {0}     {1}     {0}     {1}     {0}
+     ab       {0}     {1}     {1}     {2}     {1}
+     sep     {-1}     {0}     {0}     {1}     {0}
+     cols: ['gab', 'ga', 'gb', 'ab', 'sep']

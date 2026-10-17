@@ -1,0 +1,22 @@
+[R1289] n=400 c=3.0 k_max=346 K=348
+[machine] u_m exact-vs-log worst rel = 6.251e-14
+[build] lc and lD done; building lE + Tpow chain ...
+[build] Tpow done.
+[G0] {'hits': 33, 'misses': 0, 'worst_abs': 7.275957614183426e-11, 'worst_rel': 2.3542778383767898e-15, 'pass': True}
+[G1] {'k_range': [3, 346], 'worst_rel': 1.7793048515417945e-12, 'worst_k': 336, 'pass': True}
+[G0b] worst=2.274e-13
+[G2] {'n': 400, 'k': 346, 'kappa': 0.865, 'rate': 0.2560482933941685, 'A_target': 0.26446, 'A_at_kappa': 0.2649636639379819, 'diff_vs_target': -0.00841170660583146, 'diff_vs_exact_kappa': -0.008915370543813361, 'within_1e-3_of_target': False}
+[G3] n=5 pass=True worst=3.29e-15 | n=6 pass=True worst=2.39e-15
+[layer j=0 k=346] rhs_rate=0.0000 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2560
+  terms_sample: i=0(sh=0.00) i=1(sh=-inf) i=2(sh=-inf) i=3(sh=-4.76) i=5(sh=-4.33) i=10(sh=-4.36) i=20(sh=-4.56) i=50(sh=-4.69) i=86(sh=-4.46) i=173(sh=-2.72) i=259(sh=-1.74) i=346(sh=-63.37)
+[layer j=1 k=345] rhs_rate=0.0146 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2622
+[layer j=2 k=344] rhs_rate=0.0275 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2684
+[layer j=3 k=343] rhs_rate=0.0393 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2744
+[layer j=4 k=342] rhs_rate=0.0505 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2805
+[layer j=5 k=341] rhs_rate=0.0610 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2864
+[layer j=6 k=340] rhs_rate=0.0711 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2923
+[layer j=7 k=339] rhs_rate=0.0808 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.2981
+[layer j=8 k=338] rhs_rate=0.0902 a0*(marg0)=None a0*(E<1)=None atyp=0.000 lhs_rate(1)=0.3039
+[scan] I(cross)=None I(markov)=None I(xi*)=0.4245 I(cap)=0.4547 need=0.3954
+[verdict] fails at the (L)-relevant alpha0=0.9125: 0/9 layers have margin_rate>0; margin_rate at 0.9125 per layer = ['-0.2560', '-0.2476', '-0.2409', '-0.2351', '-0.2300', '-0.2254', '-0.2211', '-0.2173', '-0.2137']; max alpha0 with rate-margin>0 per layer = ['none', 'none', 'none', 'none', 'none', 'none', 'none', 'none', 'none']; max alpha0 with E[#bad]<1 (true whp threshold) per layer = ['none', 'none', 'none', 'none', 'none', 'none', 'none', 'none', 'none']; annealed typical alpha per layer = ['0.0000', '0.0000', '0.0000', '0.0000', '0.0000', '0.0000', '0.0000', '0.0000', '0.0000']. The alpha-marked (annealed) EGF rate cannot certify alpha>0.9125 at any top layer; gap = annealed-vs-quenched.
+-> d:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1289_alpha_marked_sanity_n400.json

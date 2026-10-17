@@ -1,0 +1,6 @@
+c=4.0: rho_A=0.9735 lam=0.2434 rho_Q=0.6241 F(λ*)=+5.65e-12 roots=[0.21419, 0.21466, 0.22114, 0.22161] conc=0.510
+c=5.0: rho_A=0.9920 lam=0.1984 rho_Q=0.5526 F(λ*)=+2.64e-09 roots=[0.17616, 0.17663, 0.17848, 0.17894] conc=0.536
+c=5.5: rho_A=0.9962 lam=0.1811 rho_Q=0.5244 F(λ*)=+2.06e-08 roots=[0.14036, 0.14082, 0.15426, 0.15472] conc=0.546
+c=6.0: rho_A=1.1033 lam=0.1839 rho_Q=0.4979 F(λ*)=-7.17e-01 roots=[0.15099, 0.15146] conc=0.900
+mode match: {'100-200': np.float64(0.0162), '100-400': np.float64(0.0115), '200-400': np.float64(0.8464), 'top6_overlap_max_M200': 0.5043}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_q_spectrum.json

@@ -1,0 +1,294 @@
+{
+ "gate1": {
+  "pass": true,
+  "rows": [
+   {
+    "m": 0,
+    "rep": 0,
+    "transfer": "0",
+    "brute": "0",
+    "ok": true
+   },
+   {
+    "m": 0,
+    "rep": 1,
+    "transfer": "0",
+    "brute": "0",
+    "ok": true
+   },
+   {
+    "m": 0,
+    "rep": 2,
+    "transfer": "0",
+    "brute": "0",
+    "ok": true
+   },
+   {
+    "m": 1,
+    "rep": 0,
+    "transfer": "0",
+    "brute": "0",
+    "ok": true
+   },
+   {
+    "m": 1,
+    "rep": 1,
+    "transfer": "0",
+    "brute": "0",
+    "ok": true
+   },
+   {
+    "m": 1,
+    "rep": 2,
+    "transfer": "0",
+    "brute": "0",
+    "ok": true
+   },
+   {
+    "m": 2,
+    "rep": 0,
+    "transfer": "-136800",
+    "brute": "-136800",
+    "ok": true
+   },
+   {
+    "m": 2,
+    "rep": 1,
+    "transfer": "-428544",
+    "brute": "-428544",
+    "ok": true
+   },
+   {
+    "m": 2,
+    "rep": 2,
+    "transfer": "-88320",
+    "brute": "-88320",
+    "ok": true
+   },
+   {
+    "m": 3,
+    "rep": 0,
+    "transfer": "-86053584",
+    "brute": "-86053584",
+    "ok": true
+   },
+   {
+    "m": 3,
+    "rep": 1,
+    "transfer": "-569152656",
+    "brute": "-569152656",
+    "ok": true
+   },
+   {
+    "m": 3,
+    "rep": 2,
+    "transfer": "-944578800",
+    "brute": "-944578800",
+    "ok": true
+   },
+   {
+    "m": 4,
+    "rep": 0,
+    "transfer": "-92134510128",
+    "brute": "-92134510128",
+    "ok": true
+   },
+   {
+    "m": 4,
+    "rep": 1,
+    "transfer": "-342505724880",
+    "brute": "-342505724880",
+    "ok": true
+   },
+   {
+    "m": 4,
+    "rep": 2,
+    "transfer": "-64231940608",
+    "brute": "-64231940608",
+    "ok": true
+   }
+  ]
+ },
+ "gate2": {
+  "pass": true
+ },
+ "gate3a": {
+  "pass": true,
+  "rows": [
+   {
+    "m": 3,
+    "order": [
+     0,
+     1,
+     2
+    ],
+    "ok": true
+   },
+   {
+    "m": 3,
+    "order": [
+     0,
+     2,
+     1
+    ],
+    "ok": true
+   },
+   {
+    "m": 4,
+    "order": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "ok": true
+   },
+   {
+    "m": 4,
+    "order": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "ok": true
+   }
+  ]
+ },
+ "gate3b": [
+  {
+   "m": 1,
+   "terms": 1,
+   "neg": 0,
+   "pos": 0,
+   "min_neg": null,
+   "max_pos": null,
+   "num_scan_bad": 0,
+   "num_scan_max": 0.0,
+   "factor_small": "0"
+  },
+  {
+   "m": 2,
+   "terms": 9,
+   "neg": 9,
+   "pos": 0,
+   "min_neg": "-4",
+   "max_pos": null,
+   "num_scan_bad": 0,
+   "num_scan_max": -0.0016290452187888084,
+   "factor_small": "-4*x0*x1*x2*x3*(x0 + x2 + 1)*(x1 + x3 + 1)"
+  },
+  {
+   "m": 3,
+   "terms": 60,
+   "neg": 60,
+   "pos": 0,
+   "min_neg": "-144",
+   "max_pos": null,
+   "num_scan_bad": 0,
+   "num_scan_max": -0.07488731305834567,
+   "factor_small": "-6*x0*x1*x2*x3*(x0 + x1 + x2 + x3 + 1)**2*(3*x0*x1 + 3*x0*x3 + 2*x0 + 3*x1*x2 + 2*x1 + 3*x2*x3 + 2*x2 + 2*x3 + 2)"
+  },
+  {
+   "m": 4,
+   "terms": 196,
+   "neg": 196,
+   "pos": 0,
+   "min_neg": "-5184",
+   "max_pos": null,
+   "num_scan_bad": 0,
+   "num_scan_max": -8.537138968029426,
+   "factor_small": "-24*x0*x1*x2*x3*(x0 + x1 + x2 + x3 + 1)**4*(2*x0*x1 + 2*x0*x3 + x0 + 2*x1*x2 + x1 + 2*x2*x3 + x2 + x3 + 1)"
+  },
+  {
+   "m": 5,
+   "terms": 477,
+   "neg": 477,
+   "pos": 0,
+   "min_neg": "-133200",
+   "max_pos": null,
+   "num_scan_bad": 0,
+   "num_scan_max": -0.8606455254797146,
+   "factor_small": "-20*x0*x1*x2*x3*(x0 + x1 + x2 + x3 + 1)**6*(5*x0*x1 + 5*x0*x3 + 2*x0 + 5*x1*x2 + 2*x1 + 5*x2*x3 + 2*x2 + 2*x3 + 2)"
+  },
+  {
+   "m": 6,
+   "terms": 979,
+   "neg": 979,
+   "pos": 0,
+   "min_neg": "-4989600",
+   "max_pos": null,
+   "num_scan_bad": 0,
+   "num_scan_max": -1260.3251382622445,
+   "factor_small": "-60*x0*x1*x2*x3*(x0 + x1 + x2 + x3 + 1)**8*(3*x0*x1 + 3*x0*x3 + x0 + 3*x1*x2 + x1 + 3*x2*x3 + x2 + x3 + 1)"
+  },
+  {
+   "m": 7,
+   "terms": 1794,
+   "neg": 1794,
+   "pos": 0,
+   "min_neg": "-115894800",
+   "max_pos": null,
+   "num_scan_bad": 0,
+   "num_scan_max": -241.2573687443501,
+   "factor_small": "-42*x0*x1*x2*x3*(x0 + x1 + x2 + x3 + 1)**10*(7*x0*x1 + 7*x0*x3 + 2*x0 + 7*x1*x2 + 2*x1 + 7*x2*x3 + 2*x2 + 2*x3 + 2)"
+  }
+ ],
+ "gate4": {
+  "pass": true,
+  "rows": [
+   {
+    "m": 1,
+    "noF": "0",
+    "withF": "0",
+    "ok": true
+   },
+   {
+    "m": 2,
+    "noF": "-4287360",
+    "withF": "-4287360",
+    "ok": true
+   },
+   {
+    "m": 3,
+    "noF": "-57075840",
+    "withF": "-57075840",
+    "ok": true
+   }
+  ]
+ },
+ "negatives_and_notes": {
+  "monotonicity_weight_scan": {
+   "claim": "Xtilde decreasing in each spoke weight (partial monotonicity)",
+   "result": "FALSE - violations 283 / 800 (random m=2,3 points, exact fractions)",
+   "worst_increase": "17960431456330880/7",
+   "note": "so the hoped-for 'raise weights = more negative' induction fails"
+  },
+  "pairwise_odds_order": {
+   "claim": "for every (1!~3,0~2)-pi and (1~3,0~2)-pi': r_A(pi) <= r_B(pi')",
+   "result": "FALSE - explicit counterexample r_A(02|1|3)=45/34 > r_B(013|2)=0",
+   "note": "term u1*v0 - u0*v1 > 0 exists; global cancellation irreducible at pair level"
+  },
+  "pi_bucket_trivialities": {
+   "note": "A-buckets vanish on 1~3-pis and B-buckets vanish on 1!~3-pis BY DEFINITION of pi (see D-127); also e0 in F implies 0~2, so A1=B1=0 when pi has 0!~2. Non-trivial content lives on pi's with 0~2 same block."
+  },
+  "m1_identity": "Xtilde(m=1) == 0 identically; symmetric-slice Xtilde(m=2..7) has all-negative coefficients",
+  "symmetric_slice_terms": {
+   "m=2": 9,
+   "m=3": 60,
+   "m=4": 196,
+   "m=5": 477,
+   "m=6": 979,
+   "m=7": 1794
+  },
+  "extreme_weight_scan": "m in {2,3,4,5} x 12 weight-sets with entries in {1,2,3,1000,1e6,1e-4}: pair/positivity checks 0 violations; Xtilde<0 maintained"
+ },
+ "single_sided_hub_mechanism": {
+  "observation": "one-sided hubs (P-only: edges to {0,2}; Q-only: edges to {1,3})",
+  "multiplicative_factor": "Xtilde multiplies by (1+2x)^2 when adding a one-sided hub with two spokes of weight x; verified exactly for x=1,2,3: ratios 9/25/49 on m=2 base, identical for P-only and Q-only",
+  "mechanism": "degree-2 suppression (c = 1+x+x) + R1254(b) c^2 factor + R1292-A parallel-class dissolution (P-side) / R1293-A terminal-edge invariance (Q-side)",
+  "flip_hub_count_le_1_zero": "Xtilde == 0 in 100/100 random-weight tests when at most one hub has both P- and Q-spokes (includes V1/V2/V3/V4/V5/V6/V7 variants, m=2 and m=3 'one-full + two-single-sided')",
+  "minimal_coupling_carrier": "cross-side 4-cycles {i h, j h, i h', j h'}, i in {0,2}, j in {1,3}, over >= 2 flip hubs",
+  "status": "COMPUTATIONALLY_VERIFIED + partial mechanism; strictness pending"
+ }
+}

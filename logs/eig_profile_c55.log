@@ -1,0 +1,5 @@
+c=5.5 M=100: rho_A=0.9962 atom=0.3327
+c=5.5 M=200: rho_A=0.9979 atom=0.3314
+c=5.5 M=400: rho_A=1.0039 atom=0.3327
+c=5.5 L1 pairwise: {'100-200': 0.99461, '100-400': 0.99462, '200-400': 0.55594}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_eig_profile.json

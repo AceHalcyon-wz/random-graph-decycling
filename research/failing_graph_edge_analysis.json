@@ -1,0 +1,62 @@
+[
+  {
+    "edge_pair": "(0, 1),(0, 3)",
+    "all_pass": true,
+    "min_delta": 15.41738916537065,
+    "max_delta": 21549861.401854705
+  },
+  {
+    "edge_pair": "(0, 1),(0, 4)",
+    "all_pass": false,
+    "min_delta": -9.313225746154785e-10,
+    "max_delta": 1.862645149230957e-09
+  },
+  {
+    "edge_pair": "(0, 1),(1, 2)",
+    "all_pass": true,
+    "min_delta": 21.186111650692055,
+    "max_delta": 52551052.95369375
+  },
+  {
+    "edge_pair": "(0, 1),(2, 3)",
+    "all_pass": true,
+    "min_delta": 74.259922190476,
+    "max_delta": 44093745.95061061
+  },
+  {
+    "edge_pair": "(0, 3),(0, 4)",
+    "all_pass": false,
+    "min_delta": -5.587935447692871e-09,
+    "max_delta": 1.862645149230957e-09
+  },
+  {
+    "edge_pair": "(0, 3),(1, 2)",
+    "all_pass": true,
+    "min_delta": 42.73509070693217,
+    "max_delta": 54844178.050338715
+  },
+  {
+    "edge_pair": "(0, 3),(2, 3)",
+    "all_pass": true,
+    "min_delta": 54.09183889210587,
+    "max_delta": 53717638.905972525
+  },
+  {
+    "edge_pair": "(0, 4),(1, 2)",
+    "all_pass": false,
+    "min_delta": -9.313225746154785e-10,
+    "max_delta": 1.862645149230957e-09
+  },
+  {
+    "edge_pair": "(0, 4),(2, 3)",
+    "all_pass": false,
+    "min_delta": -1.862645149230957e-09,
+    "max_delta": 1.862645149230957e-09
+  },
+  {
+    "edge_pair": "(1, 2),(2, 3)",
+    "all_pass": true,
+    "min_delta": 110.58904179199442,
+    "max_delta": 28177587.431485597
+  }
+]

@@ -1,0 +1,25 @@
+{
+ "K4_opposite": {
+  "Delta": "4*t**3 + 2*t**2",
+  "expected": "2*t**2 + 4*t**3",
+  "ok": true
+ },
+ "H_empty": {
+  "Delta": "0",
+  "expected": "0",
+  "ok": true
+ },
+ "two_disjoint": {
+  "Delta": "p**2*q**2 + p**2*q + p*q**2 + p*q",
+  "expected": "p*q*(1+p)*(1+q)",
+  "ok": true
+ },
+ "single_edge": {
+  "Delta": "0",
+  "expected": "0",
+  "ok": true
+ },
+ "path_uavb": {
+  "Delta": "t**4 + 2*t**3 + t**2"
+ }
+}

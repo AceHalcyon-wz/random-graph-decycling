@@ -1,0 +1,84 @@
+{"n": 200, "seed": 1, "n_core": 147, "m_core": 258, "E0": 29, "E0_core": 0.19728, "corehd": 31, "corehd_core": 0.21088, "gap_core": 0.01361, "t_ilp": 2.5}
+{"n": 200, "seed": 2, "n_core": 155, "m_core": 256, "E0": 26, "E0_core": 0.16774, "corehd": 28, "corehd_core": 0.18065, "gap_core": 0.0129, "t_ilp": 1.0}
+{"n": 200, "seed": 3, "n_core": 166, "m_core": 281, "E0": 27, "E0_core": 0.16265, "corehd": 29, "corehd_core": 0.1747, "gap_core": 0.01205, "t_ilp": 1.3}
+{"n": 200, "seed": 4, "n_core": 164, "m_core": 293, "E0": 32, "E0_core": 0.19512, "corehd": 34, "corehd_core": 0.20732, "gap_core": 0.0122, "t_ilp": 0.7}
+{"n": 200, "seed": 5, "n_core": 166, "m_core": 291, "E0": 32, "E0_core": 0.19277, "corehd": 33, "corehd_core": 0.1988, "gap_core": 0.00602, "t_ilp": 0.6}
+{"n": 200, "seed": 6, "n_core": 148, "m_core": 254, "E0": 27, "E0_core": 0.18243, "corehd": 29, "corehd_core": 0.19595, "gap_core": 0.01351, "t_ilp": 0.1}
+{"n": 200, "seed": 7, "n_core": 151, "m_core": 245, "E0": 24, "E0_core": 0.15894, "corehd": 26, "corehd_core": 0.17219, "gap_core": 0.01325, "t_ilp": 0.9}
+{"n": 200, "seed": 8, "n_core": 139, "m_core": 233, "E0": 25, "E0_core": 0.17986, "corehd": 27, "corehd_core": 0.19424, "gap_core": 0.01439, "t_ilp": 0.8}
+{"n": 200, "seed": 9, "n_core": 147, "m_core": 249, "E0": 24, "E0_core": 0.16327, "corehd": 26, "corehd_core": 0.17687, "gap_core": 0.01361, "t_ilp": 0.4}
+{"n": 200, "seed": 10, "n_core": 165, "m_core": 293, "E0": 30, "E0_core": 0.18182, "corehd": 34, "corehd_core": 0.20606, "gap_core": 0.02424, "t_ilp": 1.6}
+{"n": 200, "seed": 11, "n_core": 145, "m_core": 220, "E0": 21, "E0_core": 0.14483, "corehd": 21, "corehd_core": 0.14483, "gap_core": 0.0, "t_ilp": 0.7}
+{"n": 200, "seed": 12, "n_core": 158, "m_core": 267, "E0": 27, "E0_core": 0.17089, "corehd": 28, "corehd_core": 0.17722, "gap_core": 0.00633, "t_ilp": 1.0}
+{"n": 200, "seed": 13, "n_core": 161, "m_core": 285, "E0": 29, "E0_core": 0.18012, "corehd": 30, "corehd_core": 0.18634, "gap_core": 0.00621, "t_ilp": 1.2}
+{"n": 200, "seed": 14, "n_core": 164, "m_core": 272, "E0": 29, "E0_core": 0.17683, "corehd": 30, "corehd_core": 0.18293, "gap_core": 0.0061, "t_ilp": 1.8}
+{"n": 200, "seed": 15, "n_core": 140, "m_core": 228, "E0": 22, "E0_core": 0.15714, "corehd": 24, "corehd_core": 0.17143, "gap_core": 0.01429, "t_ilp": 0.7}
+{"n": 200, "seed": 16, "n_core": 152, "m_core": 252, "E0": 24, "E0_core": 0.15789, "corehd": 26, "corehd_core": 0.17105, "gap_core": 0.01316, "t_ilp": 0.8}
+{"n": 200, "seed": 17, "n_core": 146, "m_core": 237, "E0": 24, "E0_core": 0.16438, "corehd": 26, "corehd_core": 0.17808, "gap_core": 0.0137, "t_ilp": 0.8}
+{"n": 200, "seed": 18, "n_core": 165, "m_core": 285, "E0": 31, "E0_core": 0.18788, "corehd": 32, "corehd_core": 0.19394, "gap_core": 0.00606, "t_ilp": 2.1}
+{"n": 200, "seed": 19, "n_core": 162, "m_core": 300, "E0": 34, "E0_core": 0.20988, "corehd": 36, "corehd_core": 0.22222, "gap_core": 0.01235, "t_ilp": 1.8}
+{"n": 200, "seed": 20, "n_core": 141, "m_core": 243, "E0": 25, "E0_core": 0.1773, "corehd": 29, "corehd_core": 0.20567, "gap_core": 0.02837, "t_ilp": 0.9}
+{"n": 200, "seed": 21, "n_core": 160, "m_core": 290, "E0": 30, "E0_core": 0.1875, "corehd": 32, "corehd_core": 0.2, "gap_core": 0.0125, "t_ilp": 4.8}
+{"n": 200, "seed": 22, "n_core": 156, "m_core": 269, "E0": 28, "E0_core": 0.17949, "corehd": 31, "corehd_core": 0.19872, "gap_core": 0.01923, "t_ilp": 2.0}
+{"n": 200, "seed": 23, "n_core": 161, "m_core": 278, "E0": 30, "E0_core": 0.18634, "corehd": 32, "corehd_core": 0.19876, "gap_core": 0.01242, "t_ilp": 0.2}
+{"n": 200, "seed": 24, "n_core": 148, "m_core": 250, "E0": 26, "E0_core": 0.17568, "corehd": 28, "corehd_core": 0.18919, "gap_core": 0.01351, "t_ilp": 0.3}
+{"n": 200, "seed": 25, "n_core": 161, "m_core": 280, "E0": 28, "E0_core": 0.17391, "corehd": 31, "corehd_core": 0.19255, "gap_core": 0.01863, "t_ilp": 3.7}
+{"n": 300, "seed": 1, "n_core": 244, "m_core": 434, "E0": 48, "E0_core": 0.19672, "corehd": 51, "corehd_core": 0.20902, "gap_core": 0.0123, "t_ilp": 3.0}
+{"n": 300, "seed": 2, "n_core": 240, "m_core": 398, "E0": 41, "E0_core": 0.17083, "corehd": 47, "corehd_core": 0.19583, "gap_core": 0.025, "t_ilp": 3.3}
+{"n": 300, "seed": 3, "n_core": 241, "m_core": 421, "E0": 43, "E0_core": 0.17842, "corehd": 45, "corehd_core": 0.18672, "gap_core": 0.0083, "t_ilp": 1.1}
+{"n": 300, "seed": 4, "n_core": 230, "m_core": 374, "E0": 38, "E0_core": 0.16522, "corehd": 41, "corehd_core": 0.17826, "gap_core": 0.01304, "t_ilp": 2.0}
+{"n": 300, "seed": 5, "n_core": 245, "m_core": 446, "E0": 46, "E0_core": 0.18776, "corehd": 49, "corehd_core": 0.2, "gap_core": 0.01224, "t_ilp": 3.5}
+{"n": 300, "seed": 6, "n_core": 253, "m_core": 435, "E0": 47, "E0_core": 0.18577, "corehd": 49, "corehd_core": 0.19368, "gap_core": 0.00791, "t_ilp": 2.6}
+{"n": 300, "seed": 7, "n_core": 227, "m_core": 377, "E0": 38, "E0_core": 0.1674, "corehd": 40, "corehd_core": 0.17621, "gap_core": 0.00881, "t_ilp": 0.2}
+{"n": 300, "seed": 8, "n_core": 222, "m_core": 370, "E0": 37, "E0_core": 0.16667, "corehd": 39, "corehd_core": 0.17568, "gap_core": 0.00901, "t_ilp": 0.8}
+{"n": 300, "seed": 9, "n_core": 208, "m_core": 331, "E0": 32, "E0_core": 0.15385, "corehd": 34, "corehd_core": 0.16346, "gap_core": 0.00962, "t_ilp": 1.4}
+{"n": 300, "seed": 10, "n_core": 250, "m_core": 416, "E0": 43, "E0_core": 0.172, "corehd": 46, "corehd_core": 0.184, "gap_core": 0.012, "t_ilp": 2.4}
+{"n": 300, "seed": 11, "n_core": 231, "m_core": 381, "E0": 39, "E0_core": 0.16883, "corehd": 41, "corehd_core": 0.17749, "gap_core": 0.00866, "t_ilp": 1.5}
+{"n": 300, "seed": 12, "n_core": 236, "m_core": 408, "E0": 42, "E0_core": 0.17797, "corehd": 44, "corehd_core": 0.18644, "gap_core": 0.00847, "t_ilp": 8.4}
+{"n": 300, "seed": 13, "n_core": 231, "m_core": 391, "E0": 39, "E0_core": 0.16883, "corehd": 42, "corehd_core": 0.18182, "gap_core": 0.01299, "t_ilp": 3.4}
+{"n": 300, "seed": 14, "n_core": 238, "m_core": 409, "E0": 41, "E0_core": 0.17227, "corehd": 43, "corehd_core": 0.18067, "gap_core": 0.0084, "t_ilp": 3.0}
+{"n": 300, "seed": 15, "n_core": 211, "m_core": 340, "E0": 34, "E0_core": 0.16114, "corehd": 36, "corehd_core": 0.17062, "gap_core": 0.00948, "t_ilp": 0.2}
+{"n": 300, "seed": 16, "n_core": 241, "m_core": 399, "E0": 41, "E0_core": 0.17012, "corehd": 45, "corehd_core": 0.18672, "gap_core": 0.0166, "t_ilp": 2.4}
+{"n": 300, "seed": 17, "n_core": 233, "m_core": 391, "E0": 40, "E0_core": 0.17167, "corehd": 44, "corehd_core": 0.18884, "gap_core": 0.01717, "t_ilp": 5.6}
+{"n": 300, "seed": 18, "n_core": 228, "m_core": 397, "E0": 40, "E0_core": 0.17544, "corehd": 43, "corehd_core": 0.1886, "gap_core": 0.01316, "t_ilp": 1.1}
+{"n": 300, "seed": 19, "n_core": 240, "m_core": 422, "E0": 46, "E0_core": 0.19167, "corehd": 48, "corehd_core": 0.2, "gap_core": 0.00833, "t_ilp": 0.5}
+{"n": 300, "seed": 20, "n_core": 237, "m_core": 425, "E0": 45, "E0_core": 0.18987, "corehd": 48, "corehd_core": 0.20253, "gap_core": 0.01266, "t_ilp": 1.5}
+{"n": 300, "seed": 21, "n_core": 241, "m_core": 425, "E0": 44, "E0_core": 0.18257, "corehd": 48, "corehd_core": 0.19917, "gap_core": 0.0166, "t_ilp": 0.4}
+{"n": 300, "seed": 22, "n_core": 244, "m_core": 417, "E0": 42, "E0_core": 0.17213, "corehd": 43, "corehd_core": 0.17623, "gap_core": 0.0041, "t_ilp": 1.0}
+{"n": 300, "seed": 23, "n_core": 227, "m_core": 369, "E0": 35, "E0_core": 0.15419, "corehd": 39, "corehd_core": 0.17181, "gap_core": 0.01762, "t_ilp": 0.0}
+{"n": 300, "seed": 24, "n_core": 220, "m_core": 360, "E0": 34, "E0_core": 0.15455, "corehd": 36, "corehd_core": 0.16364, "gap_core": 0.00909, "t_ilp": 0.1}
+{"n": 300, "seed": 25, "n_core": 249, "m_core": 445, "E0": 46, "E0_core": 0.18474, "corehd": 49, "corehd_core": 0.19679, "gap_core": 0.01205, "t_ilp": 2.0}
+{"n": 500, "seed": 1, "n_core": 385, "m_core": 656, "E0": 68, "E0_core": 0.17662, "corehd": 72, "corehd_core": 0.18701, "gap_core": 0.01039, "t_ilp": 7.4}
+{"n": 500, "seed": 2, "n_core": 388, "m_core": 655, "E0": 68, "E0_core": 0.17526, "corehd": 74, "corehd_core": 0.19072, "gap_core": 0.01546, "t_ilp": 14.4}
+{"n": 500, "seed": 3, "n_core": 396, "m_core": 704, "E0": 76, "E0_core": 0.19192, "corehd": 79, "corehd_core": 0.19949, "gap_core": 0.00758, "t_ilp": 17.1}
+{"n": 500, "seed": 4, "n_core": 367, "m_core": 621, "E0": 61, "E0_core": 0.16621, "corehd": 66, "corehd_core": 0.17984, "gap_core": 0.01362, "t_ilp": 9.3}
+{"n": 500, "seed": 5, "n_core": 394, "m_core": 667, "E0": 67, "E0_core": 0.17005, "corehd": 70, "corehd_core": 0.17766, "gap_core": 0.00761, "t_ilp": 0.7}
+{"n": 500, "seed": 6, "n_core": 403, "m_core": 729, "E0": 79, "E0_core": 0.19603, "corehd": 83, "corehd_core": 0.20596, "gap_core": 0.00993, "t_ilp": 27.7}
+{"n": 500, "seed": 7, "n_core": 379, "m_core": 651, "E0": 67, "E0_core": 0.17678, "corehd": 70, "corehd_core": 0.1847, "gap_core": 0.00792, "t_ilp": 14.2}
+{"n": 500, "seed": 8, "n_core": 348, "m_core": 560, "E0": 52, "E0_core": 0.14943, "corehd": 55, "corehd_core": 0.15805, "gap_core": 0.00862, "t_ilp": 0.5}
+{"n": 500, "seed": 9, "n_core": 372, "m_core": 632, "E0": 66, "E0_core": 0.17742, "corehd": 70, "corehd_core": 0.18817, "gap_core": 0.01075, "t_ilp": 13.2}
+{"n": 500, "seed": 10, "n_core": 377, "m_core": 613, "E0": 62, "E0_core": 0.16446, "corehd": 65, "corehd_core": 0.17241, "gap_core": 0.00796, "t_ilp": 4.6}
+{"n": 500, "seed": 11, "n_core": 384, "m_core": 646, "E0": 62, "E0_core": 0.16146, "corehd": 64, "corehd_core": 0.16667, "gap_core": 0.00521, "t_ilp": 14.2}
+{"n": 500, "seed": 12, "n_core": 369, "m_core": 627, "E0": 61, "E0_core": 0.16531, "corehd": 67, "corehd_core": 0.18157, "gap_core": 0.01626, "t_ilp": 1.9}
+{"n": 500, "seed": 13, "n_core": 375, "m_core": 645, "E0": 66, "E0_core": 0.176, "corehd": 73, "corehd_core": 0.19467, "gap_core": 0.01867, "t_ilp": 26.8}
+{"n": 500, "seed": 14, "n_core": 381, "m_core": 648, "E0": 66, "E0_core": 0.17323, "corehd": 71, "corehd_core": 0.18635, "gap_core": 0.01312, "t_ilp": 3.7}
+{"n": 500, "seed": 15, "n_core": 382, "m_core": 651, "E0": 64, "E0_core": 0.16754, "corehd": 69, "corehd_core": 0.18063, "gap_core": 0.01309, "t_ilp": 0.4}
+{"n": 500, "seed": 16, "n_core": 396, "m_core": 674, "E0": 70, "E0_core": 0.17677, "corehd": 75, "corehd_core": 0.18939, "gap_core": 0.01263, "t_ilp": 19.2}
+{"n": 500, "seed": 17, "n_core": 400, "m_core": 691, "E0": 72, "E0_core": 0.18, "corehd": 75, "corehd_core": 0.1875, "gap_core": 0.0075, "t_ilp": 13.8}
+{"n": 500, "seed": 18, "n_core": 398, "m_core": 693, "E0": 72, "E0_core": 0.1809, "corehd": 76, "corehd_core": 0.19095, "gap_core": 0.01005, "t_ilp": 17.9}
+{"n": 500, "seed": 19, "n_core": 396, "m_core": 703, "E0": 73, "E0_core": 0.18434, "corehd": 76, "corehd_core": 0.19192, "gap_core": 0.00758, "t_ilp": 20.8}
+{"n": 500, "seed": 20, "n_core": 385, "m_core": 644, "E0": 66, "E0_core": 0.17143, "corehd": 69, "corehd_core": 0.17922, "gap_core": 0.00779, "t_ilp": 5.2}
+{"n": 500, "seed": 21, "n_core": 395, "m_core": 712, "E0": 74, "E0_core": 0.18734, "corehd": 78, "corehd_core": 0.19747, "gap_core": 0.01013, "t_ilp": 12.4}
+{"n": 500, "seed": 22, "n_core": 403, "m_core": 684, "E0": 69, "E0_core": 0.17122, "corehd": 72, "corehd_core": 0.17866, "gap_core": 0.00744, "t_ilp": 1.0}
+{"n": 500, "seed": 23, "n_core": 388, "m_core": 655, "E0": 65, "E0_core": 0.16753, "corehd": 68, "corehd_core": 0.17526, "gap_core": 0.00773, "t_ilp": 3.9}
+{"n": 500, "seed": 24, "n_core": 385, "m_core": 654, "E0": 67, "E0_core": 0.17403, "corehd": 71, "corehd_core": 0.18442, "gap_core": 0.01039, "t_ilp": 24.7}
+{"n": 500, "seed": 25, "n_core": 387, "m_core": 672, "E0": 70, "E0_core": 0.18088, "corehd": 74, "corehd_core": 0.19121, "gap_core": 0.01034, "t_ilp": 24.6}
+Traceback (most recent call last):
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\e0_vs_corehd_scaling.py", line 68, in <module>
+    main()
+    ~~~~^^
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\e0_vs_corehd_scaling.py", line 49, in main
+    E0 = ilp_pf_decycling(nn, edges, with_solution=False, time_limit=tlim)
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\pf_relax_gap.py", line 116, in ilp_pf_decycling
+    raise RuntimeError(f"pf milp failed: {res.message}")
+RuntimeError: pf milp failed: Time limit reached. (HiGHS Status 13: Time limit reached)

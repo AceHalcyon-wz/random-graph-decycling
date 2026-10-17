@@ -1,0 +1,20 @@
+== RR 单实例 loopy BP 收敛性（第 9 轮修复实现；damp=0 与 damp=0.3 双档）==
+   C=收敛(残差<1e-9) / O=不收敛;  括号为末残差
+
+  --- K=3 (n=20000, E=30000) ---
+    β= 1.00  C  damp0: conv it=   25 res=8.21e-11 | damp0.3: conv it=   83 res=8.27e-11  (0s)
+    β= 4.00  C  damp0: conv it=   16 res=9.98e-11 | damp0.3: conv it=   72 res=9.67e-11  (0s)
+    β= 8.00  C  damp0: conv it=   13 res=8.24e-11 | damp0.3: conv it=   72 res=8.20e-11  (0s)
+
+  --- K=10 (n=20000, E=100000) ---
+    β= 0.25  C  damp0: osc  it= 1500 res=4.15e-01 | damp0.3: conv it=   83 res=7.94e-11  (1s)
+    β= 1.00  C  damp0: osc  it= 1500 res=6.05e-01 | damp0.3: conv it=  110 res=9.03e-11  (2s)
+    β= 3.00  C  damp0: osc  it= 1500 res=8.49e-01 | damp0.3: conv it=  378 res=9.75e-11  (7s)
+
+  --- K=16 (n=20000, E=160000) ---
+    β= 0.25  C  damp0: osc  it= 1500 res=4.64e-01 | damp0.3: conv it=   98 res=8.37e-11  (3s)
+    β= 1.00  C  damp0: osc  it= 1500 res=6.50e-01 | damp0.3: conv it=  128 res=8.87e-11  (4s)
+    β= 3.00  C  damp0: osc  it= 1500 res=8.87e-01 | damp0.3: conv it=  503 res=9.80e-11  (14s)
+    β= 3.64  O  damp0: osc  it= 1500 res=9.10e-01 | damp0.3: osc  it= 1500 res=7.68e-05  (41s)
+
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\round9_rr_instance_bp.json

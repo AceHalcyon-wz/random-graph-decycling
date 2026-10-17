@@ -1,0 +1,882 @@
+[
+ {
+  "c": 1.5,
+  "n": 60000,
+  "seed": 1,
+  "m": 45007,
+  "oneshot": {
+   "J": 4,
+   "theta": 0.5664064768367023,
+   "deleted": 2737,
+   "deleted_frac": 0.045616666666666666,
+   "pred_frac": 0.04523471694802658,
+   "surviving_core": 0,
+   "surviving_core_frac": 0.0
+  },
+  "multiround": {
+   "deleted": 1677,
+   "deleted_frac": 0.02795,
+   "certificate_valid": true,
+   "residual_edges": 38513,
+   "residual_vertices": 58323,
+   "residual_components": 19810,
+   "steps": [
+    [
+     9,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     6,
+     20
+    ],
+    [
+     5,
+     111
+    ],
+    [
+     4,
+     492
+    ],
+    [
+     3,
+     1040
+    ],
+    [
+     2,
+     11
+    ]
+   ]
+  }
+ },
+ {
+  "c": 1.5,
+  "n": 60000,
+  "seed": 2,
+  "m": 44847,
+  "oneshot": {
+   "J": 4,
+   "theta": 0.5664064768367023,
+   "deleted": 2634,
+   "deleted_frac": 0.0439,
+   "pred_frac": 0.04523471694802658,
+   "surviving_core": 149,
+   "surviving_core_frac": 0.0024833333333333335
+  },
+  "multiround": {
+   "deleted": 1449,
+   "deleted_frac": 0.02415,
+   "certificate_valid": true,
+   "residual_edges": 39188,
+   "residual_vertices": 58551,
+   "residual_components": 19363,
+   "steps": [
+    [
+     7,
+     3
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     5,
+     93
+    ],
+    [
+     4,
+     473
+    ],
+    [
+     3,
+     872
+    ]
+   ]
+  }
+ },
+ {
+  "c": 2.0,
+  "n": 60000,
+  "seed": 1,
+  "m": 60006,
+  "oneshot": {
+   "J": 4,
+   "theta": 0.6527359752673373,
+   "deleted": 6717,
+   "deleted_frac": 0.11195,
+   "pred_frac": 0.11154515607139896,
+   "surviving_core": 64,
+   "surviving_core_frac": 0.0010666666666666667
+  },
+  "multiround": {
+   "deleted": 4373,
+   "deleted_frac": 0.07288333333333333,
+   "certificate_valid": true,
+   "residual_edges": 41288,
+   "residual_vertices": 55627,
+   "residual_components": 14339,
+   "steps": [
+    [
+     9,
+     2
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     7,
+     60
+    ],
+    [
+     6,
+     292
+    ],
+    [
+     5,
+     800
+    ],
+    [
+     4,
+     1788
+    ],
+    [
+     3,
+     1416
+    ]
+   ]
+  }
+ },
+ {
+  "c": 2.0,
+  "n": 60000,
+  "seed": 2,
+  "m": 59824,
+  "oneshot": {
+   "J": 4,
+   "theta": 0.6527359752673373,
+   "deleted": 6606,
+   "deleted_frac": 0.1101,
+   "pred_frac": 0.11154515607139896,
+   "surviving_core": 16,
+   "surviving_core_frac": 0.0002666666666666667
+  },
+  "multiround": {
+   "deleted": 4405,
+   "deleted_frac": 0.07341666666666667,
+   "certificate_valid": true,
+   "residual_edges": 41232,
+   "residual_vertices": 55595,
+   "residual_components": 14363,
+   "steps": [
+    [
+     10,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     7,
+     70
+    ],
+    [
+     6,
+     218
+    ],
+    [
+     5,
+     830
+    ],
+    [
+     4,
+     1764
+    ],
+    [
+     3,
+     1514
+    ]
+   ]
+  }
+ },
+ {
+  "c": 3.0,
+  "n": 60000,
+  "seed": 1,
+  "m": 90009,
+  "oneshot": {
+   "J": 4,
+   "theta": 0.40107133902313546,
+   "deleted": 15076,
+   "deleted_frac": 0.2512666666666667,
+   "pred_frac": 0.25212931632136054,
+   "surviving_core": 215,
+   "surviving_core_frac": 0.0035833333333333333
+  },
+  "multiround": {
+   "deleted": 10384,
+   "deleted_frac": 0.17306666666666667,
+   "certificate_valid": true,
+   "residual_edges": 39835,
+   "residual_vertices": 49616,
+   "residual_components": 9781,
+   "steps": [
+    [
+     12,
+     4
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     10,
+     36
+    ],
+    [
+     9,
+     133
+    ],
+    [
+     8,
+     308
+    ],
+    [
+     7,
+     862
+    ],
+    [
+     6,
+     1633
+    ],
+    [
+     5,
+     2520
+    ],
+    [
+     4,
+     3142
+    ],
+    [
+     3,
+     1736
+    ]
+   ]
+  }
+ },
+ {
+  "c": 3.0,
+  "n": 60000,
+  "seed": 2,
+  "m": 89779,
+  "oneshot": {
+   "J": 4,
+   "theta": 0.40107133902313546,
+   "deleted": 15056,
+   "deleted_frac": 0.25093333333333334,
+   "pred_frac": 0.25212931632136054,
+   "surviving_core": 24,
+   "surviving_core_frac": 0.0004
+  },
+  "multiround": {
+   "deleted": 10323,
+   "deleted_frac": 0.17205,
+   "certificate_valid": true,
+   "residual_edges": 39936,
+   "residual_vertices": 49677,
+   "residual_components": 9741,
+   "steps": [
+    [
+     11,
+     7
+    ],
+    [
+     10,
+     45
+    ],
+    [
+     9,
+     115
+    ],
+    [
+     8,
+     315
+    ],
+    [
+     7,
+     802
+    ],
+    [
+     6,
+     1661
+    ],
+    [
+     5,
+     2598
+    ],
+    [
+     4,
+     3074
+    ],
+    [
+     3,
+     1706
+    ]
+   ]
+  }
+ },
+ {
+  "c": 4.0,
+  "n": 60000,
+  "seed": 1,
+  "m": 120006,
+  "oneshot": {
+   "J": 5,
+   "theta": 0.9391058585981832,
+   "deleted": 21751,
+   "deleted_frac": 0.36251666666666665,
+   "pred_frac": 0.36164570926296186,
+   "surviving_core": 129,
+   "surviving_core_frac": 0.00215
+  },
+  "multiround": {
+   "deleted": 15531,
+   "deleted_frac": 0.25885,
+   "certificate_valid": true,
+   "residual_edges": 36637,
+   "residual_vertices": 44469,
+   "residual_components": 7832,
+   "steps": [
+    [
+     14,
+     4
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     12,
+     25
+    ],
+    [
+     11,
+     111
+    ],
+    [
+     10,
+     282
+    ],
+    [
+     9,
+     616
+    ],
+    [
+     8,
+     1222
+    ],
+    [
+     7,
+     1934
+    ],
+    [
+     6,
+     2670
+    ],
+    [
+     5,
+     3428
+    ],
+    [
+     4,
+     3406
+    ],
+    [
+     3,
+     1820
+    ]
+   ]
+  }
+ },
+ {
+  "c": 4.0,
+  "n": 60000,
+  "seed": 2,
+  "m": 119742,
+  "oneshot": {
+   "J": 5,
+   "theta": 0.9391058585981832,
+   "deleted": 21636,
+   "deleted_frac": 0.3606,
+   "pred_frac": 0.36164570926296186,
+   "surviving_core": 29,
+   "surviving_core_frac": 0.00048333333333333334
+  },
+  "multiround": {
+   "deleted": 15371,
+   "deleted_frac": 0.2561833333333333,
+   "certificate_valid": true,
+   "residual_edges": 36978,
+   "residual_vertices": 44629,
+   "residual_components": 7651,
+   "steps": [
+    [
+     15,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     13,
+     12
+    ],
+    [
+     12,
+     28
+    ],
+    [
+     11,
+     97
+    ],
+    [
+     10,
+     258
+    ],
+    [
+     9,
+     591
+    ],
+    [
+     8,
+     1187
+    ],
+    [
+     7,
+     2076
+    ],
+    [
+     6,
+     2615
+    ],
+    [
+     5,
+     3345
+    ],
+    [
+     4,
+     3490
+    ],
+    [
+     3,
+     1670
+    ]
+   ]
+  }
+ },
+ {
+  "c": 6.0,
+  "n": 60000,
+  "seed": 1,
+  "m": 179998,
+  "oneshot": {
+   "J": 6,
+   "theta": 0.8844790324298283,
+   "deleted": 32076,
+   "deleted_frac": 0.5346,
+   "pred_frac": 0.5357650179673661,
+   "surviving_core": 116,
+   "surviving_core_frac": 0.0019333333333333333
+  },
+  "multiround": {
+   "deleted": 22869,
+   "deleted_frac": 0.38115,
+   "certificate_valid": true,
+   "residual_edges": 31301,
+   "residual_vertices": 37131,
+   "residual_components": 5830,
+   "steps": [
+    [
+     18,
+     6
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     16,
+     22
+    ],
+    [
+     15,
+     44
+    ],
+    [
+     14,
+     126
+    ],
+    [
+     13,
+     306
+    ],
+    [
+     12,
+     568
+    ],
+    [
+     11,
+     961
+    ],
+    [
+     10,
+     1516
+    ],
+    [
+     9,
+     1983
+    ],
+    [
+     8,
+     2588
+    ],
+    [
+     7,
+     2841
+    ],
+    [
+     6,
+     3471
+    ],
+    [
+     5,
+     3546
+    ],
+    [
+     4,
+     3416
+    ],
+    [
+     3,
+     1470
+    ]
+   ]
+  }
+ },
+ {
+  "c": 6.0,
+  "n": 60000,
+  "seed": 2,
+  "m": 179685,
+  "oneshot": {
+   "J": 6,
+   "theta": 0.8844790324298283,
+   "deleted": 31930,
+   "deleted_frac": 0.5321666666666667,
+   "pred_frac": 0.5357650179673661,
+   "surviving_core": 7,
+   "surviving_core_frac": 0.00011666666666666667
+  },
+  "multiround": {
+   "deleted": 22935,
+   "deleted_frac": 0.38225,
+   "certificate_valid": true,
+   "residual_edges": 31123,
+   "residual_vertices": 37065,
+   "residual_components": 5942,
+   "steps": [
+    [
+     19,
+     1
+    ],
+    [
+     18,
+     5
+    ],
+    [
+     17,
+     4
+    ],
+    [
+     16,
+     25
+    ],
+    [
+     15,
+     35
+    ],
+    [
+     14,
+     130
+    ],
+    [
+     13,
+     287
+    ],
+    [
+     12,
+     565
+    ],
+    [
+     11,
+     944
+    ],
+    [
+     10,
+     1480
+    ],
+    [
+     9,
+     2026
+    ],
+    [
+     8,
+     2600
+    ],
+    [
+     7,
+     2808
+    ],
+    [
+     6,
+     3500
+    ],
+    [
+     5,
+     3611
+    ],
+    [
+     4,
+     3336
+    ],
+    [
+     3,
+     1578
+    ]
+   ]
+  }
+ },
+ {
+  "c": 8.0,
+  "n": 60000,
+  "seed": 1,
+  "m": 239992,
+  "oneshot": {
+   "J": 7,
+   "theta": 0.7230722105216681,
+   "deleted": 38818,
+   "deleted_frac": 0.6469666666666667,
+   "pred_frac": 0.6479703327295764,
+   "surviving_core": 43,
+   "surviving_core_frac": 0.0007166666666666667
+  },
+  "multiround": {
+   "deleted": 28031,
+   "deleted_frac": 0.46718333333333334,
+   "certificate_valid": true,
+   "residual_edges": 27059,
+   "residual_vertices": 31969,
+   "residual_components": 4910,
+   "steps": [
+    [
+     22,
+     1
+    ],
+    [
+     21,
+     3
+    ],
+    [
+     20,
+     12
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     18,
+     55
+    ],
+    [
+     17,
+     128
+    ],
+    [
+     16,
+     261
+    ],
+    [
+     15,
+     442
+    ],
+    [
+     14,
+     745
+    ],
+    [
+     13,
+     1102
+    ],
+    [
+     12,
+     1571
+    ],
+    [
+     11,
+     1805
+    ],
+    [
+     10,
+     2268
+    ],
+    [
+     9,
+     2596
+    ],
+    [
+     8,
+     2812
+    ],
+    [
+     7,
+     3083
+    ],
+    [
+     6,
+     3276
+    ],
+    [
+     5,
+     3483
+    ],
+    [
+     4,
+     3002
+    ],
+    [
+     3,
+     1366
+    ]
+   ]
+  }
+ },
+ {
+  "c": 8.0,
+  "n": 60000,
+  "seed": 2,
+  "m": 239627,
+  "oneshot": {
+   "J": 7,
+   "theta": 0.7230722105216681,
+   "deleted": 38917,
+   "deleted_frac": 0.6486166666666666,
+   "pred_frac": 0.6479703327295764,
+   "surviving_core": 22,
+   "surviving_core_frac": 0.00036666666666666667
+  },
+  "multiround": {
+   "deleted": 28257,
+   "deleted_frac": 0.47095,
+   "certificate_valid": true,
+   "residual_edges": 26740,
+   "residual_vertices": 31743,
+   "residual_components": 5003,
+   "steps": [
+    [
+     24,
+     1
+    ],
+    [
+     22,
+     2
+    ],
+    [
+     21,
+     3
+    ],
+    [
+     20,
+     6
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     18,
+     64
+    ],
+    [
+     17,
+     115
+    ],
+    [
+     16,
+     256
+    ],
+    [
+     15,
+     415
+    ],
+    [
+     14,
+     772
+    ],
+    [
+     13,
+     1074
+    ],
+    [
+     12,
+     1511
+    ],
+    [
+     11,
+     1871
+    ],
+    [
+     10,
+     2212
+    ],
+    [
+     9,
+     2521
+    ],
+    [
+     8,
+     2910
+    ],
+    [
+     7,
+     3116
+    ],
+    [
+     6,
+     3333
+    ],
+    [
+     5,
+     3472
+    ],
+    [
+     4,
+     3050
+    ],
+    [
+     3,
+     1534
+    ]
+   ]
+  }
+ }
+]

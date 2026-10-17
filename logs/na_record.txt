@@ -1,0 +1,5 @@
+4 2 0.000184715815456783 configs 18 neg 0
+5 9 1.7928370867208484e-06 configs 270 neg 0
+6 55 1.7401134248103082e-08 configs 4380 neg 0
+7 467 1.6889402570723654e-10 configs None neg None
+written D:\Users\15272\Desktop\AI4MATH\research\na_gap43_probe.json

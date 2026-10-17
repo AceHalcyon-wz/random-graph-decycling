@@ -1,0 +1,56 @@
+[
+  {
+    "graph": "Path P5",
+    "n": 5,
+    "m": 4,
+    "tests": 6,
+    "failures": 5,
+    "min_delta": -2.3283064365386963e-10,
+    "fails_R1211": true
+  },
+  {
+    "graph": "Cycle C5",
+    "n": 5,
+    "m": 5,
+    "tests": 10,
+    "failures": 0,
+    "min_delta": 0.9048283701379205,
+    "fails_R1211": false
+  },
+  {
+    "graph": "Star S5",
+    "n": 6,
+    "m": 5,
+    "tests": 10,
+    "failures": 10,
+    "min_delta": -1.4901161193847656e-08,
+    "fails_R1211": true
+  },
+  {
+    "graph": "Wheel W6",
+    "n": 6,
+    "m": 10,
+    "tests": 10,
+    "failures": 0,
+    "min_delta": 2920.3467760873755,
+    "fails_R1211": false
+  },
+  {
+    "graph": "Complete K5",
+    "n": 5,
+    "m": 10,
+    "tests": 10,
+    "failures": 0,
+    "min_delta": 2206.0521389219502,
+    "fails_R1211": false
+  },
+  {
+    "graph": "Petersen",
+    "n": 10,
+    "m": 15,
+    "tests": 10,
+    "failures": 0,
+    "min_delta": 306057867.1792884,
+    "fails_R1211": false
+  }
+]

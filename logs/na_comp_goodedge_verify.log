@@ -1,0 +1,12 @@
+symbolic K4 (uniform weight t):
+   e=(0, 2) f=(1, 3):  Q = 2*t**2*(2*t + 1)
+   e=(0, 1) f=(2, 3):  Q = 2*t**2*(2*t + 1)
+   e=(0, 3) f=(1, 2):  Q = 2*t**2*(2*t + 1)
+   absorption: Q - (Q' + t*CROSS + t^2 Q'') == 0 ? True | CROSS = t*(8*t**2 + 9*t + 3) Q' = 4*t**4 + 8*t**3 + 5*t**2 + t Q'' = 4*t**2 + 2*t
+TEST H1: 11295 pairs scanned; exceptional (no good edge) = 18
+   EXC type nv=4 m=6 count=3  e=(0, 3) f=(1, 2) CROSS=[0, 1, 1, -2]
+   EXC type nv=5 m=6 count=3  e=(0, 3) f=(1, 2) CROSS=[0, 1, 1, -2]
+   EXC type nv=5 m=6 count=3  e=(0, 4) f=(1, 2) CROSS=[0, 1, 1, -2]
+   EXC type nv=5 m=6 count=3  e=(0, 4) f=(1, 3) CROSS=[0, 1, 1, -2]
+   EXC type nv=5 m=6 count=3  e=(0, 4) f=(2, 3) CROSS=[0, 1, 1, -2]
+   EXC type nv=5 m=6 count=3  e=(1, 4) f=(2, 3) CROSS=[0, 1, 1, -2]

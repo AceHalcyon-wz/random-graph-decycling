@@ -1,0 +1,32 @@
+{
+ "C3": {
+  "phi_bethe": -0.490989,
+  "lnZ_exact_per_n": 0.982967,
+  "conv": false,
+  "n": 3
+ },
+ "C4": {
+  "phi_bethe": -0.654652,
+  "lnZ_exact_per_n": 0.910064,
+  "conv": false,
+  "n": 4
+ },
+ "C6": {
+  "phi_bethe": -0.981978,
+  "lnZ_exact_per_n": 0.800396,
+  "conv": false,
+  "n": 6
+ },
+ "K4": {
+  "phi_bethe": NaN,
+  "lnZ_exact_per_n": 1.271476,
+  "conv": false,
+  "n": 4
+ },
+ "K23": {
+  "phi_bethe": NaN,
+  "lnZ_exact_per_n": 1.016019,
+  "conv": false,
+  "n": 5
+ }
+}

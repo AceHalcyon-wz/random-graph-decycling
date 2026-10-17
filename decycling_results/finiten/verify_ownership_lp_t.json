@@ -1,0 +1,105 @@
+{
+ "task": "NUM-9",
+ "conjecture_ref": "R1006 预注册",
+ "rows": [
+  {
+   "c": 3.0,
+   "n": 10,
+   "seed": 0,
+   "m": 17,
+   "lp_ok": true,
+   "LP_star": 8.0,
+   "n_minus_LP": 2.0,
+   "E0_exact": 2,
+   "lp_gap_density": 0.06520000000000001,
+   "integral_equals_lp": true,
+   "theta_RS": 0.1348,
+   "secs": 0.01
+  },
+  {
+   "c": 3.0,
+   "n": 12,
+   "seed": 0,
+   "m": 14,
+   "lp_ok": true,
+   "LP_star": 11.0,
+   "n_minus_LP": 1.0,
+   "E0_exact": 1,
+   "lp_gap_density": -0.051466666666666674,
+   "integral_equals_lp": true,
+   "theta_RS": 0.1348,
+   "secs": 0.01
+  },
+  {
+   "c": 4.0,
+   "n": 10,
+   "seed": 0,
+   "m": 19,
+   "lp_ok": true,
+   "LP_star": 8.0,
+   "n_minus_LP": 2.0,
+   "E0_exact": 2,
+   "lp_gap_density": -0.012889999999999985,
+   "integral_equals_lp": true,
+   "theta_RS": 0.21289,
+   "secs": 0.01
+  },
+  {
+   "c": 4.0,
+   "n": 12,
+   "seed": 0,
+   "m": 21,
+   "lp_ok": true,
+   "LP_star": 10.0,
+   "n_minus_LP": 2.0,
+   "E0_exact": 2,
+   "lp_gap_density": -0.04622333333333334,
+   "integral_equals_lp": true,
+   "theta_RS": 0.21289,
+   "secs": 0.01
+  }
+ ],
+ "per_scale": [
+  {
+   "c": 3.0,
+   "n": 10,
+   "seeds": 1,
+   "gap_density_mean": 0.06520000000000001,
+   "gap_density_min": 0.06520000000000001,
+   "gap_density_max": 0.06520000000000001,
+   "n_times_gap_mean": 0.6520000000000001,
+   "integral_equals_lp_frac": 1.0
+  },
+  {
+   "c": 3.0,
+   "n": 12,
+   "seeds": 1,
+   "gap_density_mean": -0.051466666666666674,
+   "gap_density_min": -0.051466666666666674,
+   "gap_density_max": -0.051466666666666674,
+   "n_times_gap_mean": -0.6176000000000001,
+   "integral_equals_lp_frac": 1.0
+  },
+  {
+   "c": 4.0,
+   "n": 10,
+   "seeds": 1,
+   "gap_density_mean": -0.012889999999999985,
+   "gap_density_min": -0.012889999999999985,
+   "gap_density_max": -0.012889999999999985,
+   "n_times_gap_mean": -0.12889999999999985,
+   "integral_equals_lp_frac": 1.0
+  },
+  {
+   "c": 4.0,
+   "n": 12,
+   "seeds": 1,
+   "gap_density_mean": -0.04622333333333334,
+   "gap_density_min": -0.04622333333333334,
+   "gap_density_max": -0.04622333333333334,
+   "n_times_gap_mean": -0.5546800000000001,
+   "integral_equals_lp_frac": 1.0
+  }
+ ],
+ "verdict_hint": "间隙显著 ⟹ 按 R1006 分支②/③ 判读"
+}

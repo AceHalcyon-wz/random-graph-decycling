@@ -1,0 +1,74 @@
+[
+ {
+  "name": "triangle",
+  "n": 3,
+  "E0": 0,
+  "theta_B": -0.0,
+  "gap": 0.0,
+  "min_delta": 0,
+  "gap_over_delta": null
+ },
+ {
+  "name": "C4",
+  "n": 4,
+  "E0": 0,
+  "theta_B": -0.0,
+  "gap": 0.0,
+  "min_delta": 0,
+  "gap_over_delta": null
+ },
+ {
+  "name": "K4",
+  "n": 4,
+  "E0": 1,
+  "theta_B": 0.859,
+  "gap": 0.141,
+  "min_delta": 3,
+  "gap_over_delta": 0.047
+ },
+ {
+  "name": "bowtie",
+  "n": 5,
+  "E0": 1,
+  "theta_B": 0.2446,
+  "gap": 0.7554,
+  "min_delta": 2,
+  "gap_over_delta": 0.3777
+ },
+ {
+  "name": "theta_K23",
+  "n": 5,
+  "E0": 1,
+  "theta_B": 0.3783,
+  "gap": 0.6217,
+  "min_delta": 2,
+  "gap_over_delta": 0.3108
+ },
+ {
+  "name": "two_triangles",
+  "n": 6,
+  "E0": 0,
+  "theta_B": -0.0,
+  "gap": 0.0,
+  "min_delta": 0,
+  "gap_over_delta": null
+ },
+ {
+  "name": "C5",
+  "n": 5,
+  "E0": 0,
+  "theta_B": -0.0,
+  "gap": 0.0,
+  "min_delta": 0,
+  "gap_over_delta": null
+ },
+ {
+  "name": "C6_plus_chord",
+  "n": 6,
+  "E0": 1,
+  "theta_B": 0.4026,
+  "gap": 0.5974,
+  "min_delta": 2,
+  "gap_over_delta": 0.2987
+ }
+]

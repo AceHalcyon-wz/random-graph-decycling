@@ -1,0 +1,143 @@
+{
+ "4.0": {
+  "F_minus": 0.166485,
+  "F_minus_transpose": 0.166485,
+  "b0": 0.270571,
+  "resolvent_term": 0.354086,
+  "mu_neg_scalar": -0.149031,
+  "mu_neg_from_atom": 0.243381,
+  "lam_atom": 0.973524,
+  "lam_atom_imag": 0.0,
+  "top3_abs_lam": [
+   0.973524,
+   0.965633,
+   0.95888
+  ],
+  "g0_top4": [
+   0.0022,
+   0.0015,
+   0.0013,
+   0.001
+  ],
+  "bracket": null,
+  "atom_mass": 0.26605
+ },
+ "5.0": {
+  "F_minus": 0.047173,
+  "F_minus_transpose": 0.047173,
+  "b0": 0.31426,
+  "resolvent_term": 0.467087,
+  "mu_neg_scalar": -0.175198,
+  "mu_neg_from_atom": 0.196904,
+  "lam_atom": 0.984518,
+  "lam_atom_imag": 0.0,
+  "top3_abs_lam": [
+   0.99202,
+   0.987661,
+   0.984518
+  ],
+  "g0_top4": [
+   0.0004,
+   0.0002,
+   0.0,
+   0.0
+  ],
+  "bracket": null,
+  "atom_mass": 0.31012
+ },
+ "5.5": {
+  "F_minus": 0.001648,
+  "F_minus_transpose": 0.001648,
+  "b0": 0.336136,
+  "resolvent_term": 0.516306,
+  "mu_neg_scalar": -0.181008,
+  "mu_neg_from_atom": -0.181008,
+  "lam_atom": -0.995544,
+  "lam_atom_imag": 0.0,
+  "top3_abs_lam": [
+   0.996214,
+   0.995544,
+   0.993585
+  ],
+  "g0_top4": [
+   0.9883,
+   0.0002,
+   0.0,
+   0.0
+  ],
+  "bracket": null,
+  "atom_mass": 0.33274
+ },
+ "5.55": {
+  "F_minus": -0.001825,
+  "F_minus_transpose": -0.001825,
+  "b0": 0.339239,
+  "resolvent_term": 0.521244,
+  "mu_neg_scalar": -0.181069,
+  "mu_neg_from_atom": -0.181069,
+  "lam_atom": -1.004935,
+  "lam_atom_imag": 0.0,
+  "top3_abs_lam": [
+   1.004935,
+   0.994121,
+   0.993503
+  ],
+  "g0_top4": [
+   0.9882,
+   0.0007,
+   0.0002,
+   0.0
+  ],
+  "bracket": null,
+  "atom_mass": 0.3349
+ },
+ "6.0": {
+  "F_minus": -0.037238,
+  "F_minus_transpose": -0.037238,
+  "b0": 0.357912,
+  "resolvent_term": 0.561817,
+  "mu_neg_scalar": -0.18389,
+  "mu_neg_from_atom": -0.18389,
+  "lam_atom": -1.103339,
+  "lam_atom_imag": 0.0,
+  "top3_abs_lam": [
+   1.103339,
+   0.997546,
+   0.990933
+  ],
+  "g0_top4": [
+   0.9882,
+   0.0004,
+   0.0001,
+   0.0
+  ],
+  "bracket": null,
+  "atom_mass": 0.35416
+ },
+ "8.0": {
+  "F_minus": -0.161709,
+  "F_minus_transpose": -0.161709,
+  "b0": 0.433917,
+  "resolvent_term": 0.720626,
+  "mu_neg_scalar": null,
+  "mu_neg_from_atom": -0.184823,
+  "lam_atom": -1.478583,
+  "lam_atom_imag": 0.0,
+  "top3_abs_lam": [
+   1.478583,
+   0.986988,
+   0.984331
+  ],
+  "g0_top4": [
+   0.9879,
+   0.0008,
+   0.0003,
+   0.0001
+  ],
+  "bracket": [
+   -2.29347,
+   -2.51257
+  ],
+  "atom_mass": 0.42879
+ }
+}

@@ -1,0 +1,14 @@
+seed=1  top=0.013543  fluid=0.013504  dev=+0.29%  rounds=261  resid_cycles=0  extra=0  n2=217946  valid=True
+seed=2  top=0.013372  fluid=0.013504  dev=-0.98%  rounds=255  resid_cycles=0  extra=0  n2=216861  valid=True
+seed=3  top=0.013425  fluid=0.013504  dev=-0.58%  rounds=261  resid_cycles=0  extra=0  n2=216999  valid=True
+seed=4  top=0.013883  fluid=0.013504  dev=+2.81%  rounds=261  resid_cycles=0  extra=0  n2=220202  valid=True
+seed=5  top=0.013593  fluid=0.013504  dev=+0.66%  rounds=258  resid_cycles=0  extra=0  n2=219019  valid=True
+seed=6  top=0.013530  fluid=0.013504  dev=+0.19%  rounds=257  resid_cycles=0  extra=0  n2=217966  valid=True
+seed=7  top=0.013495  fluid=0.013504  dev=-0.07%  rounds=253  resid_cycles=0  extra=0  n2=217976  valid=True
+seed=8  top=0.013428  fluid=0.013504  dev=-0.56%  rounds=254  resid_cycles=0  extra=0  n2=217079  valid=True
+
+n=1000000 c=1.5 seeds=8
+top mean=0.013534 std=0.000159 sem=0.000056
+fluid  =0.013504  dev=+0.220%  (|dev|/sem=0.53 sigma)
+n2 mean=218006 rel_fluct=0.521%
+all certificates valid: True

@@ -1,0 +1,4373 @@
+{
+ "rows": [
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 1,
+   "min_coeff": -2,
+   "n_terms": 9
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 1,
+   "min_coeff": -2,
+   "n_terms": 9
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 1,
+   "min_coeff": -2,
+   "n_terms": 9
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K4",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 27
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 43,
+   "min_coeff": -4,
+   "n_terms": 229
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K5",
+   "pair": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 685
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 51
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 51
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "K23",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 51
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 487
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 487
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 487
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 487
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "K24stand",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 144
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 57
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 8
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 8
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 8
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 46
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 8
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 8
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 8
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 46
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 36
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 36
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 36
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "W4",
+   "pair": [
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 24
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 958
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 406
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 406
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 958
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 36,
+   "min_coeff": -2,
+   "n_terms": 252
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 958
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 406
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 406
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 36,
+   "min_coeff": -2,
+   "n_terms": 252
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 958
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 406
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 36,
+   "min_coeff": -2,
+   "n_terms": 252
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 958
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 36,
+   "min_coeff": -2,
+   "n_terms": 252
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 36,
+   "min_coeff": -2,
+   "n_terms": 252
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     4,
+     0
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 26,
+   "min_coeff": -2,
+   "n_terms": 522
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1886
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1207
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 423
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 423
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1207
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1207
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 423
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 423
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1207
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     2,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 423
+  },
+  {
+   "name": "W5",
+   "pair": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1207
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 20,
+   "min_coeff": -2,
+   "n_terms": 411
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "K33full",
+   "pair": [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 757
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2924
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2308
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 368
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2924
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2622
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2622
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 3249
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 368
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2308
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2924
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     3
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2924
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2308
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 368
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2924
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     0,
+     4
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2116
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 368
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2308
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2622
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     1,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 368
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2308
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 368
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     6
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2622
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2308
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     3,
+     7
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     3,
+     7
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 2924
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 64
+  },
+  {
+   "name": "ladder4",
+   "pair": [
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 456
+  },
+  {
+   "name": "Q3reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 20101
+  },
+  {
+   "name": "Q3reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 16575
+  },
+  {
+   "name": "Q3reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 356,
+   "min_coeff": -2,
+   "n_terms": 7497
+  },
+  {
+   "name": "Q3reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 750,
+   "min_coeff": -18,
+   "n_terms": 7167
+  },
+  {
+   "name": "Q3reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 16575
+  },
+  {
+   "name": "Q3reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 750,
+   "min_coeff": -18,
+   "n_terms": 7167
+  },
+  {
+   "name": "K34reps",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 10529
+  },
+  {
+   "name": "K34reps",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 16595
+  },
+  {
+   "name": "K34reps",
+   "pair": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 529,
+   "min_coeff": -8,
+   "n_terms": 6260
+  },
+  {
+   "name": "K6reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 29462
+  },
+  {
+   "name": "K6reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 2663,
+   "min_coeff": -12,
+   "n_terms": 10104
+  },
+  {
+   "name": "K7reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "adj",
+   "n_neg": 0,
+   "min_coeff": 1,
+   "n_terms": 1972768
+  },
+  {
+   "name": "K7reps",
+   "pair": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "dis",
+   "n_neg": 229749,
+   "min_coeff": -32,
+   "n_terms": 701979
+  }
+ ]
+}

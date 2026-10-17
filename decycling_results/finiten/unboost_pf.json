@@ -1,0 +1,24 @@
+{
+ "runs": [
+  {
+   "n": 20000,
+   "c": 3.0,
+   "seed": 1,
+   "corehd_k": 2822,
+   "corehd_k_n": 0.1411,
+   "corehd_forest_ok": true,
+   "boost_k": 2818,
+   "boost_k_n": 0.1409,
+   "added": 4,
+   "gain": 4,
+   "gain_frac": 0.001417434443656981,
+   "verify_ok": true,
+   "verify_maxcyc": 1,
+   "trace": [
+    4,
+    0
+   ],
+   "seconds": 0.15024852752685547
+  }
+ ]
+}

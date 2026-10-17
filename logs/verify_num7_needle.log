@@ -1,0 +1,45 @@
+D:\Users\15272\Desktop\AI4MATH\research\finiten\verify_needle_count.py:4: SyntaxWarning: invalid escape sequence '\k'
+  动机（R960(iii) / R988 / A30）：(U) 在 κ_q 处要求 $H_q(\kappa_q)=0$（计数次指数），而 R959(iii) 的
+{"c": 3.0, "n": 10, "seed": 0, "m": 10, "kmax_pf": 10, "kmax_forest": 9, "N_at_kmax_pf": 1, "N_at_kmax_forest": 5, "N_at_kmax_minus1_pf": 10, "phi_over_n": 0.1, "E0_over_n": 0.0, "logN_kmax": 0.0}
+{"c": 3.0, "n": 10, "seed": 1, "m": 17, "kmax_pf": 8, "kmax_forest": 8, "N_at_kmax_pf": 2, "N_at_kmax_forest": 1, "N_at_kmax_minus1_pf": 32, "phi_over_n": 0.2, "E0_over_n": 0.2, "logN_kmax": 0.6931471805599453}
+{"c": 3.0, "n": 10, "seed": 2, "m": 18, "kmax_pf": 7, "kmax_forest": 7, "N_at_kmax_pf": 27, "N_at_kmax_forest": 2, "N_at_kmax_minus1_pf": 115, "phi_over_n": 0.3, "E0_over_n": 0.3, "logN_kmax": 3.295836866004329}
+{"c": 3.0, "n": 12, "seed": 0, "m": 26, "kmax_pf": 9, "kmax_forest": 8, "N_at_kmax_pf": 3, "N_at_kmax_forest": 12, "N_at_kmax_minus1_pf": 47, "phi_over_n": 0.3333333333333333, "E0_over_n": 0.25, "logN_kmax": 1.0986122886681098}
+{"c": 3.0, "n": 12, "seed": 1, "m": 19, "kmax_pf": 10, "kmax_forest": 9, "N_at_kmax_pf": 1, "N_at_kmax_forest": 11, "N_at_kmax_minus1_pf": 39, "phi_over_n": 0.25, "E0_over_n": 0.16666666666666666, "logN_kmax": 0.0}
+{"c": 3.0, "n": 12, "seed": 2, "m": 15, "kmax_pf": 11, "kmax_forest": 10, "N_at_kmax_pf": 1, "N_at_kmax_forest": 4, "N_at_kmax_minus1_pf": 23, "phi_over_n": 0.16666666666666666, "E0_over_n": 0.08333333333333333, "logN_kmax": 0.0}
+{"c": 3.0, "n": 14, "seed": 0, "m": 20, "kmax_pf": 12, "kmax_forest": 12, "N_at_kmax_pf": 3, "N_at_kmax_forest": 1, "N_at_kmax_minus1_pf": 50, "phi_over_n": 0.14285714285714285, "E0_over_n": 0.14285714285714285, "logN_kmax": 1.0986122886681098}
+{"c": 3.0, "n": 14, "seed": 1, "m": 27, "kmax_pf": 10, "kmax_forest": 9, "N_at_kmax_pf": 10, "N_at_kmax_forest": 43, "N_at_kmax_minus1_pf": 201, "phi_over_n": 0.35714285714285715, "E0_over_n": 0.2857142857142857, "logN_kmax": 2.302585092994046}
+{"c": 3.0, "n": 14, "seed": 2, "m": 31, "kmax_pf": 10, "kmax_forest": 9, "N_at_kmax_pf": 9, "N_at_kmax_forest": 16, "N_at_kmax_minus1_pf": 125, "phi_over_n": 0.35714285714285715, "E0_over_n": 0.2857142857142857, "logN_kmax": 2.1972245773362196}
+{"c": 3.0, "n": 16, "seed": 0, "m": 24, "kmax_pf": 13, "kmax_forest": 13, "N_at_kmax_pf": 26, "N_at_kmax_forest": 2, "N_at_kmax_minus1_pf": 387, "phi_over_n": 0.1875, "E0_over_n": 0.1875, "logN_kmax": 3.258096538021482}
+{"c": 3.0, "n": 16, "seed": 1, "m": 26, "kmax_pf": 13, "kmax_forest": 13, "N_at_kmax_pf": 6, "N_at_kmax_forest": 1, "N_at_kmax_minus1_pf": 161, "phi_over_n": 0.1875, "E0_over_n": 0.1875, "logN_kmax": 1.791759469228055}
+{"c": 3.0, "n": 16, "seed": 2, "m": 29, "kmax_pf": 13, "kmax_forest": 12, "N_at_kmax_pf": 3, "N_at_kmax_forest": 10, "N_at_kmax_minus1_pf": 72, "phi_over_n": 0.25, "E0_over_n": 0.1875, "logN_kmax": 1.0986122886681098}
+{"c": 3.0, "n": 18, "seed": 0, "m": 26, "kmax_pf": 15, "kmax_forest": 14, "N_at_kmax_pf": 11, "N_at_kmax_forest": 32, "N_at_kmax_minus1_pf": 200, "phi_over_n": 0.2222222222222222, "E0_over_n": 0.16666666666666666, "logN_kmax": 2.3978952727983707}
+{"c": 3.0, "n": 18, "seed": 1, "m": 27, "kmax_pf": 15, "kmax_forest": 15, "N_at_kmax_pf": 15, "N_at_kmax_forest": 2, "N_at_kmax_minus1_pf": 272, "phi_over_n": 0.16666666666666666, "E0_over_n": 0.16666666666666666, "logN_kmax": 2.70805020110221}
+{"c": 3.0, "n": 18, "seed": 2, "m": 30, "kmax_pf": 15, "kmax_forest": 14, "N_at_kmax_pf": 1, "N_at_kmax_forest": 10, "N_at_kmax_minus1_pf": 84, "phi_over_n": 0.2222222222222222, "E0_over_n": 0.16666666666666666, "logN_kmax": 0.0}
+{"c": 4.0, "n": 10, "seed": 0, "m": 24, "kmax_pf": 6, "kmax_forest": 6, "N_at_kmax_pf": 22, "N_at_kmax_forest": 3, "N_at_kmax_minus1_pf": 131, "phi_over_n": 0.4, "E0_over_n": 0.4, "logN_kmax": 3.091042453358316}
+{"c": 4.0, "n": 10, "seed": 1, "m": 17, "kmax_pf": 8, "kmax_forest": 7, "N_at_kmax_pf": 4, "N_at_kmax_forest": 10, "N_at_kmax_minus1_pf": 38, "phi_over_n": 0.3, "E0_over_n": 0.2, "logN_kmax": 1.3862943611198906}
+{"c": 4.0, "n": 10, "seed": 2, "m": 25, "kmax_pf": 6, "kmax_forest": 6, "N_at_kmax_pf": 19, "N_at_kmax_forest": 3, "N_at_kmax_minus1_pf": 121, "phi_over_n": 0.4, "E0_over_n": 0.4, "logN_kmax": 2.9444389791664403}
+{"c": 4.0, "n": 12, "seed": 0, "m": 15, "kmax_pf": 10, "kmax_forest": 10, "N_at_kmax_pf": 29, "N_at_kmax_forest": 4, "N_at_kmax_minus1_pf": 158, "phi_over_n": 0.16666666666666666, "E0_over_n": 0.16666666666666666, "logN_kmax": 3.367295829986474}
+{"c": 4.0, "n": 12, "seed": 1, "m": 23, "kmax_pf": 9, "kmax_forest": 9, "N_at_kmax_pf": 3, "N_at_kmax_forest": 1, "N_at_kmax_minus1_pf": 75, "phi_over_n": 0.25, "E0_over_n": 0.25, "logN_kmax": 1.0986122886681098}
+{"c": 4.0, "n": 12, "seed": 2, "m": 17, "kmax_pf": 10, "kmax_forest": 10, "N_at_kmax_pf": 4, "N_at_kmax_forest": 1, "N_at_kmax_minus1_pf": 59, "phi_over_n": 0.16666666666666666, "E0_over_n": 0.16666666666666666, "logN_kmax": 1.3862943611198906}
+{"c": 4.0, "n": 14, "seed": 0, "m": 20, "kmax_pf": 12, "kmax_forest": 11, "N_at_kmax_pf": 1, "N_at_kmax_forest": 3, "N_at_kmax_minus1_pf": 30, "phi_over_n": 0.21428571428571427, "E0_over_n": 0.14285714285714285, "logN_kmax": 0.0}
+{"c": 4.0, "n": 14, "seed": 1, "m": 20, "kmax_pf": 12, "kmax_forest": 12, "N_at_kmax_pf": 4, "N_at_kmax_forest": 1, "N_at_kmax_minus1_pf": 67, "phi_over_n": 0.14285714285714285, "E0_over_n": 0.14285714285714285, "logN_kmax": 1.3862943611198906}
+{"c": 4.0, "n": 14, "seed": 2, "m": 25, "kmax_pf": 11, "kmax_forest": 10, "N_at_kmax_pf": 3, "N_at_kmax_forest": 12, "N_at_kmax_minus1_pf": 62, "phi_over_n": 0.2857142857142857, "E0_over_n": 0.21428571428571427, "logN_kmax": 1.0986122886681098}
+{"c": 4.0, "n": 16, "seed": 0, "m": 33, "kmax_pf": 12, "kmax_forest": 11, "N_at_kmax_pf": 1, "N_at_kmax_forest": 14, "N_at_kmax_minus1_pf": 86, "phi_over_n": 0.3125, "E0_over_n": 0.25, "logN_kmax": 0.0}
+{"c": 4.0, "n": 16, "seed": 1, "m": 32, "kmax_pf": 12, "kmax_forest": 11, "N_at_kmax_pf": 18, "N_at_kmax_forest": 34, "N_at_kmax_minus1_pf": 255, "phi_over_n": 0.3125, "E0_over_n": 0.25, "logN_kmax": 2.8903717578961645}
+{"c": 4.0, "n": 16, "seed": 2, "m": 32, "kmax_pf": 12, "kmax_forest": 11, "N_at_kmax_pf": 6, "N_at_kmax_forest": 19, "N_at_kmax_minus1_pf": 153, "phi_over_n": 0.3125, "E0_over_n": 0.25, "logN_kmax": 1.791759469228055}
+{"c": 4.0, "n": 18, "seed": 0, "m": 31, "kmax_pf": 14, "kmax_forest": 13, "N_at_kmax_pf": 17, "N_at_kmax_forest": 37, "N_at_kmax_minus1_pf": 412, "phi_over_n": 0.2777777777777778, "E0_over_n": 0.2222222222222222, "logN_kmax": 2.833213344056216}
+{"c": 4.0, "n": 18, "seed": 1, "m": 38, "kmax_pf": 13, "kmax_forest": 13, "N_at_kmax_pf": 6, "N_at_kmax_forest": 1, "N_at_kmax_minus1_pf": 317, "phi_over_n": 0.2777777777777778, "E0_over_n": 0.2777777777777778, "logN_kmax": 1.791759469228055}
+{"c": 4.0, "n": 18, "seed": 2, "m": 37, "kmax_pf": 13, "kmax_forest": 12, "N_at_kmax_pf": 14, "N_at_kmax_forest": 37, "N_at_kmax_minus1_pf": 442, "phi_over_n": 0.3333333333333333, "E0_over_n": 0.2777777777777778, "logN_kmax": 2.6390573296152584}
+==================================================
+"极大集个数较大，须看 logN 随 n 的标度"
+{"c": 3.0, "n": 10, "seeds": 3, "kmax_pf": [10, 8, 7], "N_at_kmax_pf": [1, 2, 27], "N_at_kmax_minus1_pf": [10, 32, 115], "logN_kmax_list": [0.0, 0.693, 3.296], "phi_med": 0.2}
+{"c": 3.0, "n": 12, "seeds": 3, "kmax_pf": [9, 10, 11], "N_at_kmax_pf": [3, 1, 1], "N_at_kmax_minus1_pf": [47, 39, 23], "logN_kmax_list": [1.099, 0.0, 0.0], "phi_med": 0.25}
+{"c": 3.0, "n": 14, "seeds": 3, "kmax_pf": [12, 10, 10], "N_at_kmax_pf": [3, 10, 9], "N_at_kmax_minus1_pf": [50, 201, 125], "logN_kmax_list": [1.099, 2.303, 2.197], "phi_med": 0.35714285714285715}
+{"c": 3.0, "n": 16, "seeds": 3, "kmax_pf": [13, 13, 13], "N_at_kmax_pf": [26, 6, 3], "N_at_kmax_minus1_pf": [387, 161, 72], "logN_kmax_list": [3.258, 1.792, 1.099], "phi_med": 0.1875}
+{"c": 3.0, "n": 18, "seeds": 3, "kmax_pf": [15, 15, 15], "N_at_kmax_pf": [11, 15, 1], "N_at_kmax_minus1_pf": [200, 272, 84], "logN_kmax_list": [2.398, 2.708, 0.0], "phi_med": 0.2222222222222222}
+{"c": 4.0, "n": 10, "seeds": 3, "kmax_pf": [6, 8, 6], "N_at_kmax_pf": [22, 4, 19], "N_at_kmax_minus1_pf": [131, 38, 121], "logN_kmax_list": [3.091, 1.386, 2.944], "phi_med": 0.4}
+{"c": 4.0, "n": 12, "seeds": 3, "kmax_pf": [10, 9, 10], "N_at_kmax_pf": [29, 3, 4], "N_at_kmax_minus1_pf": [158, 75, 59], "logN_kmax_list": [3.367, 1.099, 1.386], "phi_med": 0.16666666666666666}
+{"c": 4.0, "n": 14, "seeds": 3, "kmax_pf": [12, 12, 11], "N_at_kmax_pf": [1, 4, 3], "N_at_kmax_minus1_pf": [30, 67, 62], "logN_kmax_list": [0.0, 1.386, 1.099], "phi_med": 0.21428571428571427}
+{"c": 4.0, "n": 16, "seeds": 3, "kmax_pf": [12, 12, 12], "N_at_kmax_pf": [1, 18, 6], "N_at_kmax_minus1_pf": [86, 255, 153], "logN_kmax_list": [0.0, 2.89, 1.792], "phi_med": 0.3125}
+{"c": 4.0, "n": 18, "seeds": 3, "kmax_pf": [14, 13, 13], "N_at_kmax_pf": [17, 6, 14], "N_at_kmax_minus1_pf": [412, 317, 442], "logN_kmax_list": [2.833, 1.792, 2.639], "phi_med": 0.2777777777777778}
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\verify_needle_count_er.json

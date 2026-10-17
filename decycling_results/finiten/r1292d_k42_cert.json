@@ -1,0 +1,20 @@
+{
+ "obj": "Delta_{K42+02+13}(13,02)",
+ "terms": 81,
+ "neg_terms": 16,
+ "min_coeff": "-2",
+ "numeric_check": {
+  "Delta": "30720",
+  "X": "-6144",
+  "eq": false
+ },
+ "slice_all_t": "4*r*s*t**4*(2*t + 1)**2",
+ "slice_pairs": {
+  "terms": 9,
+  "neg": 0
+ },
+ "random_scan": {
+  "neg": 0,
+  "min": "6912"
+ }
+}

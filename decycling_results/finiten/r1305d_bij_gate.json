@@ -1,0 +1,12 @@
+{
+ "bijection_checks": 675,
+ "bijection_failures": 0,
+ "fails": [],
+ "C568_nonzero": {
+  "5": 0,
+  "6": 0,
+  "7": 0,
+  "8": 0
+ },
+ "evals": 1440
+}

@@ -1,0 +1,103 @@
+{
+ "c": 3.0,
+ "ns": [
+  50,
+  60,
+  70,
+  80,
+  100
+ ],
+ "seeds": 2,
+ "rows": [
+  {
+   "E0": 6,
+   "forced_del": 2,
+   "forced_keep": 39,
+   "variable": 9,
+   "n": 50,
+   "seed": 0,
+   "n_core": 35
+  },
+  {
+   "E0": 7,
+   "forced_del": 6,
+   "forced_keep": 42,
+   "variable": 2,
+   "n": 50,
+   "seed": 1,
+   "n_core": 44
+  },
+  {
+   "E0": 7,
+   "forced_del": 1,
+   "forced_keep": 41,
+   "variable": 18,
+   "n": 60,
+   "seed": 0,
+   "n_core": 46
+  },
+  {
+   "E0": 10,
+   "forced_del": 2,
+   "forced_keep": 36,
+   "variable": 22,
+   "n": 60,
+   "seed": 1,
+   "n_core": 49
+  },
+  {
+   "E0": 12,
+   "forced_del": 1,
+   "forced_keep": 38,
+   "variable": 31,
+   "n": 70,
+   "seed": 0,
+   "n_core": 60
+  },
+  {
+   "E0": 12,
+   "forced_del": 3,
+   "forced_keep": 44,
+   "variable": 23,
+   "n": 70,
+   "seed": 1,
+   "n_core": 60
+  },
+  {
+   "E0": 12,
+   "forced_del": 3,
+   "forced_keep": 52,
+   "variable": 25,
+   "n": 80,
+   "seed": 0,
+   "n_core": 67
+  },
+  {
+   "E0": 16,
+   "forced_del": 2,
+   "forced_keep": 23,
+   "variable": 55,
+   "n": 80,
+   "seed": 1,
+   "n_core": 68
+  },
+  {
+   "E0": 13,
+   "forced_del": 1,
+   "forced_keep": 40,
+   "variable": 59,
+   "n": 100,
+   "seed": 0,
+   "n_core": 81
+  },
+  {
+   "E0": 13,
+   "forced_del": 5,
+   "forced_keep": 70,
+   "variable": 25,
+   "n": 100,
+   "seed": 1,
+   "n_core": 74
+  }
+ ]
+}

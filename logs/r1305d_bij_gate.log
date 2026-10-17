@@ -1,0 +1,8 @@
+bijection lemma: 675 checks, 111 failures
+   FAIL: {'name': 'K42e0-u', 'sig': (0, 0, 0, 0), 'lhs': 36, 'rhs': 70}
+   FAIL: {'name': 'K42e0-u', 'sig': (0, 0, 0, 1), 'lhs': 20, 'rhs': 36}
+   FAIL: {'name': 'K42e0-u', 'sig': (0, 0, 1, 0), 'lhs': 20, 'rhs': 36}
+   FAIL: {'name': 'K42e0-u', 'sig': (0, 0, 1, 1), 'lhs': 10, 'rhs': 12}
+   FAIL: {'name': 'K42e0-u', 'sig': (0, 0, 1, 2), 'lhs': 25, 'rhs': 35}
+C_5..C_8 nonzero counts over 1440 evals: {5: 0, 6: 0, 7: 0, 8: 0}
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1305d_bij_gate.json

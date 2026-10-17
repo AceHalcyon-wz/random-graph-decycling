@@ -1,0 +1,8 @@
+{
+ "cases": 312,
+ "w0_eq_DN": 312,
+ "w1_nonneg": 312,
+ "w2_nonneg": 312,
+ "w2_eq_D_contraction": 207,
+ "failures": []
+}

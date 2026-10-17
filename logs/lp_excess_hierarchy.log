@@ -1,0 +1,7 @@
+D:\Users\15272\Desktop\AI4MATH\research\finiten\lp_excess_hierarchy.py:4: SyntaxWarning: invalid escape sequence '\p'
+  （$\theta_{RS}(3)=0.13491\pm0.00010$，R1046）⟹ 间隙密度 $+0.0018$。**若该间隙可被"提升"关闭，
+c=3.0 n=600 sd=0 base=0.86481 V=0.86481 V+cores=0.86481 +rand=0.86481 all=0.86481 target=0.86509 t=1s
+c=3.0 n=600 sd=1 base=0.86231 V=0.86231 V+cores=0.86231 +rand=0.86231 all=0.86231 target=0.86509 t=1s
+c=3.0 n=900 sd=0 base=0.84979 V=0.84979 V+cores=0.84979 +rand=0.84979 all=0.84979 target=0.86509 t=4s
+c=3.0 n=900 sd=1 base=0.87230 V=0.87230 V+cores=0.87230 +rand=0.87230 all=0.87230 target=0.86509 t=5s
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\lp_excess_hierarchy.json

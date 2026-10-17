@@ -1,0 +1,56 @@
+[
+  {
+    "test": "Test1",
+    "graph_structure": {
+      "n": 6,
+      "m": 3,
+      "avg_degree": 1.0,
+      "num_components": 3,
+      "max_clique_size": 2,
+      "density": 0.2,
+      "degree_distribution": {
+        "1": 6
+      },
+      "num_cycles": 0
+    },
+    "edges": "((0, 4), (1, 2))",
+    "delta": -9.094947017729282e-13,
+    "fails_R1211": true
+  },
+  {
+    "test": "Test2",
+    "graph_structure": {
+      "n": 4,
+      "m": 2,
+      "avg_degree": 1.0,
+      "num_components": 2,
+      "max_clique_size": 2,
+      "density": 0.3333333333333333,
+      "degree_distribution": {
+        "1": 4
+      },
+      "num_cycles": 0
+    },
+    "edges": "((0, 1), (2, 3))",
+    "delta": 0.0,
+    "fails_R1211": false
+  },
+  {
+    "test": "Test3_K4",
+    "graph_structure": {
+      "n": 4,
+      "m": 6,
+      "avg_degree": 3.0,
+      "num_components": 1,
+      "max_clique_size": 4,
+      "density": 1.0,
+      "degree_distribution": {
+        "3": 4
+      },
+      "num_cycles": 3
+    },
+    "edges": "((0, 1), (0, 2))",
+    "delta": 340.3242406426307,
+    "fails_R1211": false
+  }
+]

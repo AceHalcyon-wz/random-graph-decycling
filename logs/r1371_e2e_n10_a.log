@@ -1,0 +1,12 @@
+== R1371: G1 ok 5 fail 0; EXACT-gate ok 5 fail 0; V-range [-1, 0, 1, 2]; bucket-sum<0: 0 (min 0); IDBAD 0; CNTFAIL 0; demand 591448, unmatched 0, deficit buckets 0 ==
+   per-etype (exact_ok / total): {'A_plain': (5, 5)}
+   V-table (f-type x F'-type):
+     ux       {0}     {0}     {0}     {0}     {0}
+     gab      {0}     {0}     {0}     {0}    {-1}
+     ga       {0}     {0}     {1}     {1}     {0}
+     gb       {0}     {1}     {0}     {1}     {0}
+     ab       {0}     {1}     {1}     {2}     {1}
+     sep     {-1}     {0}     {0}     {1}     {0}
+     cols: ['gab', 'ga', 'gb', 'ab', 'sep']
+   V-table symmetric on 5x5 standard types: True
+   dumped: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1371_kernel_plain_n10_s8803.json

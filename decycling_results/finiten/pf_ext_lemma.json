@@ -1,0 +1,8 @@
+{
+ "A_lemma_mismatch": 0,
+ "B_identity_fail": 0,
+ "A_pairs_checked": 1972157,
+ "C_min_g_over_all": 0,
+ "C_rows": 173486,
+ "C_note": "min g=0 已有（k<k_max 亦可无扩展）；平均扩展数为恒等式对象，勿按 k 展开存表"
+}

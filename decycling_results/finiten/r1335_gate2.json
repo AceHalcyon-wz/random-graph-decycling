@@ -1,0 +1,32 @@
+{
+ "single_edge": {
+  "symbolic": true,
+  "value": true,
+  "nterms": 0
+ },
+ "path_0-1-2": {
+  "symbolic": true,
+  "value": true,
+  "nterms": 4
+ },
+ "tri": {
+  "symbolic": true,
+  "value": true,
+  "nterms": 8
+ },
+ "C4": {
+  "symbolic": true,
+  "value": true,
+  "nterms": 33
+ },
+ "C5": {
+  "symbolic": true,
+  "value": true,
+  "nterms": 108
+ },
+ "K23style": {
+  "symbolic": true,
+  "value": true,
+  "nterms": 274
+ }
+}

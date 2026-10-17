@@ -1,0 +1,4 @@
+{'n': 300, 'n_conv': 36, 'theta_n_med': 0.37500000000006756, 'theta_n_min': 0.3749999999997512, 'frac_at_top': 1.0}
+{'n': 500, 'n_conv': 36, 'theta_n_med': 0.3750000000000241, 'theta_n_min': 0.37499999999952777, 'frac_at_top': 1.0}
+{'n': 800, 'n_conv': 36, 'theta_n_med': 0.3750000000000223, 'theta_n_min': 0.37499999999989475, 'frac_at_top': 1.0}
+DONE

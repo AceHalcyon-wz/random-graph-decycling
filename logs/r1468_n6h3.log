@@ -1,0 +1,151 @@
+== R1468 successful images (n=6, maxH=3) ==
+    d1_solved 18616
+    d1_unsolved 696
+   TYPE ('ab', 'gab', 'sep', 'sep') : 148 success images
+      SG->('ab', 'ab', 'sep', 'ga')                        30
+      SG->('ab', 'ab', 'sep', 'gb')                        30
+      Tm->('ab', 'gab', 'sep', 'sep')                      16
+      S1->('ab', 'ab', 'ga', 'ga')                         15
+      S2->('ab', 'ab', 'ga', 'ga')                         15
+      S1->('ab', 'ab', 'gb', 'gb')                         15
+   TYPE ('ga', 'gab', 'sep', 'ga') : 692 success images
+      Tp->('ga', 'ga', 'gb', 'gab')                        234
+      SG->('gb', 'gab', 'ga', 'ga')                        174
+      SG->('ga', 'ux', 'sep', 'ab')                        136
+      S2->('sep', 'ab', 'ga', 'ga')                        69
+      S1->('sep', 'ab', 'ga', 'ga')                        69
+      Tp->('sep', 'ab', 'ga', 'ga')                        4
+   TYPE ('ga', 'gab', 'sep', 'sep') : 142 success images
+      SG->('ab', 'ab', 'sep', 'gb')                        32
+      SG->('ga', 'ga', 'sep', 'gb')                        22
+      S2->('ga', 'ga', 'gb', 'gb')                         17
+      S1->('ga', 'ga', 'gb', 'gb')                         17
+      S1->('sep', 'ab', 'gb', 'gb')                        15
+      S2->('sep', 'ab', 'gb', 'gb')                        15
+   TYPE ('gab', 'gab', 'sep', 'ab') : 368 success images
+      SG->('ab', 'ux', 'ga', 'ga')                         40
+      SG->('ab', 'ux', 'gb', 'gb')                         40
+      S1->('ab', 'ab', 'sep', 'ab')                        24
+      S2->('ab', 'ab', 'sep', 'ab')                        24
+      SG->('gb', 'gab', 'ga', 'ga')                        24
+      SG->('ga', 'gab', 'gb', 'gb')                        24
+   TYPE ('gab', 'gab', 'sep', 'ga') : 3008 success images
+      SG->('ab', 'gab', 'ga', 'ga')                        300
+      Tp->('ga', 'ga', 'ab', 'gab')                        274
+      Tp->('gb', 'gb', 'ab', 'gab')                        242
+      S2->('ab', 'ab', 'sep', 'ga')                        220
+      S1->('ab', 'ab', 'sep', 'ga')                        220
+      SG->('ab', 'gab', 'gb', 'gb')                        182
+   TYPE ('gab', 'gab', 'sep', 'gb') : 3008 success images
+      SG->('ab', 'gab', 'gb', 'gb')                        300
+      Tp->('gb', 'gb', 'ab', 'gab')                        274
+      Tp->('ga', 'ga', 'ab', 'gab')                        242
+      S2->('ab', 'ab', 'sep', 'gb')                        220
+      S1->('ab', 'ab', 'sep', 'gb')                        220
+      SG->('ab', 'gab', 'ga', 'ga')                        182
+   TYPE ('gab', 'gab', 'sep', 'sep') : 17006 success images
+      SG->('ab', 'ab', 'ga', 'ga')                         1196
+      SG->('ab', 'ab', 'gb', 'gb')                         1196
+      Tp->('ga', 'ga', 'ab', 'ab')                         1078
+      Tp->('gb', 'gb', 'ab', 'ab')                         1078
+      S1->('ab', 'ab', 'sep', 'sep')                       1030
+      S2->('ab', 'ab', 'sep', 'sep')                       1030
+   TYPE ('gab', 'ux', 'sep', 'sep') : 8114 success images
+      Tp->('gb', 'gab', 'ab', 'ab')                        436
+      Tp->('ga', 'gab', 'ab', 'ab')                        436
+      SG->('sep', 'sep', 'ab', 'gab')                      402
+      SG->('ab', 'ab', 'gb', 'gab')                        370
+      SG->('ab', 'ab', 'ga', 'gab')                        370
+      Tp->('ga', 'ux', 'ab', 'ab')                         358
+   TYPE ('gb', 'gab', 'sep', 'gb') : 692 success images
+      Tp->('gb', 'gb', 'ga', 'gab')                        234
+      SG->('ga', 'gab', 'gb', 'gb')                        174
+      SG->('gb', 'ux', 'sep', 'ab')                        136
+      S2->('sep', 'ab', 'gb', 'gb')                        69
+      S1->('sep', 'ab', 'gb', 'gb')                        69
+      Tp->('sep', 'ab', 'gb', 'gb')                        4
+   TYPE ('gb', 'gab', 'sep', 'sep') : 142 success images
+      SG->('ab', 'ab', 'sep', 'ga')                        32
+      SG->('gb', 'gb', 'sep', 'ga')                        22
+      S2->('gb', 'gb', 'ga', 'ga')                         17
+      S1->('gb', 'gb', 'ga', 'ga')                         17
+      S1->('sep', 'ab', 'ga', 'ga')                        15
+      S2->('sep', 'ab', 'ga', 'ga')                        15
+   TYPE ('sep', 'ab', 'gab', 'gab') : 232 success images
+      Tm->('ab', 'ux', 'ga', 'ga')                         40
+      Tm->('ab', 'ux', 'gb', 'gb')                         40
+      Tm->('sep', 'ab', 'ab', 'ab')                        16
+      S1->('ga', 'gab', 'ab', 'ab')                        16
+      S2->('ga', 'gab', 'ab', 'ab')                        16
+      S1->('gb', 'gab', 'ab', 'ab')                        16
+   TYPE ('sep', 'ga', 'ga', 'gab') : 92 success images
+      Tm->('gb', 'gab', 'ga', 'ga')                        54
+      S2->('ga', 'ga', 'sep', 'ab')                        10
+      S1->('ga', 'ga', 'sep', 'ab')                        10
+      S1->('ga', 'ux', 'sep', 'ab')                        6
+      S2->('ga', 'ux', 'sep', 'ab')                        6
+      Tm->('ga', 'ux', 'sep', 'ab')                        4
+   TYPE ('sep', 'ga', 'gab', 'gab') : 398 success images
+      Tm->('ab', 'gab', 'ga', 'ga')                        96
+      Tm->('ab', 'gab', 'gb', 'gb')                        62
+      Tm->('sep', 'ga', 'ab', 'ab')                        36
+      S2->('sep', 'ga', 'ab', 'ab')                        27
+      S1->('sep', 'ga', 'ab', 'ab')                        27
+      S2->('ga', 'ga', 'ab', 'ab')                         21
+   TYPE ('sep', 'ga', 'sep', 'gb') : 28 success images
+      Tm->('ab', 'gab', 'sep', 'sep')                      14
+      SG->('ab', 'gab', 'sep', 'sep')                      8
+      Tp->('sep', 'sep', 'ab', 'gab')                      6
+   TYPE ('sep', 'gb', 'gab', 'gab') : 398 success images
+      Tm->('ab', 'gab', 'gb', 'gb')                        96
+      Tm->('ab', 'gab', 'ga', 'ga')                        62
+      Tm->('sep', 'gb', 'ab', 'ab')                        36
+      S2->('sep', 'gb', 'ab', 'ab')                        27
+      S1->('sep', 'gb', 'ab', 'ab')                        27
+      S2->('gb', 'gb', 'ab', 'ab')                         21
+   TYPE ('sep', 'gb', 'gb', 'gab') : 92 success images
+      Tm->('ga', 'gab', 'gb', 'gb')                        54
+      S2->('gb', 'gb', 'sep', 'ab')                        10
+      S1->('gb', 'gb', 'sep', 'ab')                        10
+      S1->('gb', 'ux', 'sep', 'ab')                        6
+      S2->('gb', 'ux', 'sep', 'ab')                        6
+      Tm->('gb', 'ux', 'sep', 'ab')                        4
+   TYPE ('sep', 'gb', 'sep', 'ga') : 28 success images
+      Tm->('ab', 'gab', 'sep', 'sep')                      14
+      SG->('ab', 'gab', 'sep', 'sep')                      8
+      Tp->('sep', 'sep', 'ab', 'gab')                      6
+   TYPE ('sep', 'sep', 'gab', 'gab') : 2190 success images
+      Tm->('ab', 'ab', 'ga', 'ga')                         314
+      Tm->('ab', 'ab', 'gb', 'gb')                         314
+      Tm->('sep', 'sep', 'ab', 'ab')                       112
+      S1->('sep', 'sep', 'ab', 'ab')                       84
+      S2->('sep', 'sep', 'ab', 'ab')                       84
+      Tm->('ab', 'ab', 'gb', 'gab')                        66
+   TYPE ('sep', 'ux', 'ab', 'gab') : 188 success images
+      Tm->('ab', 'ux', 'sep', 'ga')                        38
+      Tm->('ab', 'ux', 'sep', 'gb')                        38
+      S1->('ga', 'ux', 'ab', 'ab')                         18
+      S2->('ga', 'ux', 'ab', 'ab')                         18
+      S1->('gb', 'ux', 'ab', 'ab')                         18
+      S2->('gb', 'ux', 'ab', 'ab')                         18
+   TYPE ('sep', 'ux', 'ga', 'gab') : 136 success images
+      Tm->('ab', 'ux', 'sep', 'gb')                        40
+      S1->('gb', 'ux', 'sep', 'ab')                        18
+      S2->('gb', 'ux', 'sep', 'ab')                        18
+      S2->('gb', 'ux', 'ga', 'ga')                         14
+      S1->('gb', 'ux', 'ga', 'ga')                         14
+      Tm->('ab', 'ux', 'ga', 'ga')                         8
+   TYPE ('sep', 'ux', 'gab', 'gab') : 130 success images
+      Tm->('ab', 'ux', 'ga', 'ga')                         24
+      Tm->('ab', 'ux', 'gb', 'gb')                         24
+      S1->('ga', 'ux', 'ab', 'ab')                         10
+      S2->('ga', 'ux', 'ab', 'ab')                         10
+      S1->('gb', 'ux', 'ab', 'ab')                         10
+      S2->('gb', 'ux', 'ab', 'ab')                         10
+   TYPE ('sep', 'ux', 'gb', 'gab') : 136 success images
+      Tm->('ab', 'ux', 'sep', 'ga')                        40
+      S1->('ga', 'ux', 'sep', 'ab')                        18
+      S2->('ga', 'ux', 'sep', 'ab')                        18
+      S2->('ga', 'ux', 'gb', 'gb')                         14
+      S1->('ga', 'ux', 'gb', 'gb')                         14
+      Tm->('ab', 'ux', 'gb', 'gb')                         8

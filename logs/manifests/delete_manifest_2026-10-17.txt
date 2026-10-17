@@ -1,0 +1,17 @@
+# 2026-10-17 目录整理清单（执行前登记；执行结果见文末回填）
+# 规则：仅删除可再生缓存与已被取代的文档；被取代文档须有字节级存档并校验 identical。
+
+[1] Python 字节码缓存（可再生）
+    范围：__pycache__/ 目录 11 个，*.pyc 118 个
+    路径：decycling/{,combinatorics,graphthy,numerics,statphys}/__pycache__
+          decycling_results/finiten/__pycache__
+          research/{,bounds,finiten,secondmoment,statphys}/__pycache__
+    依据：AGENT.md §6.2 仓库纪律（不留孤儿产物）；.gitignore 已覆盖
+
+[2] 被取代的编年体文档
+    删除：随机图去环数.md（2,566 行 / 1,040,041 B）
+    替代：随机图去环数_LLM.md → 更名为 随机图去环数.md（单一权威版，§0–§12 + 附录 A–H）
+    存档：logs/backups/decycling_chronological_2026-10-17.md（1,040,041 B，sha256 须与删除件一致）
+
+[3] 目录改名（非删除）
+    .tmp_refs/ → openai_math_survey/（文档 §附录 G/H 长期引用后者名称；3 文件 / 1,113,202 B）

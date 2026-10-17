@@ -1,0 +1,42 @@
+{
+ "task": "NUM-12",
+ "rows": [
+  {
+   "c": 3.0,
+   "K": 30,
+   "ok": true,
+   "profile_dual_value": 0.8565520752944271,
+   "target_1_minus_thetaRS": 0.8652,
+   "diff": -0.008647924705572851,
+   "n_edges_frac": 1.5
+  },
+  {
+   "c": 4.0,
+   "K": 30,
+   "ok": true,
+   "profile_dual_value": 0.7828950296455165,
+   "target_1_minus_thetaRS": 0.78711,
+   "diff": -0.004214970354483483,
+   "n_edges_frac": 2.0
+  },
+  {
+   "c": 6.0,
+   "K": 30,
+   "ok": true,
+   "profile_dual_value": 0.6876951553576919,
+   "target_1_minus_thetaRS": 0.6654800000000001,
+   "diff": 0.022215155357691807,
+   "n_edges_frac": 3.0
+  },
+  {
+   "c": 10.0,
+   "K": 30,
+   "ok": true,
+   "profile_dual_value": 0.603250223306407,
+   "target_1_minus_thetaRS": 0.5163,
+   "diff": 0.086950223306407,
+   "n_edges_frac": 5.0
+  }
+ ],
+ "verdict": "见逐 c 的 diff"
+}

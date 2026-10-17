@@ -1,0 +1,1 @@
+c=3.0 theta=0.13480 beta*=None crisis=False 窗口=YES -> D:\Users\15272\Desktop\AI4MATH\decycling_results\round17_theta_c3.json (474s)

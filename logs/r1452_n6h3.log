@@ -1,0 +1,18 @@
+== R1452 pairing search (n=6, maxH=3); 37650 contexts ==
+   total negative-cell count (14 cells): 11270
+   total positive mass (eta-weighted): 39824
+   positive cells seen: 33
+   NEG ('sep', 'sep', 'gab', 'gab') dominated by: []
+   NEG ('sep', 'ab', 'gab', 'gab') dominated by: []
+   NEG ('sep', 'ga', 'gab', 'gab') dominated by: []
+   NEG ('sep', 'gb', 'gab', 'gab') dominated by: []
+   NEG ('gab', 'gab', 'sep', 'sep') dominated by: []
+   NEG ('gab', 'gab', 'sep', 'ab') dominated by: []
+   NEG ('gab', 'gab', 'sep', 'ga') dominated by: []
+   NEG ('gab', 'gab', 'sep', 'gb') dominated by: []
+   NEG ('sep', 'ga', 'sep', 'gb') dominated by: []
+   NEG ('sep', 'gb', 'sep', 'ga') dominated by: []
+   NEG ('sep', 'ga', 'ga', 'gab') dominated by: [('gb', 'gab', 'ga', 'ga')]
+   NEG ('sep', 'gb', 'gb', 'gab') dominated by: [('ga', 'gab', 'gb', 'gb')]
+   NEG ('ga', 'gab', 'sep', 'ga') dominated by: []
+   NEG ('gb', 'gab', 'sep', 'gb') dominated by: []

@@ -1,0 +1,189 @@
+{
+ "c": 3.0,
+ "ns": [
+  20,
+  25,
+  30,
+  35,
+  40
+ ],
+ "seeds": 5,
+ "cap": 100,
+ "rows": [
+  {
+   "n": 20,
+   "seed": 0,
+   "E0": 1,
+   "multiplicity": 8,
+   "capped": false
+  },
+  {
+   "n": 20,
+   "seed": 1,
+   "E0": 2,
+   "multiplicity": 3,
+   "capped": false
+  },
+  {
+   "n": 20,
+   "seed": 2,
+   "E0": 3,
+   "multiplicity": 12,
+   "capped": false
+  },
+  {
+   "n": 20,
+   "seed": 3,
+   "E0": 3,
+   "multiplicity": 23,
+   "capped": false
+  },
+  {
+   "n": 20,
+   "seed": 4,
+   "E0": 1,
+   "multiplicity": 1,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 0,
+   "E0": 3,
+   "multiplicity": 8,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 1,
+   "E0": 5,
+   "multiplicity": 14,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 2,
+   "E0": 3,
+   "multiplicity": 3,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 3,
+   "E0": 3,
+   "multiplicity": 4,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 4,
+   "E0": 4,
+   "multiplicity": 1,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 0,
+   "E0": 5,
+   "multiplicity": 32,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 1,
+   "E0": 4,
+   "multiplicity": 3,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 2,
+   "E0": 5,
+   "multiplicity": 6,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 3,
+   "E0": 3,
+   "multiplicity": 7,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 4,
+   "E0": 3,
+   "multiplicity": 3,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 0,
+   "E0": 8,
+   "multiplicity": 98,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 1,
+   "E0": 5,
+   "multiplicity": 26,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 2,
+   "E0": 5,
+   "multiplicity": 10,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 3,
+   "E0": 6,
+   "multiplicity": 96,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 4,
+   "E0": 6,
+   "multiplicity": 17,
+   "capped": false
+  },
+  {
+   "n": 40,
+   "seed": 0,
+   "E0": 7,
+   "multiplicity": 100,
+   "capped": true
+  },
+  {
+   "n": 40,
+   "seed": 1,
+   "E0": 7,
+   "multiplicity": 9,
+   "capped": false
+  },
+  {
+   "n": 40,
+   "seed": 2,
+   "E0": 6,
+   "multiplicity": 13,
+   "capped": false
+  },
+  {
+   "n": 40,
+   "seed": 3,
+   "E0": 6,
+   "multiplicity": 8,
+   "capped": false
+  },
+  {
+   "n": 40,
+   "seed": 4,
+   "E0": 7,
+   "multiplicity": 14,
+   "capped": false
+  }
+ ]
+}

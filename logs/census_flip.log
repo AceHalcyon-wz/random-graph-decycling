@@ -1,0 +1,13 @@
+c=5.4 s=0: lam_atom=-0.97042 (g0=0.9884) lam_int=0.99303 rho=0.99303
+c=5.4 s=1: lam_atom=-0.96843 (g0=0.9885) lam_int=1.00031 rho=1.00031
+c=5.45 s=0: lam_atom=-0.98604 (g0=0.9883) lam_int=0.9925 rho=0.9925
+c=5.45 s=1: lam_atom=-0.98127 (g0=0.9884) lam_int=0.99525 rho=0.99525
+c=5.5 s=0: lam_atom=-0.99554 (g0=0.9883) lam_int=0.99621 rho=0.99621
+c=5.5 s=1: lam_atom=-0.99175 (g0=0.9884) lam_int=0.99309 rho=0.99309
+c=5.55 s=0: lam_atom=-1.00493 (g0=0.9882) lam_int=0.99412 rho=1.00493
+c=5.55 s=1: lam_atom=-1.00044 (g0=0.9885) lam_int=0.99932 rho=1.00044
+c=5.6 s=0: lam_atom=-1.02212 (g0=0.9883) lam_int=0.98911 rho=1.02212
+c=5.6 s=1: lam_atom=-1.01517 (g0=0.9884) lam_int=0.99447 rho=1.01517
+c=8.0: lam_atom=-1.47858 (g0=0.9879) lam_int=0.98699 rho=1.47858
+c=10.0: lam_atom=-1.77581 (g0=0.9877) lam_int=0.98679 rho=1.77581
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_flip_track.json

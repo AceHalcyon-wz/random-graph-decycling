@@ -1,0 +1,18 @@
+== er4.0: e_RS=0.213544 y*=0.0000 theta=0.213544 (611.0s)
+   y= 0.50 f=0.167152 g=0.189500 Sigma=-0.011174 <g>=0.5482
+   y= 1.00 f=0.120876 g=0.164158 Sigma=-0.043282 <g>=0.5988
+   y= 1.50 f=0.076671 g=0.138179 Sigma=-0.092261 <g>=0.6519
+   y= 2.00 f=0.036280 g=0.111425 Sigma=-0.150290 <g>=0.7058
+   y= 3.00 f=-0.022762 g=0.061482 Sigma=-0.252731 <g>=0.8083
+   y= 4.00 f=-0.042969 g=0.024728 Sigma=-0.270791 <g>=0.8900
+   y= 5.00 f=-0.040243 g=0.005335 Sigma=-0.227892 <g>=0.9397
+   y= 6.00 f=-0.030361 g=-0.002811 Sigma=-0.165303 <g>=0.9662
+   y= 8.00 f=-0.012687 g=-0.004634 Sigma=-0.064426 <g>=0.9889
+Traceback (most recent call last):
+  File "D:\Users\15272\Desktop\AI4MATH\solve\cavity_rs_energy.py", line 99, in <module>
+    main()
+    ~~~~^^
+  File "D:\Users\15272\Desktop\AI4MATH\solve\cavity_rs_energy.py", line 88, in main
+    if out.exists():
+       ^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'exists'

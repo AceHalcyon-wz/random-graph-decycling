@@ -1,0 +1,21 @@
+{
+  "c4": {
+    "n": 4,
+    "m": 4,
+    "cyclomatic": 1,
+    "is_tree": false
+  },
+  "path_p5": {
+    "n": 5,
+    "m": 4,
+    "cyclomatic": 0,
+    "is_tree": true
+  },
+  "c5_subdivided": {
+    "n": 6,
+    "m": 5,
+    "cyclomatic": 1,
+    "is_tree": false,
+    "min_delta": 54.78048760089831
+  }
+}

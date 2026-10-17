@@ -1,0 +1,12 @@
+[exh] n=6 mmax=6 nrot=5 total cases=12720
+== R1355v2 summary ==
+  B_touch_ab_ok0: 4240
+  B_touch_ab_ok2: 4240
+  C_ab_ok0: 4240
+  C_ab_ok2: 4240
+  cfg: 12720
+  touch_y_ok0: 4240
+  touch_y_ok2: 4240
+per-key negative-coeff counts: {}
+per-key minimal coefficient: {(0, 0): 1, (0, 1): 2, (0, 2): 1, (1, 0): 2, (1, 1): 2, (1, 2): 2, (2, 0): 1, (2, 1): 2, (2, 2): 1}
+elapsed 317.1s

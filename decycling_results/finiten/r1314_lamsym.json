@@ -1,0 +1,47 @@
+{
+ "two_disjoint": {
+  "nneg": 0,
+  "nterms": 37,
+  "min_x_degree": 2
+ },
+ "K22": {
+  "nneg": 28,
+  "nterms": 102,
+  "min_x_degree": 2
+ },
+ "path_uavb": {
+  "nneg": 9,
+  "nterms": 54,
+  "min_x_degree": 2
+ },
+ "path_uabv": {
+  "nneg": 0,
+  "nterms": 37,
+  "min_x_degree": 2
+ },
+ "tri_plus": {
+  "nneg": 9,
+  "nterms": 54,
+  "min_x_degree": 2
+ },
+ "star_u": {
+  "nneg": 2,
+  "nterms": 18,
+  "min_x_degree": 2
+ },
+ "K22_plus": {
+  "nneg": 168,
+  "nterms": 612,
+  "min_x_degree": 2
+ },
+ "K22_plus2": {
+  "nneg": 168,
+  "nterms": 612,
+  "min_x_degree": 2
+ },
+ "C6ish": {
+  "nneg": 404,
+  "nterms": 1734,
+  "min_x_degree": 2
+ }
+}

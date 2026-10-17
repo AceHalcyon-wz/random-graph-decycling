@@ -1,0 +1,713 @@
+{
+ "graphs": [
+  {
+   "graph": "path6",
+   "n": 6,
+   "E0": 0,
+   "theta_true": NaN,
+   "theta_code": 0.0,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "star5",
+   "n": 5,
+   "E0": 0,
+   "theta_true": NaN,
+   "theta_code": 0.0,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "C3",
+   "n": 3,
+   "E0": 0,
+   "theta_true": NaN,
+   "theta_code": -0.3298967111254193,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "C4",
+   "n": 4,
+   "E0": 0,
+   "theta_true": NaN,
+   "theta_code": -0.6608119738552225,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "C6",
+   "n": 6,
+   "E0": 0,
+   "theta_true": NaN,
+   "theta_code": -0.5063759684052633,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "C8",
+   "n": 8,
+   "E0": 0,
+   "theta_true": NaN,
+   "theta_code": -0.6650163488190906,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "K4",
+   "n": 4,
+   "E0": 1,
+   "theta_true": NaN,
+   "theta_code": 0.8039130048593809,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "K23",
+   "n": 5,
+   "E0": 1,
+   "theta_true": NaN,
+   "theta_code": 0.31470828371176574,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "theta_L2",
+   "n": 8,
+   "E0": 1,
+   "theta_true": NaN,
+   "theta_code": 0.37357279651989006,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "theta_L3",
+   "n": 11,
+   "E0": 1,
+   "theta_true": NaN,
+   "theta_code": -0.15695292331912403,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er8_0",
+   "n": 8,
+   "E0": 1,
+   "theta_true": NaN,
+   "theta_code": 0.5820508339024278,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er8_1",
+   "n": 8,
+   "E0": 1,
+   "theta_true": NaN,
+   "theta_code": 0.23689620159454072,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er8_2",
+   "n": 8,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 0.5002402880781903,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er8_3",
+   "n": 8,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 1.4950899381108473,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er10_0",
+   "n": 10,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 1.9999144048041007,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er10_1",
+   "n": 10,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 0.5038612057887972,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er10_2",
+   "n": 10,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 1.665268007509539,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er10_3",
+   "n": 10,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 1.138335941025527,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er12_0",
+   "n": 12,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 1.9761867494641394,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er12_1",
+   "n": 12,
+   "E0": 3,
+   "theta_true": NaN,
+   "theta_code": 1.1626227717175408,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er12_2",
+   "n": 12,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 1.8506678719558347,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  },
+  {
+   "graph": "er12_3",
+   "n": 12,
+   "E0": 2,
+   "theta_true": NaN,
+   "theta_code": 1.508825905407675,
+   "max_rate": -Infinity,
+   "true_le_E0": false,
+   "code_le_E0": true,
+   "conv": [
+    [
+     4.0,
+     false
+    ],
+    [
+     8.0,
+     false
+    ],
+    [
+     16.0,
+     false
+    ],
+    [
+     32.0,
+     false
+    ],
+    [
+     64.0,
+     false
+    ]
+   ]
+  }
+ ],
+ "summary": {
+  "true_violations": 22,
+  "code_violations": 0,
+  "mean_diff_code_true": NaN
+ }
+}

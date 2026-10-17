@@ -1,0 +1,49 @@
+  d=3 K=60: alpha1_F=0.743802 alpha1_PF=0.750000 diff=+0.006198 [0s]
+  d=3 K=100: alpha1_F=0.746269 alpha1_PF=0.750000 diff=+0.003731 [0s]
+  d=3 K=150: alpha1_F=0.747508 alpha1_PF=0.750000 diff=+0.002492 [1s]
+  d=3 K=250: alpha1_F=0.748503 alpha1_PF=0.750000 diff=+0.001497 [2s]
+  d=3 K=400: alpha1_F=0.749064 alpha1_PF=0.750000 diff=+0.000936 [8s]
+  ==> d=3: 1−α₁^F(∞)=0.24999 1−α₁^PF(∞)=0.25000 gap(α)=-0.00001
+  d=4 K=60: alpha1_F=0.662983 alpha1_PF=0.666667 diff=+0.003683 [0s]
+  d=4 K=100: alpha1_F=0.664452 alpha1_PF=0.666667 diff=+0.002215 [0s]
+  d=4 K=150: alpha1_F=0.665188 alpha1_PF=0.666667 diff=+0.001478 [1s]
+  d=4 K=250: alpha1_F=0.665779 alpha1_PF=0.666667 diff=+0.000888 [2s]
+  d=4 K=400: alpha1_F=0.666112 alpha1_PF=0.666667 diff=+0.000555 [8s]
+  ==> d=4: 1−α₁^F(∞)=0.33333 1−α₁^PF(∞)=0.33333 gap(α)=-0.00000
+  d=5 K=60: alpha1_F=0.613646 alpha1_PF=0.619136 diff=+0.005490 [0s]
+  d=5 K=100: alpha1_F=0.616604 alpha1_PF=0.619991 diff=+0.003386 [0s]
+  d=5 K=150: alpha1_F=0.618121 alpha1_PF=0.620431 diff=+0.002311 [1s]
+  d=5 K=250: alpha1_F=0.619371 alpha1_PF=0.620802 diff=+0.001431 [2s]
+  d=5 K=400: alpha1_F=0.620102 alpha1_PF=0.621025 diff=+0.000922 [9s]
+  ==> d=5: 1−α₁^F(∞)=0.37860 1−α₁^PF(∞)=0.37857 gap(α)=+0.00003
+  d=6 K=60: alpha1_F=0.567197 alpha1_PF=0.572869 diff=+0.005671 [0s]
+  d=6 K=100: alpha1_F=0.570761 alpha1_PF=0.574312 diff=+0.003551 [0s]
+  d=6 K=150: alpha1_F=0.572737 alpha1_PF=0.575207 diff=+0.002470 [1s]
+  d=6 K=250: alpha1_F=0.574381 alpha1_PF=0.575939 diff=+0.001558 [2s]
+  d=6 K=400: alpha1_F=0.575382 alpha1_PF=0.576404 diff=+0.001023 [8s]
+  ==> d=6: 1−α₁^F(∞)=0.42264 1−α₁^PF(∞)=0.42258 gap(α)=+0.00006
+  d=7 K=60: alpha1_F=0.528946 alpha1_PF=0.534372 diff=+0.005426 [0s]
+  d=7 K=100: alpha1_F=0.532850 alpha1_PF=0.536359 diff=+0.003509 [0s]
+  d=7 K=150: alpha1_F=0.534922 alpha1_PF=0.537369 diff=+0.002447 [1s]
+  d=7 K=250: alpha1_F=0.536709 alpha1_PF=0.538274 diff=+0.001565 [2s]
+  d=7 K=400: alpha1_F=0.537797 alpha1_PF=0.538829 diff=+0.001032 [8s]
+  ==> d=7: 1−α₁^F(∞)=0.46012 1−α₁^PF(∞)=0.46015 gap(α)=-0.00002
+  d=8 K=60: alpha1_F=0.496860 alpha1_PF=0.502105 diff=+0.005245 [0s]
+  d=8 K=100: alpha1_F=0.500748 alpha1_PF=0.504134 diff=+0.003386 [0s]
+  d=8 K=150: alpha1_F=0.502876 alpha1_PF=0.505276 diff=+0.002400 [1s]
+  d=8 K=250: alpha1_F=0.504724 alpha1_PF=0.506259 diff=+0.001535 [2s]
+  d=8 K=400: alpha1_F=0.505846 alpha1_PF=0.506860 diff=+0.001013 [8s]
+  ==> d=8: 1−α₁^F(∞)=0.49190 1−α₁^PF(∞)=0.49191 gap(α)=-0.00000
+  d=9 K=60: alpha1_F=0.469259 alpha1_PF=0.474329 diff=+0.005070 [0s]
+  d=9 K=100: alpha1_F=0.473164 alpha1_PF=0.476442 diff=+0.003278 [0s]
+  d=9 K=150: alpha1_F=0.475289 alpha1_PF=0.477607 diff=+0.002317 [1s]
+  d=9 K=250: alpha1_F=0.477128 alpha1_PF=0.478619 diff=+0.001490 [2s]
+  d=9 K=400: alpha1_F=0.478252 alpha1_PF=0.479241 diff=+0.000989 [8s]
+  ==> d=9: 1−α₁^F(∞)=0.51953 1−α₁^PF(∞)=0.51951 gap(α)=+0.00002
+  d=10 K=60: alpha1_F=0.445179 alpha1_PF=0.450070 diff=+0.004892 [0s]
+  d=10 K=100: alpha1_F=0.449052 alpha1_PF=0.452226 diff=+0.003174 [0s]
+  d=10 K=150: alpha1_F=0.451151 alpha1_PF=0.453400 diff=+0.002249 [1s]
+  d=10 K=250: alpha1_F=0.452989 alpha1_PF=0.454430 diff=+0.001441 [2s]
+  d=10 K=400: alpha1_F=0.454102 alpha1_PF=0.455061 diff=+0.000959 [8s]
+  ==> d=10: 1−α₁^F(∞)=0.54368 1−α₁^PF(∞)=0.54368 gap(α)=+0.00000
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\firstmoment\forest_vs_pf_threshold.json

@@ -1,0 +1,72 @@
+{
+  "alpha": 0.6666666666666666,
+  "trees": {
+    "P4": {
+      "max_err": 0.0,
+      "match": true
+    },
+    "P5": {
+      "max_err": 0.0,
+      "match": true
+    },
+    "star3": {
+      "max_err": 0.0,
+      "match": true
+    },
+    "bistar": {
+      "max_err": 0.0,
+      "match": true
+    }
+  },
+  "bounds": {
+    "K2": {
+      "q_min_bound": 0.4,
+      "min_q_actual": 0.4,
+      "Delta": 1,
+      "ok": true,
+      "K_sat": 2.88,
+      "K_sat_bound": 6.48
+    },
+    "K3": {
+      "q_min_bound": 0.18181818181818182,
+      "min_q_actual": 0.2857142857142857,
+      "Delta": 2,
+      "ok": true,
+      "K_sat": 8.816326530612244,
+      "K_sat_bound": 18.074380165289256
+    },
+    "K4": {
+      "q_min_bound": 0.06896551724137931,
+      "min_q_actual": 0.2222222222222222,
+      "Delta": 3,
+      "ok": true,
+      "K_sat": 16.0,
+      "K_sat_bound": 31.205707491082045
+    },
+    "K5": {
+      "q_min_bound": 0.024096385542168676,
+      "min_q_actual": 0.18181818181818182,
+      "Delta": 4,
+      "ok": true,
+      "K_sat": 23.801652892561982,
+      "K_sat_bound": 42.85745391203368
+    },
+    "C4": {
+      "q_min_bound": 0.18181818181818182,
+      "min_q_actual": 0.35294117647058826,
+      "Delta": 2,
+      "ok": true,
+      "K_sat": 7.972318339100346,
+      "K_sat_bound": 24.09917355371901
+    },
+    "star3": {
+      "q_min_bound": 0.06896551724137931,
+      "min_q_actual": 0.06896551724137931,
+      "Delta": 3,
+      "ok": true,
+      "K_sat": 7.362663495838288,
+      "K_sat_bound": 31.205707491082045
+    }
+  },
+  "all_ok": true
+}

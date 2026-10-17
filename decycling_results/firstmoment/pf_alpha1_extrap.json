@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "Ks": [
+   60,
+   90,
+   120,
+   160
+  ],
+  "model": "a1(K)=a1inf+c1*lnK/K+c2/K"
+ },
+ "rows": {
+  "9": {
+   "alpha1_K": {
+    "60": 0.474329,
+    "90": 0.47605,
+    "120": 0.477011,
+    "160": 0.477759
+   },
+   "alpha1mult_K": {
+    "60": 0.476931,
+    "90": 0.478452,
+    "120": 0.479242,
+    "160": 0.479866
+   },
+   "alpha1_inf": 0.480649,
+   "alpha1mult_inf": 0.481994,
+   "fit_resid": 8e-06,
+   "fit_resid_mult": 4e-06,
+   "theta_RS": 0.5223,
+   "bound_inf": 0.519351,
+   "bound_mult_inf": 0.518006,
+   "alpha1_inf_B": 0.480627,
+   "alpha1mult_inf_B": 0.482336,
+   "bound_inf_B": 0.519373,
+   "bound_mult_inf_B": 0.517664,
+   "fitB_resid": 8e-06,
+   "fitB_resid_mult": 2.6e-05,
+   "dev_inf": -0.002949,
+   "dev_mult_inf": -0.004294,
+   "dev_inf_B": -0.002927,
+   "dev_mult_inf_B": -0.004636
+  },
+  "10": {
+   "alpha1_K": {
+    "60": 0.45007,
+    "90": 0.451849,
+    "120": 0.452789,
+    "160": 0.45355
+   },
+   "alpha1mult_K": {
+    "60": 0.45285,
+    "90": 0.454357,
+    "120": 0.455165,
+    "160": 0.455803
+   },
+   "alpha1_inf": 0.456271,
+   "alpha1mult_inf": 0.45811,
+   "fit_resid": 6e-06,
+   "fit_resid_mult": 1e-06,
+   "theta_RS": 0.54625,
+   "bound_inf": 0.543729,
+   "bound_mult_inf": 0.54189,
+   "alpha1_inf_B": 0.456461,
+   "alpha1mult_inf_B": 0.458279,
+   "bound_inf_B": 0.543539,
+   "bound_mult_inf_B": 0.541721,
+   "fitB_resid": 1.7e-05,
+   "fitB_resid_mult": 1.1e-05,
+   "dev_inf": -0.002521,
+   "dev_mult_inf": -0.00436,
+   "dev_inf_B": -0.002711,
+   "dev_mult_inf_B": -0.004529
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "3x3": {
+  "n": 9,
+  "E0": 1,
+  "theta_bethe": 1.0,
+  "gap": 0.0,
+  "gap_n": 0.0
+ },
+ "3x4": {
+  "n": 12,
+  "E0": 2,
+  "theta_bethe": 1.857932,
+  "gap": 0.142068,
+  "gap_n": 0.011839
+ },
+ "4x4": {
+  "n": 16,
+  "E0": 3,
+  "theta_bethe": 2.999906,
+  "gap": 9.4e-05,
+  "gap_n": 6e-06
+ },
+ "4x5": {
+  "n": 20,
+  "E0": 4,
+  "theta_bethe": 3.946419,
+  "gap": 0.053581,
+  "gap_n": 0.002679
+ },
+ "5x5": {
+  "n": 25,
+  "E0": 5,
+  "theta_bethe": 5.0,
+  "gap": 0.0,
+  "gap_n": 0.0
+ },
+ "4x6": {
+  "n": 24,
+  "E0": 5,
+  "theta_bethe": 4.998034,
+  "gap": 0.001966,
+  "gap_n": 8.2e-05
+ },
+ "meta": {
+  "note": "grid gap: sparse+bridge-less+girth4 -> gap scaling?"
+ }
+}

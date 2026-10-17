@@ -1,0 +1,42 @@
+[
+  {
+    "c": 3.0,
+    "n": 500,
+    "p": 0.006,
+    "valid_trials": 50,
+    "avg_n_core": 388.84,
+    "ratio_n_core": 0.7776799999999999,
+    "avg_m_core": 671.58,
+    "avg_degree": 3.4529997090762397
+  },
+  {
+    "c": 4.0,
+    "n": 500,
+    "p": 0.008,
+    "valid_trials": 50,
+    "avg_n_core": 453.02,
+    "ratio_n_core": 0.90604,
+    "avg_m_core": 965.74,
+    "avg_degree": 4.263040172331347
+  },
+  {
+    "c": 5.0,
+    "n": 500,
+    "p": 0.01,
+    "valid_trials": 50,
+    "avg_n_core": 480.0,
+    "ratio_n_core": 0.96,
+    "avg_m_core": 1234.44,
+    "avg_degree": 5.143103902216693
+  },
+  {
+    "c": 6.0,
+    "n": 500,
+    "p": 0.012,
+    "valid_trials": 50,
+    "avg_n_core": 491.48,
+    "ratio_n_core": 0.9829600000000001,
+    "avg_m_core": 1496.42,
+    "avg_degree": 6.089203821601384
+  }
+]

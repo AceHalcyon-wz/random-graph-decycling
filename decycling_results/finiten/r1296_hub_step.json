@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "m": 2,
+   "X0": "-36",
+   "num_terms": 36,
+   "compressed_terms": 14,
+   "odd_power_terms": 0,
+   "all_coeffs_nonneg": true,
+   "s1_only_part": "18*s1**2 + 36*s1 + 18",
+   "c": "18",
+   "compressed": "325*e0*e1/4 + 75*e0*s1**2/4 + 100*e0*s1 + 75*e1*s0**2/4 + 100*e1*s0 + 25*s0**2*s1**2/4 + 35*s0**2*s1 + 18*s0**2 + 35*s0*s1**2 + 171*s0*s1 + 36*s0 + 18*s1**2 + 36*s1 + 18",
+   "time_s": 0.2
+  },
+  {
+   "m": 3,
+   "X0": "-3300",
+   "num_terms": 36,
+   "compressed_terms": 14,
+   "odd_power_terms": 0,
+   "all_coeffs_nonneg": true,
+   "s1_only_part": "22*s1**2 + 44*s1 + 22",
+   "c": "22",
+   "compressed": "425*e0*e1/8 + 75*e0*s1**2/8 + 125*e0*s1/2 + 75*e1*s0**2/8 + 125*e1*s0/2 + 25*s0**2*s1**2/8 + 45*s0**2*s1/2 + 22*s0**2 + 45*s0*s1**2/2 + 129*s0*s1 + 44*s0 + 22*s1**2 + 44*s1 + 22",
+   "time_s": 1.0
+  },
+  {
+   "m": 4,
+   "X0": "-195000",
+   "num_terms": 36,
+   "compressed_terms": 14,
+   "odd_power_terms": 0,
+   "all_coeffs_nonneg": true,
+   "s1_only_part": "78*s1**2 + 156*s1 + 78",
+   "c": "78",
+   "compressed": "525*e0*e1/4 + 75*e0*s1**2/4 + 150*e0*s1 + 75*e1*s0**2/4 + 150*e1*s0 + 25*s0**2*s1**2/4 + 55*s0**2*s1 + 78*s0**2 + 55*s0*s1**2 + 361*s0*s1 + 156*s0 + 78*s1**2 + 156*s1 + 78",
+   "time_s": 13.0
+  }
+ ]
+}

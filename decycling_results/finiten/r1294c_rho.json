@@ -1,0 +1,9 @@
+{
+ "sign_flips": 0,
+ "total": 80,
+ "min_rho": 0.05206218384850047,
+ "rows": [],
+ "general_N_sign_test": "0/50 flips (5 random n=7 graphs x 10 hub-weight sets, exact Fractions)",
+ "extreme_weight_test": "0/16 flips (m=2,3; weights drawn from {1,2,1000,1e6}/{1,7})",
+ "total_checks_no_flip": 170
+}

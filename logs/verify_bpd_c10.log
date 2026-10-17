@@ -1,0 +1,22 @@
+{"round": 0, "ncur": 99956, "fvs": 1000, "alive": 98956, "conv": false, "bp_iters": 200, "secs": 32.9}
+{"round": 10, "ncur": 90277, "fvs": 10457, "alive": 89342, "conv": false, "bp_iters": 200, "secs": 313.6}
+{"round": 20, "ncur": 81277, "fvs": 18984, "alive": 80392, "conv": false, "bp_iters": 200, "secs": 505.6}
+{"round": 30, "ncur": 72539, "fvs": 26631, "alive": 71680, "conv": false, "bp_iters": 200, "secs": 645.8}
+{"round": 40, "ncur": 63647, "fvs": 33401, "alive": 62720, "conv": false, "bp_iters": 200, "secs": 742.9}
+{"round": 50, "ncur": 53744, "fvs": 39233, "alive": 52667, "conv": false, "bp_iters": 200, "secs": 806.5}
+{"round": 60, "ncur": 41578, "fvs": 43966, "alive": 40257, "conv": false, "bp_iters": 200, "secs": 838.9}
+{"round": 70, "ncur": 25143, "fvs": 47266, "alive": 23077, "conv": false, "bp_iters": 200, "secs": 848.8}
+{"round": 80, "ncur": 997, "fvs": 48545, "alive": 0, "conv": false, "bp_iters": 200, "secs": 852.0}
+{"n": 100000, "c": 10.0, "x": 12.0, "f": 0.01, "T": 200, "seed": 0, "u_BPD": 0.48545, "fvs_size": 48545, "certificate_forest": true, "rounds": 81, "secs": 852.0}
+{"round": 0, "ncur": 99947, "fvs": 999, "alive": 98948, "conv": false, "bp_iters": 200, "secs": 25.5}
+{"round": 10, "ncur": 90276, "fvs": 10455, "alive": 89344, "conv": false, "bp_iters": 200, "secs": 243.6}
+{"round": 20, "ncur": 81264, "fvs": 18981, "alive": 80385, "conv": false, "bp_iters": 200, "secs": 403.2}
+{"round": 30, "ncur": 72582, "fvs": 26630, "alive": 71689, "conv": false, "bp_iters": 200, "secs": 515.6}
+{"round": 40, "ncur": 63669, "fvs": 33402, "alive": 62741, "conv": false, "bp_iters": 200, "secs": 594.9}
+{"round": 50, "ncur": 53709, "fvs": 39234, "alive": 52602, "conv": false, "bp_iters": 200, "secs": 648.4}
+{"round": 60, "ncur": 41684, "fvs": 43969, "alive": 40247, "conv": false, "bp_iters": 200, "secs": 680.1}
+{"round": 70, "ncur": 25223, "fvs": 47286, "alive": 23198, "conv": false, "bp_iters": 200, "secs": 689.9}
+{"round": 80, "ncur": 995, "fvs": 48546, "alive": 27, "conv": false, "bp_iters": 200, "secs": 692.9}
+{"round": 81, "ncur": 27, "fvs": 48547, "alive": 0, "conv": true, "bp_iters": 96, "secs": 693.0}
+{"n": 100000, "c": 10.0, "x": 12.0, "f": 0.01, "T": 200, "seed": 1, "u_BPD": 0.48547, "fvs_size": 48547, "certificate_forest": true, "rounds": 82, "secs": 693.0}
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\bpd_reproduce_n1e5c10.json

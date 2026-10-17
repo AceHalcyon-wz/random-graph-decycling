@@ -1,0 +1,4 @@
+{'n': 1000, 'fluid_del': 512, 'fluid_del_frac': 0.512, 'rescued': 78, 'final_del': 434, 'final_del_frac': 0.434}
+{'n': 2000, 'fluid_del': 960, 'fluid_del_frac': 0.48, 'rescued': 102, 'final_del': 858, 'final_del_frac': 0.429}
+{'n': 5000, 'fluid_del': 2304, 'fluid_del_frac': 0.4608, 'rescued': 191, 'final_del': 2113, 'final_del_frac': 0.4226}
+DONE

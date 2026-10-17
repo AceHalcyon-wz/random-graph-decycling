@@ -1,0 +1,8 @@
+{
+ "cases": 463,
+ "JxS_pairs": 386660,
+ "covered": 294911,
+ "coverage_pct": 76.3,
+ "bad_validity": 0,
+ "bad_injectivity": 0
+}

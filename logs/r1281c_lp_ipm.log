@@ -1,0 +1,7 @@
+[build] n=12800 m=19085
+[ok] n=12800 LP*/n=0.867894 1-LP*/n=0.132106 drift=-0.002694 t=11s
+[build] n=16000 m=24153
+[ok] n=16000 LP*/n=0.864441 1-LP*/n=0.135559 drift=+0.000759 t=17s
+[build] n=20000 m=29902
+[ok] n=20000 LP*/n=0.867586 1-LP*/n=0.132414 drift=-0.002386 t=28s
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1281c_lp_ipm.json

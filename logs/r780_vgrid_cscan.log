@@ -1,0 +1,10 @@
+{"c": 2.0, "M": 200, "N": 65536, "W": 3, "deatom": false, "rho": 0.9881, "top": [0.9881, 0.9573, 0.9486, 0.94, 0.9337], "top_signed": [0.9881, 0.9573, 0.9486, 0.94, 0.9337], "last_row_sum": 0.9953, "max_row_sum": 1.5762}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_value_grid.json
+{"c": 4.0, "M": 200, "N": 65536, "W": 3, "deatom": false, "rho": 0.9952, "top": [0.9952, 0.8979, 0.8308, 0.8308, 0.7727], "top_signed": [0.9952, 0.8979, 0.8293, 0.8293, 0.7692], "last_row_sum": 1.0044, "max_row_sum": 2.7414}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_value_grid.json
+{"c": 6.0, "M": 200, "N": 65536, "W": 3, "deatom": false, "rho": 0.9924, "top": [0.9924, 0.8865, 0.8256, 0.8256, 0.7604], "top_signed": [0.9924, 0.8865, 0.8246, 0.8246, 0.7577], "last_row_sum": 0.0, "max_row_sum": 2.454}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_value_grid.json
+{"c": 8.0, "M": 200, "N": 65536, "W": 3, "deatom": false, "rho": 0.9938, "top": [0.9938, 0.9011, 0.8412, 0.8412, 0.83], "top_signed": [0.9938, 0.9011, 0.8396, 0.8396, 0.83], "last_row_sum": 0.0, "max_row_sum": 1.5088}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_value_grid.json
+{"c": 10.0, "M": 200, "N": 65536, "W": 3, "deatom": false, "rho": 0.9971, "top": [0.9971, 0.9464, 0.9464, 0.9324, 0.9324], "top_signed": [0.9971, 0.9462, 0.9462, 0.9312, 0.9312], "last_row_sum": 0.0, "max_row_sum": 1.1139}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_value_grid.json

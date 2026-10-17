@@ -1,0 +1,8 @@
+[gate] max |fm_rate - fm_rate_vec| = 0.000e+00 (d=5,K=60) [0s]
+d=10 K= 600  alpha1^F=0.45476771  b(K)=0.54523229  [11s]
+d=10 K=1200  alpha1^F=0.45548754  b(K)=0.54451246  [94s]
+d=10 K=2400  alpha1^F=0.45588376  b(K)=0.54411624  [763s]
+
+d=10  b_inf(modelA)=1.00000000 (resid 3.9e-16) | modelB=0.54362600 (resid 3.1e-06)
+d=10  b_inf = 0.54364742 / 0.54362600   vs 首测 0.58419 ⟹ drift -4.05e-02 / -4.06e-02
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\firstmoment\b_threshold_lean_d10.json

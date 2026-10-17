@@ -1,0 +1,53 @@
+====================================================================================
+(1) 权威 θ_RS 定表（自适应分布级阻尼 + 环验证, N 至 262144, 二分至 Δβ/64）
+    c   beta*  theta_RS    s(β*)    阻尼     环amp    l_new    u_inf      SA    窗口内
+  1.5   ∞(零温)   0.01339  0.08365  0.00  0.00019  0.01142  0.01350  0.0139    YES
+      零温互校: e(β=44)=0.01339  min-sum=0.01332(spread 7.6e-05)
+  2.0   ∞(零温)   0.04925  0.04137  0.00  0.00045  0.04368  0.05079  0.0520    YES
+      零温互校: e(β=44)=0.04925  min-sum=0.04936(spread 3.1e-05)
+  3.0   ∞(零温)   0.13480  0.01851  0.00  0.00096  0.12994  0.14072  0.1408    YES
+      零温互校: e(β=44)=0.13480  min-sum=0.13478(spread 6.7e-04)
+  4.0   25.86   0.21309  0.00302  0.00  0.00095  0.20620  0.22220  0.2210    YES
+  6.0   16.72   0.33421  0.00882  0.65  0.00101  0.31504  0.34730  0.3429    YES
+  8.0   15.66   0.41929  0.00372  0.80  0.00098  0.39835  0.43597  0.4286    YES
+ 10.0   14.53   0.48295 -0.00042  0.80  0.00104  0.46162  0.50184  0.5000    YES
+====================================================================================
+(2) 交叉验证
+  RR d=3 校准: e(β=16)=0.25007 (目标 →0.25) ring_free=True  PASS
+  论文锚点: θ_RS(10)=0.48295 vs 0.483 (差 0.00005)  PASS
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=21752, pipe_handle=948)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+                                  run_name="__mp_main__")
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 254, in _get_code_from_file
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Users\\15272\\Desktop\\AI4MATH\\solve\\theta_rs_authoritative.py'
+Traceback (most recent call last):
+  File "D:\Users\15272\Desktop\AI4MATH\solve\theta_rs_authoritative.py", line 198, in <module>
+  File "D:\Users\15272\Desktop\AI4MATH\solve\theta_rs_authoritative.py", line 183, in main
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\process.py", line 617, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\15272\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.

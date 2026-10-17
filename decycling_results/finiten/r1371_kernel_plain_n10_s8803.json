@@ -1,0 +1,29 @@
+{
+ "mode": "plain",
+ "n": 10,
+ "trials": 5,
+ "seed": 8803,
+ "exact_ok": 5,
+ "exact_fail": 0,
+ "g1_ok": 5,
+ "g1_fail": 0,
+ "v_range": [
+  -1,
+  0,
+  1,
+  2
+ ],
+ "bucket_neg": 0,
+ "min_bucketsum": 0,
+ "identity_fail": 0,
+ "count_ineq_fail": 0,
+ "demand": 591448,
+ "unmatched": 0,
+ "deficit_buckets": 0,
+ "per_etype": {
+  "A_plain": [
+   5,
+   5
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+== R1447 fine counts (n=6, maxH=3) ==
+    C1_viol 5617
+    C2_viol 1820
+    C3_viol 4150
+    C4_viol 710
+    C5_viol 5846
+    C6_viol 5565
+    C7_viol 1768
+    ctx 41450
+   worst G slack = 0
+   worst ctx: (6, [(0, 1)], (0, 5), 0, ())
+   worst cnt: {('gab', 'ab'): 4}
+   -- global grid census (top 30) --
+     ('gab', 'sep') 22498
+     ('gab', 'ab')  16066
+     ('ga', 'sep')  12702
+     ('gb', 'sep')  12702
+     ('ab', 'ab')   8993
+     ('ab', 'gab')  7792
+     ('ga', 'ga')   7638
+     ('gb', 'gb')   7638
+     ('sep', 'sep') 7110
+     ('gab', 'gab') 6504
+     ('gab', 'ga')  6448
+     ('gab', 'gb')  6448
+     ('sep', 'ga')  6394
+     ('sep', 'gb')  6394
+     ('ab', 'sep')  6032
+     ('ab', 'ga')   5628
+     ('ab', 'gb')   5628
+     ('sep', 'gab') 4428
+     ('gb', 'ga')   4394
+     ('ga', 'gb')   4394
+     ('ga', 'ab')   2862
+     ('gb', 'ab')   2862
+     ('ga', 'gab')  2712
+     ('gb', 'gab')  2712
+     ('sep', 'ab')  1764

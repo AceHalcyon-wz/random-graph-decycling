@@ -1,0 +1,5 @@
+d=8 seed=11: β*=11.2883 θ=0.494203 |de/dβ|=0.0033 预算=1.62e-06
+d=8 seed=22: β*=11.2922 θ=0.493920 |de/dβ|=0.0001 预算=5.68e-08
+d=8 seed=33: β*=11.5627 θ=0.494102 |de/dβ|=0.0005 预算=2.55e-07
+--> θ_RS(8) = 0.494075 ± 0.000102  residual vs b = +0.002175
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\cavity\theta_rs_refine_d8.json

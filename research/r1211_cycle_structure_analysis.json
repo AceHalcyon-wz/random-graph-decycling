@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Path P5 (FAIL)",
+    "structure": {
+      "n": 5,
+      "m": 4,
+      "cyclomatic_number": 0,
+      "girth": Infinity,
+      "num_cycles": 0,
+      "max_cycle_length": 0,
+      "min_cycle_length": Infinity,
+      "avg_cycle_length": 0,
+      "density": 0.4,
+      "is_tree": true
+    },
+    "expected_status": "FAILS R1211"
+  },
+  {
+    "name": "Star S5 (FAIL)",
+    "structure": {
+      "n": 6,
+      "m": 5,
+      "cyclomatic_number": 0,
+      "girth": Infinity,
+      "num_cycles": 0,
+      "max_cycle_length": 0,
+      "min_cycle_length": Infinity,
+      "avg_cycle_length": 0,
+      "density": 0.3333333333333333,
+      "is_tree": true
+    },
+    "expected_status": "FAILS R1211"
+  },
+  {
+    "name": "Cycle C5 (PASS)",
+    "structure": {
+      "n": 5,
+      "m": 5,
+      "cyclomatic_number": 1,
+      "girth": 5,
+      "num_cycles": 1,
+      "max_cycle_length": 5,
+      "min_cycle_length": 5,
+      "avg_cycle_length": 5.0,
+      "density": 0.5,
+      "is_tree": false
+    },
+    "expected_status": "PASSES R1211"
+  },
+  {
+    "name": "Wheel W6 (PASS)",
+    "structure": {
+      "n": 6,
+      "m": 10,
+      "cyclomatic_number": 5,
+      "girth": 3,
+      "num_cycles": 5,
+      "max_cycle_length": 5,
+      "min_cycle_length": 3,
+      "avg_cycle_length": 3.4,
+      "density": 0.6666666666666666,
+      "is_tree": false
+    },
+    "expected_status": "PASSES R1211"
+  },
+  {
+    "name": "Complete K5 (PASS)",
+    "structure": {
+      "n": 5,
+      "m": 10,
+      "cyclomatic_number": 6,
+      "girth": 3,
+      "num_cycles": 6,
+      "max_cycle_length": 3,
+      "min_cycle_length": 3,
+      "avg_cycle_length": 3.0,
+      "density": 1.0,
+      "is_tree": false
+    },
+    "expected_status": "PASSES R1211"
+  },
+  {
+    "name": "Petersen (PASS)",
+    "structure": {
+      "n": 10,
+      "m": 15,
+      "cyclomatic_number": 6,
+      "girth": 5,
+      "num_cycles": 6,
+      "max_cycle_length": 6,
+      "min_cycle_length": 5,
+      "avg_cycle_length": 5.333333333333333,
+      "density": 0.3333333333333333,
+      "is_tree": false
+    },
+    "expected_status": "PASSES R1211"
+  }
+]

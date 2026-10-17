@@ -1,0 +1,1 @@
+c=8.0 theta=0.41882 beta*=16.53125 crisis=True 窗口=YES -> D:\Users\15272\Desktop\AI4MATH\decycling_results\round17_theta_c8.json (2100s)

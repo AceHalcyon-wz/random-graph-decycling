@@ -1,0 +1,5 @@
+d=11 seed=11: β*=10.5090 θ=0.567735 |de/dβ|=0.0026 预算=1.26e-06
+d=11 seed=22: β*=10.3552 θ=0.568397 |de/dβ|=0.0027 预算=1.30e-06
+d=11 seed=33: β*=10.4260 θ=0.568051 |de/dβ|=0.0016 预算=7.74e-07
+--> θ_RS(11) = 0.568061 ± 0.000234  residual vs b = +0.003001
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\cavity\theta_rs_refine_d11.json

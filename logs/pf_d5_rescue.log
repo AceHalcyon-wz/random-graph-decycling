@@ -1,0 +1,4 @@
+{'n': 2000, 'fluid_del': 2000, 'rescued': 1052, 'final_del': 948, 'final_del_frac': 0.474, 'fm_bound': 0.37847, 'family_top': 0.375}
+{'n': 5000, 'fluid_del': 5000, 'rescued': 2634, 'final_del': 2366, 'final_del_frac': 0.4732, 'fm_bound': 0.37847, 'family_top': 0.375}
+{'n': 10000, 'fluid_del': 10000, 'rescued': 5266, 'final_del': 4734, 'final_del_frac': 0.4734, 'fm_bound': 0.37847, 'family_top': 0.375}
+DONE

@@ -1,0 +1,39 @@
+{
+ "c": 3.0,
+ "n": 100000,
+ "n2": 0.7725471287721577,
+ "ell_core_norm": 0.16071511416699305,
+ "theta_core_norm": 0.1744867675501255,
+ "runs": [
+  {
+   "seed": 0,
+   "n_core": 77193,
+   "thetaB_core": 0.17445039019554653,
+   "ms_conv": false,
+   "ms_iters": 6000,
+   "corehd": 0.18193359501509204,
+   "corehd_ok": true,
+   "staticW": 0.18455041260217894,
+   "static_ok": true,
+   "dynW": 0.17791768683688935,
+   "dyn_ok": true,
+   "dyn_thetaB_last": 1211.4999999890533,
+   "secs": 1361.5
+  },
+  {
+   "seed": 1,
+   "n_core": 77451,
+   "thetaB_core": 0.17483874088914686,
+   "ms_conv": false,
+   "ms_iters": 6000,
+   "corehd": 0.1823733715510452,
+   "corehd_ok": true,
+   "staticW": 0.18508476326968018,
+   "static_ok": true,
+   "dynW": 0.17785438535332015,
+   "dyn_ok": true,
+   "dyn_thetaB_last": 1244.999999987258,
+   "secs": 1019.6
+  }
+ ]
+}

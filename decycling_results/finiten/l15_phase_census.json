@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "task": "ER(c=3) random graph 2-core short-cycle census (simple cycles of length <= 8)",
+  "c": 3.0,
+  "n_values": [
+   100,
+   200,
+   400
+  ],
+  "instances_per_n": {
+   "100": 20,
+   "200": 20,
+   "400": 20
+  },
+  "max_cycle_len": 8,
+  "sampler": "m ~ Binomial(C(n,2), 3/n); then m distinct pair-indices uniform without replacement via np.random.Generator.choice(replace=False); pair index decoded to (u,v) by triangular offsets. This scheme is exactly G(n,3/n) (P(edge set S present)=p^|S|, independent across disjoint sets).",
+  "two_core": "iterative peel of degree<=1 vertices on the original graph; original degrees kept for typing",
+  "cycle_enum": "DFS from each core vertex s (minimum vertex of the cycle), only vertices > s, simple paths, depth<=8; each cycle found in both directions, deduped by canonical tuple",
+  "typeA_def": "every cycle vertex has degree exactly 2 in the original graph G (no chord, no attachment)",
+  "typeB_def": "at least one cycle vertex has degree >= 3 in G",
+  "typeA_theory": "E[nA] = sum_k C(n,k)(k-1)!/2 (3/n)^k (1-3/n)^(k(n-k)+C(k,2)-k) ~ sum_k (3e^-3)^k/(2k) = 6.26e-04",
+  "expected_total_asymptotic": 665.9517857142857,
+  "seed_rule": "np.random.default_rng([20260906, n, i])",
+  "python": "3.13.12",
+  "numpy": "2.4.4",
+  "date": "2026-09-06"
+ },
+ "per_n": {
+  "100": {
+   "nA_mean": 0.0,
+   "nA_std": 0.0,
+   "nB_mean": 439.15,
+   "nB_std": 238.77522462503694,
+   "deg2_frac_core": 0.27661170037722194,
+   "deg2_frac_core_std": 0.03738267803493035,
+   "len_hist": {
+    "3": 77,
+    "4": 160,
+    "5": 398,
+    "6": 916,
+    "7": 2155,
+    "8": 5077
+   },
+   "len_hist_A": {
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0
+   },
+   "len_hist_B": {
+    "3": 77,
+    "4": 160,
+    "5": 398,
+    "6": 916,
+    "7": 2155,
+    "8": 5077
+   },
+   "n_inst": 20,
+   "n_core_mean": 78.0,
+   "n_core_frac_mean": 0.78,
+   "m_mean": 146.2,
+   "nCyc_mean": 439.15,
+   "expected_cycles_exact": 521.6919312231394,
+   "expected_typeA_exact": 0.0007035672494952699,
+   "nA_over_n": 0.0,
+   "nA_over_ln_n": 0.0,
+   "nB_over_n": 4.3915,
+   "nB_over_ln_n": 95.3602108639065
+  },
+  "200": {
+   "nA_mean": 0.0,
+   "nA_std": 0.0,
+   "nB_mean": 604.95,
+   "nB_std": 349.1569508341334,
+   "deg2_frac_core": 0.24728225882148647,
+   "deg2_frac_core_std": 0.03282643623543644,
+   "len_hist": {
+    "3": 97,
+    "4": 210,
+    "5": 458,
+    "6": 1157,
+    "7": 2893,
+    "8": 7284
+   },
+   "len_hist_A": {
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0
+   },
+   "len_hist_B": {
+    "3": 97,
+    "4": 210,
+    "5": 458,
+    "6": 1157,
+    "7": 2893,
+    "8": 7284
+   },
+   "n_inst": 20,
+   "n_core_mean": 156.05,
+   "n_core_frac_mean": 0.7802499999999999,
+   "m_mean": 300.65,
+   "nCyc_mean": 604.95,
+   "expected_cycles_exact": 590.0210429213604,
+   "expected_typeA_exact": 0.0006633810227989811,
+   "nA_over_n": 0.0,
+   "nA_over_ln_n": 0.0,
+   "nB_over_n": 3.02475,
+   "nB_over_ln_n": 114.1777583614508
+  },
+  "400": {
+   "nA_mean": 0.0,
+   "nA_std": 0.0,
+   "nB_mean": 567.05,
+   "nB_std": 239.84435194078415,
+   "deg2_frac_core": 0.26137607104273874,
+   "deg2_frac_core_std": 0.02946925133673751,
+   "len_hist": {
+    "3": 90,
+    "4": 186,
+    "5": 413,
+    "6": 1048,
+    "7": 2702,
+    "8": 6902
+   },
+   "len_hist_A": {
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0
+   },
+   "len_hist_B": {
+    "3": 90,
+    "4": 186,
+    "5": 413,
+    "6": 1048,
+    "7": 2702,
+    "8": 6902
+   },
+   "n_inst": 20,
+   "n_core_mean": 303.8,
+   "n_core_frac_mean": 0.7595,
+   "m_mean": 588.55,
+   "nCyc_mean": 567.05,
+   "expected_cycles_exact": 626.9948950384435,
+   "expected_typeA_exact": 0.000644373630491166,
+   "nA_over_n": 0.0,
+   "nA_over_ln_n": 0.0,
+   "nB_over_n": 1.417625,
+   "nB_over_ln_n": 94.64297010214459
+  }
+ },
+ "verdict": "判定: O(1)——2-核内长度≤8的短环数（型A与型B）不随 n 增长。\n[nA 型A孤立纯环] 实测均值 0.00/0.00/0.00 (std 0.00/0.00/0.00)，60个实例几乎全为0；nA/n = 0.0e+00/0.0e+00/0.0e+00→0 且 nA/ln n = 0.0e+00/0.0e+00/0.0e+00→0，三种假设中唯一相容的是 O(1)。机理: 型A要求环上全部 k 个顶点在 G 中无任何弦/挂接，每个 k-环成为型A的概率≈(ce^{-c})^k=(3e^{-3})^k≈0.149^k，精确期望 E[nA]=Σ_k C(n,k)(k-1)!/2·(3/n)^k·(1-3/n)^{k(n-k)+C(k,2)-k}≈7.0e-04，与实测≈0一致 ⇒ nA 有界，排除 Θ(n) 与 Θ(log n)。\n[nB 型B挂接环] 均值 439.15/604.95/567.05（std 238.78/349.16/239.84，std/mean≈0.54/0.58/0.42）；实例间方差很大（短环数对边数 m 高度敏感，E[#k-环|m]∝m^k，故非泊松、重尾），但 std/mean 跨 n 稳定、方差不随 n 系统增长；nB/n = 4.391/3.025/1.418，n 每加倍近似减半 ⇒ 排除 Θ(n)；nB/ln n = 95.4/114.2/94.6 在 100→400 上近似持平，表面上像 O(log n)，但这是有限尺寸修正的巧合：固定 k 的精确期望 E[#k-环]=C(n,k)(k-1)!/2·(3/n)^k 对一切 n 严格 ≤ 3^k/(2k)，故短环总数被与 n 无关的常数 Σ_{k=3}^{8} 3^k/(2k)≈665.9 上界控制；实测均值与精确期望 521.7/590.0/627.0 正是从下方单调饱和趋近该常数（有限尺寸压制因子 exp(-k(k-1)/2n)→1），是趋于常数而非对数增长。\n[旁证] n_core/n = 0.780/0.780/0.759 ≈ 0.75-0.79 基本平坦（c=3>1，2-核为线性规模，2-核内 deg=2(G-度) 顶点占比 ≈ 0.24-0.29 亦稳定）；固定长度环的数目只由 C(n,k)·p^k 决定，与 2-核大小无关。"
+}

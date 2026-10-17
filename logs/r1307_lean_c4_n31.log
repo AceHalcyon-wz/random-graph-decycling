@@ -1,0 +1,12 @@
+c=4 n=31 sd=0  k_max=24 (0.7742) N_kmax=16 log=2.773  gate=- [61s]
+c=4 n=31 sd=1  k_max=23 (0.7419) N_kmax=67 log=4.205  gate=- [55s]
+c=4 n=31 sd=2  k_max=26 (0.8387) N_kmax=51 log=3.932  gate=- [58s]
+c=4 n=31 sd=3  k_max=25 (0.8065) N_kmax=127 log=4.844  gate=- [56s]
+c=4 n=31 sd=4  k_max=22 (0.7097) N_kmax=40 log=3.689  gate=- [52s]
+c=4 n=31 sd=5  k_max=22 (0.7097) N_kmax=20 log=2.996  gate=- [51s]
+c=4 n=31 sd=6  k_max=24 (0.7742) N_kmax=4 log=1.386  gate=- [52s]
+c=4 n=31 sd=7  k_max=24 (0.7742) N_kmax=56 log=4.025  gate=- [53s]
+
+--- needle law aggregation (c=4) ---
+  n=31 S= 8  N_kmax mean=47.6 max=127  log mean=3.481  1-log/N=0.1123
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\pf_lean_aggregate.json

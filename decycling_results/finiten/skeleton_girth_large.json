@@ -1,0 +1,14 @@
+{
+ "1600": {
+  "girth_H_min": 1,
+  "girth_H_max": 2,
+  "frac_girth2": 0.95,
+  "B_mean": 866.25
+ },
+ "3200": {
+  "girth_H_min": 1,
+  "girth_H_max": 2,
+  "frac_girth2": 0.9,
+  "B_mean": 1709.7
+ }
+}

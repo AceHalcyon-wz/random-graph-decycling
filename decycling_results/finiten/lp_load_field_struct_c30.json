@@ -1,0 +1,58 @@
+{
+ "mode": "struct",
+ "c": 3.0,
+ "n": 1600,
+ "seed": 11,
+ "lp": 1390.74986063391,
+ "lp_dens": 0.8692186628961938,
+ "one_minus_theta": 0.8652,
+ "rows": [
+  {
+   "level": "L0_raw",
+   "nparam": 2365,
+   "cost": 1390.7498606339104,
+   "cost_dens": 0.869218662896194,
+   "gap_to_target": 0.004018662896194014
+  },
+  {
+   "level": "L1_degpair",
+   "nparam": 87,
+   "cost": 1427.8711065089942,
+   "cost_dens": 0.8924194415681214,
+   "gap_to_target": 0.027219441568121394,
+   "worst_group_size": 134
+  },
+  {
+   "level": "L2_deg_coredeg",
+   "nparam": 344,
+   "cost": 1430.4206058124814,
+   "cost_dens": 0.8940128786328009,
+   "gap_to_target": 0.02881287863280091,
+   "worst_group_size": 83
+  },
+  {
+   "level": "L3_deg_core_kernel",
+   "nparam": 344,
+   "cost": 1430.4206058124814,
+   "cost_dens": 0.8940128786328009,
+   "gap_to_target": 0.02881287863280091,
+   "worst_group_size": 83
+  },
+  {
+   "level": "L4_deg_kernel_nbrmax",
+   "nparam": 753,
+   "cost": 1431.4581288079623,
+   "cost_dens": 0.8946613305049764,
+   "gap_to_target": 0.029461330504976457,
+   "worst_group_size": 27
+  },
+  {
+   "level": "const",
+   "param": 0.2564102564102564,
+   "cost": 1440.3333333333333,
+   "cost_dens": 0.9002083333333333,
+   "gap_to_target": 0.03500833333333331
+  }
+ ],
+ "elapsed_s": 2.8758864402770996
+}

@@ -1,0 +1,76 @@
+{
+ "E1_er_degree": {
+  "n": 200000,
+  "c": 3.0,
+  "chi2_per_dof": 0.9594489156183066,
+  "dof": 13,
+  "max_abs_freq_dev": 0.0007218076553876745,
+  "mean_deg": 3.00018,
+  "pass_": true
+ },
+ "E2_core_profile": {
+  "n": 1000000,
+  "c": 3.0,
+  "core_frac": 0.772193,
+  "core_frac_analytic": 0.7725471287721577,
+  "core_frac_err": 0.00035412877215768024,
+  "profile_max_err": 0.0011239538450688036,
+  "pass_": true
+ },
+ "E3_nu_core_identity": {
+  "rows": [
+   {
+    "c": 1.5,
+    "nu_core": 1.5,
+    "err": 0.0
+   },
+   {
+    "c": 2.0,
+    "nu_core": 2.0,
+    "err": 0.0
+   },
+   {
+    "c": 3.0,
+    "nu_core": 2.9999999999999996,
+    "err": 4.440892098500626e-16
+   },
+   {
+    "c": 4.0,
+    "nu_core": 4.0,
+    "err": 0.0
+   },
+   {
+    "c": 6.0,
+    "nu_core": 6.0,
+    "err": 0.0
+   },
+   {
+    "c": 8.0,
+    "nu_core": 8.0,
+    "err": 0.0
+   }
+  ],
+  "worst": 4.440892098500626e-16,
+  "pass_": true
+ },
+ "E4_swap_uniformity": {
+  "n": 2000,
+  "d": 4,
+  "shared_edges": 10,
+  "expected": 8.004002001000499,
+  "sigma": 2.826302529629922,
+  "z": 0.7062223445912772,
+  "degree_preserved": true,
+  "simple": true,
+  "pass_": true
+ },
+ "E5_regular": {
+  "n": 20000,
+  "d": 4,
+  "all_degree_d": true,
+  "no_loop": true,
+  "simple": true,
+  "pass_": true
+ },
+ "all_pass": true
+}

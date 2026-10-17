@@ -1,0 +1,12 @@
+== R1371: G1 ok 276 fail 0; EXACT-gate ok 276 fail 0; V-range [-1, 0, 1, 2]; bucket-sum<0: 0 (min 0); IDBAD 0; CNTFAIL 0; demand 47742, unmatched 0, deficit buckets 0 ==
+   per-etype (exact_ok / total): {'touch_g': (66, 66), 'C_ab': (16, 16), 'B_touch_ab': (110, 110), 'touch_y': (73, 73), 'A_plain': (11, 11)}
+   V-table (f-type x F'-type):
+     ux       {0}     {0}     {0}     {0}     {0}
+     gab      {0}     {0}     {0}     {0}    {-1}
+     ga       {0}     {0}     {1}     {1}     {0}
+     gb       {0}     {1}     {0}     {1}     {0}
+     ab       {0}     {1}     {1}     {2}     {1}
+     sep     {-1}     {0}     {0}     {1}     {0}
+     cols: ['gab', 'ga', 'gb', 'ab', 'sep']
+   V-table symmetric on 5x5 standard types: True
+   dumped: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1371_kernel_all_n7_s1371.json

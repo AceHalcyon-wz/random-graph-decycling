@@ -1,0 +1,201 @@
+== R1466 tight locus + move images (n=6, maxH=3) ==
+    neg 19312
+   -- move-image type distributions per negative type --
+   TYPE ('ab', 'gab', 'sep', 'sep') (moves: 278)
+      Tm|('gab', 'gab', 'sep', 'sep')                52
+      SG|('ab', 'ab', 'sep', 'ga')                   30
+      SG|('ab', 'ab', 'sep', 'gb')                   30
+      S2|('ab', 'gab', 'sep', 'sep')                 28
+      S1|('ab', 'gab', 'sep', 'sep')                 28
+      Tm|('ab', 'gab', 'sep', 'sep')                 16
+      S1|('ab', 'ab', 'ga', 'ga')                    15
+      S2|('ab', 'ab', 'ga', 'ga')                    15
+   TYPE ('ga', 'gab', 'sep', 'ga') (moves: 1748)
+      Tp|('ga', 'ga', 'gb', 'gab')                   234
+      SG|('gb', 'gab', 'ga', 'ga')                   174
+      SG|('ga', 'ux', 'sep', 'ab')                   136
+      S1|('gab', 'gab', 'sep', 'sep')                106
+      S2|('gab', 'gab', 'sep', 'sep')                106
+      S1|('gab', 'ux', 'sep', 'sep')                 101
+      S2|('gab', 'ux', 'sep', 'sep')                 101
+      Tp|('sep', 'ab', 'sep', 'ga')                  84
+   TYPE ('ga', 'gab', 'sep', 'sep') (moves: 318)
+      Tm|('gab', 'gab', 'sep', 'sep')                62
+      SG|('ab', 'ab', 'sep', 'gb')                   32
+      S2|('ga', 'gab', 'sep', 'sep')                 28
+      S1|('ga', 'gab', 'sep', 'sep')                 28
+      SG|('ga', 'ga', 'sep', 'gb')                   22
+      Tm|('ga', 'gab', 'sep', 'sep')                 20
+      S2|('ga', 'ga', 'gb', 'gb')                    17
+      S1|('ga', 'ga', 'gb', 'gb')                    17
+   TYPE ('gab', 'gab', 'sep', 'ab') (moves: 888)
+      Tm|('gab', 'ux', 'sep', 'sep')                 168
+      S2|('gab', 'gab', 'sep', 'ab')                 96
+      S1|('gab', 'gab', 'sep', 'ab')                 96
+      SG|('ab', 'ux', 'ga', 'ga')                    40
+      SG|('ab', 'ux', 'gb', 'gb')                    40
+      Tm|('gab', 'gab', 'sep', 'sep')                32
+      S1|('ab', 'ab', 'sep', 'ab')                   24
+      S2|('ab', 'ab', 'sep', 'ab')                   24
+   TYPE ('gab', 'gab', 'sep', 'ga') (moves: 6074)
+      S1|('gab', 'ux', 'sep', 'sep')                 393
+      S2|('gab', 'ux', 'sep', 'sep')                 393
+      S1|('gab', 'gab', 'sep', 'sep')                359
+      S2|('gab', 'gab', 'sep', 'sep')                359
+      SG|('ab', 'gab', 'ga', 'ga')                   300
+      Tp|('ga', 'ga', 'ab', 'gab')                   274
+      Tp|('gb', 'gb', 'ab', 'gab')                   242
+      S2|('ab', 'ab', 'sep', 'ga')                   220
+   TYPE ('gab', 'gab', 'sep', 'gb') (moves: 6074)
+      S1|('gab', 'ux', 'sep', 'sep')                 393
+      S2|('gab', 'ux', 'sep', 'sep')                 393
+      S1|('gab', 'gab', 'sep', 'sep')                359
+      S2|('gab', 'gab', 'sep', 'sep')                359
+      SG|('ab', 'gab', 'gb', 'gb')                   300
+      Tp|('gb', 'gb', 'ab', 'gab')                   274
+      Tp|('ga', 'ga', 'ab', 'gab')                   242
+      S2|('ab', 'ab', 'sep', 'gb')                   220
+   TYPE ('gab', 'gab', 'sep', 'sep') (moves: 36268)
+      S2|('gab', 'gab', 'sep', 'sep')                2766
+      S1|('gab', 'gab', 'sep', 'sep')                2766
+      SG|('ab', 'ab', 'ga', 'ga')                    1196
+      SG|('ab', 'ab', 'gb', 'gb')                    1196
+      Tp|('ga', 'ga', 'ab', 'ab')                    1078
+      Tp|('gb', 'gb', 'ab', 'ab')                    1078
+      S1|('ab', 'ab', 'sep', 'sep')                  1036
+      S2|('ab', 'ab', 'sep', 'sep')                  1036
+   TYPE ('gab', 'ux', 'sep', 'sep') (moves: 16680)
+      S2|('gab', 'ux', 'sep', 'sep')                 1016
+      S1|('gab', 'ux', 'sep', 'sep')                 1016
+      Tp|('gb', 'gab', 'ab', 'ab')                   436
+      Tp|('ga', 'gab', 'ab', 'ab')                   436
+      SG|('sep', 'sep', 'ab', 'gab')                 402
+      S1|('gab', 'gab', 'sep', 'ga')                 393
+      S2|('gab', 'gab', 'sep', 'ga')                 393
+      S1|('gab', 'gab', 'sep', 'gb')                 393
+   TYPE ('gb', 'gab', 'sep', 'gb') (moves: 1748)
+      Tp|('gb', 'gb', 'ga', 'gab')                   234
+      SG|('ga', 'gab', 'gb', 'gb')                   174
+      SG|('gb', 'ux', 'sep', 'ab')                   136
+      S1|('gab', 'gab', 'sep', 'sep')                106
+      S2|('gab', 'gab', 'sep', 'sep')                106
+      S1|('gab', 'ux', 'sep', 'sep')                 101
+      S2|('gab', 'ux', 'sep', 'sep')                 101
+      Tp|('sep', 'ab', 'sep', 'gb')                  84
+   TYPE ('gb', 'gab', 'sep', 'sep') (moves: 318)
+      Tm|('gab', 'gab', 'sep', 'sep')                62
+      SG|('ab', 'ab', 'sep', 'ga')                   32
+      S2|('gb', 'gab', 'sep', 'sep')                 28
+      S1|('gb', 'gab', 'sep', 'sep')                 28
+      SG|('gb', 'gb', 'sep', 'ga')                   22
+      Tm|('gb', 'gab', 'sep', 'sep')                 20
+      S2|('gb', 'gb', 'ga', 'ga')                    17
+      S1|('gb', 'gb', 'ga', 'ga')                    17
+   TYPE ('sep', 'ab', 'gab', 'gab') (moves: 508)
+      SG|('gab', 'ux', 'sep', 'sep')                 124
+      S2|('sep', 'ab', 'gab', 'gab')                 44
+      S1|('sep', 'ab', 'gab', 'gab')                 44
+      Tm|('ab', 'ux', 'ga', 'ga')                    40
+      Tm|('ab', 'ux', 'gb', 'gb')                    40
+      Tm|('sep', 'ab', 'gb', 'gb')                   20
+      Tm|('sep', 'ab', 'ga', 'ga')                   20
+      Tm|('sep', 'ab', 'ab', 'ab')                   16
+   TYPE ('sep', 'ga', 'ga', 'gab') (moves: 238)
+      Tm|('gb', 'gab', 'ga', 'ga')                   54
+      SG|('ga', 'gab', 'sep', 'ga')                  30
+      S1|('sep', 'sep', 'gab', 'gab')                18
+      S2|('sep', 'sep', 'gab', 'gab')                18
+      Tm|('sep', 'ga', 'sep', 'ab')                  16
+      SG|('gab', 'ux', 'sep', 'sep')                 12
+      S2|('ga', 'ga', 'sep', 'ab')                   10
+      S1|('ga', 'ga', 'sep', 'ab')                   10
+   TYPE ('sep', 'ga', 'gab', 'gab') (moves: 838)
+      Tm|('ab', 'gab', 'ga', 'ga')                   96
+      SG|('gab', 'gab', 'sep', 'ga')                 90
+      S1|('sep', 'sep', 'gab', 'gab')                72
+      S2|('sep', 'sep', 'gab', 'gab')                72
+      Tm|('ab', 'gab', 'gb', 'gb')                   62
+      SG|('gab', 'ux', 'sep', 'sep')                 48
+      Tm|('sep', 'ga', 'ab', 'ab')                   36
+      SG|('gab', 'gab', 'sep', 'sep')                36
+   TYPE ('sep', 'ga', 'sep', 'gb') (moves: 424)
+      Tm|('gb', 'gab', 'sep', 'sep')                 80
+      SG|('ga', 'gab', 'sep', 'sep')                 62
+      S1|('sep', 'sep', 'gb', 'gb')                  37
+      S2|('ga', 'ga', 'sep', 'sep')                  37
+      S1|('ga', 'ga', 'sep', 'sep')                  37
+      S2|('sep', 'sep', 'gb', 'gb')                  37
+      Tp|('sep', 'sep', 'ga', 'gab')                 16
+      Tm|('ab', 'gab', 'sep', 'sep')                 14
+   TYPE ('sep', 'gb', 'gab', 'gab') (moves: 838)
+      Tm|('ab', 'gab', 'gb', 'gb')                   96
+      SG|('gab', 'gab', 'sep', 'gb')                 90
+      S1|('sep', 'sep', 'gab', 'gab')                72
+      S2|('sep', 'sep', 'gab', 'gab')                72
+      Tm|('ab', 'gab', 'ga', 'ga')                   62
+      SG|('gab', 'ux', 'sep', 'sep')                 48
+      Tm|('sep', 'gb', 'ab', 'ab')                   36
+      SG|('gab', 'gab', 'sep', 'sep')                36
+   TYPE ('sep', 'gb', 'gb', 'gab') (moves: 238)
+      Tm|('ga', 'gab', 'gb', 'gb')                   54
+      SG|('gb', 'gab', 'sep', 'gb')                  30
+      S1|('sep', 'sep', 'gab', 'gab')                18
+      S2|('sep', 'sep', 'gab', 'gab')                18
+      Tm|('sep', 'gb', 'sep', 'ab')                  16
+      SG|('gab', 'ux', 'sep', 'sep')                 12
+      S2|('gb', 'gb', 'sep', 'ab')                   10
+      S1|('gb', 'gb', 'sep', 'ab')                   10
+   TYPE ('sep', 'gb', 'sep', 'ga') (moves: 424)
+      Tm|('ga', 'gab', 'sep', 'sep')                 80
+      SG|('gb', 'gab', 'sep', 'sep')                 62
+      S1|('sep', 'sep', 'ga', 'ga')                  37
+      S2|('gb', 'gb', 'sep', 'sep')                  37
+      S1|('gb', 'gb', 'sep', 'sep')                  37
+      S2|('sep', 'sep', 'ga', 'ga')                  37
+      Tp|('sep', 'sep', 'gb', 'gab')                 16
+      Tm|('ab', 'gab', 'sep', 'sep')                 14
+   TYPE ('sep', 'sep', 'gab', 'gab') (moves: 5000)
+      SG|('ux', 'ux', 'sep', 'sep')                  488
+      SG|('gab', 'gab', 'sep', 'sep')                386
+      Tm|('ab', 'ab', 'ga', 'ga')                    314
+      Tm|('ab', 'ab', 'gb', 'gb')                    314
+      SG|('gab', 'ux', 'sep', 'sep')                 210
+      S2|('sep', 'sep', 'gab', 'gab')                156
+      S1|('sep', 'sep', 'gab', 'gab')                156
+      Tm|('sep', 'sep', 'ga', 'ga')                  114
+   TYPE ('sep', 'ux', 'ab', 'gab') (moves: 338)
+      SG|('gab', 'ux', 'sep', 'sep')                 52
+      Tm|('ab', 'ux', 'sep', 'ga')                   38
+      Tm|('ab', 'ux', 'sep', 'gb')                   38
+      S2|('sep', 'ux', 'ab', 'gab')                  32
+      S1|('sep', 'ux', 'ab', 'gab')                  32
+      S1|('ga', 'ux', 'ab', 'ab')                    18
+      S2|('ga', 'ux', 'ab', 'ab')                    18
+      S1|('gb', 'ux', 'ab', 'ab')                    18
+   TYPE ('sep', 'ux', 'ga', 'gab') (moves: 306)
+      SG|('gab', 'ux', 'sep', 'sep')                 52
+      Tm|('ab', 'ux', 'sep', 'gb')                   40
+      S2|('sep', 'ux', 'ga', 'gab')                  20
+      S1|('sep', 'ux', 'ga', 'gab')                  20
+      S1|('gb', 'ux', 'sep', 'ab')                   18
+      S2|('gb', 'ux', 'sep', 'ab')                   18
+      SG|('ga', 'gab', 'sep', 'sep')                 16
+      Tp|('sep', 'sep', 'ga', 'gab')                 16
+   TYPE ('sep', 'ux', 'gab', 'gab') (moves: 276)
+      SG|('gab', 'ux', 'sep', 'sep')                 48
+      Tm|('ab', 'ux', 'ga', 'ga')                    24
+      Tm|('ab', 'ux', 'gb', 'gb')                    24
+      S2|('sep', 'ux', 'gab', 'gab')                 16
+      S1|('sep', 'ux', 'gab', 'gab')                 16
+      SG|('gab', 'gab', 'sep', 'sep')                14
+      S1|('ga', 'ux', 'ab', 'ab')                    10
+      S2|('ga', 'ux', 'ab', 'ab')                    10
+   TYPE ('sep', 'ux', 'gb', 'gab') (moves: 306)
+      SG|('gab', 'ux', 'sep', 'sep')                 52
+      Tm|('ab', 'ux', 'sep', 'ga')                   40
+      S2|('sep', 'ux', 'gb', 'gab')                  20
+      S1|('sep', 'ux', 'gb', 'gab')                  20
+      S1|('ga', 'ux', 'sep', 'ab')                   18
+      S2|('ga', 'ux', 'sep', 'ab')                   18
+      SG|('gb', 'gab', 'sep', 'sep')                 16
+      Tp|('sep', 'sep', 'gb', 'gab')                 16

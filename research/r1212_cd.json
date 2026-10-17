@@ -1,0 +1,45 @@
+{
+ "C_random": {
+  "pairs": 254,
+  "coef_proved": 234,
+  "numeric": 20,
+  "violations": 0,
+  "worst": 0.0,
+  "worst_case": "None"
+ },
+ "D_U_2,4": {
+  "pairs": 6,
+  "coef": 6,
+  "numeric": 0,
+  "viol": 0,
+  "worst": 0.0
+ },
+ "D_U_3,6": {
+  "pairs": 15,
+  "coef": 15,
+  "numeric": 0,
+  "viol": 0,
+  "worst": 0.0
+ },
+ "D_U_4,7": {
+  "pairs": 21,
+  "coef": 21,
+  "numeric": 0,
+  "viol": 0,
+  "worst": 0.0
+ },
+ "D_U_5,8": {
+  "pairs": 28,
+  "coef": 28,
+  "numeric": 0,
+  "viol": 0,
+  "worst": 0.0
+ },
+ "D_Fano": {
+  "pairs": 21,
+  "coef": 0,
+  "numeric": 21,
+  "viol": 0,
+  "worst": 0.0
+ }
+}

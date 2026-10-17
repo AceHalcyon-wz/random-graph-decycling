@@ -1,0 +1,19 @@
+== R1464 nucleus (n=7, maxH=3) ==
+    cells 1212546
+    neg_cells 45866
+    nucleus_cells 193039
+   -- negative census --
+     NEG ('gab', 'gab', 'sep', 'sep')   32784
+     NEG ('sep', 'sep', 'gab', 'gab')   3534
+     NEG ('gab', 'gab', 'sep', 'ga')    2936
+     NEG ('gab', 'gab', 'sep', 'gb')    2936
+     NEG ('ga', 'gab', 'sep', 'ga')     828
+     NEG ('gb', 'gab', 'sep', 'gb')     828
+     NEG ('gab', 'gab', 'sep', 'ab')    400
+     NEG ('sep', 'ga', 'gab', 'gab')    384
+     NEG ('sep', 'gb', 'gab', 'gab')    384
+     NEG ('sep', 'ab', 'gab', 'gab')    248
+     NEG ('sep', 'gb', 'sep', 'ga')     194
+     NEG ('sep', 'ga', 'sep', 'gb')     194
+     NEG ('sep', 'ga', 'ga', 'gab')     108
+     NEG ('sep', 'gb', 'gb', 'gab')     108

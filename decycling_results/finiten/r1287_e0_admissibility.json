@@ -1,0 +1,11 @@
+{
+ "round": "R1287",
+ "date": "2026-10-07",
+ "counts": {
+  "super": 71209,
+  "heredity": 96670,
+  "lipschitz": 33158,
+  "additivity": 2080
+ },
+ "violations": 0
+}

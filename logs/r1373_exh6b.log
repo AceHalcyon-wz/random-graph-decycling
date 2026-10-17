@@ -1,0 +1,13 @@
+[r1373] H-mask 0/1023, cfg so far 0
+[r1373] H-mask 128/1023, cfg so far 1401
+[r1373] H-mask 256/1023, cfg so far 2493
+[r1373] H-mask 384/1023, cfg so far 3585
+[r1373] H-mask 512/1023, cfg so far 4263
+[r1373] H-mask 640/1023, cfg so far 5355
+[r1373] H-mask 768/1023, cfg so far 6033
+[r1373] H-mask 896/1023, cfg so far 6711
+== R1373 exhaustive n=6 ==
+totals: {'cfg': 7010, 'exok': 7010, 'exfail': 0, 'badsum': 0, 'dem': 891742, 'unm': 0, 'dbt': 0, 'idbad': 0, 'cntfail': 0}
+per-type (exact_ok/total): {'B_touch_ab': (2292, 2292), 'C_ab': (382, 382), 'touch_g': (3190, 3190), 'touch_y': (1146, 1146)}
+six-count patterns (A,A',S1,S2,S3) top: [((0, 0, 0, 0, 0), 390293), ((2, 2, 2, 2, 0), 48746), ((0, 0, 0, 2, 2), 20846), ((1, 1, 1, 1, 0), 18986), ((2, 0, 0, 2, 0), 16848), ((0, 4, 0, 4, 0), 16544), ((0, 2, 0, 2, 0), 11346), ((4, 4, 4, 4, 0), 11038), ((0, 0, 0, 4, 4), 10282), ((0, 0, 1, 1, 2), 7608), ((4, 0, 0, 4, 0), 6620), ((0, 0, 0, 1, 1), 6424)]
+sub-ineq probes: {'S1<=A+S3': False, "S2<=A'+S3": False, "S1+S2<=A+A'+S3": True, "S1<=A+A'": False, "S2<=A+A'": False, "S1+S2<=S3+max(A,A')": False}

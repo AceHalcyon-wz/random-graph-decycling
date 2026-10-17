@@ -1,0 +1,122 @@
+{
+ "validate": [
+  {
+   "graph": "chain_k6",
+   "seed": 0,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.1806948620257867,
+   "theta_scalar": 2.180694862025777,
+   "agree": true
+  },
+  {
+   "graph": "chain_k6",
+   "seed": 1,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.04706629934497,
+   "theta_scalar": 2.047066299344966,
+   "agree": true
+  },
+  {
+   "graph": "ring_k6",
+   "seed": 0,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.4013195980593185,
+   "theta_scalar": 2.4013195980593265,
+   "agree": true
+  },
+  {
+   "graph": "ring_k6",
+   "seed": 1,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.396066929275154,
+   "theta_scalar": 2.3960669292751695,
+   "agree": true
+  },
+  {
+   "graph": "er14_0",
+   "seed": 0,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.0000000000001874,
+   "theta_scalar": 2.0000000000000013,
+   "agree": true
+  },
+  {
+   "graph": "er14_0",
+   "seed": 1,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.0000000000000036,
+   "theta_scalar": 2.000000000000002,
+   "agree": true
+  },
+  {
+   "graph": "er14_1",
+   "seed": 0,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 0.9999999999999991,
+   "theta_scalar": 0.9999999999999999,
+   "agree": true
+  },
+  {
+   "graph": "er14_1",
+   "seed": 1,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 1.0000000000000009,
+   "theta_scalar": 0.9999999999999993,
+   "agree": true
+  },
+  {
+   "graph": "er14_2",
+   "seed": 0,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.6666666666663765,
+   "theta_scalar": 2.666666666666377,
+   "agree": true
+  },
+  {
+   "graph": "er14_2",
+   "seed": 1,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.5831370076005173,
+   "theta_scalar": 2.5831370076005125,
+   "agree": true
+  },
+  {
+   "graph": "er14_3",
+   "seed": 0,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 1.9999999999991722,
+   "theta_scalar": 2.0,
+   "agree": true
+  },
+  {
+   "graph": "er14_3",
+   "seed": 1,
+   "conv_vec": true,
+   "conv_scalar": true,
+   "theta_vec": 2.0,
+   "theta_scalar": 2.0,
+   "agree": true
+  }
+ ],
+ "speed": [
+  {
+   "n": 150,
+   "d": 6,
+   "t_vec_s": 0.18108749389648438,
+   "iters": 2808,
+   "converged": true,
+   "theta": 62.70951793855918
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+== R1472 canonical Tm map (n=6, maxH=4) ==
+    canonical_missing 4324
+    collisions 0
+    ctx_with_neg 11922
+    mapped 12408
+    tgt_eta_le0 24
+    tgt_eta_pos 12384

@@ -1,0 +1,16 @@
+{
+ "points": [
+  {
+   "c": 3.0,
+   "alpha": 0.88,
+   "f": -0.031229332150342737,
+   "src": "foc",
+   "verdict": "PASS",
+   "max_gain_numeric": 0.0,
+   "max_gain_global": 0.0,
+   "fail_notes": [],
+   "secs": 43.7
+  }
+ ],
+ "full": false
+}

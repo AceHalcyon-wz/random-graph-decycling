@@ -1,0 +1,125 @@
+{
+ "c": 3.0,
+ "ns": [
+  20,
+  25,
+  30,
+  35
+ ],
+ "seeds": 4,
+ "cap": 100,
+ "rows": [
+  {
+   "n": 20,
+   "seed": 0,
+   "phi": 1,
+   "multiplicity": 1,
+   "capped": false
+  },
+  {
+   "n": 20,
+   "seed": 1,
+   "phi": 3,
+   "multiplicity": 10,
+   "capped": false
+  },
+  {
+   "n": 20,
+   "seed": 2,
+   "phi": 4,
+   "multiplicity": 33,
+   "capped": false
+  },
+  {
+   "n": 20,
+   "seed": 3,
+   "phi": 3,
+   "multiplicity": 2,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 0,
+   "phi": 3,
+   "multiplicity": 1,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 1,
+   "phi": 6,
+   "multiplicity": 77,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 2,
+   "phi": 3,
+   "multiplicity": 1,
+   "capped": false
+  },
+  {
+   "n": 25,
+   "seed": 3,
+   "phi": 4,
+   "multiplicity": 28,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 0,
+   "phi": 6,
+   "multiplicity": 100,
+   "capped": true
+  },
+  {
+   "n": 30,
+   "seed": 1,
+   "phi": 5,
+   "multiplicity": 12,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 2,
+   "phi": 6,
+   "multiplicity": 36,
+   "capped": false
+  },
+  {
+   "n": 30,
+   "seed": 3,
+   "phi": 3,
+   "multiplicity": 1,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 0,
+   "phi": 8,
+   "multiplicity": 2,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 1,
+   "phi": 5,
+   "multiplicity": 2,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 2,
+   "phi": 6,
+   "multiplicity": 26,
+   "capped": false
+  },
+  {
+   "n": 35,
+   "seed": 3,
+   "phi": 6,
+   "multiplicity": 7,
+   "capped": false
+  }
+ ]
+}

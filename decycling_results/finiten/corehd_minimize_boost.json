@@ -1,0 +1,77 @@
+{
+ "c": 3.0,
+ "runs": [
+  {
+   "n": 20000,
+   "seed": 0,
+   "m": 30010,
+   "corehd": 2810,
+   "corehd_density": 0.1405,
+   "minimized": 2810,
+   "min_density": 0.1405,
+   "gain": 0,
+   "gain_density": 0.0,
+   "fs_ok": true
+  },
+  {
+   "n": 20000,
+   "seed": 1,
+   "m": 30056,
+   "corehd": 2825,
+   "corehd_density": 0.14125,
+   "minimized": 2822,
+   "min_density": 0.1411,
+   "gain": 3,
+   "gain_density": 0.00015,
+   "fs_ok": true
+  },
+  {
+   "n": 60000,
+   "seed": 0,
+   "m": 90018,
+   "corehd": 8454,
+   "corehd_density": 0.1409,
+   "minimized": 8454,
+   "min_density": 0.1409,
+   "gain": 0,
+   "gain_density": 0.0,
+   "fs_ok": true
+  },
+  {
+   "n": 60000,
+   "seed": 1,
+   "m": 90096,
+   "corehd": 8465,
+   "corehd_density": 0.14108333333333334,
+   "minimized": 8465,
+   "min_density": 0.14108333333333334,
+   "gain": 0,
+   "gain_density": 0.0,
+   "fs_ok": true
+  },
+  {
+   "n": 150000,
+   "seed": 0,
+   "m": 225028,
+   "corehd": 21161,
+   "corehd_density": 0.14107333333333333,
+   "minimized": 21158,
+   "min_density": 0.14105333333333334,
+   "gain": 3,
+   "gain_density": 2e-05,
+   "fs_ok": true
+  },
+  {
+   "n": 150000,
+   "seed": 1,
+   "m": 225152,
+   "corehd": 21141,
+   "corehd_density": 0.14094,
+   "minimized": 21138,
+   "min_density": 0.14092,
+   "gain": 3,
+   "gain_density": 2e-05,
+   "fs_ok": true
+  }
+ ]
+}

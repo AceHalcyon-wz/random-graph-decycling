@@ -1,0 +1,2 @@
+{"n": 300, "seed": 1, "n_core": 244, "m_core": 434, "E0": 48, "E0_core": 0.19672, "corehd": 51, "corehd_core": 0.20902, "gap_core": 0.0123, "t_ilp": 2.9}
+{"n": 300, "seed": 2, "n_core": 240, "m_core": 398, "E0": 41, "E0_core": 0.17083, "corehd": 47, "corehd_core": 0.19583, "gap_core": 0.025, "t_ilp": 3.3}

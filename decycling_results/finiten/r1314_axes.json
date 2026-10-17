@@ -1,0 +1,38 @@
+{
+ "two_disjoint": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "K22": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "path_uavb": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "path_uabv": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "tri_plus": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "star_u": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "K22_plus": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "K22_plus2": {
+  "uv_only": true,
+  "ab_only": true
+ },
+ "C6ish": {
+  "uv_only": true,
+  "ab_only": true
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "5.4": {
+  "F_minus": 0.008827,
+  "one_over_c": 0.185185,
+  "b0": 0.329768,
+  "resolvent_term": 0.506126,
+  "dist_neg1c_sigmaQ": 0.187666,
+  "resolvent_norm2": 5.328614,
+  "Q_perron": 0.531437,
+  "p_overlap_qsd": 5.684329,
+  "beta_overlap_qsd": 0.05912
+ }
+}

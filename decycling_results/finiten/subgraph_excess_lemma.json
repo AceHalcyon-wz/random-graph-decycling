@@ -1,0 +1,10 @@
+{
+ "lemma_violations": [],
+ "pack_violations": [],
+ "counts": {
+  "3": 8,
+  "4": 64,
+  "5": 1024,
+  "6": 32768
+ }
+}

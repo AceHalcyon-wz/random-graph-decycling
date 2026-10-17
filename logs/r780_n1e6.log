@@ -1,0 +1,7 @@
+{"n": 1000000, "c": 3.0, "seed": 1, "mode": "base", "J": 0, "gamma": 0, "k": 140771, "k_n": 0.14077, "forest_ok": true, "maxcyc": 1, "compat_ok": true}
+{"n": 1000000, "c": 3.0, "seed": 1, "mode": "gap", "J": 4, "gamma": 1, "k": 140749, "k_n": 0.14075, "forest_ok": true, "maxcyc": 1, "compat_ok": true}
+{"n": 1000000, "c": 3.0, "seed": 1, "mode": "gap", "J": 5, "gamma": 1, "k": 140735, "k_n": 0.14073, "forest_ok": true, "maxcyc": 1, "compat_ok": true}
+{"n": 1000000, "c": 3.0, "seed": 1, "mode": "gap", "J": 6, "gamma": 1, "k": 140755, "k_n": 0.14075, "forest_ok": true, "maxcyc": 1, "compat_ok": true}
+{"n": 1000000, "c": 3.0, "seed": 1, "mode": "gap", "J": 5, "gamma": 0.5, "k": 140734, "k_n": 0.14073, "forest_ok": true, "maxcyc": 1, "compat_ok": true}
+{"n": 1000000, "c": 3.0, "seed": 1, "mode": "rev", "J": 5, "gamma": -1, "k": 140771, "k_n": 0.14077, "forest_ok": true, "maxcyc": 1, "compat_ok": true}
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\score_greedy.json

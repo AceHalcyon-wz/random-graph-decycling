@@ -1,0 +1,20 @@
+== R1485 residual-686 anatomy (n=6, maxH=3) ==
+    residual 646
+   -- type census --
+     ('gab', 'gab', 'sep', 'sep')       374
+     ('sep', 'gb', 'sep', 'ga')         82
+     ('sep', 'ga', 'sep', 'gb')         82
+     ('gab', 'ux', 'sep', 'sep')        80
+     ('gab', 'gab', 'sep', 'ab')        8
+     ('gb', 'gab', 'sep', 'gb')         6
+     ('ga', 'gab', 'sep', 'ga')         6
+     ('gab', 'gab', 'sep', 'ga')        4
+     ('gab', 'gab', 'sep', 'gb')        4
+   -- two-step stamps --
+     S1+S2              278
+     S1+Tp              182
+     S1+SG              136
+     S2+Tp              30
+     S2+SG              16
+     S1+Tm              2
+     S2+Tm              2

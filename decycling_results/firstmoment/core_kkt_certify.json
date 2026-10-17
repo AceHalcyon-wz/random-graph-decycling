@@ -1,0 +1,158 @@
+[
+ {
+  "c": 4.0,
+  "lam": 3.9206903948728864,
+  "n2": 0.9024354969574626,
+  "dbar_core": 4.258424348408881,
+  "beta_d_core": 0.7778810169159844,
+  "break_even": 0.7789869739472346,
+  "alpha_d_2core": 0.7995519451168902,
+  "ell_2core": 0.2004480548831098,
+  "ell_theoremG": 0.19945000000000002,
+  "theta_rs": 0.212890624,
+  "gain": 0.000998054883109778,
+  "kkt": {
+   "c": 4.258424348408881,
+   "alpha": 0.7778810169159844,
+   "f": -5.151723422636145e-05,
+   "src": "foc",
+   "verdict": "PASS",
+   "active": {
+    "n_box": 2,
+    "n_interior": 11,
+    "n_regular": 11,
+    "cap_active": true,
+    "cap_slack_rel": 2.593785575580597e-07,
+    "gamma_mass": 0.7304233685748891,
+    "delta_d": 0.15298228095529265,
+    "bp_frac": 0.6108202561389299
+   },
+   "Lambda": -6.817465079640246,
+   "nu": 1.0745363958698778e-12,
+   "checks": {
+    "nu": {
+     "cap_active": true,
+     "nu": 1.0745363958698778e-12,
+     "ok": true
+    },
+    "interior": {
+     "n": 11,
+     "Lambda": -6.817465079640246,
+     "resid": 6.4357408291471074e-12,
+     "ok": true
+    },
+    "pinned": {
+     "n": 1,
+     "loss_bound": 1.0771844823679657e-10,
+     "cap": 1e-06,
+     "ok": true
+    },
+    "probe": {
+     "n_dirs": 589,
+     "max_gain": 0.0,
+     "ok": true
+    },
+    "global": {
+     "n_starts": 24,
+     "max_gain": 0.0,
+     "ok": true
+    }
+   },
+   "max_gain_numeric": 0.0,
+   "max_gain_global": 0.0,
+   "fail_notes": [],
+   "pin_rows": [
+    {
+     "q": 13,
+     "kind": "d_pinned",
+     "ratio": 0.016111005438862163,
+     "loss_bound": 1.0771844823679657e-10
+    }
+   ],
+   "improved": null
+  },
+  "verdict": "PASS",
+  "secs": 660.2
+ },
+ {
+  "c": 6.0,
+  "lam": 5.984901226402594,
+  "n2": 0.9824227596303845,
+  "dbar_core": 6.076651207210669,
+  "beta_d_core": 0.6791744643664629,
+  "break_even": 0.6793233901477129,
+  "alpha_d_2core": 0.6848136919230042,
+  "ell_2core": 0.31518630807699577,
+  "ell_theoremG": 0.31504,
+  "theta_rs": 0.334516816,
+  "gain": 0.00014630807699578252,
+  "kkt": {
+   "c": 6.076651207210669,
+   "alpha": 0.6791744643664629,
+   "f": 8.154199567389497e-05,
+   "src": "sub",
+   "verdict": "PASS",
+   "active": {
+    "n_box": 2,
+    "n_interior": 15,
+    "n_regular": 15,
+    "cap_active": true,
+    "cap_slack_rel": 1.0000001689330586e-09,
+    "gamma_mass": 0.6203981566595475,
+    "delta_d": 0.26039499853554726,
+    "bp_frac": 0.5472327372580279
+   },
+   "Lambda": -6.004343952948064,
+   "nu": 5.8550570541964106e-08,
+   "checks": {
+    "nu": {
+     "cap_active": true,
+     "nu": 5.8550570541964106e-08,
+     "ok": true
+    },
+    "interior": {
+     "n": 15,
+     "Lambda": -6.004343952948064,
+     "resid": 2.800969216565363e-07,
+     "ok": true
+    },
+    "pinned": {
+     "n": 2,
+     "loss_bound": 2.462368852553761e-10,
+     "cap": 1e-06,
+     "ok": true
+    },
+    "probe": {
+     "n_dirs": 879,
+     "max_gain": 0.0,
+     "ok": true
+    },
+    "global": {
+     "n_starts": 24,
+     "max_gain": 0.0,
+     "ok": true
+    }
+   },
+   "max_gain_numeric": 0.0,
+   "max_gain_global": 0.0,
+   "fail_notes": [],
+   "pin_rows": [
+    {
+     "q": 17,
+     "kind": "d_pinned",
+     "ratio": 0.02468953700860731,
+     "loss_bound": 2.239547566755772e-10
+    },
+    {
+     "q": 18,
+     "kind": "d_pinned",
+     "ratio": 0.02331789379329239,
+     "loss_bound": 2.2282128579798893e-11
+    }
+   ],
+   "improved": null
+  },
+  "verdict": "PASS",
+  "secs": 357.5
+ }
+]

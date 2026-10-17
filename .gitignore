@@ -1,0 +1,29 @@
+# Python 字节码 / 构建产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# 编辑器 / 工具状态
+LaTeX/.mimosa/
+.vscode/
+.idea/
+*.swp
+
+# 临时抓取与中间文件
+.tmp_refs/
+*.tmp
+*.bak
+
+# LaTeX 中间产物
+LaTeX/*.aux
+LaTeX/*.out
+LaTeX/*.toc
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# agent 私有目录（只放指针，不入库）
+.workbuddy/

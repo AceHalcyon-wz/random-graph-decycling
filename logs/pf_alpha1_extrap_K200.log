@@ -1,0 +1,5 @@
+d=5: A: 1-a1=0.37860 (dev 0.000223) | mult 0.37857 (dev 0.000192) || B: 1-a1=0.37839 (dev 1.4e-05) | mult 0.37847 (dev 8.8e-05) | theta=0.37838 | resid A=1.1e-06 B=2.1e-05
+d=6: A: 1-a1=0.42246 (dev -0.001143) | mult 0.42197 (dev -0.001633) || B: 1-a1=0.42265 (dev -0.000951) | mult 0.42199 (dev -0.001608) | theta=0.4236 | resid A=1.4e-05 B=2.3e-05
+d=7: A: 1-a1=0.46033 (dev -0.000968) | mult 0.45898 (dev -0.002323) || B: 1-a1=0.45989 (dev -0.001409) | mult 0.45884 (dev -0.002459) | theta=0.4613 | resid A=1.5e-05 B=5.6e-05
+d=8: A: 1-a1=0.49199 (dev -0.001698) | mult 0.49050 (dev -0.003194) || B: 1-a1=0.49181 (dev -0.001877) | mult 0.49040 (dev -0.003293) | theta=0.49369 | resid A=8.8e-06 B=1.7e-05
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\firstmoment\pf_alpha1_extrap.json

@@ -1,0 +1,309 @@
+{
+ "ok": true,
+ "rows": [
+  {
+   "kind": "named",
+   "name": "triangle",
+   "n": 3,
+   "E0": 0,
+   "theta_bethe": 0.0,
+   "viol": 0.0
+  },
+  {
+   "kind": "named",
+   "name": "C4",
+   "n": 4,
+   "E0": 0,
+   "theta_bethe": -0.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "named",
+   "name": "K4",
+   "n": 4,
+   "E0": 1,
+   "theta_bethe": 0.859,
+   "viol": -0.141
+  },
+  {
+   "kind": "named",
+   "name": "bowtie",
+   "n": 5,
+   "E0": 1,
+   "theta_bethe": 0.264268,
+   "viol": -0.735732
+  },
+  {
+   "kind": "named",
+   "name": "theta_K23",
+   "n": 5,
+   "E0": 1,
+   "theta_bethe": 0.378344,
+   "viol": -0.621656
+  },
+  {
+   "kind": "named",
+   "name": "two_triangles",
+   "n": 6,
+   "E0": 0,
+   "theta_bethe": -0.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "named",
+   "name": "C5",
+   "n": 5,
+   "E0": 0,
+   "theta_bethe": -0.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "named",
+   "name": "C6_plus_chord",
+   "n": 6,
+   "E0": 1,
+   "theta_bethe": 0.442193,
+   "viol": -0.557807
+  },
+  {
+   "kind": "er",
+   "n": 8,
+   "seed": 0,
+   "E0": 2,
+   "theta_bethe": 1.333333,
+   "viol": -0.666667
+  },
+  {
+   "kind": "er",
+   "n": 8,
+   "seed": 1,
+   "E0": 2,
+   "theta_bethe": 1.385559,
+   "viol": -0.614441
+  },
+  {
+   "kind": "er",
+   "n": 8,
+   "seed": 2,
+   "E0": 3,
+   "theta_bethe": 2.599948,
+   "viol": -0.400052
+  },
+  {
+   "kind": "er",
+   "n": 8,
+   "seed": 3,
+   "E0": 1,
+   "theta_bethe": 1.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 8,
+   "seed": 4,
+   "E0": 0,
+   "theta_bethe": -0.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 8,
+   "seed": 5,
+   "E0": 1,
+   "theta_bethe": 1.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 9,
+   "seed": 0,
+   "E0": 1,
+   "theta_bethe": 0.496128,
+   "viol": -0.503872
+  },
+  {
+   "kind": "er",
+   "n": 9,
+   "seed": 1,
+   "E0": 3,
+   "theta_bethe": 2.12106,
+   "viol": -0.87894
+  },
+  {
+   "kind": "er",
+   "n": 9,
+   "seed": 2,
+   "E0": 1,
+   "theta_bethe": 1.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 9,
+   "seed": 3,
+   "E0": 2,
+   "theta_bethe": 1.663748,
+   "viol": -0.336252
+  },
+  {
+   "kind": "er",
+   "n": 9,
+   "seed": 4,
+   "E0": 2,
+   "theta_bethe": 2.0,
+   "viol": 0.0
+  },
+  {
+   "kind": "er",
+   "n": 9,
+   "seed": 5,
+   "E0": 1,
+   "theta_bethe": 1.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 10,
+   "seed": 0,
+   "E0": 2,
+   "theta_bethe": 1.664976,
+   "viol": -0.335024
+  },
+  {
+   "kind": "er",
+   "n": 10,
+   "seed": 1,
+   "E0": 2,
+   "theta_bethe": 1.497127,
+   "viol": -0.502873
+  },
+  {
+   "kind": "er",
+   "n": 10,
+   "seed": 2,
+   "E0": 2,
+   "theta_bethe": 1.680789,
+   "viol": -0.319211
+  },
+  {
+   "kind": "er",
+   "n": 10,
+   "seed": 3,
+   "E0": 1,
+   "theta_bethe": 0.91551,
+   "viol": -0.08449
+  },
+  {
+   "kind": "er",
+   "n": 10,
+   "seed": 4,
+   "E0": 2,
+   "theta_bethe": 1.8,
+   "viol": -0.2
+  },
+  {
+   "kind": "er",
+   "n": 10,
+   "seed": 5,
+   "E0": 2,
+   "theta_bethe": 2.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 11,
+   "seed": 0,
+   "E0": 2,
+   "theta_bethe": 1.371023,
+   "viol": -0.628977
+  },
+  {
+   "kind": "er",
+   "n": 11,
+   "seed": 1,
+   "E0": 0,
+   "theta_bethe": -0.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 11,
+   "seed": 2,
+   "E0": 1,
+   "theta_bethe": 0.496349,
+   "viol": -0.503651
+  },
+  {
+   "kind": "er",
+   "n": 11,
+   "seed": 3,
+   "E0": 4,
+   "theta_bethe": 3.143169,
+   "viol": -0.856831
+  },
+  {
+   "kind": "er",
+   "n": 11,
+   "seed": 4,
+   "E0": 2,
+   "theta_bethe": 2.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 11,
+   "seed": 5,
+   "E0": 3,
+   "theta_bethe": 2.666667,
+   "viol": -0.333333
+  },
+  {
+   "kind": "er",
+   "n": 12,
+   "seed": 0,
+   "E0": 2,
+   "theta_bethe": 2.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 12,
+   "seed": 1,
+   "E0": 2,
+   "theta_bethe": 2.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 12,
+   "seed": 2,
+   "E0": 3,
+   "theta_bethe": 2.666667,
+   "viol": -0.333333
+  },
+  {
+   "kind": "er",
+   "n": 12,
+   "seed": 3,
+   "E0": 1,
+   "theta_bethe": 1.0,
+   "viol": -0.0
+  },
+  {
+   "kind": "er",
+   "n": 12,
+   "seed": 4,
+   "E0": 2,
+   "theta_bethe": 1.5,
+   "viol": -0.5
+  },
+  {
+   "kind": "er",
+   "n": 12,
+   "seed": 5,
+   "E0": 2,
+   "theta_bethe": 1.37284,
+   "viol": -0.62716
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "n": 689,
+ "G_ident_fail": 0,
+ "G_zero_fail": 0,
+ "target_viol": 0,
+ "C1_viol": 32,
+ "C2_viol": 212,
+ "E1_viol": 54,
+ "E2_viol": 473,
+ "cond_fail": 0
+}

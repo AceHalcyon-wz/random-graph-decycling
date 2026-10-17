@@ -1,0 +1,59 @@
+{
+ "round": "R1307",
+ "G1_base": {
+  "checked": 9512,
+  "violations": 0,
+  "zeros": 3264,
+  "min_X": -5808,
+  "argmin": {
+   "k": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "e_idx": 3,
+   "ab": [
+    1,
+    2
+   ],
+   "wv": 3
+  }
+ },
+ "G2_witness": {
+  "X_N2": 0,
+  "X_N3": -16,
+  "n2_vertices": 6,
+  "n3_vertices": 7
+ },
+ "G3_weak_scan": {
+  "total": 2520,
+  "bad": 0,
+  "skipped_x0": 7
+ },
+ "G4_rebuild": {
+  "graphs": 30,
+  "edge_set_mismatch": 0
+ }
+}

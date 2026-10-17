@@ -1,0 +1,645 @@
+{
+ "task": "NUM-5",
+ "spec_source": "Zhou 2013 EPJB 86:455 §3-§5 (arXiv:1307.6948)",
+ "theta_RS_c3": 0.1348,
+ "dynW_reference": 0.1375,
+ "u_inf_c3": 0.14072,
+ "caveat": "并行更新+阻尼 (damp=0.5) 与 Zhou 的随机序逐点顺序更新不同（D-16 级口径偏差）",
+ "rows": [
+  {
+   "n": 100000,
+   "c": 10.0,
+   "x": 12.0,
+   "f": 0.01,
+   "T": 200,
+   "seed": 0,
+   "u_BPD": 0.48545,
+   "fvs_size": 48545,
+   "n_edges_orig": 500279,
+   "remaining_alive": 0,
+   "certificate_forest": true,
+   "rounds": 81,
+   "history": [
+    {
+     "round": 0,
+     "ncur": 99956,
+     "fvs": 1000,
+     "converged": false
+    },
+    {
+     "round": 1,
+     "ncur": 98956,
+     "fvs": 1990,
+     "converged": false
+    },
+    {
+     "round": 2,
+     "ncur": 97956,
+     "fvs": 2970,
+     "converged": false
+    },
+    {
+     "round": 3,
+     "ncur": 96968,
+     "fvs": 3940,
+     "converged": false
+    },
+    {
+     "round": 4,
+     "ncur": 95985,
+     "fvs": 4900,
+     "converged": false
+    },
+    {
+     "round": 5,
+     "ncur": 95012,
+     "fvs": 5850,
+     "converged": false
+    },
+    {
+     "round": 6,
+     "ncur": 94048,
+     "fvs": 6790,
+     "converged": false
+    },
+    {
+     "round": 7,
+     "ncur": 93092,
+     "fvs": 7721,
+     "converged": false
+    },
+    {
+     "round": 8,
+     "ncur": 92146,
+     "fvs": 8642,
+     "converged": false
+    },
+    {
+     "round": 9,
+     "ncur": 91210,
+     "fvs": 9554,
+     "converged": false
+    },
+    {
+     "round": 10,
+     "ncur": 90277,
+     "fvs": 10457,
+     "converged": false
+    },
+    {
+     "round": 11,
+     "ncur": 89342,
+     "fvs": 11350,
+     "converged": false
+    },
+    {
+     "round": 12,
+     "ncur": 88424,
+     "fvs": 12234,
+     "converged": false
+    },
+    {
+     "round": 13,
+     "ncur": 87519,
+     "fvs": 13109,
+     "converged": false
+    },
+    {
+     "round": 14,
+     "ncur": 86606,
+     "fvs": 13975,
+     "converged": false
+    },
+    {
+     "round": 15,
+     "ncur": 85711,
+     "fvs": 14832,
+     "converged": false
+    },
+    {
+     "round": 16,
+     "ncur": 84808,
+     "fvs": 15680,
+     "converged": false
+    },
+    {
+     "round": 17,
+     "ncur": 83917,
+     "fvs": 16519,
+     "converged": false
+    },
+    {
+     "round": 18,
+     "ncur": 83045,
+     "fvs": 17349,
+     "converged": false
+    },
+    {
+     "round": 19,
+     "ncur": 82158,
+     "fvs": 18171,
+     "converged": false
+    },
+    {
+     "round": 20,
+     "ncur": 81277,
+     "fvs": 18984,
+     "converged": false
+    },
+    {
+     "round": 21,
+     "ncur": 80392,
+     "fvs": 19788,
+     "converged": false
+    },
+    {
+     "round": 22,
+     "ncur": 79519,
+     "fvs": 20583,
+     "converged": false
+    },
+    {
+     "round": 23,
+     "ncur": 78653,
+     "fvs": 21370,
+     "converged": false
+    },
+    {
+     "round": 24,
+     "ncur": 77776,
+     "fvs": 22148,
+     "converged": false
+    },
+    {
+     "round": 25,
+     "ncur": 76906,
+     "fvs": 22917,
+     "converged": false
+    },
+    {
+     "round": 26,
+     "ncur": 76027,
+     "fvs": 23677,
+     "converged": false
+    },
+    {
+     "round": 27,
+     "ncur": 75162,
+     "fvs": 24429,
+     "converged": false
+    },
+    {
+     "round": 28,
+     "ncur": 74297,
+     "fvs": 25172,
+     "converged": false
+    },
+    {
+     "round": 29,
+     "ncur": 73409,
+     "fvs": 25906,
+     "converged": false
+    },
+    {
+     "round": 30,
+     "ncur": 72539,
+     "fvs": 26631,
+     "converged": false
+    },
+    {
+     "round": 31,
+     "ncur": 71680,
+     "fvs": 27348,
+     "converged": false
+    },
+    {
+     "round": 32,
+     "ncur": 70812,
+     "fvs": 28056,
+     "converged": false
+    },
+    {
+     "round": 33,
+     "ncur": 69928,
+     "fvs": 28755,
+     "converged": false
+    },
+    {
+     "round": 34,
+     "ncur": 69026,
+     "fvs": 29445,
+     "converged": false
+    },
+    {
+     "round": 35,
+     "ncur": 68158,
+     "fvs": 30127,
+     "converged": false
+    },
+    {
+     "round": 36,
+     "ncur": 67270,
+     "fvs": 30800,
+     "converged": false
+    },
+    {
+     "round": 37,
+     "ncur": 66392,
+     "fvs": 31464,
+     "converged": false
+    },
+    {
+     "round": 38,
+     "ncur": 65488,
+     "fvs": 32119,
+     "converged": false
+    },
+    {
+     "round": 39,
+     "ncur": 64573,
+     "fvs": 32765,
+     "converged": false
+    },
+    {
+     "round": 40,
+     "ncur": 63647,
+     "fvs": 33401,
+     "converged": false
+    },
+    {
+     "round": 41,
+     "ncur": 62720,
+     "fvs": 34028,
+     "converged": false
+    },
+    {
+     "round": 42,
+     "ncur": 61794,
+     "fvs": 34646,
+     "converged": false
+    },
+    {
+     "round": 43,
+     "ncur": 60822,
+     "fvs": 35254,
+     "converged": false
+    },
+    {
+     "round": 44,
+     "ncur": 59876,
+     "fvs": 35853,
+     "converged": false
+    },
+    {
+     "round": 45,
+     "ncur": 58895,
+     "fvs": 36442,
+     "converged": false
+    },
+    {
+     "round": 46,
+     "ncur": 57887,
+     "fvs": 37021,
+     "converged": false
+    },
+    {
+     "round": 47,
+     "ncur": 56873,
+     "fvs": 37590,
+     "converged": false
+    },
+    {
+     "round": 48,
+     "ncur": 55803,
+     "fvs": 38148,
+     "converged": false
+    },
+    {
+     "round": 49,
+     "ncur": 54773,
+     "fvs": 38696,
+     "converged": false
+    }
+   ],
+   "secs": 852.0
+  },
+  {
+   "n": 100000,
+   "c": 10.0,
+   "x": 12.0,
+   "f": 0.01,
+   "T": 200,
+   "seed": 1,
+   "u_BPD": 0.48547,
+   "fvs_size": 48547,
+   "n_edges_orig": 500023,
+   "remaining_alive": 0,
+   "certificate_forest": true,
+   "rounds": 82,
+   "history": [
+    {
+     "round": 0,
+     "ncur": 99947,
+     "fvs": 999,
+     "converged": false
+    },
+    {
+     "round": 1,
+     "ncur": 98948,
+     "fvs": 1988,
+     "converged": false
+    },
+    {
+     "round": 2,
+     "ncur": 97948,
+     "fvs": 2967,
+     "converged": false
+    },
+    {
+     "round": 3,
+     "ncur": 96958,
+     "fvs": 3937,
+     "converged": false
+    },
+    {
+     "round": 4,
+     "ncur": 95981,
+     "fvs": 4897,
+     "converged": false
+    },
+    {
+     "round": 5,
+     "ncur": 95015,
+     "fvs": 5847,
+     "converged": false
+    },
+    {
+     "round": 6,
+     "ncur": 94048,
+     "fvs": 6787,
+     "converged": false
+    },
+    {
+     "round": 7,
+     "ncur": 93096,
+     "fvs": 7718,
+     "converged": false
+    },
+    {
+     "round": 8,
+     "ncur": 92156,
+     "fvs": 8640,
+     "converged": false
+    },
+    {
+     "round": 9,
+     "ncur": 91213,
+     "fvs": 9552,
+     "converged": false
+    },
+    {
+     "round": 10,
+     "ncur": 90276,
+     "fvs": 10455,
+     "converged": false
+    },
+    {
+     "round": 11,
+     "ncur": 89344,
+     "fvs": 11348,
+     "converged": false
+    },
+    {
+     "round": 12,
+     "ncur": 88423,
+     "fvs": 12232,
+     "converged": false
+    },
+    {
+     "round": 13,
+     "ncur": 87504,
+     "fvs": 13107,
+     "converged": false
+    },
+    {
+     "round": 14,
+     "ncur": 86593,
+     "fvs": 13973,
+     "converged": false
+    },
+    {
+     "round": 15,
+     "ncur": 85690,
+     "fvs": 14830,
+     "converged": false
+    },
+    {
+     "round": 16,
+     "ncur": 84790,
+     "fvs": 15678,
+     "converged": false
+    },
+    {
+     "round": 17,
+     "ncur": 83908,
+     "fvs": 16517,
+     "converged": false
+    },
+    {
+     "round": 18,
+     "ncur": 83025,
+     "fvs": 17347,
+     "converged": false
+    },
+    {
+     "round": 19,
+     "ncur": 82142,
+     "fvs": 18168,
+     "converged": false
+    },
+    {
+     "round": 20,
+     "ncur": 81264,
+     "fvs": 18981,
+     "converged": false
+    },
+    {
+     "round": 21,
+     "ncur": 80385,
+     "fvs": 19785,
+     "converged": false
+    },
+    {
+     "round": 22,
+     "ncur": 79524,
+     "fvs": 20580,
+     "converged": false
+    },
+    {
+     "round": 23,
+     "ncur": 78658,
+     "fvs": 21367,
+     "converged": false
+    },
+    {
+     "round": 24,
+     "ncur": 77787,
+     "fvs": 22145,
+     "converged": false
+    },
+    {
+     "round": 25,
+     "ncur": 76908,
+     "fvs": 22914,
+     "converged": false
+    },
+    {
+     "round": 26,
+     "ncur": 76037,
+     "fvs": 23674,
+     "converged": false
+    },
+    {
+     "round": 27,
+     "ncur": 75183,
+     "fvs": 24426,
+     "converged": false
+    },
+    {
+     "round": 28,
+     "ncur": 74323,
+     "fvs": 25169,
+     "converged": false
+    },
+    {
+     "round": 29,
+     "ncur": 73458,
+     "fvs": 25904,
+     "converged": false
+    },
+    {
+     "round": 30,
+     "ncur": 72582,
+     "fvs": 26630,
+     "converged": false
+    },
+    {
+     "round": 31,
+     "ncur": 71689,
+     "fvs": 27347,
+     "converged": false
+    },
+    {
+     "round": 32,
+     "ncur": 70811,
+     "fvs": 28055,
+     "converged": false
+    },
+    {
+     "round": 33,
+     "ncur": 69919,
+     "fvs": 28754,
+     "converged": false
+    },
+    {
+     "round": 34,
+     "ncur": 69074,
+     "fvs": 29445,
+     "converged": false
+    },
+    {
+     "round": 35,
+     "ncur": 68190,
+     "fvs": 30127,
+     "converged": false
+    },
+    {
+     "round": 36,
+     "ncur": 67286,
+     "fvs": 30800,
+     "converged": false
+    },
+    {
+     "round": 37,
+     "ncur": 66384,
+     "fvs": 31464,
+     "converged": false
+    },
+    {
+     "round": 38,
+     "ncur": 65495,
+     "fvs": 32119,
+     "converged": false
+    },
+    {
+     "round": 39,
+     "ncur": 64585,
+     "fvs": 32765,
+     "converged": false
+    },
+    {
+     "round": 40,
+     "ncur": 63669,
+     "fvs": 33402,
+     "converged": false
+    },
+    {
+     "round": 41,
+     "ncur": 62741,
+     "fvs": 34029,
+     "converged": false
+    },
+    {
+     "round": 42,
+     "ncur": 61795,
+     "fvs": 34647,
+     "converged": false
+    },
+    {
+     "round": 43,
+     "ncur": 60843,
+     "fvs": 35255,
+     "converged": false
+    },
+    {
+     "round": 44,
+     "ncur": 59865,
+     "fvs": 35854,
+     "converged": false
+    },
+    {
+     "round": 45,
+     "ncur": 58905,
+     "fvs": 36443,
+     "converged": false
+    },
+    {
+     "round": 46,
+     "ncur": 57900,
+     "fvs": 37022,
+     "converged": false
+    },
+    {
+     "round": 47,
+     "ncur": 56910,
+     "fvs": 37591,
+     "converged": false
+    },
+    {
+     "round": 48,
+     "ncur": 55831,
+     "fvs": 38149,
+     "converged": false
+    },
+    {
+     "round": 49,
+     "ncur": 54751,
+     "fvs": 38697,
+     "converged": false
+    }
+   ],
+   "secs": 693.0
+  }
+ ],
+ "verdict_hint": "见逐行值，按 R981 三分支判读"
+}

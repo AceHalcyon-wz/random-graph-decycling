@@ -1,0 +1,17 @@
+{"round": 0, "ncur": 98332, "fvs": 983, "alive": 97349, "conv": false, "bp_iters": 200, "secs": 20.9}
+{"round": 10, "ncur": 86901, "fvs": 10197, "alive": 85698, "conv": false, "bp_iters": 200, "secs": 187.3}
+{"round": 20, "ncur": 74477, "fvs": 18213, "alive": 73139, "conv": false, "bp_iters": 200, "secs": 297.0}
+{"round": 30, "ncur": 60507, "fvs": 24908, "alive": 58964, "conv": false, "bp_iters": 200, "secs": 366.5}
+{"round": 40, "ncur": 43158, "fvs": 30042, "alive": 41034, "conv": false, "bp_iters": 200, "secs": 404.0}
+{"round": 50, "ncur": 19229, "fvs": 33107, "alive": 16318, "conv": false, "bp_iters": 200, "secs": 414.1}
+{"round": 57, "ncur": 3, "fvs": 33600, "alive": 0, "conv": true, "bp_iters": 33, "secs": 415.6}
+{"n": 100000, "c": 6.0, "x": 12.0, "f": 0.01, "T": 200, "seed": 0, "u_BPD": 0.336, "fvs_size": 33600, "certificate_forest": true, "rounds": 58, "secs": 415.7}
+{"round": 0, "ncur": 98223, "fvs": 982, "alive": 97241, "conv": false, "bp_iters": 200, "secs": 18.5}
+{"round": 10, "ncur": 86775, "fvs": 10184, "alive": 85571, "conv": false, "bp_iters": 200, "secs": 169.3}
+{"round": 20, "ncur": 74385, "fvs": 18193, "alive": 73067, "conv": false, "bp_iters": 200, "secs": 272.5}
+{"round": 30, "ncur": 60319, "fvs": 24879, "alive": 58779, "conv": false, "bp_iters": 200, "secs": 338.7}
+{"round": 40, "ncur": 42823, "fvs": 29994, "alive": 40880, "conv": false, "bp_iters": 200, "secs": 373.0}
+{"round": 50, "ncur": 19553, "fvs": 33066, "alive": 16605, "conv": false, "bp_iters": 200, "secs": 382.4}
+{"round": 57, "ncur": 27, "fvs": 33576, "alive": 0, "conv": true, "bp_iters": 95, "secs": 383.8}
+{"n": 100000, "c": 6.0, "x": 12.0, "f": 0.01, "T": 200, "seed": 1, "u_BPD": 0.33576, "fvs_size": 33576, "certificate_forest": true, "rounds": 58, "secs": 383.9}
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\bpd_reproduce_n1e5c6.json

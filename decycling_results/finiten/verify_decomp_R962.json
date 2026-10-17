@@ -1,0 +1,24 @@
+{
+ "task": "EXH-1",
+ "round": "A29-verify",
+ "failures": [],
+ "stats": {
+  "cases": 1521,
+  "subsets_checked": 157258,
+  "r962_mismatches": 0,
+  "padding_restricted_eq_mismatches": 0,
+  "padding_upper_bound_violations": 0,
+  "extract_max_excess_over_bound": 0.0,
+  "matroid_ok_graphs_small": 75,
+  "matroid_fail_graphs_small": 0,
+  "matroid_smallest_fail": null
+ },
+ "R961i_explicit_counterexample": {
+  "A_feasible": true,
+  "B_feasible": true,
+  "absA": 6,
+  "absB": 7,
+  "all_extensions_infeasible": true
+ },
+ "ok": true
+}

@@ -1,0 +1,16 @@
+c=1.5,beta=2.0: delta_1=0.6484  delta_20=1.468e-05  delta_60=3.070e-16  末段斜率=-0.6128/步
+c=1.5,beta=8.0: delta_1=0.6685  delta_20=4.923e-04  delta_60=1.465e-10  末段斜率=-0.3755/步
+c=1.5,beta=inf: delta_1=0.0000  delta_20=0.000e+00  delta_60=0.000e+00  末段斜率=-0.0000/步
+c=2.0,beta=2.0: delta_1=0.6201  delta_20=1.223e-05  delta_60=4.330e-16  末段斜率=-0.6037/步
+c=2.0,beta=8.0: delta_1=0.6364  delta_20=3.328e-04  delta_60=3.493e-13  末段斜率=-0.5142/步
+c=2.0,beta=inf: delta_1=0.0000  delta_20=0.000e+00  delta_60=0.000e+00  末段斜率=-0.0000/步
+c=3.0,beta=2.0: delta_1=0.5661  delta_20=1.267e-05  delta_60=1.271e-15  末段斜率=-0.5757/步
+c=3.0,beta=8.0: delta_1=0.5751  delta_20=4.164e-04  delta_60=1.225e-10  末段斜率=-0.3764/步
+c=3.0,beta=inf: delta_1=0.0000  delta_20=0.000e+00  delta_60=0.000e+00  末段斜率=-0.0000/步
+c=4.0,beta=2.0: delta_1=0.5327  delta_20=1.216e-05  delta_60=1.597e-15  末段斜率=-0.5687/步
+c=4.0,beta=8.0: delta_1=0.5371  delta_20=4.904e-04  delta_60=4.148e-10  末段斜率=-0.3488/步
+c=4.0,beta=inf: delta_1=0.0000  delta_20=0.000e+00  delta_60=0.000e+00  末段斜率=-0.0000/步
+c=6.0,beta=2.0: delta_1=0.5066  delta_20=1.080e-05  delta_60=1.575e-15  末段斜率=-0.5665/步
+c=6.0,beta=8.0: delta_1=0.5074  delta_20=4.676e-04  delta_60=5.399e-10  末段斜率=-0.3415/步
+c=6.0,beta=inf: delta_1=0.0000  delta_20=0.000e+00  delta_60=0.000e+00  末段斜率=-0.0000/步
+written: D:\Users\15272\Desktop\AI4MATH\decycling_results\round11_boundary.json

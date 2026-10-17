@@ -1,0 +1,4 @@
+{"d": 11, "seed": 22, "N": 65536, "beta_star": 10.42696875, "theta_RS": 0.5681045540665771, "s_at_bstar": -6.967530568768865e-05, "bracket": [10.424625, 10.429312500000002]}
+========================================
+{"d": 11, "theta_mean": 0.5681045540665771, "theta_std": null, "beta_mean": 10.42696875}
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\cavity\theta_rs_light_d11_s22.json

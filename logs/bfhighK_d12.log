@@ -1,0 +1,6 @@
+d=12 K=400: 1-alpha1=0.5863582
+d=12 K=600: 1-alpha1=0.5857158
+d=12 K=900: 1-alpha1=0.5852608
+d=12 K=1200: 1-alpha1=0.5850209
+--> b(12) = 1-alpha1(inf): modelA = 0.5841868  modelB = 0.5841470
+saved D:\Users\15272\Desktop\AI4MATH\decycling_results\firstmoment\bf_highK_multi_d12.json

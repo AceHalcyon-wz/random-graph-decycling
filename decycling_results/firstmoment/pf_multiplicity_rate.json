@@ -1,0 +1,506 @@
+{
+ "meta": {
+  "K": 100,
+  "note": "R_mult: 树分量 x m、单环分量 x 2 的定向多重性口径"
+ },
+ "table": {
+  "3": {
+   "alpha1_nomult": 0.75,
+   "alpha1_mult": 0.75,
+   "bound_nomult": 0.25,
+   "bound_mult": 0.25,
+   "theta_RS": 0.25,
+   "edge_bound": 0.75,
+   "dev_nomult": 0.0,
+   "dev_mult": 0.0,
+   "rate": [
+    {
+     "alpha": 0.3,
+     "R_nomult": 0.593152,
+     "R_mult": 0.663126,
+     "mult_gap": 0.069974
+    },
+    {
+     "alpha": 0.35,
+     "R_nomult": 0.626621,
+     "R_mult": 0.712365,
+     "mult_gap": 0.085743
+    },
+    {
+     "alpha": 0.4,
+     "R_nomult": 0.649044,
+     "R_mult": 0.748932,
+     "mult_gap": 0.099888
+    },
+    {
+     "alpha": 0.45,
+     "R_nomult": 0.661039,
+     "R_mult": 0.771907,
+     "mult_gap": 0.110868
+    },
+    {
+     "alpha": 0.5,
+     "R_nomult": 0.662696,
+     "R_mult": 0.779671,
+     "mult_gap": 0.116975
+    },
+    {
+     "alpha": 0.55,
+     "R_nomult": 0.65339,
+     "R_mult": 0.769508,
+     "mult_gap": 0.116118
+    },
+    {
+     "alpha": 0.6,
+     "R_nomult": 0.630423,
+     "R_mult": 0.737014,
+     "mult_gap": 0.106591
+    },
+    {
+     "alpha": 0.65,
+     "R_nomult": 0.58731,
+     "R_mult": 0.674031,
+     "mult_gap": 0.086722
+    },
+    {
+     "alpha": 0.7,
+     "R_nomult": 0.508699,
+     "R_mult": 0.563797,
+     "mult_gap": 0.055098
+    },
+    {
+     "alpha": 0.75,
+     "R_nomult": 0.331538,
+     "R_mult": 0.34045,
+     "mult_gap": 0.008912
+    },
+    {
+     "alpha": 0.8,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    }
+   ]
+  },
+  "4": {
+   "alpha1_nomult": 0.666667,
+   "alpha1_mult": 0.666667,
+   "bound_nomult": 0.333333,
+   "bound_mult": 0.333333,
+   "theta_RS": 0.3333333333333333,
+   "edge_bound": 0.666667,
+   "dev_nomult": -0.0,
+   "dev_mult": -0.0,
+   "rate": [
+    {
+     "alpha": 0.3,
+     "R_nomult": 0.59189,
+     "R_mult": 0.662094,
+     "mult_gap": 0.070204
+    },
+    {
+     "alpha": 0.35,
+     "R_nomult": 0.624561,
+     "R_mult": 0.703636,
+     "mult_gap": 0.079075
+    },
+    {
+     "alpha": 0.4,
+     "R_nomult": 0.644592,
+     "R_mult": 0.727245,
+     "mult_gap": 0.082653
+    },
+    {
+     "alpha": 0.45,
+     "R_nomult": 0.649342,
+     "R_mult": 0.729865,
+     "mult_gap": 0.080523
+    },
+    {
+     "alpha": 0.5,
+     "R_nomult": 0.633588,
+     "R_mult": 0.706282,
+     "mult_gap": 0.072694
+    },
+    {
+     "alpha": 0.55,
+     "R_nomult": 0.588103,
+     "R_mult": 0.647407,
+     "mult_gap": 0.059304
+    },
+    {
+     "alpha": 0.6,
+     "R_nomult": 0.494461,
+     "R_mult": 0.53479,
+     "mult_gap": 0.040329
+    },
+    {
+     "alpha": 0.65,
+     "R_nomult": 0.298434,
+     "R_mult": 0.314188,
+     "mult_gap": 0.015755
+    },
+    {
+     "alpha": 0.6667,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.7,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.75,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.8,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    }
+   ]
+  },
+  "5": {
+   "alpha1_nomult": 0.619991,
+   "alpha1_mult": 0.620529,
+   "bound_nomult": 0.380009,
+   "bound_mult": 0.379471,
+   "theta_RS": 0.37838,
+   "edge_bound": 0.625,
+   "dev_nomult": 0.001629,
+   "dev_mult": 0.001091,
+   "rate": [
+    {
+     "alpha": 0.3,
+     "R_nomult": 0.58937,
+     "R_mult": 0.652336,
+     "mult_gap": 0.062966
+    },
+    {
+     "alpha": 0.35,
+     "R_nomult": 0.616624,
+     "R_mult": 0.681396,
+     "mult_gap": 0.064773
+    },
+    {
+     "alpha": 0.4,
+     "R_nomult": 0.623278,
+     "R_mult": 0.685295,
+     "mult_gap": 0.062017
+    },
+    {
+     "alpha": 0.45,
+     "R_nomult": 0.602362,
+     "R_mult": 0.657723,
+     "mult_gap": 0.055361
+    },
+    {
+     "alpha": 0.5,
+     "R_nomult": 0.542581,
+     "R_mult": 0.587552,
+     "mult_gap": 0.044971
+    },
+    {
+     "alpha": 0.55,
+     "R_nomult": 0.42188,
+     "R_mult": 0.453092,
+     "mult_gap": 0.031212
+    },
+    {
+     "alpha": 0.6,
+     "R_nomult": 0.181604,
+     "R_mult": 0.196101,
+     "mult_gap": 0.014497
+    },
+    {
+     "alpha": 0.6216,
+     "R_nomult": -0.021299,
+     "R_mult": -0.014386,
+     "mult_gap": 0.006913
+    },
+    {
+     "alpha": 0.65,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.7,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.75,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.8,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    }
+   ]
+  },
+  "6": {
+   "alpha1_nomult": 0.574312,
+   "alpha1_mult": 0.575565,
+   "bound_nomult": 0.425688,
+   "bound_mult": 0.424435,
+   "theta_RS": 0.4236,
+   "edge_bound": 0.6,
+   "dev_nomult": 0.002088,
+   "dev_mult": 0.000835,
+   "rate": [
+    {
+     "alpha": 0.3,
+     "R_nomult": 0.581593,
+     "R_mult": 0.635382,
+     "mult_gap": 0.05379
+    },
+    {
+     "alpha": 0.35,
+     "R_nomult": 0.595984,
+     "R_mult": 0.648239,
+     "mult_gap": 0.052254
+    },
+    {
+     "alpha": 0.4,
+     "R_nomult": 0.579787,
+     "R_mult": 0.627234,
+     "mult_gap": 0.047448
+    },
+    {
+     "alpha": 0.45,
+     "R_nomult": 0.521846,
+     "R_mult": 0.561829,
+     "mult_gap": 0.039983
+    },
+    {
+     "alpha": 0.5,
+     "R_nomult": 0.402656,
+     "R_mult": 0.432833,
+     "mult_gap": 0.030177
+    },
+    {
+     "alpha": 0.55,
+     "R_nomult": 0.17966,
+     "R_mult": 0.197879,
+     "mult_gap": 0.018219
+    },
+    {
+     "alpha": 0.5764,
+     "R_nomult": -0.019009,
+     "R_mult": -0.00811,
+     "mult_gap": 0.010899
+    },
+    {
+     "alpha": 0.6,
+     "R_nomult": -0.34156,
+     "R_mult": -0.334957,
+     "mult_gap": 0.006602
+    },
+    {
+     "alpha": 0.65,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.7,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.75,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.8,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    }
+   ]
+  },
+  "7": {
+   "alpha1_nomult": 0.536359,
+   "alpha1_mult": 0.538096,
+   "bound_nomult": 0.463641,
+   "bound_mult": 0.461904,
+   "theta_RS": 0.4613,
+   "edge_bound": 0.583333,
+   "dev_nomult": 0.002341,
+   "dev_mult": 0.000604,
+   "rate": [
+    {
+     "alpha": 0.3,
+     "R_nomult": 0.566681,
+     "R_mult": 0.612582,
+     "mult_gap": 0.045901
+    },
+    {
+     "alpha": 0.35,
+     "R_nomult": 0.563389,
+     "R_mult": 0.606379,
+     "mult_gap": 0.04299
+    },
+    {
+     "alpha": 0.4,
+     "R_nomult": 0.518853,
+     "R_mult": 0.556599,
+     "mult_gap": 0.037746
+    },
+    {
+     "alpha": 0.45,
+     "R_nomult": 0.417118,
+     "R_mult": 0.447669,
+     "mult_gap": 0.030551
+    },
+    {
+     "alpha": 0.5,
+     "R_nomult": 0.228554,
+     "R_mult": 0.250263,
+     "mult_gap": 0.021709
+    },
+    {
+     "alpha": 0.5387,
+     "R_nomult": -0.018837,
+     "R_mult": -0.005066,
+     "mult_gap": 0.013771
+    },
+    {
+     "alpha": 0.55,
+     "R_nomult": -0.120056,
+     "R_mult": -0.108158,
+     "mult_gap": 0.011898
+    },
+    {
+     "alpha": 0.6,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.65,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.7,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.75,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.8,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    }
+   ]
+  },
+  "8": {
+   "alpha1_nomult": 0.504134,
+   "alpha1_mult": 0.506253,
+   "bound_nomult": 0.495866,
+   "bound_mult": 0.493747,
+   "theta_RS": 0.49369,
+   "edge_bound": 0.571429,
+   "dev_nomult": 0.002176,
+   "dev_mult": 5.7e-05,
+   "rate": [
+    {
+     "alpha": 0.3,
+     "R_nomult": 0.54533,
+     "R_mult": 0.584997,
+     "mult_gap": 0.039668
+    },
+    {
+     "alpha": 0.35,
+     "R_nomult": 0.521308,
+     "R_mult": 0.557535,
+     "mult_gap": 0.036228
+    },
+    {
+     "alpha": 0.4,
+     "R_nomult": 0.445002,
+     "R_mult": 0.475972,
+     "mult_gap": 0.03097
+    },
+    {
+     "alpha": 0.45,
+     "R_nomult": 0.294933,
+     "R_mult": 0.319363,
+     "mult_gap": 0.024429
+    },
+    {
+     "alpha": 0.5,
+     "R_nomult": 0.029592,
+     "R_mult": 0.046371,
+     "mult_gap": 0.016779
+    },
+    {
+     "alpha": 0.5063,
+     "R_nomult": -0.015982,
+     "R_mult": -0.000364,
+     "mult_gap": 0.015618
+    },
+    {
+     "alpha": 0.55,
+     "R_nomult": -0.466433,
+     "R_mult": -0.458791,
+     "mult_gap": 0.007641
+    },
+    {
+     "alpha": 0.6,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.65,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.7,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.75,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    },
+    {
+     "alpha": 0.8,
+     "R_nomult": null,
+     "R_mult": null,
+     "mult_gap": null
+    }
+   ]
+  }
+ }
+}

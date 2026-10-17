@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\census_killed_chain.py", line 87, in <module>
+    main()
+    ~~~~^^
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\census_killed_chain.py", line 59, in main
+    g_int = (g / np.maximum(mu_int, 1e-12))[1:]
+             ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (100,) (99,) 

@@ -1,0 +1,79 @@
+{
+ "1.5": {
+  "c": 1.5,
+  "alpha_2m0": 0.9461569223272892,
+  "nu_star": 0.895774127559262,
+  "g_at_boundary": 0.20286958115751597,
+  "alpha_star": 0.9985290704655032,
+  "gap_alpha_star_minus_2m": 0.052372148138214,
+  "one_minus_theta_RS": null,
+  "one_minus_SA": 0.9861,
+  "phi_lower_bound_from_2m": 0.05384307767271079
+ },
+ "2.0": {
+  "c": 2.0,
+  "alpha_2m0": 0.899583161610616,
+  "nu_star": 0.8138308478424664,
+  "g_at_boundary": 0.2950942767012523,
+  "alpha_star": 0.9904409926602897,
+  "gap_alpha_star_minus_2m": 0.09085783104967371,
+  "one_minus_theta_RS": 0.971,
+  "one_minus_SA": 0.948,
+  "phi_lower_bound_from_2m": 0.10041683838938398
+ },
+ "3.0": {
+  "c": 3.0,
+  "alpha_2m0": 0.8300836023357854,
+  "nu_star": 0.714681517868246,
+  "g_at_boundary": 0.3462166376875452,
+  "alpha_star": 0.9516950570809308,
+  "gap_alpha_star_minus_2m": 0.12161145474514545,
+  "one_minus_theta_RS": 0.885,
+  "one_minus_SA": 0.8592,
+  "phi_lower_bound_from_2m": 0.16991639766421462
+ },
+ "4.0": {
+  "c": 4.0,
+  "alpha_2m0": 0.7742838777324572,
+  "nu_star": 0.6556403946621717,
+  "g_at_boundary": 0.33532762083638057,
+  "alpha_star": 0.8950962604798836,
+  "gap_alpha_star_minus_2m": 0.12081238274742634,
+  "one_minus_theta_RS": 0.8084,
+  "one_minus_SA": 0.779,
+  "phi_lower_bound_from_2m": 0.22571612226754278
+ },
+ "5.0": {
+  "c": 5.0,
+  "alpha_2m0": 0.7250963944687225,
+  "nu_star": 0.6128389331854912,
+  "g_at_boundary": 0.3075782579482702,
+  "alpha_star": 0.83444022901181,
+  "gap_alpha_star_minus_2m": 0.10934383454308749,
+  "one_minus_theta_RS": 0.7448,
+  "one_minus_SA": null,
+  "phi_lower_bound_from_2m": 0.27490360553127746
+ },
+ "6.0": {
+  "c": 6.0,
+  "alpha_2m0": 0.6807963358749212,
+  "nu_star": 0.5775879493815146,
+  "g_at_boundary": 0.27721260434558653,
+  "alpha_star": 0.7766953494673501,
+  "gap_alpha_star_minus_2m": 0.09589901359242892,
+  "one_minus_theta_RS": 0.69,
+  "one_minus_SA": 0.6571,
+  "phi_lower_bound_from_2m": 0.31920366412507883
+ },
+ "8.0": {
+  "c": 8.0,
+  "alpha_2m0": 0.6048328934217897,
+  "nu_star": 0.519554270542612,
+  "g_at_boundary": 0.22381486484305668,
+  "alpha_star": 0.6775732762928406,
+  "gap_alpha_star_minus_2m": 0.07274038287105089,
+  "one_minus_theta_RS": 0.6051,
+  "one_minus_SA": 0.5714,
+  "phi_lower_bound_from_2m": 0.3951671065782103
+ }
+}

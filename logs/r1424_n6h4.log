@@ -1,0 +1,13 @@
+== R1424 base-domain audit (n=6, maxH=4) ==
+    full_L1_v3_ok 1946
+    full_L1_v3_seen 1946
+    full_L1_v4_ok 1946
+    full_L1_v4_seen 1946
+    full_buckets 36084
+    full_match_ok 36084
+    full_nonneg_ok 36084
+    nonfull_buckets 15031
+    nonfull_match_ok 15031
+    nonfull_nonneg_ok 15031
+    nonfull_nonzero 449
+    nonfull_zero 14582

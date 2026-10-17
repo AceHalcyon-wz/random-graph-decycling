@@ -1,0 +1,13 @@
+== R1428 (L1) mechanism (n=7, maxH=3) ==
+    L1_instances 2176
+    M1_ok 2176
+    M2_ok 2176
+    M3a_K1a 750
+    M3a_K1a_ok 750
+    M3a_K1b 750
+    M3a_K1b_ok 750
+    M3a_set_ok 1500
+    M3b_c1 338
+    M3b_c1_ok 338
+    M3b_c2 338
+    M3b_c2_ok 338

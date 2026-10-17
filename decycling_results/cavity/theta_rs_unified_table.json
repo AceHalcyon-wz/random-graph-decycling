@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "note": "R346-353 unified conjecture E0(G_{n,d})/n = theta_RS(d); fm_bound = 1-alpha1_inf first-moment lower bound",
+  "alpha1_inf_method": "pf_rate_saddle.py (R353); d=7 alpha1 from DP k=600 trend (lower)",
+  "theta_rs_5": "popdyn beta*=15.40 (theta_rs_d5_fine.json)",
+  "theta_rs_7": "popdyn provisional (ring-contaminated, theta_rs_d7_probe.json)",
+  "f95_cbp": "conditional-BP: Sigma=0 up to beta=12-16 for d=6,7,8,9,10 ⟹ E0=theta_RS equilibrium-supported across the scanned spectrum"
+ },
+ "rows": {
+  "3": {
+   "theta_rs": 0.25,
+   "family_top": 0.25,
+   "alpha1_inf": 0.75,
+   "fm_bound": 0.75,
+   "status": "proved (classical + R_b>0)"
+  },
+  "4": {
+   "theta_rs": 0.3333333333333333,
+   "family_top": 0.3333333333333333,
+   "alpha1_inf": 0.6666666666666666,
+   "fm_bound": 0.6666666666666666,
+   "status": "proved (R210 + R_b>0 + edge bound)"
+  },
+  "5": {
+   "theta_rs": 0.37838,
+   "family_top": 0.375,
+   "alpha1_inf": 0.62153,
+   "fm_bound": 0.37847,
+   "status": "law fails; identity gap 9e-5; existence open (rescue probe)"
+  },
+  "6": {
+   "theta_rs": 0.4236,
+   "family_top": 0.4,
+   "alpha1_inf": 0.57738,
+   "fm_bound": 0.42262,
+   "status": "proved equilibrium support (Sigma=0 to beta=16); identity gap 1e-3; existence open"
+  },
+  "7": {
+   "theta_rs": 0.4614,
+   "family_top": 0.41667,
+   "alpha1_inf": 0.5392,
+   "fm_bound": 0.4608,
+   "status": "equilibrium support (Sigma=0 to beta=12); theta provisional (ring-flagged); identity gap ~5e-4"
+  },
+  "8": {
+   "theta_rs": 0.49369,
+   "family_top": 0.428571,
+   "alpha1_inf": 0.5072,
+   "fm_bound": 0.4928,
+   "status": "equilibrium support (Sigma=0 to beta=13); identity gap ~9e-4; existence open"
+  },
+  "10": {
+   "theta_rs": 0.54625,
+   "family_top": 0.444444,
+   "alpha1_inf": null,
+   "fm_bound": null,
+   "status": "equilibrium support (Sigma=0 to beta=13); fm_bound (0.52,0.55) brackets theta_RS; existence open"
+  },
+  "9": {
+   "theta_rs": 0.5223,
+   "family_top": 0.4375,
+   "alpha1_inf": null,
+   "fm_bound": null,
+   "status": "equilibrium support (Sigma=0 to beta=12); theta_RS(9)~0.5223 (beta*=11.05); alpha1 not yet run"
+  }
+ },
+ "R_b": {
+  "3": 0.34657,
+  "4": 0.17442,
+  "5": -0.06541,
+  "6": -0.33137,
+  "7": -0.61171,
+  "8": -0.90143,
+  "9": -1.19791,
+  "10": -1.49956
+ },
+ "gap_linear": {
+  "d>=5": "gap(G_{n,d}) = Theta(n): theta_B^op = family top (zero-temp RS limit) < E0 = theta_RS (crisis truncation); d=5 verified operationally to n=800 (d5_loopy_bign.json)"
+ }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "graph": "C4",
+    "operation": "base",
+    "delta": 0.19389232987630756,
+    "pass": true
+  },
+  {
+    "graph": "C4+chord",
+    "operation": "add_edge",
+    "delta": 1.7570475743799534,
+    "pass": true
+  },
+  {
+    "graph": "C4+tree",
+    "operation": "attach_tree",
+    "delta": 392.4610909691619,
+    "pass": true
+  },
+  {
+    "graph": "C4-subdivided",
+    "operation": "subdivide",
+    "delta": -1.1641532182693481e-10,
+    "pass": false
+  }
+]

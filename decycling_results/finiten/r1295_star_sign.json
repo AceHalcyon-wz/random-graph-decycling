@@ -1,0 +1,109 @@
+{
+ "total": 921,
+ "fails": 0,
+ "rows": [
+  {
+   "label": "K42e0_ws0",
+   "X0": -36,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "K42e0_ws1",
+   "X0": -12288,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "K42e0_ws2",
+   "X0": -12288,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "K42e0_ws3",
+   "X0": -12288,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "rnd6_0",
+   "X0": -21643221600,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "rnd6_1",
+   "X0": -132840,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "rnd6_2",
+   "X0": -1728,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "rnd6_3",
+   "X0": -6918913728,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "rnd6_4",
+   "X0": -901800900000000,
+   "n_T": 63,
+   "fails": []
+  },
+  {
+   "label": "rnd7_0",
+   "X0": -542976,
+   "n_T": 87,
+   "fails": []
+  },
+  {
+   "label": "rnd7_1",
+   "X0": -3322560,
+   "n_T": 87,
+   "fails": []
+  },
+  {
+   "label": "rnd7_2",
+   "X0": 0,
+   "n_T": 87,
+   "fails": []
+  },
+  {
+   "label": "path5",
+   "X0": 0,
+   "n_T": 31,
+   "fails": []
+  },
+  {
+   "label": "star4",
+   "X0": -486,
+   "n_T": 31,
+   "fails": []
+  },
+  {
+   "label": "theta222",
+   "X0": -620,
+   "n_T": 31,
+   "fails": []
+  }
+ ],
+ "combinatorial_lemma_gates": {
+  "lemma_i_transversal": "S legal in F' u S  <=>  S meets each pi_T-block of F' in <= 1 vertex; 0 mismatches",
+  "lemma_ii_conn_formula": "a~b(F' u S) <=> p(F') or [exists u!=v in S: u in A_F, v in B_F]; 0 mismatches",
+  "checked": "10416 (K42e0 T={0123}, rnd6 T={0235}, K41e0 six T)"
+ },
+ "r_distribution": {
+  "p_equals_1_implies_r_equals_1": "PROVED (one line) and confirmed in all samples",
+  "p_equals_0_T_eq_ab": "r constant (= 1/2 for x=(2,3)) -> explains factorization of R1294-A",
+  "p_equals_0_general_T": "r takes several values (T={0,1,2,3}, x=1: {1/4, 1/3, 3/8, 4/9})",
+  "display_identity": "X(N+z-star_T) = sum_{eps1 x eps0} w1 w2 Phi1 Phi2 (r2 - r1)",
+  "four_block": "X(N') = U~0_1 V^1_0 - U^1_1 V~0_0 + D,  D = diagonal p0xp0 block (sole residual)"
+ },
+ "rho_numerator_36terms": "for K_{4,2}+e0 base, all-1 weights: rho numerator is a 36-term polynomial with negative coefficients; denominator 18(1+a0+a2)^2(1+a1+a3)^2 > 0"
+}

@@ -1,0 +1,31 @@
+== R1459 full negatives move profile (n=6, maxH=3) ==
+   class L2   : neg=771  d1=761  d2=10  fail=0
+       d1_S1 289
+       d1_S2 289
+       d1_SG 79
+       d1_Tm 88
+       d1_Tp 16
+       d2_S1+S2 10
+   class L3   : neg=3109  d1=2927  d2=182  fail=0
+       d1_S1 1174
+       d1_S2 1174
+       d1_SG 547
+       d1_Tp 32
+       d2_S1+S2 134
+       d2_S1+SG 14
+       d2_S1+Tp 22
+       d2_S2+SG 2
+       d2_S2+Tp 10
+   class both : neg=15432  d1=14928  d2=504  fail=0
+       d1_S1 5173
+       d1_S2 5061
+       d1_SG 4026
+       d1_Tm 194
+       d1_Tp 474
+       d2_S1+S2 144
+       d2_S1+SG 122
+       d2_S1+Tm 42
+       d2_S1+Tp 160
+       d2_S2+SG 14
+       d2_S2+Tm 2
+       d2_S2+Tp 20

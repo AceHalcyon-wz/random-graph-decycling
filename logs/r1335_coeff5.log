@@ -1,0 +1,7 @@
+orbits: 335 total graphs: 1023
+  rep 64/335 done, bad_so_far=0
+  rep 128/335 done, bad_so_far=0
+  rep 192/335 done, bad_so_far=0
+  rep 256/335 done, bad_so_far=0
+  rep 320/335 done, bad_so_far=0
+{"n_orbits": 335, "bad_orbits": 0, "bad_examples": [], "total_graphs": 1024, "worst": {"min_coeff": 0, "edges": [[0, 1]], "orbit_size": 2, "nneg": 0}}

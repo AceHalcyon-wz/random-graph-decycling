@@ -1,0 +1,17 @@
+[
+ {
+  "seed": 0,
+  "del_frac": 0.62,
+  "conv": true
+ },
+ {
+  "seed": 1,
+  "del_frac": 0.61,
+  "conv": true
+ },
+ {
+  "seed": 2,
+  "del_frac": 0.64,
+  "conv": true
+ }
+]

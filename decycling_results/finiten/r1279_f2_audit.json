@@ -1,0 +1,21 @@
+{
+ "round": "R1279",
+ "date": "2026-10-07",
+ "kind": "f2-audit",
+ "A1_I1_denominator": "p(1-p) PASS (exact coefficient-wise, residual 0); recorded /p FAILS",
+ "A1_I2": "PASS (residual 0)",
+ "A2_identity_at_p_half": {
+  "direct_gap": 0.21427825945,
+  "int_M": 0.21427825945,
+  "agree": true
+ },
+ "A3_nogo": "recorded prior-free form cannot represent arboreal gas: K3 difference = -lambda^3",
+ "A4_M_signs": {
+  "p=0.10": 0.86934,
+  "p=0.25": 0.33437,
+  "p=0.50": -0.16756,
+  "p=0.75": -0.44645,
+  "p=0.90": -0.55757
+ },
+ "verdict": "f2 recorded recipe NOT executable as stated; needs Guerra-with-RS-trial reconstruction"
+}

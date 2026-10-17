@@ -1,0 +1,27 @@
+{
+ "merged_idx": [
+  4,
+  1,
+  2,
+  3,
+  0
+ ],
+ "restriction_matches_2Ksym": true,
+ "charpoly": "lam**5 + 2*lam**4 - 5*lam**3 - 2*lam**2 + 4*lam",
+ "charpoly_ok": true,
+ "roots": {
+  "1": 1,
+  "-1": 1,
+  "-sqrt(5) - 1": 1,
+  "-1 + sqrt(5)": 1,
+  "0": 1
+ },
+ "cross_Q_spec": [
+  -4.162278,
+  -2.0,
+  2.0,
+  2.162278
+ ],
+ "cross_Q_sumsq": 30,
+ "G7_fiber_identity": true
+}

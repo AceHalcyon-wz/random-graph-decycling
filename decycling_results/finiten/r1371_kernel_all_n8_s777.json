@@ -1,0 +1,45 @@
+{
+ "mode": "all",
+ "n": 8,
+ "trials": 60,
+ "seed": 777,
+ "exact_ok": 56,
+ "exact_fail": 0,
+ "g1_ok": 56,
+ "g1_fail": 0,
+ "v_range": [
+  -1,
+  0,
+  1,
+  2
+ ],
+ "bucket_neg": 0,
+ "min_bucketsum": 0,
+ "identity_fail": 0,
+ "count_ineq_fail": 0,
+ "demand": 59264,
+ "unmatched": 0,
+ "deficit_buckets": 0,
+ "per_etype": {
+  "touch_g": [
+   10,
+   10
+  ],
+  "C_ab": [
+   3,
+   3
+  ],
+  "B_touch_ab": [
+   21,
+   21
+  ],
+  "touch_y": [
+   17,
+   17
+  ],
+  "A_plain": [
+   5,
+   5
+  ]
+ }
+}

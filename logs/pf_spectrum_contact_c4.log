@@ -1,0 +1,25 @@
+c=4.0 seeds total=80 n-grid=[18, 20, 22, 24]
+
+[n]  S  kmax(mode)  kq      rate@kq   rate@kq-1  Ntop/Ntop-1
+ 18  20  14          0.7871    0.1560    0.2823   0.0432
+ 20  20  16          0.7871    0.1741    0.2508   0.0372
+ 22  20  17          0.7871    0.1740    0.2862   0.0384
+ 24  20  19          0.7871    0.1218    0.2336   0.0253
+
+--- rate@kappa_q 随 n 收敛 (c=4.0) ---
+D:\Users\15272\Desktop\AI4MATH\research\finiten\pf_spectrum_contact.py:51: RuntimeWarning: Mean of empty slice
+  rate_mean=np.nanmean(R, axis=0),
+D:\Users\15272\Desktop\AI4MATH\research\finiten\pf_spectrum_contact.py:52: RuntimeWarning: All-NaN slice encountered
+  rate_max=np.nanmax(R, axis=0),
+n= 18 S=20 kq=0.7871 k=14 rate=0.1560
+n= 20 S=20 kq=0.7871 k=16 rate=0.1741
+n= 22 S=20 kq=0.7871 k=17 rate=0.1740
+n= 24 S=20 kq=0.7871 k=19 rate=0.1218
+
+--- 接触右侧 (k>=round(kq*n)): 各 n 的最大非零 k 及 rate ---
+n= 18 S=20 kq=0.7871 kq*n= 14.17 kmax: mean=13.70 mode=14 range[12,15] rate_top_mean=0.1145
+n= 20 S=20 kq=0.7871 kq*n= 15.74 kmax: mean=15.55 mode=16 range[13,17] rate_top_mean=0.1115
+n= 22 S=20 kq=0.7871 kq*n= 17.32 kmax: mean=17.10 mode=17 range[16,18] rate_top_mean=0.1242
+n= 24 S=20 kq=0.7871 kq*n= 18.89 kmax: mean=18.60 mode=19 range[17,21] rate_top_mean=0.0930
+
+saved decycling_results/finiten/pf_spectrum_contact_c40.json

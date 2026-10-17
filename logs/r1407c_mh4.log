@@ -1,0 +1,5 @@
+== full-split lemma over all supports E' ==
+  configs = 4490
+  supports with a 2-forest split = 51115
+  neg cells seen = 107718
+  supports with S0(E') < 0 = 0

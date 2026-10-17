@@ -1,0 +1,44 @@
+{
+ "(2, 2, 1, 0)": {
+  "rows": 8,
+  "nz": 12,
+  "real_bad": 0,
+  "real_tests": 18,
+  "gen_nz": 14
+ },
+ "(1, 2, 2, 0)": {
+  "rows": 8,
+  "nz": 12,
+  "real_bad": 0,
+  "real_tests": 15,
+  "gen_nz": 11
+ },
+ "(2, 0, 1, 2)": {
+  "rows": 8,
+  "nz": 12,
+  "real_bad": 0,
+  "real_tests": 18,
+  "gen_nz": 11
+ },
+ "(1, 0, 2, 2)": {
+  "rows": 8,
+  "nz": 12,
+  "real_bad": 0,
+  "real_tests": 19,
+  "gen_nz": 14
+ },
+ "(2, 1, 1, 1)": {
+  "rows": 8,
+  "nz": 12,
+  "real_bad": 0,
+  "real_tests": 15,
+  "gen_nz": 9
+ },
+ "(1, 1, 2, 1)": {
+  "rows": 8,
+  "nz": 12,
+  "real_bad": 0,
+  "real_tests": 19,
+  "gen_nz": 18
+ }
+}

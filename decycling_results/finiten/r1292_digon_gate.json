@@ -1,0 +1,55 @@
+{
+ "gate": "R1292 e-digon reduction identity",
+ "identity": "X(N,e) * w_h == X(R+h, h) * w_e  (h = merged x-y edge, w_h arbitrary)",
+ "G1_sympy": {
+  "pass": true,
+  "cases": [
+   {
+    "case": "S1_n2_digon",
+    "diff": "0",
+    "pass": true
+   },
+   {
+    "case": "S2_digon_pendant",
+    "diff": "0",
+    "pass": true
+   },
+   {
+    "case": "S2b_term_in_class",
+    "diff": "0",
+    "pass": true
+   },
+   {
+    "case": "S3_tri_par_ab02",
+    "diff": "0",
+    "pass": true
+   },
+   {
+    "case": "S3_tri_par_ab12",
+    "diff": "0",
+    "pass": true
+   },
+   {
+    "case": "S4_Rpath_x_y",
+    "diff": "0",
+    "pass": true
+   },
+   {
+    "case": "S4_Rpath_ab02",
+    "diff": "0",
+    "pass": true
+   }
+  ]
+ },
+ "G2_exhaustive": {
+  "ident_total": 35316,
+  "ident_pass": 35316,
+  "ratio_checks": 8829,
+  "wfree_checks": 8829,
+  "r1260_checks": 8784,
+  "r1260_fail": 0,
+  "failures": [],
+  "n_failures": 0
+ },
+ "overall": true
+}

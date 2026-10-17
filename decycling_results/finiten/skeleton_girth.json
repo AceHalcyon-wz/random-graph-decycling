@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "task": "L3 skeleton-Moore validation: shortest cycle in branching skeleton",
+    "framework": "Macris-Vuffray tropical (R305): gap <= min delta(C) under phase freedom; L3 Moore bound: girth(skeleton) <= 2log2|B|+3",
+    "fix_note": "R587: skeleton built by processing each core edge once (R586 double-counted edges -> spurious girth=2)",
+    "c": 3.0,
+    "n_sizes": [
+      100,
+      200,
+      400,
+      800
+    ],
+    "n_instances_per_size": 20,
+    "seed": 20260907,
+    "date": "2026-09-07"
+  },
+  "per_n": {
+    "100": {
+      "girth_H_mean": 2.0,
+      "girth_H_min": 2,
+      "girth_H_max": 2,
+      "girth_G_mean": 3.0,
+      "girth_G_min": 3,
+      "B_mean": 54.5,
+      "two_log2B": 14.536368649553852,
+      "n_inst": 20
+    },
+    "200": {
+      "girth_H_mean": 2.0,
+      "girth_H_min": 2,
+      "girth_H_max": 2,
+      "girth_G_mean": 3.05,
+      "girth_G_min": 3,
+      "B_mean": 104.85,
+      "two_log2B": 16.42436610241846,
+      "n_inst": 20
+    },
+    "400": {
+      "girth_H_mean": 2.0,
+      "girth_H_min": 2,
+      "girth_H_max": 2,
+      "girth_G_mean": 3.0,
+      "girth_G_min": 3,
+      "B_mean": 208.9,
+      "two_log2B": 18.413337364359492,
+      "n_inst": 20
+    },
+    "800": {
+      "girth_H_mean": 2.0,
+      "girth_H_min": 2,
+      "girth_H_max": 2,
+      "girth_G_mean": 3.0,
+      "girth_G_min": 3,
+      "B_mean": 426.3,
+      "two_log2B": 20.47145049015315,
+      "n_inst": 20
+    }
+  }
+}

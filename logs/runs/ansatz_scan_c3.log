@@ -1,0 +1,14 @@
+D:\Users\15272\Desktop\AI4MATH\research\finiten\loadfield_ansatz.py:113: RuntimeWarning: divide by zero encountered in divide
+  s = np.where(hi >= 3, a / (hi - 1),
+  seed=0 done t=0.4s
+  seed=1 done t=0.9s
+  seed=2 done t=1.3s
+
+[scan] c=3.0 n=200000 Ä¿±ê (1-theta)=0.86520
+  two-zone(hi)           best cost/n=0.91371  gap_to_target=+0.04851  params={'a': 1.0, 'b': 0.5}
+  kernel_thresh          best cost/n=0.91890  gap_to_target=+0.05370  params={'param': 0.3}
+  a_over(hi-1)           best cost/n=0.93726  gap_to_target=+0.07206  params={'param': 1.0}
+  a_over(lo-1)           best cost/n=0.95229  gap_to_target=+0.08709  params={'a': 0.5, 'b': 0.25}
+  sum_inv                best cost/n=0.96430  gap_to_target=+0.09910  params={'param': 0.25}
+  a_over(sumdeg-2)       best cost/n=0.98269  gap_to_target=+0.11749  params={'param': 1.4}
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\loadfield_ansatz_c30.json

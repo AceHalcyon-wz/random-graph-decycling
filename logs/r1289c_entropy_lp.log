@@ -1,0 +1,139 @@
+A c=3 n=10 sd=0 m= 9 kmax=10 LP*= 10.0000 gap= 0.0000
+A c=3 n=10 sd=1 m= 9 kmax= 9 LP*=  9.5000 gap= 0.5000
+A c=3 n=10 sd=2 m=11 kmax= 9 LP*=  9.5000 gap= 0.5000
+A c=3 n=10 sd=3 m= 8 kmax=10 LP*= 10.0000 gap= 0.0000
+A c=3 n=10 sd=4 m=11 kmax= 9 LP*=  9.0000 gap= 0.0000
+A c=3 n=10 sd=5 m= 8 kmax= 9 LP*=  9.5000 gap= 0.5000
+A c=3 n=10 sd=6 m=13 kmax= 8 LP*=  8.8333 gap= 0.8333
+A c=3 n=10 sd=7 m=20 kmax= 7 LP*=  7.6000 gap= 0.6000
+A c=3 n=10 sd=8 m=11 kmax= 9 LP*=  9.5000 gap= 0.5000
+A c=3 n=10 sd=9 m=15 kmax= 8 LP*=  8.5000 gap= 0.5000
+A c=3 n=12 sd=0 m=18 kmax=10 LP*= 10.3333 gap= 0.3333
+A c=3 n=12 sd=1 m=12 kmax=11 LP*= 11.0000 gap= 0.0000
+A c=3 n=12 sd=2 m=14 kmax=11 LP*= 11.1667 gap= 0.1667
+A c=3 n=12 sd=3 m=22 kmax= 9 LP*=  9.3333 gap= 0.3333
+A c=3 n=12 sd=4 m=21 kmax= 9 LP*=  9.6667 gap= 0.6667
+A c=3 n=12 sd=5 m=19 kmax=10 LP*= 10.2222 gap= 0.2222
+A c=3 n=12 sd=6 m=13 kmax=10 LP*= 10.5000 gap= 0.5000
+A c=3 n=12 sd=7 m=15 kmax=11 LP*= 11.0000 gap= 0.0000
+A c=3 n=12 sd=8 m=15 kmax=11 LP*= 11.0000 gap= 0.0000
+A c=3 n=12 sd=9 m=14 kmax=11 LP*= 11.3333 gap= 0.3333
+A c=3 n=14 sd=0 m=26 kmax=11 LP*= 11.0000 gap=-0.0000
+A c=3 n=14 sd=1 m=19 kmax=12 LP*= 12.6000 gap= 0.6000
+A c=3 n=14 sd=2 m=18 kmax=12 LP*= 12.3333 gap= 0.3333
+A c=3 n=14 sd=3 m=20 kmax=12 LP*= 12.0000 gap= 0.0000
+A c=3 n=14 sd=4 m=23 kmax=12 LP*= 12.1667 gap= 0.1667
+A c=3 n=14 sd=5 m=22 kmax=11 LP*= 11.2500 gap= 0.2500
+A c=3 n=14 sd=6 m=20 kmax=12 LP*= 12.0000 gap= 0.0000
+A c=3 n=14 sd=7 m=22 kmax=12 LP*= 12.0000 gap=-0.0000
+A c=3 n=14 sd=8 m=20 kmax=12 LP*= 12.3333 gap= 0.3333
+A c=3 n=14 sd=9 m=12 kmax=13 LP*= 13.5000 gap= 0.5000
+A c=3 n=16 sd=0 m=10 kmax=16 LP*= 16.0000 gap= 0.0000
+A c=3 n=16 sd=1 m=20 kmax=14 LP*= 14.0000 gap= 0.0000
+A c=3 n=16 sd=2 m=35 kmax=12 LP*= 12.0000 gap=-0.0000
+A c=3 n=16 sd=3 m=28 kmax=13 LP*= 13.5000 gap= 0.5000
+A c=3 n=16 sd=4 m=17 kmax=15 LP*= 15.0000 gap= 0.0000
+A c=3 n=16 sd=5 m=28 kmax=14 LP*= 14.3333 gap= 0.3333
+A c=3 n=16 sd=6 m=27 kmax=13 LP*= 13.0000 gap= 0.0000
+A c=3 n=16 sd=7 m=17 kmax=15 LP*= 15.5000 gap= 0.5000
+A c=3 n=16 sd=8 m=23 kmax=14 LP*= 14.2500 gap= 0.2500
+A c=3 n=16 sd=9 m=29 kmax=12 LP*= 12.3333 gap= 0.3333
+A c=4 n=10 sd=0 m=15 kmax= 8 LP*=  8.3333 gap= 0.3333
+A c=4 n=10 sd=1 m=17 kmax= 8 LP*=  8.0000 gap= 0.0000
+A c=4 n=10 sd=2 m=20 kmax= 7 LP*=  7.6667 gap= 0.6667
+A c=4 n=10 sd=3 m=19 kmax= 7 LP*=  7.5882 gap= 0.5882
+A c=4 n=10 sd=4 m=24 kmax= 7 LP*=  7.0000 gap=-0.0000
+A c=4 n=10 sd=5 m=19 kmax= 8 LP*=  8.2500 gap= 0.2500
+A c=4 n=10 sd=6 m=17 kmax= 7 LP*=  7.7500 gap= 0.7500
+A c=4 n=10 sd=7 m=21 kmax= 7 LP*=  7.6154 gap= 0.6154
+A c=4 n=10 sd=8 m=14 kmax= 9 LP*=  9.3333 gap= 0.3333
+A c=4 n=10 sd=9 m=18 kmax= 8 LP*=  8.0000 gap=-0.0000
+A c=4 n=12 sd=0 m=32 kmax= 8 LP*=  8.5000 gap= 0.5000
+A c=4 n=12 sd=1 m=15 kmax=11 LP*= 11.0000 gap= 0.0000
+A c=4 n=12 sd=2 m=26 kmax= 9 LP*=  9.2222 gap= 0.2222
+A c=4 n=12 sd=3 m=25 kmax= 9 LP*=  9.0000 gap= 0.0000
+A c=4 n=12 sd=4 m=19 kmax=10 LP*= 10.0000 gap= 0.0000
+A c=4 n=12 sd=5 m=20 kmax= 9 LP*=  9.6111 gap= 0.6111
+A c=4 n=12 sd=6 m=25 kmax= 8 LP*=  8.8333 gap= 0.8333
+A c=4 n=12 sd=7 m=19 kmax= 9 LP*=  9.6000 gap= 0.6000
+A c=4 n=12 sd=8 m=28 kmax= 8 LP*=  8.5000 gap= 0.5000
+A c=4 n=12 sd=9 m=24 kmax= 9 LP*=  9.3333 gap= 0.3333
+A c=4 n=14 sd=0 m=24 kmax=11 LP*= 11.3333 gap= 0.3333
+A c=4 n=14 sd=1 m=25 kmax=10 LP*= 11.0000 gap= 1.0000
+A c=4 n=14 sd=2 m=22 kmax=11 LP*= 11.5000 gap= 0.5000
+A c=4 n=14 sd=3 m=25 kmax=11 LP*= 11.1667 gap= 0.1667
+A c=4 n=14 sd=4 m=27 kmax=11 LP*= 11.0000 gap=-0.0000
+A c=4 n=14 sd=5 m=23 kmax=11 LP*= 11.5000 gap= 0.5000
+A c=4 n=14 sd=6 m=24 kmax=11 LP*= 11.3077 gap= 0.3077
+A c=4 n=14 sd=7 m=27 kmax=11 LP*= 11.3333 gap= 0.3333
+A c=4 n=14 sd=8 m=28 kmax=10 LP*= 10.1667 gap= 0.1667
+A c=4 n=14 sd=9 m=20 kmax=12 LP*= 12.3333 gap= 0.3333
+A c=4 n=16 sd=0 m=33 kmax=12 LP*= 12.0000 gap=-0.0000
+A c=4 n=16 sd=1 m=26 kmax=13 LP*= 13.6000 gap= 0.6000
+A c=4 n=16 sd=2 m=29 kmax=12 LP*= 12.6667 gap= 0.6667
+A c=4 n=16 sd=3 m=28 kmax=12 LP*= 12.9167 gap= 0.9167
+A c=4 n=16 sd=4 m=25 kmax=13 LP*= 13.6667 gap= 0.6667
+A c=4 n=16 sd=5 m=27 kmax=13 LP*= 13.0000 gap=-0.0000
+A c=4 n=16 sd=6 m=34 kmax=11 LP*= 11.6667 gap= 0.6667
+A c=4 n=16 sd=7 m=26 kmax=13 LP*= 13.3333 gap= 0.3333
+A c=4 n=16 sd=8 m=23 kmax=13 LP*= 13.6000 gap= 0.6000
+A c=4 n=16 sd=9 m=29 kmax=13 LP*= 13.0000 gap=-0.0000
+B c=3 n=10 sd=0 kmax=10 gap=0.0000 SumFrac=0.0000 #frac=0 floor=10 pf=True
+B c=3 n=10 sd=1 kmax= 9 gap=0.5000 SumFrac=0.5000 #frac=1 floor=9 pf=True
+B c=3 n=10 sd=2 kmax= 9 gap=0.5000 SumFrac=0.5000 #frac=1 floor=9 pf=True
+B c=3 n=10 sd=3 kmax=10 gap=0.0000 SumFrac=0.0000 #frac=0 floor=10 pf=True
+B c=3 n=10 sd=4 kmax= 9 gap=0.0000 SumFrac=0.0000 #frac=0 floor=9 pf=True
+B c=3 n=10 sd=5 kmax= 9 gap=0.5000 SumFrac=0.5000 #frac=1 floor=9 pf=True
+B c=3 n=10 sd=6 kmax= 8 gap=0.8333 SumFrac=0.8333 #frac=2 floor=8 pf=True
+B c=3 n=10 sd=7 kmax= 7 gap=0.6000 SumFrac=3.6000 #frac=6 floor=4 pf=True
+B c=3 n=10 sd=8 kmax= 9 gap=0.5000 SumFrac=0.5000 #frac=1 floor=9 pf=True
+B c=3 n=10 sd=9 kmax= 8 gap=0.5000 SumFrac=1.5000 #frac=3 floor=7 pf=True
+B c=3 n=12 sd=0 kmax=10 gap=0.3333 SumFrac=0.3333 #frac=1 floor=10 pf=True
+B c=3 n=12 sd=1 kmax=11 gap=0.0000 SumFrac=0.0000 #frac=0 floor=11 pf=True
+B c=3 n=12 sd=2 kmax=11 gap=0.1667 SumFrac=1.1667 #frac=2 floor=10 pf=True
+B c=3 n=12 sd=3 kmax= 9 gap=0.3333 SumFrac=0.3333 #frac=1 floor=9 pf=True
+B c=3 n=12 sd=4 kmax= 9 gap=0.6667 SumFrac=2.6667 #frac=5 floor=7 pf=True
+B c=3 n=12 sd=5 kmax=10 gap=0.2222 SumFrac=2.2222 #frac=4 floor=8 pf=True
+B c=3 n=12 sd=6 kmax=10 gap=0.5000 SumFrac=0.5000 #frac=1 floor=10 pf=True
+B c=3 n=12 sd=7 kmax=11 gap=0.0000 SumFrac=0.0000 #frac=0 floor=11 pf=True
+B c=3 n=12 sd=8 kmax=11 gap=0.0000 SumFrac=0.0000 #frac=0 floor=11 pf=True
+B c=3 n=12 sd=9 kmax=11 gap=0.3333 SumFrac=0.3333 #frac=1 floor=11 pf=True
+B c=3 n=14 sd=0 kmax=11 gap=-0.0000 SumFrac=0.0000 #frac=0 floor=11 pf=True
+B c=3 n=14 sd=1 kmax=12 gap=0.6000 SumFrac=1.6000 #frac=3 floor=11 pf=True
+B c=3 n=14 sd=2 kmax=12 gap=0.3333 SumFrac=0.3333 #frac=1 floor=12 pf=True
+B c=3 n=14 sd=3 kmax=12 gap=0.0000 SumFrac=0.0000 #frac=0 floor=12 pf=True
+B c=3 n=14 sd=4 kmax=12 gap=0.1667 SumFrac=1.1667 #frac=2 floor=11 pf=True
+B c=3 n=14 sd=5 kmax=11 gap=0.2500 SumFrac=3.2500 #frac=6 floor=8 pf=True
+B c=3 n=14 sd=6 kmax=12 gap=0.0000 SumFrac=0.0000 #frac=0 floor=12 pf=True
+B c=3 n=14 sd=7 kmax=12 gap=-0.0000 SumFrac=0.0000 #frac=0 floor=12 pf=True
+B c=3 n=14 sd=8 kmax=12 gap=0.3333 SumFrac=1.3333 #frac=3 floor=11 pf=True
+B c=3 n=14 sd=9 kmax=13 gap=0.5000 SumFrac=0.5000 #frac=1 floor=13 pf=True
+B c=4 n=12 sd=0 kmax= 8 gap=0.5000 SumFrac=4.5000 #frac=8 floor=4 pf=True
+B c=4 n=12 sd=1 kmax=11 gap=0.0000 SumFrac=0.0000 #frac=0 floor=11 pf=True
+B c=4 n=12 sd=2 kmax= 9 gap=0.2222 SumFrac=1.2222 #frac=3 floor=8 pf=True
+B c=4 n=12 sd=3 kmax= 9 gap=0.0000 SumFrac=0.0000 #frac=0 floor=9 pf=True
+B c=4 n=12 sd=4 kmax=10 gap=0.0000 SumFrac=0.0000 #frac=0 floor=10 pf=True
+B c=4 n=12 sd=5 kmax= 9 gap=0.6111 SumFrac=4.6111 #frac=7 floor=5 pf=True
+B c=4 n=12 sd=6 kmax= 8 gap=0.8333 SumFrac=4.8333 #frac=8 floor=4 pf=True
+B c=4 n=12 sd=7 kmax= 9 gap=0.6000 SumFrac=3.6000 #frac=6 floor=6 pf=True
+B c=4 n=12 sd=8 kmax= 8 gap=0.5000 SumFrac=2.5000 #frac=5 floor=6 pf=True
+B c=4 n=12 sd=9 kmax= 9 gap=0.3333 SumFrac=3.3333 #frac=6 floor=6 pf=True
+B c=4 n=14 sd=0 kmax=11 gap=0.3333 SumFrac=0.3333 #frac=1 floor=11 pf=True
+B c=4 n=14 sd=1 kmax=10 gap=1.0000 SumFrac=3.0000 #frac=6 floor=8 pf=True
+B c=4 n=14 sd=2 kmax=11 gap=0.5000 SumFrac=0.5000 #frac=1 floor=11 pf=True
+B c=4 n=14 sd=3 kmax=11 gap=0.1667 SumFrac=4.1667 #frac=7 floor=7 pf=True
+B c=4 n=14 sd=4 kmax=11 gap=-0.0000 SumFrac=0.0000 #frac=0 floor=11 pf=True
+B c=4 n=14 sd=5 kmax=11 gap=0.5000 SumFrac=0.5000 #frac=1 floor=11 pf=True
+B c=4 n=14 sd=6 kmax=11 gap=0.3077 SumFrac=4.3077 #frac=7 floor=7 pf=True
+B c=4 n=14 sd=7 kmax=11 gap=0.3333 SumFrac=1.3333 #frac=3 floor=10 pf=True
+B c=4 n=14 sd=8 kmax=10 gap=0.1667 SumFrac=5.1667 #frac=9 floor=5 pf=True
+B c=4 n=14 sd=9 kmax=12 gap=0.3333 SumFrac=0.3333 #frac=1 floor=12 pf=True
+C c=3 n=10 sd=6 LP*=  8.833333 maxP=  8.833333 diff=0.0e+00
+C c=3 n=10 sd=7 LP*=  7.600000 maxP=  7.600000 diff=8.9e-16
+C c=3 n=12 sd=4 LP*=  9.666667 maxP=  9.666667 diff=3.6e-15
+C c=3 n=12 sd=2 LP*= 11.166667 maxP= 11.166667 diff=1.8e-15
+C c=3 n=14 sd=1 LP*= 12.600000 maxP= 12.600000 diff=0.0e+00
+C c=4 n=12 sd=0 LP*=  8.500000 maxP=  8.500000 diff=0.0e+00
+C c=4 n=14 sd=9 LP*= 12.333333 maxP= 12.333333 diff=1.8e-15
+summary: {"nA": 80, "viol_lp_ge_kmax": 0, "gap_min": -3.552713678800501e-15, "gap_max": 0.9999999999999982, "nB": 50, "floor_pf_all": true, "gap_le_sumfrac_all": true, "gap_eq_sumfrac": 29, "kmax_eq_floorset": 29, "P_exact_all": true}
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1289c_entropy_lp.json elapsed 1.1s

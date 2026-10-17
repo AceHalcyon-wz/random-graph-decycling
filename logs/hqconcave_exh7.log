@@ -1,0 +1,30 @@
+  GATE n=3  batched==brute: True
+  GATE n=4  batched==brute: True
+  GATE n=5  batched==brute: True
+  GATE n=6  batched==brute: True
+  n=3 exhaustive  8/8 graphs  viol=0  worst_margin=3.000000 [0s]
+  ==> n=3: violations=0, worst margin=3.000000 at k=1  (1.0 = boundary)
+
+  n=4 exhaustive  64/64 graphs  viol=0  worst_margin=2.250000 [0s]
+  ==> n=4: violations=0, worst margin=2.250000 at k=2  (1.0 = boundary)
+
+  n=5 exhaustive  1024/1024 graphs  viol=0  worst_margin=2.000000 [0s]
+  ==> n=5: violations=0, worst margin=2.000000 at k=2  (1.0 = boundary)
+
+  n=6 exhaustive  8192/32768 graphs  viol=0  worst_margin=1.777778 [0s]
+  n=6 exhaustive  32768/32768 graphs  viol=0  worst_margin=1.777778 [0s]
+  ==> n=6: violations=0, worst margin=1.777778 at k=3  (1.0 = boundary)
+
+  n=7 exhaustive  8192/2097152 graphs  viol=0  worst_margin=1.623377 [0s]
+  n=7 exhaustive  270336/2097152 graphs  viol=0  worst_margin=1.241379 [0s]
+  n=7 exhaustive  532480/2097152 graphs  viol=0  worst_margin=1.090909 [1s]
+  n=7 exhaustive  794624/2097152 graphs  viol=0  worst_margin=1.090909 [1s]
+  n=7 exhaustive  1056768/2097152 graphs  viol=0  worst_margin=1.090909 [2s]
+  n=7 exhaustive  1318912/2097152 graphs  viol=0  worst_margin=1.090909 [2s]
+  n=7 exhaustive  1581056/2097152 graphs  viol=0  worst_margin=1.090909 [3s]
+  n=7 exhaustive  1843200/2097152 graphs  viol=0  worst_margin=1.090909 [3s]
+  n=7 exhaustive  2097152/2097152 graphs  viol=0  worst_margin=1.090909 [3s]
+  ==> n=7: violations=0, worst margin=1.090909 at k=5  (1.0 = boundary)
+
+TOTAL violations = 0
+-> D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\verify_hqconcave_exhaustive_exh.json

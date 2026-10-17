@@ -1,0 +1,140 @@
+{
+ "n7_k4_d3": [
+  {
+   "nu": 1,
+   "sum_exact": 1734479600.0000002,
+   "sum_fact_exact": 4207325360.0,
+   "sum_fact_naive": 2880541439.9999943,
+   "n_pairs": 140,
+   "layer_ratio_exact": 2.425698958926931,
+   "layer_ratio_naive": 1.660752562324742,
+   "max_pair_ratio_exact": 2.425698958926929,
+   "max_pair_ratio_naive": 1.660752562324737
+  },
+  {
+   "nu": 2,
+   "sum_exact": 1858031280.0000002,
+   "sum_fact_exact": 5791355640.000001,
+   "sum_fact_naive": 13322504159.999994,
+   "n_pairs": 630,
+   "layer_ratio_exact": 3.116931185356578,
+   "layer_ratio_naive": 7.170225982417256,
+   "max_pair_ratio_exact": 3.1169311853565755,
+   "max_pair_ratio_naive": 7.170225982417223
+  },
+  {
+   "nu": 3,
+   "sum_exact": 100121280.00000001,
+   "sum_fact_exact": 169658160.00000003,
+   "sum_fact_naive": 9377068679.999994,
+   "n_pairs": 420,
+   "layer_ratio_exact": 1.6945264782871334,
+   "layer_ratio_naive": 93.657099469763,
+   "max_pair_ratio_exact": 1.6945264782871334,
+   "max_pair_ratio_naive": 93.6570994697626
+  },
+  {
+   "nu": 4,
+   "sum_exact": 191870.00000000032,
+   "sum_fact_exact": 191870.00000000032,
+   "sum_fact_naive": 847596959.9999962,
+   "n_pairs": 35,
+   "layer_ratio_exact": 1.0,
+   "layer_ratio_naive": 4417.558555271771,
+   "max_pair_ratio_exact": 1.0,
+   "max_pair_ratio_naive": 4417.558555271774
+  }
+ ],
+ "n7_k4_mix": [
+  {
+   "nu": 1,
+   "sum_exact": 4786834636.0,
+   "sum_fact_exact": 10700442592.0,
+   "sum_fact_naive": 7701073919.999996,
+   "n_pairs": 140,
+   "layer_ratio_exact": 2.235390065812167,
+   "layer_ratio_naive": 1.608802999394023,
+   "max_pair_ratio_exact": 2.6716071706355113,
+   "max_pair_ratio_naive": 1.7998052666052597
+  },
+  {
+   "nu": 2,
+   "sum_exact": 5747993244.0,
+   "sum_fact_exact": 15793777356.0,
+   "sum_fact_naive": 49755553920.0,
+   "n_pairs": 630,
+   "layer_ratio_exact": 2.7477028391580345,
+   "layer_ratio_naive": 8.656160821333074,
+   "max_pair_ratio_exact": 4.5751047922539545,
+   "max_pair_ratio_naive": 13.968090665231179
+  },
+  {
+   "nu": 3,
+   "sum_exact": 270362976.0,
+   "sum_fact_exact": 465874692.0,
+   "sum_fact_naive": 47239062000.000015,
+   "n_pairs": 420,
+   "layer_ratio_exact": 1.7231453022620966,
+   "layer_ratio_naive": 174.72459690634568,
+   "max_pair_ratio_exact": 2.860144093069951,
+   "max_pair_ratio_naive": 605.1761669969163
+  },
+  {
+   "nu": 4,
+   "sum_exact": 374024.99999999994,
+   "sum_fact_exact": 374024.99999999994,
+   "sum_fact_naive": 5554014528.000006,
+   "n_pairs": 35,
+   "layer_ratio_exact": 1.0,
+   "layer_ratio_naive": 14849.313623420912,
+   "max_pair_ratio_exact": 1.0,
+   "max_pair_ratio_naive": 31712.09205983891
+  }
+ ],
+ "n8_k5_d3": [
+  {
+   "nu": 2,
+   "sum_exact": 2053640529920.0002,
+   "sum_fact_exact": 10382421828800.0,
+   "sum_fact_naive": 17446910423039.994,
+   "n_pairs": 560,
+   "layer_ratio_exact": 5.055617902712725,
+   "layer_ratio_naive": 8.49560094322819,
+   "max_pair_ratio_exact": 5.055617902712725,
+   "max_pair_ratio_naive": 8.495600943228167
+  },
+  {
+   "nu": 3,
+   "sum_exact": 693028210560.0001,
+   "sum_fact_exact": 2901848832960.0005,
+   "sum_fact_naive": 54204500367359.99,
+   "n_pairs": 1680,
+   "layer_ratio_exact": 4.1872016012380895,
+   "layer_ratio_naive": 78.21398832171658,
+   "max_pair_ratio_exact": 4.187201601238091,
+   "max_pair_ratio_naive": 78.21398832171636
+  },
+  {
+   "nu": 4,
+   "sum_exact": 12671173200.000002,
+   "sum_fact_exact": 21400251600.000004,
+   "sum_fact_naive": 28557864195839.996,
+   "n_pairs": 840,
+   "layer_ratio_exact": 1.6888926749103232,
+   "layer_ratio_naive": 2253.766383355883,
+   "max_pair_ratio_exact": 1.6888926749103264,
+   "max_pair_ratio_naive": 2253.7663833558763
+  },
+  {
+   "nu": 5,
+   "sum_exact": 12048176.000000002,
+   "sum_fact_exact": 12048176.000000002,
+   "sum_fact_naive": 2041503730559.9963,
+   "n_pairs": 56,
+   "layer_ratio_exact": 1.0,
+   "layer_ratio_naive": 169445.045503983,
+   "max_pair_ratio_exact": 1.0,
+   "max_pair_ratio_naive": 169445.04550398266
+  }
+ ]
+}

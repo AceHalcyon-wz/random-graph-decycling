@@ -1,0 +1,8 @@
+{
+ "configs": 26292,
+ "fails": 0,
+ "skipped": 114426,
+ "seed": 107,
+ "nmax": 6,
+ "bad_examples": []
+}

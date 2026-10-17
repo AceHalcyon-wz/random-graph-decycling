@@ -1,0 +1,24 @@
+== R1481 type x channel crosstab (n=6, maxH=3) ==
+   ('gab', 'gab', 'sep', 'sep')   {'sg': 6494, 'S1': 997, 'S2': 997, 'none': 374, 'Tp': 118}
+   ('gab', 'ux', 'sep', 'sep')    {'sg': 2614, 'S1': 505, 'S2': 449, 'Tp': 220, 'none': 80}
+   ('gab', 'gab', 'sep', 'ga')    {'sg': 1230, 'S1': 132, 'S2': 132, 'Tp': 6, 'none': 4}
+   ('gab', 'gab', 'sep', 'gb')    {'sg': 1230, 'S2': 132, 'Tp': 6, 'S1': 132, 'none': 4}
+   ('sep', 'sep', 'gab', 'gab')   {'tm1': 760, 'tm2': 292, 'none': 16, 'S2': 8, 'S1': 8}
+   ('ga', 'gab', 'sep', 'ga')     {'sg': 314, 'Tp': 78, 'S2': 14, 'S1': 14, 'none': 6}
+   ('gb', 'gab', 'sep', 'gb')     {'Tp': 78, 'sg': 314, 'S2': 14, 'S1': 14, 'none': 6}
+   ('gab', 'gab', 'sep', 'ab')    {'sg': 160, 'S1': 16, 'none': 8, 'S2': 16}
+   ('sep', 'ga', 'gab', 'gab')    {'tm1': 158, 'tm2': 26, 'none': 4, 'S1': 4}
+   ('sep', 'gb', 'gab', 'gab')    {'tm1': 158, 'tm2': 26, 'none': 4, 'S1': 4}
+   ('sep', 'ab', 'gab', 'gab')    {'tm1': 80, 'tm2': 28, 'S1': 16}
+   ('sep', 'gb', 'sep', 'ga')     {'none': 82, 'tm1': 14}
+   ('sep', 'ga', 'sep', 'gb')     {'none': 82, 'tm1': 14}
+   ('sep', 'ux', 'ab', 'gab')     {'tm1': 76, 'none': 2}
+   ('gb', 'gab', 'sep', 'sep')    {'sg': 64, 'Tp': 2, 'S1': 5, 'S2': 5}
+   ('ga', 'gab', 'sep', 'sep')    {'sg': 64, 'Tp': 2, 'S1': 5, 'S2': 5}
+   ('sep', 'ux', 'gb', 'gab')     {'tm1': 48, 'tm2': 12, 'S1': 12, 'none': 2}
+   ('sep', 'ux', 'ga', 'gab')     {'tm1': 48, 'tm2': 12, 'S1': 12, 'none': 2}
+   ('sep', 'ux', 'gab', 'gab')    {'tm1': 48, 'tm2': 10, 'S1': 8, 'none': 2}
+   ('ab', 'gab', 'sep', 'sep')    {'Tp': 6, 'sg': 56, 'tm2': 4}
+   ('sep', 'ga', 'ga', 'gab')     {'tm2': 20, 'S2': 14, 'tm1': 2, 'none': 4, 'S1': 14}
+   ('sep', 'gb', 'gb', 'gab')     {'tm1': 2, 'tm2': 20, 'S2': 14, 'none': 4, 'S1': 14}
+   TOTAL: {'sg': 12540, 'S1': 1912, 'S2': 1800, 'none': 686, 'Tp': 516, 'tm1': 1408, 'tm2': 450}

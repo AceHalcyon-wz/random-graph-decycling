@@ -1,0 +1,34 @@
+{
+ "runs": [
+  {
+   "n": 20000,
+   "c": 3.0,
+   "seed": 1,
+   "n_core": 15454,
+   "m_core": 26554,
+   "k": 4678,
+   "mode": "high",
+   "verify_ok": true,
+   "maxcyc": 1,
+   "ncomp": 4100,
+   "ratio_n": 0.2339,
+   "ratio_core": 0.30270480134592986,
+   "seconds": 0.10236406326293945
+  },
+  {
+   "n": 100000,
+   "c": 3.0,
+   "seed": 1,
+   "n_core": 77171,
+   "m_core": 132554,
+   "k": 23473,
+   "mode": "high",
+   "verify_ok": true,
+   "maxcyc": 1,
+   "ncomp": 20554,
+   "ratio_n": 0.23473,
+   "ratio_core": 0.304168664394656,
+   "seconds": 0.5039176940917969
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 1), (0, 2))",
+    "success": true,
+    "min_delta": 3.436688565802486,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 1), (0, 3))",
+    "success": true,
+    "min_delta": 3.6968147149723443,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 1), (0, 4))",
+    "success": true,
+    "min_delta": 2.5400030246027487,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 1), (1, 2))",
+    "success": true,
+    "min_delta": 1.8500274236366892,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 2), (0, 3))",
+    "success": true,
+    "min_delta": 1.7425945987535103,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 2), (0, 4))",
+    "success": true,
+    "min_delta": 2.2332706260990847,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 2), (1, 2))",
+    "success": true,
+    "min_delta": 2.7017844824765103,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 3), (0, 4))",
+    "success": true,
+    "min_delta": 2.0199807937129712,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 3), (1, 2))",
+    "success": true,
+    "min_delta": 0.3425937159376673,
+    "best_k": 4
+  },
+  {
+    "graph": "K5",
+    "edge_pair": "((0, 4), (1, 2))",
+    "success": true,
+    "min_delta": 0.36994907335224525,
+    "best_k": 4
+  },
+  {
+    "graph": "K5+hang",
+    "edge_pair": "((0, 1), (0, 2))",
+    "success": true,
+    "min_delta": 25.741870684569903,
+    "best_k": 5
+  },
+  {
+    "graph": "K5+C4_separate",
+    "edge_pair": "((0, 1), (0, 2))",
+    "success": true,
+    "min_delta": 462.1812554928629,
+    "best_k": 8
+  },
+  {
+    "graph": "W6",
+    "edge_pair": "((0, 1), (0, 2))",
+    "success": true,
+    "min_delta": 5.796675592735511,
+    "best_k": 5
+  }
+]

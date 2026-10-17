@@ -1,0 +1,65 @@
+{
+ "violations_total": 3920,
+ "worst": {
+  "n": 8,
+  "margin": 0.6000000238418579,
+  "k": 5,
+  "mask": 48381950
+ },
+ "per_n": {
+  "3": {
+   "mode": "exh",
+   "scope": "exhaustive all 2^3 graphs",
+   "violations": 0,
+   "worst_margin": 3.0,
+   "worst_k": 1,
+   "worst_graph_mask": 0,
+   "secs": 0.0001780986785888672
+  },
+  "4": {
+   "mode": "exh",
+   "scope": "exhaustive all 2^6 graphs",
+   "violations": 0,
+   "worst_margin": 2.25,
+   "worst_k": 2,
+   "worst_graph_mask": 0,
+   "secs": 0.0001347064971923828
+  },
+  "5": {
+   "mode": "exh",
+   "scope": "exhaustive all 2^10 graphs",
+   "violations": 0,
+   "worst_margin": 2.0,
+   "worst_k": 2,
+   "worst_graph_mask": 0,
+   "secs": 0.0005819797515869141
+  },
+  "6": {
+   "mode": "exh",
+   "scope": "exhaustive all 2^15 graphs",
+   "violations": 0,
+   "worst_margin": 1.7777777910232544,
+   "worst_k": 3,
+   "worst_graph_mask": 0,
+   "secs": 0.026871204376220703
+  },
+  "7": {
+   "mode": "exh",
+   "scope": "exhaustive all 2^21 graphs",
+   "violations": 0,
+   "worst_margin": 1.0909091234207153,
+   "worst_k": 5,
+   "worst_graph_mask": 377983,
+   "secs": 3.19966459274292
+  },
+  "8": {
+   "mode": "exh",
+   "scope": "exhaustive all 2^28 graphs",
+   "violations": 3920,
+   "worst_margin": 0.6000000238418579,
+   "worst_k": 5,
+   "worst_graph_mask": 48381950,
+   "secs": 681.1729025840759
+  }
+ }
+}

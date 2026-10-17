@@ -1,0 +1,154 @@
+{
+ "gate": "R1292b",
+ "part1_simplify": {
+  "total": 400,
+  "pass": 400,
+  "fails": []
+ },
+ "part2_breakpoint": {
+  "original_graph": {
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "e": 2
+  },
+  "original_C_all_positive": true,
+  "original_C": [
+   {
+    "g": 0,
+    "g_endpoints": [
+     0,
+     1
+    ],
+    "C": "84"
+   },
+   {
+    "g": 1,
+    "g_endpoints": [
+     1,
+     2
+    ],
+    "C": "476/9"
+   },
+   {
+    "g": 3,
+    "g_endpoints": [
+     3,
+     2
+    ],
+    "C": "51"
+   },
+   {
+    "g": 4,
+    "g_endpoints": [
+     1,
+     2
+    ],
+    "C": "266/9"
+   },
+   {
+    "g": 5,
+    "g_endpoints": [
+     0,
+     3
+    ],
+    "C": "549/4"
+   }
+  ],
+  "simplified": {
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "e": 1,
+   "steps": 1,
+   "weights": [
+    "3",
+    "1",
+    "6",
+    "7/3",
+    "9/2"
+   ]
+  },
+  "simplified_C": [
+   {
+    "g": 0,
+    "g_endpoints": [
+     0,
+     1
+    ],
+    "C": "84"
+   },
+   {
+    "g": 2,
+    "g_endpoints": [
+     3,
+     2
+    ],
+    "C": "51"
+   },
+   {
+    "g": 3,
+    "g_endpoints": [
+     0,
+     3
+    ],
+    "C": "549/4"
+   },
+   {
+    "g": 4,
+    "g_endpoints": [
+     1,
+     2
+    ],
+    "C": "686/9"
+   }
+  ],
+  "simplified_has_good_g": false,
+  "simplified_C_all_positive": true,
+  "simplified_X": "-637/2",
+  "good_g": []
+ },
+ "overall": true
+}

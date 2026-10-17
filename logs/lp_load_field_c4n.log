@@ -1,0 +1,11 @@
+c=4.0 n=1600 sd=0 LP*=1262.069 dens=0.78879 1-th=0.78711 floor=0.73676 tax=0.05203 sat=0.527 t=15.8s
+c=4.0 n=1600 sd=1 LP*=1263.604 dens=0.78975 1-th=0.78711 floor=0.74233 tax=0.04742 sat=0.536 t=31.5s
+c=4.0 n=1600 sd=2 LP*=1246.773 dens=0.77923 1-th=0.78711 floor=0.73074 tax=0.04849 sat=0.558 t=44.9s
+c=4.0 n=1600 sd=3 LP*=1247.406 dens=0.77963 1-th=0.78711 floor=0.73026 tax=0.04937 sat=0.551 t=58.4s
+c=4.0 n=1600 sd=4 LP*=1260.000 dens=0.78750 1-th=0.78711 floor=0.73837 tax=0.04913 sat=0.541 t=71.0s
+c=4.0 n=1600 sd=5 LP*=1273.333 dens=0.79583 1-th=0.78711 floor=0.74280 tax=0.05304 sat=0.493 t=84.2s
+c=4.0 n=1600 sd=6 LP*=1267.708 dens=0.79232 1-th=0.78711 floor=0.74245 tax=0.04987 sat=0.526 t=97.0s
+c=4.0 n=1600 sd=7 LP*=1269.277 dens=0.79330 1-th=0.78711 floor=0.74513 tax=0.04817 sat=0.526 t=109.3s
+c=4.0 n=1600 sd=8 LP*=1261.083 dens=0.78818 1-th=0.78711 floor=0.73720 tax=0.05098 sat=0.528 t=123.3s
+c=4.0 n=1600 sd=9 LP*=1265.383 dens=0.79086 1-th=0.78711 floor=0.74138 tax=0.04948 sat=0.530 t=139.5s
+saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\lp_load_field_c4n.json

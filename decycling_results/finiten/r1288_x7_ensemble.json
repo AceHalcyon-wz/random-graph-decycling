@@ -1,0 +1,61 @@
+{
+ "round": "R1288",
+ "date": "2026-10-07",
+ "c": 3.0,
+ "M1": [
+  {
+   "N": 12,
+   "seeds": 40,
+   "mean_fN_over_N": 0.8416666666666667,
+   "mean_blocks_over_N": 0.9833333333333334,
+   "mean_Y": 1.7,
+   "max_Y": 3,
+   "min_Y": 1,
+   "frac_Y_zero": 0.0
+  },
+  {
+   "N": 14,
+   "seeds": 40,
+   "mean_fN_over_N": 0.8607142857142858,
+   "mean_blocks_over_N": 0.9803571428571428,
+   "mean_Y": 1.675,
+   "max_Y": 3,
+   "min_Y": 0,
+   "frac_Y_zero": 0.025
+  },
+  {
+   "N": 16,
+   "seeds": 40,
+   "mean_fN_over_N": 0.865625,
+   "mean_blocks_over_N": 0.9828125,
+   "mean_Y": 1.875,
+   "max_Y": 3,
+   "min_Y": 0,
+   "frac_Y_zero": 0.05
+  }
+ ],
+ "M2": [
+  {
+   "m": 6,
+   "N": 16,
+   "mean_f_dense_over_m": 0.8666666666666667,
+   "mean_f_sparse_over_m": 0.9944444444444445,
+   "conv_defect": 0.12777777777777777
+  },
+  {
+   "m": 8,
+   "N": 16,
+   "mean_f_dense_over_m": 0.8489583333333334,
+   "mean_f_sparse_over_m": 0.9885416666666667,
+   "conv_defect": 0.13958333333333328
+  }
+ ],
+ "M3": [
+  {
+   "m": 8,
+   "mean_f_m_over_m": 0.8479166666666667,
+   "mean_f_2m_over_2m": 0.8671875,
+   "deficit_per_vertex": 0.019270833333333348
+  }
+ ]
+}

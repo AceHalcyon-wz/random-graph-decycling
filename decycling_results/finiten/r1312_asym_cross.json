@@ -1,0 +1,15 @@
+{
+ "round": "R1312v2",
+ "total": 1689,
+ "Lp_neg": 176,
+ "stats": {
+  "no_constraint": 1513,
+  "safe_above": 176,
+  "flagged": 0,
+  "exact_zero": 0
+ },
+ "gap_distribution": {
+  "1": 176
+ },
+ "flags": []
+}
