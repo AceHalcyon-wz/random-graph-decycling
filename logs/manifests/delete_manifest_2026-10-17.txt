@@ -15,3 +15,11 @@
 
 [3] 目录改名（非删除）
     .tmp_refs/ → openai_math_survey/（文档 §附录 G/H 长期引用后者名称；3 文件 / 1,113,202 B）
+
+=== 执行回填（2026-10-17） ===
+[1] 完成：__pycache__ 11 → 0，*.pyc 118 → 0。
+[2] 完成：sha256 759070d63d05… 两处一致；随机图去环数.md 现为 1,567 行 / 236,229 B 的单一权威版；
+    编年体存档 logs/backups/decycling_chronological_2026-10-17.md 保留。
+[3] 完成：.tmp_refs/ → openai_math_survey/（3 文件 + INDEX.md）。
+[附] README 去重：196 行逐会话变更史迁 logs/notes/README_changelog_2026-09-07_2026-10-17.md（27,122 B）。
+[附] git 基线提交 b8a7ae4（2,239 文件）；.workbuddy/ 与 LaTeX/.mimosa/ 已排除索引。

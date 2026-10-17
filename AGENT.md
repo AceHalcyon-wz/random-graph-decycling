@@ -202,7 +202,7 @@ Windows 11 25H2、锐龙 7-H255（8 核 16 线程）、RTX 5060 Laptop 8 GB、24
 
 ### 6.2 代码分层与留档
 
-`decycling/`（建模求解，**唯一实现源**）← `pipelines/`（数值计算，只依赖 decycling，不反向依赖 research）；`research/`（探索留档，可依赖 decycling）；结果一律经 `decycling.paths.out` 落 `decycling_results/` 主题子目录；**验证有效的新机制必下沉 `decycling/`，留档脚本改薄封装转发**。轮次产物唯一载体 = 附录 A 台账（每 R 一行），持久教训 = 附录 B，数值 = §1 与落盘 JSON。**仓库纪律（harness H7；源：#23 / #56）**：① 一次性迁移 / 同步 / 调试脚本**用完即删**（不得留仓成孤儿）；② `tools/` 只放**常驻工程工具**（临时脚本一律不放）；③ 删除制度：先写清单再删（`logs/delete_manifest_*.txt`）并**回填执行结果**。
+`decycling/`（建模求解，**唯一实现源**）← `pipelines/`（数值计算，只依赖 decycling，不反向依赖 research）；`research/`（探索留档，可依赖 decycling）；结果一律经 `decycling.paths.out` 落 `decycling_results/` 主题子目录；**验证有效的新机制必下沉 `decycling/`，留档脚本改薄封装转发**。轮次产物唯一载体 = 附录 A 台账（每 R 一行），持久教训 = 附录 B，数值 = §1 与落盘 JSON。**仓库纪律（harness H7；源：#23 / #56）**：① 一次性迁移 / 同步 / 调试脚本**用完即删**（不得留仓成孤儿）；② `tools/` 只放**常驻工程工具**（临时脚本一律不放）；③ 删除制度：先写清单再删（`logs/manifests/delete_manifest_*.txt`）并**回填执行结果**。
 
 ### 6.3 文献策略与引用卫生
 
