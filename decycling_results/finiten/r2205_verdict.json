@@ -1,0 +1,552 @@
+{
+ "title": "R2205 adversarial verdict on the ZCS Markov step",
+ "criterion": "ZCS needs (1/n) log E[D_G(e^beta*)] <= 2 beta* kappa_q; E[D]=sum_k R^{2k} E[N_k^2].",
+ "verdict": "if (1/n) log (E[N_k^2]/E[N_k]^2) is positive and Theta(1) in n, the unconditioned second moment dominates and the ZCS Markov step FAILS; the equal-size constraint does not restrict overlap",
+ "summary": {
+  "cases": 12,
+  "worst_by_n": {
+   "3": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.02895795388128041,
+    0.19085783574839904,
+    0.0
+   ],
+   "5": [
+    0.042175440701979,
+    0.2139997941852206,
+    0.7036736761302392
+   ],
+   "6": [
+    0.049531727135529634,
+    0.22442778586344533,
+    0.617009311604632
+   ]
+  },
+  "conditioned_by_n": {
+   "3": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.02895795388128041,
+    0.19085783574839904,
+    0.0
+   ],
+   "5": [
+    0.042175440701979,
+    0.2139997941852206,
+    0.7036736761302392
+   ],
+   "6": [
+    0.049531727135529634,
+    0.22442778586344533,
+    0.617009311604632
+   ]
+  }
+ },
+ "results": [
+  {
+   "n": 3,
+   "c": 2,
+   "graphs": 8,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 3.0,
+     "E_Nk2": 9.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 3.0,
+     "E_Nk2": 9.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    }
+   ],
+   "worst_log_ratio_per_n": 0.0,
+   "worst_conditioned_log_ratio_per_n": 0.0
+  },
+  {
+   "n": 3,
+   "c": 3,
+   "graphs": 8,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 3.0,
+     "E_Nk2": 9.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 3.0,
+     "E_Nk2": 9.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    }
+   ],
+   "worst_log_ratio_per_n": 0.0,
+   "worst_conditioned_log_ratio_per_n": 0.0
+  },
+  {
+   "n": 3,
+   "c": 4,
+   "graphs": 8,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 3.0,
+     "E_Nk2": 9.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 3.0,
+     "E_Nk2": 9.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    }
+   ],
+   "worst_log_ratio_per_n": 0.0,
+   "worst_conditioned_log_ratio_per_n": 0.0
+  },
+  {
+   "n": 4,
+   "c": 2,
+   "graphs": 64,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 4.0,
+     "E_Nk2": 16.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 6.0,
+     "E_Nk2": 36.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 4.0,
+     "E_Nk2": 16.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 0.890625,
+     "E_Nk2": 0.890625,
+     "log_ratio_per_n": 0.02895795388128041
+    }
+   ],
+   "worst_log_ratio_per_n": 0.02895795388128041,
+   "worst_conditioned_log_ratio_per_n": 0.02895795388128041
+  },
+  {
+   "n": 4,
+   "c": 3,
+   "graphs": 64,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 4.0,
+     "E_Nk2": 16.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 6.0,
+     "E_Nk2": 36.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 4.0,
+     "E_Nk2": 16.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 0.466064453125,
+     "E_Nk2": 0.466064453125,
+     "log_ratio_per_n": 0.19085783574839904
+    }
+   ],
+   "worst_log_ratio_per_n": 0.19085783574839904,
+   "worst_conditioned_log_ratio_per_n": 0.19085783574839904
+  },
+  {
+   "n": 4,
+   "c": 4,
+   "graphs": 64,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 4.0,
+     "E_Nk2": 16.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 6.0,
+     "E_Nk2": 36.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 4.0,
+     "E_Nk2": 16.0,
+     "log_ratio_per_n": 0.0
+    }
+   ],
+   "worst_log_ratio_per_n": 0.0,
+   "worst_conditioned_log_ratio_per_n": 0.0
+  },
+  {
+   "n": 5,
+   "c": 2,
+   "graphs": 1024,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 5.0,
+     "E_Nk2": 25.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 10.0,
+     "E_Nk2": 100.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 10.0,
+     "E_Nk2": 100.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 4.7952,
+     "E_Nk2": 23.33899008,
+     "log_ratio_per_n": 0.0029789041677674467
+    },
+    {
+     "k": 5,
+     "E_Nk": 0.8098735104,
+     "E_Nk2": 0.8098735104,
+     "log_ratio_per_n": 0.042175440701979
+    }
+   ],
+   "worst_log_ratio_per_n": 0.042175440701979,
+   "worst_conditioned_log_ratio_per_n": 0.042175440701979
+  },
+  {
+   "n": 5,
+   "c": 3,
+   "graphs": 1024,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 5.0,
+     "E_Nk2": 25.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 10.0,
+     "E_Nk2": 100.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 10.0,
+     "E_Nk2": 100.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 3.8336,
+     "E_Nk2": 16.71949312,
+     "log_ratio_per_n": 0.02579333448193441
+    },
+    {
+     "k": 5,
+     "E_Nk": 0.3430088704,
+     "E_Nk2": 0.3430088704,
+     "log_ratio_per_n": 0.2139997941852206
+    }
+   ],
+   "worst_log_ratio_per_n": 0.2139997941852206,
+   "worst_conditioned_log_ratio_per_n": 0.2139997941852206
+  },
+  {
+   "n": 5,
+   "c": 4,
+   "graphs": 1024,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 5.0,
+     "E_Nk2": 25.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 10.0,
+     "E_Nk2": 100.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 10.0,
+     "E_Nk2": 100.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 1.7232,
+     "E_Nk2": 5.74290176,
+     "log_ratio_per_n": 0.1319197121707474
+    },
+    {
+     "k": 5,
+     "E_Nk": 0.0296477696,
+     "E_Nk2": 0.0296477696,
+     "log_ratio_per_n": 0.7036736761302392
+    }
+   ],
+   "worst_log_ratio_per_n": 0.7036736761302392,
+   "worst_conditioned_log_ratio_per_n": 0.7036736761302392
+  },
+  {
+   "n": 6,
+   "c": 2,
+   "graphs": 32768,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 6.0,
+     "E_Nk2": 36.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 15.0,
+     "E_Nk2": 225.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 20.0,
+     "E_Nk2": 400.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 14.732510288065845,
+     "E_Nk2": 217.6406035665295,
+     "log_ratio_per_n": 0.0004553037898234597
+    },
+    {
+     "k": 5,
+     "E_Nk": 5.443072702331961,
+     "E_Nk2": 30.983292595038773,
+     "log_ratio_per_n": 0.007460106310138013
+    },
+    {
+     "k": 6,
+     "E_Nk": 0.7429025778757922,
+     "E_Nk2": 0.7429025778757922,
+     "log_ratio_per_n": 0.049531727135529634
+    }
+   ],
+   "worst_log_ratio_per_n": 0.049531727135529634,
+   "worst_conditioned_log_ratio_per_n": 0.049531727135529634
+  },
+  {
+   "n": 6,
+   "c": 3,
+   "graphs": 32768,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 6.0,
+     "E_Nk2": 36.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 15.0,
+     "E_Nk2": 225.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 20.0,
+     "E_Nk2": 400.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 13.359375,
+     "E_Nk2": 183.5009765625,
+     "log_ratio_per_n": 0.0046305363654620185
+    },
+    {
+     "k": 5,
+     "E_Nk": 3.5625,
+     "E_Nk2": 17.086669921875,
+     "log_ratio_per_n": 0.04956225526497782
+    },
+    {
+     "k": 6,
+     "E_Nk": 0.2601318359375,
+     "E_Nk2": 0.2601318359375,
+     "log_ratio_per_n": 0.22442778586344533
+    }
+   ],
+   "worst_log_ratio_per_n": 0.22442778586344533,
+   "worst_conditioned_log_ratio_per_n": 0.22442778586344533
+  },
+  {
+   "n": 6,
+   "c": 4,
+   "graphs": 32768,
+   "layers": [
+    {
+     "k": 0,
+     "E_Nk": 1.0,
+     "E_Nk2": 1.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 1,
+     "E_Nk": 6.0,
+     "E_Nk2": 36.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 2,
+     "E_Nk": 15.0,
+     "E_Nk2": 225.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 3,
+     "E_Nk": 20.0,
+     "E_Nk2": 400.0,
+     "log_ratio_per_n": 0.0
+    },
+    {
+     "k": 4,
+     "E_Nk": 9.732510288065845,
+     "E_Nk2": 109.70050297210791,
+     "log_ratio_per_n": 0.02446837284631634
+    },
+    {
+     "k": 5,
+     "E_Nk": 1.1812223746380126,
+     "E_Nk2": 4.0971246102577705,
+     "log_ratio_per_n": 0.17953096451630887
+    },
+    {
+     "k": 6,
+     "E_Nk": 0.0246727503356179,
+     "E_Nk2": 0.0246727503356179,
+     "log_ratio_per_n": 0.617009311604632
+    }
+   ],
+   "worst_log_ratio_per_n": 0.617009311604632,
+   "worst_conditioned_log_ratio_per_n": 0.617009311604632
+  }
+ ]
+}

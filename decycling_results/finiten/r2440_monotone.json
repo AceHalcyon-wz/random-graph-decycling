@@ -1,0 +1,9 @@
+{
+ "trials": 400,
+ "monotone_value": 400,
+ "monotone_coeff": 400,
+ "viol_value": 0,
+ "viol_coeff": 0,
+ "viol_value_examples": [],
+ "viol_coeff_examples": []
+}

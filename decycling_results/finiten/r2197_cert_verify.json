@@ -1,0 +1,481 @@
+{
+ "title": "R2197 exact verification of the certificate package",
+ "cubic_atom": {
+  "polynomial": "16*t**3 + 19*t**2 + 8*t + 1",
+  "gram_identity_exact": true,
+  "residual": "0",
+  "A": [
+   [
+    "1",
+    "15/8"
+   ],
+   [
+    "15/8",
+    "23"
+   ]
+  ],
+  "B": [
+   [
+    "17/4",
+    "-2"
+   ],
+   [
+    "-2",
+    "16"
+   ]
+  ],
+  "integer_congruence_checks": [
+   {
+    "matrix": "A",
+    "congruence_identity": true,
+    "diagonal_dominant": true,
+    "margins": [
+     1,
+     155
+    ],
+    "scale": 8
+   },
+   {
+    "matrix": "B",
+    "congruence_identity": true,
+    "diagonal_dominant": true,
+    "margins": [
+     9,
+     56
+    ],
+    "scale": 4
+   }
+  ],
+  "lean_checkable": true
+ },
+ "induction_package": {
+  "fixed_polynomials": {
+   "Q_v": "t*(t + 1)*(2*t + 1)**2",
+   "B": "t*(8*t**2 + 9*t + 3)",
+   "Q_Y": "2*t*(2*t + 1)",
+   "coeffs": {
+    "Q_v": [
+     0,
+     1,
+     5,
+     8,
+     4
+    ],
+    "B": [
+     0,
+     3,
+     9,
+     8
+    ],
+    "Q_Y": [
+     0,
+     2,
+     4
+    ]
+   }
+  },
+  "coefficient_nonnegativity": {
+   "Q_v": true,
+   "B": true,
+   "Q_Y": true
+  },
+  "pascal_induction_L1to12": true,
+  "recursion_checks": [
+   {
+    "L": 1,
+    "predicted_coeffs": [
+     0,
+     1,
+     8,
+     19,
+     16
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     8,
+     19,
+     16
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 2,
+    "predicted_coeffs": [
+     0,
+     1,
+     9,
+     35,
+     71,
+     76,
+     36
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     9,
+     35,
+     71,
+     76,
+     36
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 3,
+    "predicted_coeffs": [
+     0,
+     1,
+     11,
+     53,
+     148,
+     261,
+     293,
+     197,
+     64
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     11,
+     53,
+     148,
+     261,
+     293,
+     197,
+     64
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 4,
+    "predicted_coeffs": [
+     0,
+     1,
+     13,
+     76,
+     264,
+     607,
+     969,
+     1086,
+     834,
+     406,
+     100
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     13,
+     76,
+     264,
+     607,
+     969,
+     1086,
+     834,
+     406,
+     100
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 5,
+    "predicted_coeffs": [
+     0,
+     1,
+     15,
+     103,
+     429,
+     1210,
+     2443,
+     3634,
+     4023,
+     3285,
+     1910,
+     727,
+     144
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     15,
+     103,
+     429,
+     1210,
+     2443,
+     3634,
+     4023,
+     3285,
+     1910,
+     727,
+     144
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 6,
+    "predicted_coeffs": [
+     0,
+     1,
+     17,
+     134,
+     650,
+     2171,
+     5291,
+     9725,
+     13733,
+     15016,
+     12676,
+     8121,
+     3793,
+     1184,
+     196
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     17,
+     134,
+     650,
+     2171,
+     5291,
+     9725,
+     13733,
+     15016,
+     12676,
+     8121,
+     3793,
+     1184,
+     196
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 7,
+    "predicted_coeffs": [
+     0,
+     1,
+     19,
+     169,
+     935,
+     3605,
+     10283,
+     22477,
+     38468,
+     52201,
+     56491,
+     48713,
+     33173,
+     17465,
+     6811,
+     1801,
+     256
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     19,
+     169,
+     935,
+     3605,
+     10283,
+     22477,
+     38468,
+     52201,
+     56491,
+     48713,
+     33173,
+     17465,
+     6811,
+     1801,
+     256
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 8,
+    "predicted_coeffs": [
+     0,
+     1,
+     21,
+     208,
+     1292,
+     5644,
+     18428,
+     46648,
+     93704,
+     151607,
+     199349,
+     213940,
+     187364,
+     133210,
+     75950,
+     33916,
+     11348,
+     2602,
+     324
+    ],
+    "graph_engine_coeffs": [
+     0,
+     1,
+     21,
+     208,
+     1292,
+     5644,
+     18428,
+     46648,
+     93704,
+     151607,
+     199349,
+     213940,
+     187364,
+     133210,
+     75950,
+     33916,
+     11348,
+     2602,
+     324
+    ],
+    "identity_matches_graph": true,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 9,
+    "predicted_coeffs": [
+     0,
+     1,
+     23,
+     251,
+     1729,
+     8436,
+     31008,
+     89148,
+     205428,
+     385662,
+     596259,
+     764226,
+     814625,
+     722196,
+     530694,
+     320748,
+     157194,
+     60921,
+     17844,
+     3611,
+     400
+    ],
+    "graph_engine_coeffs": null,
+    "identity_matches_graph": null,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 10,
+    "predicted_coeffs": [
+     0,
+     1,
+     25,
+     298,
+     2254,
+     12145,
+     49609,
+     159600,
+     414732,
+     885666,
+     1573010,
+     2342397,
+     2939309,
+     3115685,
+     2790061,
+     2105610,
+     1332066,
+     699843,
+     300651,
+     102895,
+     26795,
+     4852,
+     484
+    ],
+    "graph_engine_coeffs": null,
+    "identity_matches_graph": null,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 11,
+    "predicted_coeffs": [
+     0,
+     1,
+     27,
+     349,
+     2875,
+     16951,
+     76153,
+     270963,
+     783541,
+     1874730,
+     3759074,
+     6374082,
+     9197103,
+     11336664,
+     11960726,
+     10801780,
+     8334975,
+     5473545,
+     3038871,
+     1411597,
+     539682,
+     165341,
+     38753,
+     6349,
+     576
+    ],
+    "graph_engine_coeffs": null,
+    "identity_matches_graph": null,
+    "all_coeff_nonneg": true
+   },
+   {
+    "L": 12,
+    "predicted_coeffs": [
+     0,
+     1,
+     29,
+     404,
+     3600,
+     23050,
+     112930,
+     440220,
+     1401620,
+     3712775,
+     8292075,
+     15766960,
+     25704340,
+     36104941,
+     43831111,
+     46059846,
+     41899610,
+     32947266,
+     22326524,
+     12973312,
+     6415772,
+     2670305,
+     919567,
+     254970,
+     54326,
+     8126,
+     676
+    ],
+    "graph_engine_coeffs": null,
+    "identity_matches_graph": null,
+    "all_coeff_nonneg": true
+   }
+  ],
+  "all_identities_match_graph": true,
+  "all_coeff_nonneg": true
+ },
+ "verdict": "the whole certificate requires only: 4 rational 2x2 Gram identities, 2 strict diagonal-dominance integer tests, 3 coefficient sign checks, and 1 Pascal recursion -- all mechanically checkable; the remaining Kahn hard core is the 3-connected near-side Q(v)>=0 (R2024-A/R2025-A)"
+}

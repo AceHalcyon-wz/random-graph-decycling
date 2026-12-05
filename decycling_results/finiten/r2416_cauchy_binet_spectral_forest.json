@@ -1,0 +1,3197 @@
+{
+ "meta": {
+  "claim": "R2416-A",
+  "exact": "sympy + Fraction",
+  "float": "eigenvalue display only"
+ },
+ "aggregate": {
+  "S1_symbolic_residual_zero": 80,
+  "S2_all_minors_ok": 80,
+  "S3_eps0_ok": 80,
+  "S4_spectral_sum_log_check": 80
+ },
+ "control": {
+  "CORRECT_S1_principal_minor": {
+   "pass": 80,
+   "total": 80,
+   "accepted": true
+  },
+  "CORRECT_S2_all_minors": {
+   "pass": 80,
+   "total": 80,
+   "accepted": true
+  },
+  "CORRECT_S3_eps0": {
+   "pass": 80,
+   "total": 80,
+   "accepted": true
+  },
+  "CORRECT_deficit_is_polynomial": {
+   "pass": 80,
+   "total": 80,
+   "accepted": true
+  },
+  "CORRECT_pf_N0_one": {
+   "pass": 80,
+   "total": 80,
+   "accepted": true
+  },
+  "WRONG_S1_lacks_eps_term": {
+   "pass": 0,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_S2_without_out_degree": {
+   "pass": 0,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_S3_det_zero_always": {
+   "pass": 0,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_deficit_all_positive": {
+   "pass": 9,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_deficit_all_negative": {
+   "pass": 28,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_spectral_sum_wrong": {
+   "pass": 0,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_pf_K_zero": {
+   "pass": 0,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_pf_N0_zero": {
+   "pass": 0,
+   "total": 80,
+   "accepted": false
+  },
+  "WRONG_deficit_empty": {
+   "pass": 0,
+   "total": 80,
+   "accepted": false
+  }
+ },
+ "control_verdict": {
+  "accept_correct": 5,
+  "n_correct": 5,
+  "reject_wrong": 9,
+  "n_wrong": 9
+ },
+ "records": [
+  {
+   "n": 3,
+   "m": 0,
+   "edges": [],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -3,
+    -3,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 3,
+   "m": 1,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -3,
+    -1,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 3,
+   "m": 1,
+   "edges": [
+    [
+     0,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -3,
+    -1,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 3,
+   "m": 1,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -3,
+    -1,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 3,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    1,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 3,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    1,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 3,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    1,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 3,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    6,
+    3,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "K": 3
+  },
+  {
+   "n": 4,
+   "m": 0,
+   "edges": [],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -6,
+    -4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 1,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -6,
+    -2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 1,
+   "edges": [
+    [
+     0,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -6,
+    -2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 1,
+   "edges": [
+    [
+     0,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -6,
+    -2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 1,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -6,
+    -2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 1,
+   "edges": [
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -6,
+    -2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 1,
+   "edges": [
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -6,
+    -2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -2,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -2,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -2,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    -3,
+    0,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    4,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -4,
+    3,
+    2,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    12,
+    14,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    12,
+    14,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    12,
+    14,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    8,
+    13,
+    4,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    28,
+    26,
+    6,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    28,
+    26,
+    6,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    28,
+    26,
+    6,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    28,
+    26,
+    6,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    28,
+    26,
+    6,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    28,
+    26,
+    6,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 4,
+   "m": 6,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    60,
+    42,
+    8,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 5,
+   "m": 0,
+   "edges": [],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -5,
+    -10,
+    -10,
+    -5,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5
+  },
+  {
+   "n": 5,
+   "m": 1,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    -5,
+    -10,
+    -10,
+    -3,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": false,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    10,
+    11,
+    3,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5
+  },
+  {
+   "n": 5,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    10,
+    34,
+    24,
+    5,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5
+  },
+  {
+   "n": 5,
+   "m": 10,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    625,
+    490,
+    140,
+    15,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    0,
+    0
+   ],
+   "K": 3
+  },
+  {
+   "n": 5,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    20,
+    40,
+    25,
+    5,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5
+  },
+  {
+   "n": 5,
+   "m": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    -1,
+    0,
+    6,
+    8,
+    3,
+    0
+   ],
+   "S4_deficit_has_negative": true,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5
+  },
+  {
+   "n": 5,
+   "m": 6,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "S1_symbolic_residual_zero": true,
+   "S2_all_minors_ok": true,
+   "S3_eps0_ok": true,
+   "S4_deficit_coeffs": [
+    40,
+    74,
+    40,
+    7,
+    0
+   ],
+   "S4_deficit_has_negative": false,
+   "S4_deficit_has_positive": true,
+   "S4_spectral_sum_log_check": true,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    0
+   ],
+   "K": 4
+  }
+ ]
+}

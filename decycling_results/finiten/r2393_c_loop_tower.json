@@ -1,0 +1,541 @@
+{
+ "meta": {
+  "task": "R2393 (C): loop tower first layer on K4 / Theta(2,2,2)",
+  "precision": "exact sympy / full 2^m enumeration / mpmath 60 dps",
+  "honesty": "no claim on (U) or P1a; numeric agreement is verified by exact gauge identity, not taken as proof",
+  "definitions": "generalized loop = edge subset with every vertex degree 0 or >=2; L1 = all degrees exactly 2; L2 = some degree >=3 (branching)"
+ },
+ "C1": {
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "rows": [
+    {
+     "lambda": 1,
+     "LS_exact": "0.98878011997285826750763",
+     "two_gauge_ZB_rel": "0.0",
+     "loop_series_sum": "0.98878011997285826750763",
+     "C1_residual": "4.45490106203884481960176e-58",
+     "gauge_identity_residual": "6.22301527786114170714406e-61",
+     "n_legal_configs_checked": 25,
+     "n_generalized_loops": 15,
+     "loop_census_by(edges,branch_vertices)": {
+      "(3, 0)": 4,
+      "(4, 0)": 3,
+      "(5, 2)": 6,
+      "(6, 4)": 1
+     },
+     "L1_simple_cycle_sum": "-0.0312420357386335248065032",
+     "L2_branched_sum": "0.0200221557114917923141335",
+     "L1_only_residual": "0.0200221557114917923141335",
+     "sign_L1": "-",
+     "sign_LS_minus_1": "-",
+     "L1_sign_wrong": false,
+     "rank1_truncated_LS": "1.02473109124650229010876",
+     "rank1_residual": "-0.0359509712736440226011307",
+     "rank1_sign_wrong": true,
+     "wrong_gauge_LS": "0.98878011997285826750763"
+    },
+    {
+     "lambda": 2,
+     "LS_exact": "1.05255471074233096285678",
+     "two_gauge_ZB_rel": "0.0",
+     "loop_series_sum": "1.05255471074233096285678",
+     "C1_residual": "-4.66726145839585628035805e-61",
+     "gauge_identity_residual": "6.22301527786114170714406e-61",
+     "n_legal_configs_checked": 25,
+     "n_generalized_loops": 15,
+     "loop_census_by(edges,branch_vertices)": {
+      "(3, 0)": 4,
+      "(4, 0)": 3,
+      "(5, 2)": 6,
+      "(6, 4)": 1
+     },
+     "L1_simple_cycle_sum": "-0.0175323959966895914349891",
+     "L2_branched_sum": "0.0700871067390205542917642",
+     "L1_only_residual": "0.0700871067390205542917642",
+     "sign_L1": "-",
+     "sign_LS_minus_1": "+",
+     "L1_sign_wrong": true,
+     "rank1_truncated_LS": "1.07922899365950721616897",
+     "rank1_residual": "-0.0266742829171762533121959",
+     "rank1_sign_wrong": false,
+     "wrong_gauge_LS": "16.8408753718772954057084"
+    },
+    {
+     "lambda": 5,
+     "LS_exact": "1.19199940085476113102859",
+     "two_gauge_ZB_rel": "0.0",
+     "loop_series_sum": "1.19199940085476113102859",
+     "C1_residual": "3.11150763893057085357203e-61",
+     "gauge_identity_residual": "9.9568244445778267314305e-61",
+     "n_legal_configs_checked": 25,
+     "n_generalized_loops": 15,
+     "loop_census_by(edges,branch_vertices)": {
+      "(3, 0)": 4,
+      "(4, 0)": 3,
+      "(5, 2)": 6,
+      "(6, 4)": 1
+     },
+     "L1_simple_cycle_sum": "-0.00478929395257801596406921",
+     "L2_branched_sum": "0.196788694807339146992655",
+     "L1_only_residual": "0.196788694807339146992655",
+     "sign_L1": "-",
+     "sign_LS_minus_1": "+",
+     "L1_sign_wrong": true,
+     "rank1_truncated_LS": "1.2061241091062988373557",
+     "rank1_residual": "-0.014124708251537706327114",
+     "rank1_sign_wrong": false,
+     "wrong_gauge_LS": "744.999625534225706892866"
+    },
+    {
+     "lambda": 20,
+     "LS_exact": "1.45215045474825545809687",
+     "two_gauge_ZB_rel": "0.0",
+     "loop_series_sum": "1.45215045474825545809687",
+     "C1_residual": "-4.66726145839585628035805e-61",
+     "gauge_identity_residual": "8.96114200012004405828745e-61",
+     "n_legal_configs_checked": 25,
+     "n_generalized_loops": 15,
+     "loop_census_by(edges,branch_vertices)": {
+      "(3, 0)": 4,
+      "(4, 0)": 3,
+      "(5, 2)": 6,
+      "(6, 4)": 1
+     },
+     "L1_simple_cycle_sum": "0.000509962119300192647349564",
+     "L2_branched_sum": "0.451640492628955265449519",
+     "L1_only_residual": "0.451640492628955265449519",
+     "sign_L1": "+",
+     "sign_LS_minus_1": "+",
+     "L1_sign_wrong": false,
+     "rank1_truncated_LS": "1.45644487786115556526392",
+     "rank1_residual": "-0.00429442311290010716705412",
+     "rank1_sign_wrong": false,
+     "wrong_gauge_LS": "232344.072759720873295499"
+    }
+   ],
+   "loop_census_lambda_independent": {
+    "(3, 0)": 4,
+    "(4, 0)": 3,
+    "(5, 2)": 6,
+    "(6, 4)": 1
+   }
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "rows": [
+    {
+     "lambda": 1,
+     "LS_exact": "1.00471411786630532915099",
+     "two_gauge_ZB_rel": "6.25235130536479793750424e-61",
+     "loop_series_sum": "1.00471411786630532915099",
+     "C1_residual": "-1.55575381946528542678602e-61",
+     "gauge_identity_residual": "4.66726145839585628035805e-61",
+     "n_legal_configs_checked": 64,
+     "n_generalized_loops": 5,
+     "loop_census_by(edges,branch_vertices)": {
+      "(4, 0)": 3,
+      "(6, 2)": 1
+     },
+     "L1_simple_cycle_sum": "0.00550492770553935567853834",
+     "L2_branched_sum": "-0.000790809839234026527551559",
+     "L1_only_residual": "-0.000790809839234026527551559",
+     "sign_L1": "+",
+     "sign_LS_minus_1": "+",
+     "L1_sign_wrong": false,
+     "rank1_truncated_LS": "0.999603094508828087604577",
+     "rank1_residual": "0.00511102335747724154640962",
+     "rank1_sign_wrong": true,
+     "wrong_gauge_LS": "1.00471411786630532915099"
+    },
+    {
+     "lambda": 2,
+     "LS_exact": "1.00061834622769775929065",
+     "two_gauge_ZB_rel": "0.0",
+     "loop_series_sum": "1.00061834622769775929065",
+     "C1_residual": "1.55575381946528542678602e-61",
+     "gauge_identity_residual": "7.77876909732642713393008e-61",
+     "n_legal_configs_checked": 64,
+     "n_generalized_loops": 5,
+     "loop_census_by(edges,branch_vertices)": {
+      "(4, 0)": 3,
+      "(6, 2)": 1
+     },
+     "L1_simple_cycle_sum": "0.00850118262764844740651814",
+     "L2_branched_sum": "-0.0078828363999506881158679",
+     "L1_only_residual": "-0.0078828363999506881158679",
+     "sign_L1": "+",
+     "sign_LS_minus_1": "+",
+     "L1_sign_wrong": false,
+     "rank1_truncated_LS": "0.994037678842837542203358",
+     "rank1_residual": "0.00658066738486021708729203",
+     "rank1_sign_wrong": true,
+     "wrong_gauge_LS": "32.0197870792863282973008"
+    },
+    {
+     "lambda": 5,
+     "LS_exact": "0.962575202089510006263211",
+     "two_gauge_ZB_rel": "2.41948685437911638728269e-60",
+     "loop_series_sum": "0.962575202089510006263211",
+     "C1_residual": "-8.55664600705906984732309e-61",
+     "gauge_identity_residual": "1.09525068890356094045736e-60",
+     "n_legal_configs_checked": 64,
+     "n_generalized_loops": 5,
+     "loop_census_by(edges,branch_vertices)": {
+      "(4, 0)": 3,
+      "(6, 2)": 1
+     },
+     "L1_simple_cycle_sum": "0.0092843540650304039926115",
+     "L2_branched_sum": "-0.0467091519755203977294006",
+     "L1_only_residual": "-0.0467091519755203977294006",
+     "sign_L1": "+",
+     "sign_LS_minus_1": "-",
+     "L1_sign_wrong": true,
+     "rank1_truncated_LS": "0.957309211186211562986454",
+     "rank1_residual": "0.00526599090329844327675743",
+     "rank1_sign_wrong": false,
+     "wrong_gauge_LS": "3008.04750652971876957253"
+    },
+    {
+     "lambda": 20,
+     "LS_exact": "0.793699352277307424363512",
+     "two_gauge_ZB_rel": "1.15301368480096019631563e-60",
+     "loop_series_sum": "0.793699352277307424363512",
+     "C1_residual": "3.11150763893057085357203e-61",
+     "gauge_identity_residual": "1.11516433779271659392022e-60",
+     "n_legal_configs_checked": 64,
+     "n_generalized_loops": 5,
+     "loop_census_by(edges,branch_vertices)": {
+      "(4, 0)": 3,
+      "(6, 2)": 1
+     },
+     "L1_simple_cycle_sum": "0.00726662363350048199291959",
+     "L2_branched_sum": "-0.213567271356193057629408",
+     "L1_only_residual": "-0.213567271356193057629408",
+     "sign_L1": "+",
+     "sign_LS_minus_1": "-",
+     "L1_sign_wrong": true,
+     "rank1_truncated_LS": "0.79082911092765978499421",
+     "rank1_residual": "0.00287024134964763936930179",
+     "rank1_sign_wrong": false,
+     "wrong_gauge_LS": "2539837.92728738375796324"
+    }
+   ],
+   "loop_census_lambda_independent": {
+    "(4, 0)": 3,
+    "(6, 2)": 1
+   }
+  }
+ },
+ "C2_C3": {
+  "growth": [
+   {
+    "k": 0,
+    "n": 3,
+    "m": 3,
+    "GL_total": 2,
+    "simple_L1": 1,
+    "branched_L2": 0,
+    "ratio_GL": null,
+    "branched_fraction": 0.0
+   },
+   {
+    "k": 1,
+    "n": 4,
+    "m": 6,
+    "GL_total": 15,
+    "simple_L1": 7,
+    "branched_L2": 7,
+    "ratio_GL": 7.5,
+    "branched_fraction": 0.4666666666666667
+   },
+   {
+    "k": 2,
+    "n": 5,
+    "m": 9,
+    "GL_total": 114,
+    "simple_L1": 22,
+    "branched_L2": 91,
+    "ratio_GL": 7.6,
+    "branched_fraction": 0.7982456140350878
+   },
+   {
+    "k": 3,
+    "n": 6,
+    "m": 12,
+    "GL_total": 745,
+    "simple_L1": 52,
+    "branched_L2": 692,
+    "ratio_GL": 6.535087719298246,
+    "branched_fraction": 0.9288590604026845
+   },
+   {
+    "k": 4,
+    "n": 7,
+    "m": 15,
+    "GL_total": 4318,
+    "simple_L1": 103,
+    "branched_L2": 4214,
+    "ratio_GL": 5.795973154362416,
+    "branched_fraction": 0.9759147753589624
+   },
+   {
+    "k": 5,
+    "n": 8,
+    "m": 18,
+    "GL_total": 23297,
+    "simple_L1": 181,
+    "branched_L2": 23115,
+    "ratio_GL": 5.395321908290875,
+    "branched_fraction": 0.9921878353436064
+   },
+   {
+    "k": 6,
+    "n": 9,
+    "m": 21,
+    "GL_total": 120938,
+    "simple_L1": 292,
+    "branched_L2": 120645,
+    "ratio_GL": 5.19114049019187,
+    "branched_fraction": 0.9975772709983628
+   },
+   {
+    "k": 7,
+    "n": 10,
+    "m": 24,
+    "GL_total": 615609,
+    "simple_L1": 442,
+    "branched_L2": 615166,
+    "ratio_GL": 5.090285931634392,
+    "branched_fraction": 0.9992803873887484
+   }
+  ],
+  "simple_seq": [
+   1,
+   7,
+   22,
+   52,
+   103,
+   181,
+   292,
+   442
+  ],
+  "simple_3rd_difference": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "GL_ratios": [
+   "7.5000",
+   "7.6000",
+   "6.5351",
+   "5.7960",
+   "5.3953",
+   "5.1911",
+   "5.0903"
+  ],
+  "rho_estimate_last_ratio": "5.0903",
+  "rho_estimate_last3_mean": "5.2256",
+  "GL_ratios_monotone_decreasing_last4": true,
+  "eps_ranks": {
+   "K4": {
+    "gram_eigenvalues_abs": [
+     "23.0134463316182280408842",
+     "0.177042964786606614221934",
+     "2.6443870561979824592727e-50",
+     "1.48411312172218616170088e-50",
+     "4.96254698853469928425561e-51"
+    ],
+    "gram_max": "23.0134463316182280408842",
+    "numerical_rank": 2,
+    "weighted_svd": [
+     "0.881255",
+     "0.100745",
+     "6.49547e-17",
+     "1.14898e-18",
+     "1.20403e-50"
+    ],
+    "C_ij_rank": 3
+   },
+   "Theta222": {
+    "gram_eigenvalues_abs": [
+     "17.4616713948795585001275",
+     "0.150741006579752286510838",
+     "2.67587231979188289326374e-50",
+     "1.77849206787044194996225e-50",
+     "2.41285377744301586609448e-51"
+    ],
+    "gram_max": "17.4616713948795585001275",
+    "numerical_rank": 2,
+    "weighted_svd": [
+     "0.931371",
+     "0.0959403",
+     "3.16277e-17",
+     "1.36723e-17"
+    ],
+    "C_ij_rank": 3
+   },
+   "C6_cycle_carrier": {
+    "gram_eigenvalues_abs": [
+     "13.6880235949722356744378",
+     "0.1913767680345317259323",
+     "5.29967306040261074445832e-51",
+     "3.96329070535651292138805e-51"
+    ],
+    "numerical_rank": 2,
+    "C_ij_rank": 3,
+    "n_generalized_loops": 2
+   }
+  },
+  "masses": {
+   "K4": {
+    "Ztilde_coeffs": [
+     1,
+     4,
+     12,
+     8,
+     0
+    ],
+    "Ztilde_coeff_mass_sum": 25,
+    "det_I_minus_uB": "(u - 1)**3*(u + 1)**2*(2*u - 1)*(2*u**2 + u + 1)**3",
+    "det_coeff_mass_at_u1": 0,
+    "det_coeffs": [
+     16,
+     0,
+     -24,
+     -16,
+     -3,
+     24,
+     16,
+     0,
+     -6,
+     -8,
+     0,
+     0,
+     1
+    ]
+   },
+   "Theta222": {
+    "Ztilde_coeffs": [
+     1,
+     5,
+     16,
+     28,
+     14,
+     0
+    ],
+    "Ztilde_coeff_mass_sum": 64,
+    "det_I_minus_uB": "-(u - 1)**2*(u + 1)**2*(u**2 + 1)**2*(2*u**2 - 1)*(2*u**2 + 1)",
+    "det_coeff_mass_at_u1": 0,
+    "det_coeffs": [
+     -4,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     -6,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "G_k_family": {
+    "Ztilde_Gk_at_lambda1_sequence": [
+     12,
+     25,
+     48,
+     94,
+     192,
+     406,
+     876,
+     1906,
+     4152
+    ],
+    "minimal_recurrence_order": 4,
+    "recurrence_coefficients_symbolic_in_lam": [
+     "2*lam + 4",
+     "-lam**2 - 6*lam - 6",
+     "2*lam**2 + 6*lam + 4",
+     "-lam**2 - 2*lam - 1"
+    ],
+    "characteristic_polynomial": "(z - 1)**2*(-lam + z - 1)**2",
+    "symbolic_recurrence_checked_on_k0_to_k6": true,
+    "non_diagonalizable_Jordan": true,
+    "Ztilde_G0_mass_proxy": 12,
+    "det_I_minus_uB_coeff_mass": 0,
+    "note": "det(I-uB_G) has (1-u)^2 factor => coefficient mass 0 for EVERY cyclic graph; Ztilde coefficient mass is strictly positive. The 3-connected family carries a DOUBLE root at z=lam+1 and z=1 (Jordan block), so R2391-A Vandermonde/unique-exponential-sum mass invariant (which needs DISTINCT roots) loses its premise."
+   }
+  },
+  "cycles": {
+   "C_3": {
+    "det": "(u - 1)**2*(u**2 + u + 1)**2",
+    "det_coeff_mass_at_u1": 0,
+    "n_generalized_loops": 2,
+    "Ztilde_exponential_sum_terms": 3,
+    "Ztilde_coefficient_mass": 3
+   },
+   "C_4": {
+    "det": "(u - 1)**2*(u + 1)**2*(u**2 + 1)**2",
+    "det_coeff_mass_at_u1": 0,
+    "n_generalized_loops": 2,
+    "Ztilde_exponential_sum_terms": 3,
+    "Ztilde_coefficient_mass": 3
+   },
+   "C_5": {
+    "det": "(u - 1)**2*(u**4 + u**3 + u**2 + u + 1)**2",
+    "det_coeff_mass_at_u1": 0,
+    "n_generalized_loops": 2,
+    "Ztilde_exponential_sum_terms": 3,
+    "Ztilde_coefficient_mass": 3
+   },
+   "C_6": {
+    "det": "(u - 1)**2*(u + 1)**2*(u**2 - u + 1)**2*(u**2 + u + 1)**2",
+    "det_coeff_mass_at_u1": 0,
+    "n_generalized_loops": 2,
+    "Ztilde_exponential_sum_terms": 3,
+    "Ztilde_coefficient_mass": 3
+   },
+   "C_8": {
+    "det": "(u - 1)**2*(u + 1)**2*(u**2 + 1)**2*(u**4 + 1)**2",
+    "det_coeff_mass_at_u1": 0,
+    "n_generalized_loops": 2,
+    "Ztilde_exponential_sum_terms": 3,
+    "Ztilde_coefficient_mass": 3
+   }
+  },
+  "cycle_generalized_loop_counts": {
+   "C_3": 2,
+   "C_4": 2,
+   "C_5": 2,
+   "C_6": 2,
+   "C_7": 2,
+   "C_8": 2
+  }
+ },
+ "controls": {
+  "accept_full_loop_series_identity": true,
+  "accept_gauge_identity": true,
+  "accept_two_gauges_same_ZB": true,
+  "reject_L1_simple_cycles_only": true,
+  "reject_rank1_truncation": true,
+  "reject_drop_eps_kappa1": true,
+  "reject_drop_branched_loops": true,
+  "reject_wrong_gauge_no_lam_power": true,
+  "reject_Ihara_det_as_LS": true,
+  "accept_R2391A_control_reproduced": true,
+  "accept_symbolic_Jordan_recurrence": true
+ },
+ "verdict": {
+  "C1": "成立（完整 BP-gauge loop series 精确恒等式 LS=sum_Gamma W(Gamma)，残差 <1e-57；gauge 恒等式残差 <1e-59）；但第一层「显号简单圈和」失败：残差 L2 精确给出（K4 达 0.4516、Theta 达 -0.2136），缺失环类型 = 度>=3 分叉广义环 + 层间耦合张量；符号是 BP-gauge 连续函数而非拓扑 (-1)^w",
+  "C2": "成立（环族是无限维对象影子）：3-连通族 G_k 分叉环指数增殖 rho~5（k=7: 615166/615609=99.93%），简单圈 O(k^3)（三阶差分恒 6）；tower 实际秩 2（Gram 高精度，K4/Theta/C6 全为 2），不是 q-1=3；第一层不足以解释符号（K4 lam=2,5 与 Theta lam=5,20 的 L1 符号错；rank-1 截断在 K4 lam=1、Theta lam=1,2 符号错）",
+  "C3": "失败（不保持）：R2391-A 的 3!=0 no-go 不推广到 3-连通块。固定 K4 上 loop tower 是有限维可对角化对象（15 环 / 秩 2 / SVD 可对角化），无需无限 tower；3-连通族上 Ztilde_{G_k}(lam) 的转移特征多项式恒为 (z-(lam+1))^2 (z-1)^2（精确符号验证），含双重 Jordan 块 => Vandermonde/互异根质量不变量失效。质量补偿自由度 = 分叉环 + 层间耦合(秩2) + 非对角化 Jordan（三者均为 R2391-A 自列逃逸口）。须引入新障碍量 = 分叉环增殖指数 rho（或 tower 宽度增长率）"
+ }
+}

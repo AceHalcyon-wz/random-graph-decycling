@@ -1,0 +1,58 @@
+{
+ "sympy": "1.14.0",
+ "P1": {
+  "pairs": 2,
+  "negative_pairs": 0,
+  "all_pairwise_nonnegative": true,
+  "examples": []
+ },
+ "P2": {
+  "pairs": 4,
+  "negative_pairs": 0,
+  "all_pairwise_nonnegative": true,
+  "examples": []
+ },
+ "P3": {
+  "pairs": 8,
+  "negative_pairs": 2,
+  "all_pairwise_nonnegative": false,
+  "examples": [
+   {
+    "TF": [],
+    "min": -16,
+    "n_neg": 2
+   },
+   {
+    "TF": [
+     0,
+     1,
+     2
+    ],
+    "min": -16,
+    "n_neg": 2
+   }
+  ]
+ },
+ "P4": {
+  "pairs": 16,
+  "negative_pairs": 2,
+  "all_pairwise_nonnegative": false,
+  "examples": [
+   {
+    "TF": [],
+    "min": -120,
+    "n_neg": 3
+   },
+   {
+    "TF": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "min": -120,
+    "n_neg": 3
+   }
+  ]
+ }
+}

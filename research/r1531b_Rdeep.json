@@ -1,0 +1,24 @@
+{
+ "graphs": 72,
+ "R_nonneg": 72,
+ "all_good": 71,
+ "some_good": 1,
+ "none_good": 0,
+ "none_good_ex": [],
+ "docmatch": {
+  "(X1,X2)": [
+   150,
+   150
+  ],
+  "(X1,X)": [
+   150,
+   36
+  ],
+  "(X,X2)": [
+   150,
+   38
+  ]
+ },
+ "sum_nonneg": 71,
+ "sum_total": 72
+}

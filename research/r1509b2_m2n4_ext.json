@@ -1,0 +1,22 @@
+[
+ {
+  "n": 8,
+  "m": 12,
+  "graphs": 60,
+  "judgments": 1200,
+  "delta_min": 0,
+  "delta_max": 0,
+  "S_max": 0,
+  "witness": null
+ },
+ {
+  "n": 9,
+  "m": 14,
+  "graphs": 60,
+  "judgments": 1200,
+  "delta_min": 0,
+  "delta_max": 0,
+  "S_max": 0,
+  "witness": null
+ }
+]

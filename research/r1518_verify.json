@@ -1,0 +1,2120 @@
+{
+ "meta": {
+  "task": "task-3 -- independent verification of R1518-A (degree-2 elimination, non-terminal leaf trim, terminal edge reductions)",
+  "verifier": "verifier-r1518",
+  "timestamp": "2026-10-23T13:05:42+0800",
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "quick_mode": false,
+  "engines": {
+   "engine1": {
+    "id": "research/r1518v_core.py::solve_bitmask",
+    "version": "verifier-r1518 engine1 v1.0",
+    "method": "exhaustive 2^m enumeration of labelled 2-colourings; plain DSU with path halving per colour to test acyclicity",
+    "max_edges_crosschecked": 13
+   },
+   "engine2": {
+    "id": "research/r1518v_core.py::solve_dfs",
+    "version": "verifier-r1518 engine2 v1.0",
+    "method": "DFS over labelled edges with two rollback DSUs (union by size, NO path compression), cyclic branches pruned at union time",
+    "max_edges_supported_tested": 18
+   }
+  },
+  "engine_version_pair": "verifier-r1518/r1518v-1.0 (two independent engines, mutual cross-check)",
+  "hand_anchor_module": "research/r1518v_anchors.py",
+  "random_seeds": {
+   "A1": 1801,
+   "A2": 1802,
+   "A3": 1803,
+   "broken_selftest": 1803,
+   "large_crosscheck_sample": 20251023
+  },
+  "crosscheck_policy": "engine1 re-evaluates every object with m <= 11 and a deterministic sample of 160 objects with m in 12..13; S, the full ordered bucket vector and the number of legal colourings must agree exactly",
+  "definitions": {
+   "domain": "loopless labelled multigraph, terminals g,a,b pairwise distinct",
+   "legal_2colouring": "E = A disjoint-union B, both A and B forests (parallel same-colour edges form a 2-cycle and are illegal)",
+   "types": {
+    "S": "g,a,b all separate",
+    "T1": "{g,a} connected",
+    "T2": "{g,b} connected",
+    "P": "{a,b} connected",
+    "I": "all three connected"
+   },
+   "eta": "1[tA=S]1[tB=I] - 1[tA=T1]1[tB=T2] - 1[tA=P](1-1[tB=I])",
+   "S(U)": "sum of eta over all legal 2-colourings",
+   "c_XY": "number of legal 2-colourings with (tA,tB)=(X,Y) (ordered buckets)"
+  },
+  "runtime_seconds_so_far": 3.17
+ },
+ "verdict": "PASS",
+ "assertions": {
+  "A1_degree2_elimination": {
+   "statement": "S(U) = 2*S(U-z) + S((U-z)+xy)  for non-terminal z with deg(z)=2 and distinct neighbours x,y",
+   "tests": 360,
+   "mismatches": 0,
+   "max_abs_deviation": 0,
+   "sum_terms": {
+    "sum_S_U": -1684,
+    "sum_2S_U_minus_z": -1252,
+    "sum_S_added_edge_graph": -432
+   },
+   "coverage_by_n_and_cell": {
+    "n=5|TN|has": 13,
+    "n=5|TN|not": 13,
+    "n=5|TT|has": 13,
+    "n=5|TT|not": 13,
+    "n=6|NN|has": 13,
+    "n=6|NN|not": 13,
+    "n=6|TN|has": 13,
+    "n=6|TN|not": 13,
+    "n=6|TT|has": 13,
+    "n=6|TT|not": 13,
+    "n=7|NN|has": 13,
+    "n=7|NN|not": 13,
+    "n=7|TN|has": 13,
+    "n=7|TN|not": 13,
+    "n=7|TT|has": 13,
+    "n=7|TT|not": 13,
+    "n=8|NN|has": 13,
+    "n=8|NN|not": 13,
+    "n=8|TN|has": 13,
+    "n=8|TN|not": 13,
+    "n=8|TT|has": 13,
+    "n=8|TT|not": 13,
+    "n=9|NN|has": 12,
+    "n=9|NN|not": 12,
+    "n=9|TN|has": 12,
+    "n=9|TN|not": 12,
+    "n=9|TT|has": 13,
+    "n=9|TT|not": 13
+   },
+   "coverage_extra": {
+    "U_has_parallel": 315,
+    "xy_edge_present_in_U_minus_z": 180,
+    "H_disconnected": 160
+   },
+   "first_mismatch": null,
+   "samples": [
+    {
+     "graph_U": {
+      "n": 5,
+      "edges": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        2
+       ]
+      ],
+      "g": 0,
+      "a": 2,
+      "b": 1
+     },
+     "x": 0,
+     "y": 2,
+     "S_U": 0,
+     "S_H": 0,
+     "S_Gp": 0,
+     "lhs": 0,
+     "rhs_2S_H_plus_S_Gp": 0
+    },
+    {
+     "graph_U": {
+      "n": 5,
+      "edges": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        3
+       ]
+      ],
+      "g": 0,
+      "a": 3,
+      "b": 1
+     },
+     "x": 0,
+     "y": 3,
+     "S_U": 0,
+     "S_H": 0,
+     "S_Gp": 0,
+     "lhs": 0,
+     "rhs_2S_H_plus_S_Gp": 0
+    },
+    {
+     "graph_U": {
+      "n": 5,
+      "edges": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        3
+       ]
+      ],
+      "g": 3,
+      "a": 0,
+      "b": 2
+     },
+     "x": 0,
+     "y": 3,
+     "S_U": 0,
+     "S_H": 0,
+     "S_Gp": 0,
+     "lhs": 0,
+     "rhs_2S_H_plus_S_Gp": 0
+    }
+   ],
+   "mismatch_list_capped": []
+  },
+  "A2_nonterminal_leaf_trim": {
+   "statement": "S(U) = 2*S(U-w)  for non-terminal w with deg(w)=1",
+   "tests": 360,
+   "mismatches": 0,
+   "max_abs_deviation": 0,
+   "sum_terms": {
+    "sum_S_U": -1150,
+    "sum_2S_U_minus_w": -1150
+   },
+   "coverage_by_n_and_cell": {
+    "n=5|neighbour=N": 36,
+    "n=5|neighbour=T": 36,
+    "n=6|neighbour=N": 36,
+    "n=6|neighbour=T": 36,
+    "n=7|neighbour=N": 36,
+    "n=7|neighbour=T": 36,
+    "n=8|neighbour=N": 36,
+    "n=8|neighbour=T": 36,
+    "n=9|neighbour=N": 36,
+    "n=9|neighbour=T": 36
+   },
+   "coverage_extra": {
+    "U_has_parallel": 295,
+    "leaf_at_a": 56,
+    "H_disconnected": 165,
+    "leaf_at_g": 71,
+    "leaf_at_b": 53,
+    "leaf_at_nonterminal": 180
+   },
+   "first_mismatch": null,
+   "samples": [
+    {
+     "graph_U": {
+      "n": 5,
+      "edges": [
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        1
+       ]
+      ],
+      "g": 3,
+      "a": 1,
+      "b": 2
+     },
+     "S_U": 0,
+     "S_U_minus_w": 0,
+     "rhs": 0
+    },
+    {
+     "graph_U": {
+      "n": 5,
+      "edges": [
+       [
+        3,
+        1
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ]
+      ],
+      "g": 2,
+      "a": 1,
+      "b": 3
+     },
+     "S_U": -4,
+     "S_U_minus_w": -2,
+     "rhs": -4
+    },
+    {
+     "graph_U": {
+      "n": 5,
+      "edges": [
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        4,
+        1
+       ]
+      ],
+      "g": 3,
+      "a": 0,
+      "b": 1
+     },
+     "S_U": 0,
+     "S_U_minus_w": 0,
+     "rhs": 0
+    }
+   ],
+   "mismatch_list_capped": []
+  },
+  "A3_terminal_edge": {
+   "ga": {
+    "statement": "S(U) = 0 whenever the terminal edge {g,a} is present",
+    "tests": 220,
+    "mismatches": 0,
+    "max_abs_deviation": 0,
+    "sum_terms": {
+     "sum_S_U": 0
+    },
+    "coverage_by_n": {
+     "n=5": 55,
+     "n=6": 55,
+     "n=7": 55,
+     "n=8": 55
+    },
+    "coverage_extra": {
+     "U_has_parallel": 206,
+     "U_disconnected": 65
+    },
+    "first_mismatch": null,
+    "samples": [
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         4,
+         3
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         4,
+         2
+        ]
+       ],
+       "g": 4,
+       "a": 2,
+       "b": 3
+      },
+      "lhs": 0,
+      "rhs": 0
+     },
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         2,
+         0
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         2
+        ]
+       ],
+       "g": 0,
+       "a": 2,
+       "b": 3
+      },
+      "lhs": 0,
+      "rhs": 0
+     },
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         2,
+         0
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         3,
+         1
+        ]
+       ],
+       "g": 3,
+       "a": 1,
+       "b": 0
+      },
+      "lhs": 0,
+      "rhs": 0
+     }
+    ],
+    "mismatch_list_capped": []
+   },
+   "gb": {
+    "statement": "S(U) = 0 whenever the terminal edge {g,b} is present",
+    "tests": 220,
+    "mismatches": 0,
+    "max_abs_deviation": 0,
+    "sum_terms": {
+     "sum_S_U": 0
+    },
+    "coverage_by_n": {
+     "n=5": 55,
+     "n=6": 55,
+     "n=7": 55,
+     "n=8": 55
+    },
+    "coverage_extra": {
+     "U_has_parallel": 198,
+     "U_disconnected": 74
+    },
+    "first_mismatch": null,
+    "samples": [
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         0,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         4,
+         2
+        ]
+       ],
+       "g": 3,
+       "a": 4,
+       "b": 0
+      },
+      "lhs": 0,
+      "rhs": 0
+     },
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         3,
+         0
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       "g": 0,
+       "a": 1,
+       "b": 2
+      },
+      "lhs": 0,
+      "rhs": 0
+     },
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         3,
+         1
+        ]
+       ],
+       "g": 3,
+       "a": 2,
+       "b": 1
+      },
+      "lhs": 0,
+      "rhs": 0
+     }
+    ],
+    "mismatch_list_capped": []
+   },
+   "ab": {
+    "statement": "S(U) = -c_SS(U-ab) - 2*c_SP(U-ab) (and <= 0) when a terminal edge {a,b} is present; c_XY are ordered bucket counts of U minus that labelled ab edge",
+    "tests": 220,
+    "mismatches": 0,
+    "max_abs_deviation": 0,
+    "sum_terms": {
+     "sum_S_U": -824,
+     "sum_c_SS": 254,
+     "sum_c_SP": 285,
+     "sum_rhs": -824
+    },
+    "coverage_by_n": {
+     "n=5": 55,
+     "n=6": 55,
+     "n=7": 55,
+     "n=8": 55
+    },
+    "coverage_extra": {
+     "U_has_parallel": 193,
+     "rhs_le_zero_ok": 220,
+     "U_disconnected": 77
+    },
+    "first_mismatch": null,
+    "samples": [
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         2,
+         4
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       "g": 4,
+       "a": 2,
+       "b": 3
+      },
+      "lhs": 0,
+      "rhs": 0,
+      "designated_ab_index": 8,
+      "c_SS": 0,
+      "c_SP": 0
+     },
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         1,
+         4
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "g": 1,
+       "a": 3,
+       "b": 4
+      },
+      "lhs": 0,
+      "rhs": 0,
+      "designated_ab_index": 3,
+      "c_SS": 0,
+      "c_SP": 0
+     },
+     {
+      "graph_U": {
+       "n": 5,
+       "edges": [
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "g": 2,
+       "a": 1,
+       "b": 0
+      },
+      "lhs": -4,
+      "rhs": -4,
+      "designated_ab_index": 4,
+      "c_SS": 4,
+      "c_SP": 0
+     }
+    ],
+    "mismatch_list_capped": []
+   }
+  }
+ },
+ "hand_anchors": {
+  "count": 18,
+  "all_match_hand": true,
+  "items": [
+   {
+    "name": "empty_n3",
+    "graph": {
+     "n": 3,
+     "edges": [],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 1,
+    "buckets": {
+     "S,S": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "only colouring (A=B=empty) has (tA,tB)=(S,S), eta=0"
+   },
+   {
+    "name": "empty_n5_isolated",
+    "graph": {
+     "n": 5,
+     "edges": [],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 1,
+    "buckets": {
+     "S,S": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "isolated vertices do not matter; only legal colouring (S,S)"
+   },
+   {
+    "name": "single_ga",
+    "graph": {
+     "n": 3,
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 2,
+    "buckets": {
+     "S,T1": 1,
+     "T1,S": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "colourings (T1,S) and (S,T1): eta=0 each"
+   },
+   {
+    "name": "single_ab",
+    "graph": {
+     "n": 3,
+     "edges": [
+      [
+       1,
+       2
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": -1,
+    "bitmask_S": -1,
+    "dfs_S": -1,
+    "legal_colourings": 2,
+    "buckets": {
+     "S,P": 1,
+     "P,S": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "edge in A -> (P,S) eta=-1; edge in B -> (S,P) eta=0"
+   },
+   {
+    "name": "single_ab_extra_isolated",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       1,
+       2
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": -1,
+    "bitmask_S": -1,
+    "dfs_S": -1,
+    "legal_colourings": 2,
+    "buckets": {
+     "S,P": 1,
+     "P,S": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "same as single_ab, an extra isolated non-terminal vertex is inert"
+   },
+   {
+    "name": "double_parallel_ab",
+    "graph": {
+     "n": 3,
+     "edges": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": -2,
+    "bitmask_S": -2,
+    "dfs_S": -2,
+    "legal_colourings": 2,
+    "buckets": {
+     "P,P": 2
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "same-colour parallels form a 2-cycle, illegal; two splits both give (P,P) eta=-1"
+   },
+   {
+    "name": "three_parallel_ab",
+    "graph": {
+     "n": 3,
+     "edges": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 0,
+    "buckets": {},
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "each colour may carry at most one of the 3 parallels -> no legal colouring at all, empty sum = 0"
+   },
+   {
+    "name": "triangle_gab",
+    "graph": {
+     "n": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 6,
+    "buckets": {
+     "T1,I": 1,
+     "T2,I": 1,
+     "P,I": 1,
+     "I,T1": 1,
+     "I,T2": 1,
+     "I,P": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "6 legal colourings: |A|=1 gives (T1,I),(T2,I),(P,I); |A|=2 gives (I,T1),(I,T2),(I,P); none of (S,I),(T1,T2),(P,!=I) occurs, so eta=0 for all"
+   },
+   {
+    "name": "triangle_ab_iso_g",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": -4,
+    "bitmask_S": -4,
+    "dfs_S": -4,
+    "legal_colourings": 6,
+    "buckets": {
+     "S,P": 2,
+     "P,S": 2,
+     "P,P": 2
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "g isolated; 6 legal colourings = the 3 complementary 1/2 edge splits of triangle a-b-3, each ordered both ways. Split {ab}|{a3,b3}: (P,P) twice, eta=-1 each; split {a3}|{ab,b3}: (S,P) 0 and (P,S) -1; split {b3}|{ab,a3}: (S,P) 0 and (P,S) -1. Total -2-2 = -4"
+   },
+   {
+    "name": "c4_g_a_v_b",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 3
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 14,
+    "buckets": {
+     "S,I": 2,
+     "T1,T2": 2,
+     "T1,I": 1,
+     "T2,T1": 2,
+     "T2,I": 1,
+     "P,I": 1,
+     "I,S": 2,
+     "I,T1": 1,
+     "I,T2": 1,
+     "I,P": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "14 legal colourings (only A=all edges and A=empty are illegal). Ordered buckets: (S,I) twice, (T1,T2) twice, (T2,T1) twice, and (T1,I),(T2,I),(P,I),(I,S),(I,T1),(I,T2),(I,P) once each. Only (S,I) is +1 and only (T1,T2) is -1, so S = 2-2 = 0"
+   },
+   {
+    "name": "k4_term_gab",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 12,
+    "buckets": {
+     "I,I": 12
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "m=2n-2 forces both colour classes to be spanning trees, so (tA,tB)=(I,I), eta=0 for every legal colouring"
+   },
+   {
+    "name": "diamond_share_ab_iso_g",
+    "graph": {
+     "n": 5,
+     "edges": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": -12,
+    "bitmask_S": -12,
+    "dfs_S": -12,
+    "legal_colourings": 16,
+    "buckets": {
+     "S,P": 4,
+     "P,S": 4,
+     "P,P": 8
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "two triangles sharing ab, plus isolated terminal g (so B can never connect g and tB is never I). Hand count of the 16 legal colourings by ordered bucket: (P,P) 8 (eta -1 each), (P,S) 4 (eta -1 each), (S,P) 4 (eta 0) -> S = -8-4 = -12"
+   },
+   {
+    "name": "two_triangles_share_ga",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 16,
+    "buckets": {
+     "T1,I": 2,
+     "T2,I": 2,
+     "P,I": 2,
+     "I,T1": 2,
+     "I,T2": 2,
+     "I,P": 2,
+     "I,I": 4
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "diamond graph (triangles g-a-b and g-a-3, edge ga shared): 16 legal colourings with ordered buckets (T1,I),(T2,I),(P,I) twice each, (I,T1),(I,T2),(I,P) twice each and (I,I) four times; no (S,I), (T1,T2) or (P,!=I) bucket occurs, hence eta=0 for every legal colouring"
+   },
+   {
+    "name": "k23_left_ga_right_b",
+    "graph": {
+     "n": 5,
+     "edges": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 44,
+    "buckets": {
+     "S,I": 4,
+     "T1,I": 4,
+     "T2,P": 4,
+     "T2,I": 4,
+     "P,T2": 4,
+     "P,I": 4,
+     "I,S": 4,
+     "I,T1": 4,
+     "I,T2": 4,
+     "I,P": 4,
+     "I,I": 4
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "K_{2,3}, terminals g,a in the size-2 part, b in the size-3 part. 44 legal colourings with ordered buckets 4 each of (S,I),(T1,I),(T2,I),(P,I),(T2,P),(P,T2),(I,S),(I,T1),(I,T2),(I,P) and (I,I); only (S,I) is +1 (4 colourings) and only (P,T2) is -1 (4 colourings), so S = 4-4 = 0"
+   },
+   {
+    "name": "path_a_v_b_iso_g",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 3
+    },
+    "hand_S": -1,
+    "bitmask_S": -1,
+    "dfs_S": -1,
+    "legal_colourings": 4,
+    "buckets": {
+     "S,S": 2,
+     "S,P": 1,
+     "P,S": 1
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "only A={a-v,b-v} gives (P,S) eta=-1; other 3 colourings eta=0"
+   },
+   {
+    "name": "ga_plus_double_ab",
+    "graph": {
+     "n": 3,
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": 0,
+    "bitmask_S": 0,
+    "dfs_S": 0,
+    "legal_colourings": 4,
+    "buckets": {
+     "P,I": 2,
+     "I,P": 2
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "two ab parallels must be split; for both splits the ga edge makes the class without it (I) or (P,S)/(P,P): all eta=0"
+   },
+   {
+    "name": "deg2_triangle",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": -4,
+    "bitmask_S": -4,
+    "dfs_S": -4,
+    "legal_colourings": 6,
+    "buckets": {
+     "S,P": 2,
+     "P,S": 2,
+     "P,P": 2
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "targeted deg-2 elimination: g isolated, a=1,b=2,z=3; U-z is the single ab edge (S=-1) and (U-z)+ab is the double ab parallel (S=-2), so 2*(-1)+(-2)=-4; direct count: 6 legal colourings, 4 x eta=-1 -> -4"
+   },
+   {
+    "name": "leaf_ab_w",
+    "graph": {
+     "n": 4,
+     "edges": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "g": 0,
+     "a": 1,
+     "b": 2
+    },
+    "hand_S": -2,
+    "bitmask_S": -2,
+    "dfs_S": -2,
+    "legal_colourings": 4,
+    "buckets": {
+     "S,P": 2,
+     "P,S": 2
+    },
+    "engines_agree": true,
+    "colour_swap_symmetry_ok": true,
+    "match_hand": true,
+    "hand_derivation": "targeted leaf trim: w=3 is a non-terminal leaf at a; U-w is the single ab edge (S=-1), so 2*(-1)=-2; direct count: 2 legal colourings with eta=-1"
+   }
+  ]
+ },
+ "targeted_reductions": {
+  "A1_targeted_deg2_triangle": {
+   "graph_U": {
+    "n": 4,
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "z": 3,
+   "S_U": -4,
+   "S_U_minus_z": -1,
+   "S_added_edge_graph": -2,
+   "rhs": -4,
+   "match": true
+  },
+  "A2_targeted_leaf_ab_w": {
+   "graph_U": {
+    "n": 4,
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "w": 3,
+   "S_U": -2,
+   "S_U_minus_w": -1,
+   "rhs": -2,
+   "match": true
+  },
+  "A3_targeted_single_ga": {
+   "graph_U": {
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "S_U": 0,
+   "expected_zero": true,
+   "match": true
+  },
+  "A3_targeted_triangle_gab": {
+   "graph_U": {
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "S_U": 0,
+   "expected_zero": true,
+   "match": true
+  },
+  "A3_targeted_two_triangles_share_ga": {
+   "graph_U": {
+    "n": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "S_U": 0,
+   "expected_zero": true,
+   "match": true
+  },
+  "A3_targeted_single_ab": {
+   "graph_U": {
+    "n": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "designated_ab_index": 0,
+   "S_U": -1,
+   "c_SS": 1,
+   "c_SP": 0,
+   "rhs": -1,
+   "match": true,
+   "rhs_le_zero": true
+  },
+  "A3_targeted_double_parallel_ab": {
+   "graph_U": {
+    "n": 3,
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "designated_ab_index": 0,
+   "S_U": -2,
+   "c_SS": 0,
+   "c_SP": 1,
+   "rhs": -2,
+   "match": true,
+   "rhs_le_zero": true
+  },
+  "A3_targeted_deg2_triangle": {
+   "graph_U": {
+    "n": 4,
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 2
+   },
+   "designated_ab_index": 0,
+   "S_U": -4,
+   "c_SS": 2,
+   "c_SP": 1,
+   "rhs": -4,
+   "match": true,
+   "rhs_le_zero": true
+  }
+ },
+ "broken_self_tests": {
+  "eta_bad_PI": {
+   "description": "eta last term changed from -1[tA=P](1-1[tB=I]) to -1[tA=P]1[tB=I] (i.e. (P,S)/(P,T1)/(P,T2)/(P,P) no longer counted)",
+   "detected_on_anchors": true,
+   "anchors_checked": 18,
+   "mismatched_anchors": [
+    {
+     "anchor": "single_ab",
+     "hand_S": -1,
+     "broken_engine_S": 0
+    },
+    {
+     "anchor": "single_ab_extra_isolated",
+     "hand_S": -1,
+     "broken_engine_S": 0
+    },
+    {
+     "anchor": "double_parallel_ab",
+     "hand_S": -2,
+     "broken_engine_S": 0
+    },
+    {
+     "anchor": "triangle_gab",
+     "hand_S": 0,
+     "broken_engine_S": -1
+    },
+    {
+     "anchor": "triangle_ab_iso_g",
+     "hand_S": -4,
+     "broken_engine_S": 0
+    },
+    {
+     "anchor": "c4_g_a_v_b",
+     "hand_S": 0,
+     "broken_engine_S": -1
+    },
+    {
+     "anchor": "diamond_share_ab_iso_g",
+     "hand_S": -12,
+     "broken_engine_S": 0
+    },
+    {
+     "anchor": "two_triangles_share_ga",
+     "hand_S": 0,
+     "broken_engine_S": -2
+    },
+    {
+     "anchor": "path_a_v_b_iso_g",
+     "hand_S": -1,
+     "broken_engine_S": 0
+    },
+    {
+     "anchor": "ga_plus_double_ab",
+     "hand_S": 0,
+     "broken_engine_S": -2
+    },
+    {
+     "anchor": "deg2_triangle",
+     "hand_S": -4,
+     "broken_engine_S": 0
+    },
+    {
+     "anchor": "leaf_ab_w",
+     "hand_S": -2,
+     "broken_engine_S": 0
+    }
+   ],
+   "random_graphs_checked": 120,
+   "random_graphs_with_wrong_S": 21,
+   "random_examples": [
+    {
+     "graph": {
+      "n": 4,
+      "edges": [
+       [
+        3,
+        0
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "g": 2,
+      "a": 3,
+      "b": 1
+     },
+     "true_S": 0,
+     "broken_S": 2
+    },
+    {
+     "graph": {
+      "n": 4,
+      "edges": [
+       [
+        3,
+        0
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "g": 3,
+      "a": 2,
+      "b": 0
+     },
+     "true_S": 0,
+     "broken_S": 1
+    },
+    {
+     "graph": {
+      "n": 6,
+      "edges": [
+       [
+        0,
+        4
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        5,
+        0
+       ]
+      ],
+      "g": 1,
+      "a": 5,
+      "b": 4
+     },
+     "true_S": 0,
+     "broken_S": 2
+    }
+   ],
+   "detected": true
+  },
+  "forest_no_triangle": {
+   "description": "forest legality replaced by 'contains no simple 3-cycle' (so 4-cycles are wrongly accepted as forests)",
+   "detected_on_anchors": true,
+   "anchors_checked": 18,
+   "mismatched_anchors": [
+    {
+     "anchor": "double_parallel_ab",
+     "hand_S": -2,
+     "broken_engine_S": -3
+    },
+    {
+     "anchor": "three_parallel_ab",
+     "hand_S": 0,
+     "broken_engine_S": -7
+    },
+    {
+     "anchor": "c4_g_a_v_b",
+     "hand_S": 0,
+     "broken_engine_S": 1
+    },
+    {
+     "anchor": "diamond_share_ab_iso_g",
+     "hand_S": -12,
+     "broken_engine_S": -14
+    },
+    {
+     "anchor": "k23_left_ga_right_b",
+     "hand_S": 0,
+     "broken_engine_S": 5
+    }
+   ],
+   "random_graphs_checked": 120,
+   "random_graphs_with_wrong_S": 29,
+   "random_examples": [
+    {
+     "graph": {
+      "n": 5,
+      "edges": [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ]
+      ],
+      "g": 4,
+      "a": 3,
+      "b": 0
+     },
+     "true_S": 0,
+     "broken_S": -1
+    },
+    {
+     "graph": {
+      "n": 4,
+      "edges": [
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "g": 2,
+      "a": 0,
+      "b": 1
+     },
+     "true_S": 0,
+     "broken_S": -14
+    },
+    {
+     "graph": {
+      "n": 4,
+      "edges": [
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "g": 3,
+      "a": 2,
+      "b": 0
+     },
+     "true_S": 0,
+     "broken_S": 1
+    }
+   ],
+   "detected": true
+  },
+  "parallel_edge_merged": {
+   "description": "parallel edges merged before the acyclicity test (two same-colour parallel edges wrongly accepted)",
+   "detected_on_anchors": true,
+   "anchors_checked": 18,
+   "mismatched_anchors": [
+    {
+     "anchor": "double_parallel_ab",
+     "hand_S": -2,
+     "broken_engine_S": -3
+    },
+    {
+     "anchor": "three_parallel_ab",
+     "hand_S": 0,
+     "broken_engine_S": -7
+    }
+   ],
+   "random_graphs_checked": 120,
+   "random_graphs_with_wrong_S": 14,
+   "random_examples": [
+    {
+     "graph": {
+      "n": 5,
+      "edges": [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ]
+      ],
+      "g": 4,
+      "a": 3,
+      "b": 0
+     },
+     "true_S": 0,
+     "broken_S": -4
+    },
+    {
+     "graph": {
+      "n": 4,
+      "edges": [
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "g": 2,
+      "a": 0,
+      "b": 1
+     },
+     "true_S": 0,
+     "broken_S": -14
+    },
+    {
+     "graph": {
+      "n": 6,
+      "edges": [
+       [
+        5,
+        2
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "g": 1,
+      "a": 2,
+      "b": 3
+     },
+     "true_S": 0,
+     "broken_S": -4
+    }
+   ],
+   "detected": true
+  }
+ },
+ "engine_crosscheck": {
+  "crosschecks": 2361,
+  "crosschecks_by_assertion": {
+   "A1": 930,
+   "A2": 656,
+   "A3_ab": 379,
+   "A3_ga": 189,
+   "A3_gb": 190,
+   "targeted": 17
+  },
+  "crosschecks_with_m_gt_11": 146,
+  "max_edges_among_crosschecked": 13,
+  "S_mismatches": 0,
+  "bucket_mismatches": 0,
+  "legal_count_mismatches": 0,
+  "failures": []
+ },
+ "internal_invariants": {
+  "bucket_colour_swap_symmetry_checks": 2697,
+  "bucket_colour_swap_symmetry_failures": 0,
+  "failure_examples": []
+ },
+ "solve_calls": 2697,
+ "max_edges_in_any_S_evaluation": 18,
+ "runtime_seconds": 3.17
+}

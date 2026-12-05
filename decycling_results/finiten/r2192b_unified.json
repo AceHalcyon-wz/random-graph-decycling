@@ -1,0 +1,934 @@
+{
+ "title": "R2192b shared geometric source: smallest violator is logarithmic",
+ "corrected_lemma": "LP* >= n(1-1/s_min) => LP dual lower bound on E_0 <= n/s_min = O(n/log n) = o(n); the earlier \"gap <= n/s_min\" claim was WRONG (direction) and is withdrawn",
+ "shared_source": "s_min = Theta(log n) is the common geometric quantity behind the failed LP/dual/load-field routes, phi-E_0 <= nu = O(n/log n), the globality of Kahn circuits, and the subadditivity residual",
+ "symbolic": {
+  "identity": "(-s + s_min)/s_min",
+  "at_s_equal_smin": "0",
+  "derivative_in_s": "-1/s_min",
+  "feasible_when_s_ge_smin": true
+ },
+ "atlas_check": {
+  "graphs": 485,
+  "holds": 485,
+  "all_hold": true,
+  "first_failures": []
+ },
+ "first_moment_scan": [
+  {
+   "c": 3,
+   "n": 100,
+   "first_positive_s": 5,
+   "log_n": 4.605,
+   "log_kappa_n": 6.644,
+   "sample": [
+    {
+     "s": 4,
+     "logE": -0.59
+    },
+    {
+     "s": 5,
+     "logE": 2.323
+    },
+    {
+     "s": 6,
+     "logE": 4.879
+    },
+    {
+     "s": 7,
+     "logE": 7.271
+    },
+    {
+     "s": 8,
+     "logE": 9.56
+    },
+    {
+     "s": 9,
+     "logE": 11.77
+    },
+    {
+     "s": 10,
+     "logE": 13.915
+    },
+    {
+     "s": 11,
+     "logE": 16.003
+    },
+    {
+     "s": 12,
+     "logE": 18.037
+    },
+    {
+     "s": 13,
+     "logE": 20.021
+    }
+   ]
+  },
+  {
+   "c": 3,
+   "n": 200,
+   "first_positive_s": 5,
+   "log_n": 5.298,
+   "log_kappa_n": 7.644,
+   "sample": [
+    {
+     "s": 4,
+     "logE": -1.237
+    },
+    {
+     "s": 5,
+     "logE": 1.742
+    },
+    {
+     "s": 6,
+     "logE": 4.386
+    },
+    {
+     "s": 7,
+     "logE": 6.886
+    },
+    {
+     "s": 8,
+     "logE": 9.304
+    },
+    {
+     "s": 9,
+     "logE": 11.664
+    },
+    {
+     "s": 10,
+     "logE": 13.98
+    },
+    {
+     "s": 11,
+     "logE": 16.26
+    },
+    {
+     "s": 12,
+     "logE": 18.508
+    },
+    {
+     "s": 13,
+     "logE": 20.727
+    }
+   ]
+  },
+  {
+   "c": 3,
+   "n": 400,
+   "first_positive_s": 5,
+   "log_n": 5.991,
+   "log_kappa_n": 8.644,
+   "sample": [
+    {
+     "s": 4,
+     "logE": -1.907
+    },
+    {
+     "s": 5,
+     "logE": 1.105
+    },
+    {
+     "s": 6,
+     "logE": 3.791
+    },
+    {
+     "s": 7,
+     "logE": 6.345
+    },
+    {
+     "s": 8,
+     "logE": 8.826
+    },
+    {
+     "s": 9,
+     "logE": 11.26
+    },
+    {
+     "s": 10,
+     "logE": 13.66
+    },
+    {
+     "s": 11,
+     "logE": 16.034
+    },
+    {
+     "s": 12,
+     "logE": 18.387
+    },
+    {
+     "s": 13,
+     "logE": 20.72
+    }
+   ]
+  },
+  {
+   "c": 3,
+   "n": 800,
+   "first_positive_s": 5,
+   "log_n": 6.685,
+   "log_kappa_n": 9.644,
+   "sample": [
+    {
+     "s": 4,
+     "logE": -2.589
+    },
+    {
+     "s": 5,
+     "logE": 0.439
+    },
+    {
+     "s": 6,
+     "logE": 3.147
+    },
+    {
+     "s": 7,
+     "logE": 5.727
+    },
+    {
+     "s": 8,
+     "logE": 8.24
+    },
+    {
+     "s": 9,
+     "logE": 10.71
+    },
+    {
+     "s": 10,
+     "logE": 13.152
+    },
+    {
+     "s": 11,
+     "logE": 15.573
+    },
+    {
+     "s": 12,
+     "logE": 17.977
+    },
+    {
+     "s": 13,
+     "logE": 20.368
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "n": 100,
+   "first_positive_s": 4,
+   "log_n": 4.605,
+   "log_kappa_n": 4.192,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 0.838
+    },
+    {
+     "s": 5,
+     "logE": 4.007
+    },
+    {
+     "s": 6,
+     "logE": 6.81
+    },
+    {
+     "s": 7,
+     "logE": 9.438
+    },
+    {
+     "s": 8,
+     "logE": 11.952
+    },
+    {
+     "s": 9,
+     "logE": 14.377
+    },
+    {
+     "s": 10,
+     "logE": 16.728
+    },
+    {
+     "s": 11,
+     "logE": 19.01
+    },
+    {
+     "s": 12,
+     "logE": 21.228
+    },
+    {
+     "s": 13,
+     "logE": 23.386
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "n": 200,
+   "first_positive_s": 4,
+   "log_n": 5.298,
+   "log_kappa_n": 4.823,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 0.196
+    },
+    {
+     "s": 5,
+     "logE": 3.448
+    },
+    {
+     "s": 6,
+     "logE": 6.359
+    },
+    {
+     "s": 7,
+     "logE": 9.121
+    },
+    {
+     "s": 8,
+     "logE": 11.796
+    },
+    {
+     "s": 9,
+     "logE": 14.409
+    },
+    {
+     "s": 10,
+     "logE": 16.972
+    },
+    {
+     "s": 11,
+     "logE": 19.493
+    },
+    {
+     "s": 12,
+     "logE": 21.978
+    },
+    {
+     "s": 13,
+     "logE": 24.429
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "n": 400,
+   "first_positive_s": 5,
+   "log_n": 5.991,
+   "log_kappa_n": 5.454,
+   "sample": [
+    {
+     "s": 4,
+     "logE": -0.471
+    },
+    {
+     "s": 5,
+     "logE": 2.821
+    },
+    {
+     "s": 6,
+     "logE": 5.785
+    },
+    {
+     "s": 7,
+     "logE": 8.614
+    },
+    {
+     "s": 8,
+     "logE": 11.367
+    },
+    {
+     "s": 9,
+     "logE": 14.071
+    },
+    {
+     "s": 10,
+     "logE": 16.739
+    },
+    {
+     "s": 11,
+     "logE": 19.378
+    },
+    {
+     "s": 12,
+     "logE": 21.993
+    },
+    {
+     "s": 13,
+     "logE": 24.586
+    }
+   ]
+  },
+  {
+   "c": 4,
+   "n": 800,
+   "first_positive_s": 5,
+   "log_n": 6.685,
+   "log_kappa_n": 6.085,
+   "sample": [
+    {
+     "s": 4,
+     "logE": -1.152
+    },
+    {
+     "s": 5,
+     "logE": 2.16
+    },
+    {
+     "s": 6,
+     "logE": 5.151
+    },
+    {
+     "s": 7,
+     "logE": 8.012
+    },
+    {
+     "s": 8,
+     "logE": 10.805
+    },
+    {
+     "s": 9,
+     "logE": 13.555
+    },
+    {
+     "s": 10,
+     "logE": 16.274
+    },
+    {
+     "s": 11,
+     "logE": 18.971
+    },
+    {
+     "s": 12,
+     "logE": 21.65
+    },
+    {
+     "s": 13,
+     "logE": 24.315
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "n": 100,
+   "first_positive_s": 4,
+   "log_n": 4.605,
+   "log_kappa_n": 2.861,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 2.845
+    },
+    {
+     "s": 5,
+     "logE": 6.356
+    },
+    {
+     "s": 6,
+     "logE": 9.48
+    },
+    {
+     "s": 7,
+     "logE": 12.408
+    },
+    {
+     "s": 8,
+     "logE": 15.201
+    },
+    {
+     "s": 9,
+     "logE": 17.885
+    },
+    {
+     "s": 10,
+     "logE": 20.472
+    },
+    {
+     "s": 11,
+     "logE": 22.97
+    },
+    {
+     "s": 12,
+     "logE": 25.383
+    },
+    {
+     "s": 13,
+     "logE": 27.715
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "n": 200,
+   "first_positive_s": 4,
+   "log_n": 5.298,
+   "log_kappa_n": 3.292,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 2.214
+    },
+    {
+     "s": 5,
+     "logE": 5.84
+    },
+    {
+     "s": 6,
+     "logE": 9.115
+    },
+    {
+     "s": 7,
+     "logE": 12.232
+    },
+    {
+     "s": 8,
+     "logE": 15.25
+    },
+    {
+     "s": 9,
+     "logE": 18.196
+    },
+    {
+     "s": 10,
+     "logE": 21.083
+    },
+    {
+     "s": 11,
+     "logE": 23.918
+    },
+    {
+     "s": 12,
+     "logE": 26.705
+    },
+    {
+     "s": 13,
+     "logE": 29.449
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "n": 400,
+   "first_positive_s": 4,
+   "log_n": 5.991,
+   "log_kappa_n": 3.723,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 1.551
+    },
+    {
+     "s": 5,
+     "logE": 5.233
+    },
+    {
+     "s": 6,
+     "logE": 8.583
+    },
+    {
+     "s": 7,
+     "logE": 11.792
+    },
+    {
+     "s": 8,
+     "logE": 14.92
+    },
+    {
+     "s": 9,
+     "logE": 17.994
+    },
+    {
+     "s": 10,
+     "logE": 21.027
+    },
+    {
+     "s": 11,
+     "logE": 24.026
+    },
+    {
+     "s": 12,
+     "logE": 26.996
+    },
+    {
+     "s": 13,
+     "logE": 29.939
+    }
+   ]
+  },
+  {
+   "c": 6,
+   "n": 800,
+   "first_positive_s": 4,
+   "log_n": 6.685,
+   "log_kappa_n": 4.153,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 0.873
+    },
+    {
+     "s": 5,
+     "logE": 4.583
+    },
+    {
+     "s": 6,
+     "logE": 7.969
+    },
+    {
+     "s": 7,
+     "logE": 11.223
+    },
+    {
+     "s": 8,
+     "logE": 14.407
+    },
+    {
+     "s": 9,
+     "logE": 17.544
+    },
+    {
+     "s": 10,
+     "logE": 20.649
+    },
+    {
+     "s": 11,
+     "logE": 23.729
+    },
+    {
+     "s": 12,
+     "logE": 26.788
+    },
+    {
+     "s": 13,
+     "logE": 29.83
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "n": 100,
+   "first_positive_s": 4,
+   "log_n": 4.605,
+   "log_kappa_n": 2.367,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 4.262
+    },
+    {
+     "s": 5,
+     "logE": 7.996
+    },
+    {
+     "s": 6,
+     "logE": 11.321
+    },
+    {
+     "s": 7,
+     "logE": 14.43
+    },
+    {
+     "s": 8,
+     "logE": 17.382
+    },
+    {
+     "s": 9,
+     "logE": 20.202
+    },
+    {
+     "s": 10,
+     "logE": 22.905
+    },
+    {
+     "s": 11,
+     "logE": 25.497
+    },
+    {
+     "s": 12,
+     "logE": 27.983
+    },
+    {
+     "s": 13,
+     "logE": 30.366
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "n": 200,
+   "first_positive_s": 4,
+   "log_n": 5.298,
+   "log_kappa_n": 2.723,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 3.642
+    },
+    {
+     "s": 5,
+     "logE": 7.524
+    },
+    {
+     "s": 6,
+     "logE": 11.046
+    },
+    {
+     "s": 7,
+     "logE": 14.399
+    },
+    {
+     "s": 8,
+     "logE": 17.643
+    },
+    {
+     "s": 9,
+     "logE": 20.804
+    },
+    {
+     "s": 10,
+     "logE": 23.895
+    },
+    {
+     "s": 11,
+     "logE": 26.925
+    },
+    {
+     "s": 12,
+     "logE": 29.896
+    },
+    {
+     "s": 13,
+     "logE": 32.813
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "n": 400,
+   "first_positive_s": 4,
+   "log_n": 5.991,
+   "log_kappa_n": 3.079,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 2.984
+    },
+    {
+     "s": 5,
+     "logE": 6.939
+    },
+    {
+     "s": 6,
+     "logE": 10.556
+    },
+    {
+     "s": 7,
+     "logE": 14.027
+    },
+    {
+     "s": 8,
+     "logE": 17.413
+    },
+    {
+     "s": 9,
+     "logE": 20.739
+    },
+    {
+     "s": 10,
+     "logE": 24.018
+    },
+    {
+     "s": 11,
+     "logE": 27.259
+    },
+    {
+     "s": 12,
+     "logE": 30.466
+    },
+    {
+     "s": 13,
+     "logE": 33.641
+    }
+   ]
+  },
+  {
+   "c": 8,
+   "n": 800,
+   "first_positive_s": 4,
+   "log_n": 6.685,
+   "log_kappa_n": 3.435,
+   "sample": [
+    {
+     "s": 4,
+     "logE": 2.309
+    },
+    {
+     "s": 5,
+     "logE": 6.299
+    },
+    {
+     "s": 6,
+     "logE": 9.963
+    },
+    {
+     "s": 7,
+     "logE": 13.492
+    },
+    {
+     "s": 8,
+     "logE": 16.948
+    },
+    {
+     "s": 9,
+     "logE": 20.355
+    },
+    {
+     "s": 10,
+     "logE": 23.727
+    },
+    {
+     "s": 11,
+     "logE": 27.072
+    },
+    {
+     "s": 12,
+     "logE": 30.394
+    },
+    {
+     "s": 13,
+     "logE": 33.696
+    }
+   ]
+  }
+ ],
+ "comparison": [
+  {
+   "c": 3,
+   "n": 100,
+   "s0": 5,
+   "log_n": 4.605,
+   "Lstar_approx": 6.644,
+   "ratio": 0.7525586995785671
+  },
+  {
+   "c": 3,
+   "n": 200,
+   "s0": 5,
+   "log_n": 5.298,
+   "Lstar_approx": 7.644,
+   "ratio": 0.6541077969649398
+  },
+  {
+   "c": 3,
+   "n": 400,
+   "s0": 5,
+   "log_n": 5.991,
+   "Lstar_approx": 8.644,
+   "ratio": 0.5784359093012494
+  },
+  {
+   "c": 3,
+   "n": 800,
+   "s0": 5,
+   "log_n": 6.685,
+   "Lstar_approx": 9.644,
+   "ratio": 0.5184570717544588
+  },
+  {
+   "c": 4,
+   "n": 100,
+   "s0": 4,
+   "log_n": 4.605,
+   "Lstar_approx": 4.192,
+   "ratio": 0.9541984732824427
+  },
+  {
+   "c": 4,
+   "n": 200,
+   "s0": 4,
+   "log_n": 5.298,
+   "Lstar_approx": 4.823,
+   "ratio": 0.8293593199253576
+  },
+  {
+   "c": 4,
+   "n": 400,
+   "s0": 5,
+   "log_n": 5.991,
+   "Lstar_approx": 5.454,
+   "ratio": 0.9167583425009168
+  },
+  {
+   "c": 4,
+   "n": 800,
+   "s0": 5,
+   "log_n": 6.685,
+   "Lstar_approx": 6.085,
+   "ratio": 0.8216926869350862
+  },
+  {
+   "c": 6,
+   "n": 100,
+   "s0": 4,
+   "log_n": 4.605,
+   "Lstar_approx": 2.861,
+   "ratio": 1.3981125480601186
+  },
+  {
+   "c": 6,
+   "n": 200,
+   "s0": 4,
+   "log_n": 5.298,
+   "Lstar_approx": 3.292,
+   "ratio": 1.2150668286755772
+  },
+  {
+   "c": 6,
+   "n": 400,
+   "s0": 4,
+   "log_n": 5.991,
+   "Lstar_approx": 3.723,
+   "ratio": 1.0744023636852003
+  },
+  {
+   "c": 6,
+   "n": 800,
+   "s0": 4,
+   "log_n": 6.685,
+   "Lstar_approx": 4.153,
+   "ratio": 0.9631591620515291
+  },
+  {
+   "c": 8,
+   "n": 100,
+   "s0": 4,
+   "log_n": 4.605,
+   "Lstar_approx": 2.367,
+   "ratio": 1.6899028305872412
+  },
+  {
+   "c": 8,
+   "n": 200,
+   "s0": 4,
+   "log_n": 5.298,
+   "Lstar_approx": 2.723,
+   "ratio": 1.4689680499449138
+  },
+  {
+   "c": 8,
+   "n": 400,
+   "s0": 4,
+   "log_n": 5.991,
+   "Lstar_approx": 3.079,
+   "ratio": 1.2991230919129586
+  },
+  {
+   "c": 8,
+   "n": 800,
+   "s0": 4,
+   "log_n": 6.685,
+   "Lstar_approx": 3.435,
+   "ratio": 1.1644832605531295
+  }
+ ],
+ "interpretation": "Any relaxation whose constraints are the vertex circuits admits the almost-all-ones fractional point; to beat this one must use GLOBAL constraints (e.g. the full rank / component structure), not local circuit inequalities. This is a precise no-go and a unification of obstacles."
+}

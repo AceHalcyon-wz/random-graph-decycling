@@ -1,0 +1,37 @@
+exhaustive n= 2 done
+exhaustive n= 3 done
+exhaustive n= 4 done
+exhaustive n= 5 done
+exhaustive n= 6 done
+random n= 7 done
+random n= 8 done
+random n= 9 done
+structured done
+{
+ "graphs": 35780,
+ "pf_total": 2276055,
+ "c1": 2240275,
+ "c1_bad": 0,
+ "c2": 7268323,
+ "c2_bad": 0,
+ "c2_first": null,
+ "c3": 2240275,
+ "c3_bad": 0,
+ "c4": 924415,
+ "c4_bad": 0,
+ "c4_first": null,
+ "c5": 178900,
+ "c5_bad": 0,
+ "c5_first": null,
+ "c6": 57278,
+ "c6_bad": 0,
+ "c7": 26127,
+ "c7_bad": 0,
+ "c7_first": null,
+ "lam1_pairs": 35780,
+ "lam1_bad": 0,
+ "nx_counter": 7268323,
+ "nx_checked": 1817,
+ "nx_bad": 0
+}
+WROTE D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r2192_telescope.json

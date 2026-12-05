@@ -1,0 +1,248 @@
+{
+ "K4": {
+  "name": "K4",
+  "m_H": 4,
+  "Delta_terms": 9,
+  "Delta_negative_terms": 1,
+  "S_groups": 7,
+  "A_members": 8,
+  "diagonal_monomials": 8,
+  "diagonal_outside_supp_pos": 0,
+  "fraction_excluded_by_R2281_filter": 0.0,
+  "largest_group": 2,
+  "sample_S": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    0
+   ]
+  ]
+ },
+ "K5": {
+  "name": "K5",
+  "m_H": 8,
+  "Delta_terms": 229,
+  "Delta_negative_terms": 43,
+  "S_groups": 27,
+  "A_members": 72,
+  "diagonal_monomials": 72,
+  "diagonal_outside_supp_pos": 0,
+  "fraction_excluded_by_R2281_filter": 0.0,
+  "largest_group": 14,
+  "sample_S": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "K33": {
+  "name": "K33",
+  "m_H": 7,
+  "Delta_terms": 411,
+  "Delta_negative_terms": 20,
+  "S_groups": 40,
+  "A_members": 104,
+  "diagonal_monomials": 104,
+  "diagonal_outside_supp_pos": 0,
+  "fraction_excluded_by_R2281_filter": 0.0,
+  "largest_group": 17,
+  "sample_S": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "W5": {
+  "name": "W5",
+  "m_H": 8,
+  "Delta_terms": 522,
+  "Delta_negative_terms": 26,
+  "S_groups": 34,
+  "A_members": 120,
+  "diagonal_monomials": 120,
+  "diagonal_outside_supp_pos": 0,
+  "fraction_excluded_by_R2281_filter": 0.0,
+  "largest_group": 20,
+  "sample_S": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "prism": {
+  "name": "prism",
+  "m_H": 7,
+  "Delta_terms": 376,
+  "Delta_negative_terms": 0,
+  "S_groups": 31,
+  "A_members": 88,
+  "diagonal_monomials": 88,
+  "diagonal_outside_supp_pos": 0,
+  "fraction_excluded_by_R2281_filter": 0.0,
+  "largest_group": 16,
+  "sample_S": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ]
+ }
+}

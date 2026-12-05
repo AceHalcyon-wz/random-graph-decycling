@@ -1,0 +1,28 @@
+{
+ "sympy": "1.14.0",
+ "D_aggregate": {
+  "n_terms": 679,
+  "min": 1,
+  "max": 30,
+  "n_neg": 0
+ },
+ "D1_aggregate": {
+  "n_terms": 598,
+  "min": -1,
+  "max": 14,
+  "n_neg": 24
+ },
+ "D2_aggregate": {
+  "n_terms": 676,
+  "min": -2,
+  "max": 16,
+  "n_neg": 8
+ },
+ "explicit": {
+  "checked": 600,
+  "D_negative": 0,
+  "D1_negative": 29,
+  "D2_negative": 0,
+  "D_negative_examples": []
+ }
+}

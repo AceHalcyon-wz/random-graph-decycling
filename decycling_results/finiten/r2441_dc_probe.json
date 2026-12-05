@@ -1,0 +1,16 @@
+{
+ "graphs": 114,
+ "pairs": 1190,
+ "skipped_large": 0,
+ "degenerate_terminal_merge": 205,
+ "recon_mismatch": 0,
+ "Qu_fail": 0,
+ "Qv_fail": 0,
+ "B_fail": 0,
+ "M_fail": 0,
+ "recon_witness": [],
+ "Qu_w": [],
+ "Qv_w": [],
+ "B_w": [],
+ "M_w": []
+}

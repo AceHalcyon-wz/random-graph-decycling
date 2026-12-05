@@ -1,0 +1,10 @@
+{
+ "cases": 265,
+ "all_nonnegative": 265,
+ "negative": [],
+ "summary": {
+  "checked": 265,
+  "all_Tc_multivariate_nonnegative": 265,
+  "negative_cases": 0
+ }
+}

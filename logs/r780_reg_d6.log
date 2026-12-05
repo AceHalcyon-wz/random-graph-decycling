@@ -1,6 +1,0 @@
-sample fail 6 60 1 regular sampling failed
-{"kind": "reg", "d": 6, "n": 60, "seed": 2, "m": 177, "E0": 25, "E0_n": 0.41667, "phi": 26, "gap": 1, "t_E0": 8.5, "status": "ok"}
-{"kind": "reg", "d": 6, "n": 80, "seed": 1, "m": 235, "E0": 34, "E0_n": 0.425, "phi": null, "gap": null, "t_E0": 34.8, "status": "ok"}
-{"kind": "reg", "d": 6, "n": 80, "seed": 2, "m": 240, "E0": 35, "E0_n": 0.4375, "phi": null, "gap": null, "t_E0": 66.9, "status": "ok"}
-sample fail 6 100 1 regular sampling failed
-sample fail 6 100 2 regular sampling failed

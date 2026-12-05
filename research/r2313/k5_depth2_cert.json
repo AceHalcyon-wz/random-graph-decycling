@@ -1,0 +1,24 @@
+{
+ "bad_degree6": 1875,
+ "depth1_unmatched": 4,
+ "nodes": [
+  {
+   "id": 1317,
+   "reachable_depth2": 77
+  },
+  {
+   "id": 1318,
+   "reachable_depth2": 46
+  },
+  {
+   "id": 1681,
+   "reachable_depth2": 110
+  },
+  {
+   "id": 1682,
+   "reachable_depth2": 76
+  }
+ ],
+ "new_edges": 305,
+ "after_unmatched": 0
+}

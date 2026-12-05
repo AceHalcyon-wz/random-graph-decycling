@@ -1,0 +1,656 @@
+{
+ "engine": "research/r1511verify_engine.py",
+ "engine_version": "1.1",
+ "generated_at": "2026-10-23T10:45:20+0800",
+ "independence": "written from the definitions only; no import of research/r1510*.py or research/r1511*.py; only stdlib + networkx",
+ "definitions": {
+  "legal_2colouring": "ordered partition (A,B) of the edge SET, where the m edge copies are distinct elements (so 2^m colourings); A and B forests: loopless, and a forest contains at most one copy of a pair because two parallel edges form a 2-cycle",
+  "types": {
+   "S": "all separated",
+   "T1": "{g,a}",
+   "T2": "{g,b}",
+   "P": "{a,b}",
+   "I": "all connected"
+  },
+  "eta": "1[tA=S]1[tB=I] - 1[tA=T1]1[tB=T2] - 1[tA=P](1-1[tB=I])",
+  "S": "sum over legal 2-colourings of eta(type(A),type(B))",
+  "c_XY": "ordered bucket count, X=type(A), Y=type(B)"
+ },
+ "identities_checked": {
+  "I1": "S(U+{g,a};g,a,b) == 0",
+  "I2": "S(U+{a,b};g,a,b) == S(U;g,a,b) + (-c_SS-c_SP-c_SI+c_T1T2+c_PT1+c_PT2+c_PP)",
+  "I3": "S(U;g,a,b) == c_SI-c_T1T2-c_PS-c_PT1-c_PT2-c_PP",
+  "I4": "Vg==S(U;g,a,b), Va==S(U;a,g,b), Vb==S(U;b,g,a) with Vg=c_SI-c_T1T2-c_PS-c_PT1-c_PT2-c_PP, Va=c_SI-c_T1P-c_T2S-c_T1T2-c_T2P-c_T2T2, Vb=c_SI-c_T2P-c_T1S-c_T1T2-c_T1P-c_T1T1"
+ },
+ "arithmetic": "exact Python integers, equality (zero tolerance)",
+ "coverage": {
+  "atlas": {
+   "atlas_graphs_total": 1253,
+   "atlas_graphs_n_le_6": 209,
+   "atlas_graphs_with_a_terminal_triple": 205,
+   "graphs_by_n": {
+    "3": 4,
+    "4": 11,
+    "5": 34,
+    "6": 156
+   },
+   "unordered_terminal_triples": 3508,
+   "ordered_terminal_triples": 21048,
+   "note": "all six orderings of every unordered triple; for every triple all three possible extra edges are used (parallel copy when already an edge), so I1 and I2 are checked on every ordered triple"
+  },
+  "random": {
+   "graphs": 112,
+   "by_n": {
+    "3": 10,
+    "4": 12,
+    "5": 14,
+    "6": 16,
+    "7": 18,
+    "8": 20,
+    "9": 22
+   },
+   "parallel_edge_instances": 96,
+   "disconnected_instances": 65,
+   "ordered_triples": 3588,
+   "m_min": 1,
+   "m_max": 17,
+   "seeds": "random.Random(20251023)"
+  }
+ },
+ "cases_total": 147816,
+ "cases_by_identity": {
+  "I1": 24636,
+  "I2": 24636,
+  "I3": 24636,
+  "I4": 73908
+ },
+ "mismatches_by_identity": {
+  "I1": 0,
+  "I2": 0,
+  "I3": 0,
+  "I4": 0
+ },
+ "mismatch_count": 0,
+ "first_counterexample": null,
+ "counterexamples_stored": [],
+ "crosscheck": {
+  "method": "DFS over all legal 2-colourings with rollback DSU (union by size, no path compression, no p[x]=p[p[x]]); leaf histogram compared for exact integer equality with the DP histogram",
+  "instances": 866,
+  "completed": 866,
+  "aborted_by_node_budget": 0,
+  "hist_mismatches": 0,
+  "dfs_nodes": 85510,
+  "first_hist_mismatch": null
+ },
+ "sanity": {
+  "bucket_symmetry_checks": 24636,
+  "bucket_symmetry_failures": 0,
+  "bucket_symmetry_note": "c_XY == c_YX by the colour-swap bijection; checked on every (graph, triple, ordering)"
+ },
+ "non_vacuity": {
+  "base_graph_triples": 4106,
+  "base_graph_triples_with_at_least_one_legal_colouring": 3368,
+  "base_legal_colourings_total": 200447,
+  "base_cases_with_nonzero_S": 2980,
+  "augmented_cases": 49272,
+  "augmented_cases_with_at_least_one_legal_colouring": 34440,
+  "i1_cases_with_nonzero_value": 0,
+  "i1_note": "i1_cases_with_nonzero_value is 0 exactly because I1 holds; the non-vacuity of I1 is measured by augmented_cases_with_at_least_one_legal_colouring (and by i2_cases_with_nonzero_S, which uses the same augmented graphs)",
+  "i2_cases_with_nonzero_delta": 4934,
+  "i2_cases_with_nonzero_S": 2980,
+  "note": "counts of instances where the tested objects are non-trivial; a test suite made only of 0 = 0 cases would prove nothing"
+ },
+ "brute_force_networkx": {
+  "method": "complete 2^m enumeration of ALL edge colourings; legality tested with networkx.is_forest on a MultiGraph (two parallel edges = 2-cycle); terminal types read off the connected components; the resulting histogram is compared exactly with the DP histogram",
+  "graphs": 94,
+  "graph_triple_instances": 476,
+  "masks_enumerated": 10991,
+  "mask_budget_per_graph": 250000,
+  "legal_colourings_total": 11275,
+  "hist_mismatches": 0,
+  "first_hist_mismatch": null
+ },
+ "hand_computed_anchors": {
+  "anchors": [
+   {
+    "label": "U = empty graph, n=3",
+    "n": 3,
+    "edges": [],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": 0,
+     "legal": 1,
+     "c_SS": 1
+    },
+    "engine_value": {
+     "S": 0,
+     "legal": 1,
+     "c_SS": 1
+    },
+    "ok": true
+   },
+   {
+    "label": "U = {a,b} (g isolated), n=3",
+    "n": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": -1,
+     "legal": 2,
+     "c_SP": 1,
+     "c_PS": 1
+    },
+    "engine_value": {
+     "S": -1,
+     "legal": 2,
+     "c_SP": 1,
+     "c_PS": 1
+    },
+    "ok": true
+   },
+   {
+    "label": "U = two parallel copies of {a,b}, n=3",
+    "n": 3,
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": -2,
+     "legal": 2,
+     "c_PP": 2
+    },
+    "engine_value": {
+     "S": -2,
+     "legal": 2,
+     "c_PP": 2
+    },
+    "ok": true
+   },
+   {
+    "label": "U = {g,a} u {a,b}, n=3",
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": 0,
+     "legal": 4,
+     "c_SI": 1,
+     "c_T1P": 1,
+     "c_PT1": 1
+    },
+    "engine_value": {
+     "S": 0,
+     "legal": 4,
+     "c_SI": 1,
+     "c_T1P": 1,
+     "c_PT1": 1
+    },
+    "ok": true
+   },
+   {
+    "label": "U = {a,b} u {b,c} (g isolated), n=4",
+    "n": 4,
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": -2,
+     "legal": 4
+    },
+    "engine_value": {
+     "S": -2,
+     "legal": 4
+    },
+    "ok": true
+   },
+   {
+    "label": "K3",
+    "n": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": 0,
+     "legal": 6
+    },
+    "engine_value": {
+     "S": 0,
+     "legal": 6
+    },
+    "ok": true
+   },
+   {
+    "label": "K4",
+    "n": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": 0,
+     "legal": 12
+    },
+    "engine_value": {
+     "S": 0,
+     "legal": 12
+    },
+    "ok": true
+   },
+   {
+    "label": "K4 minus {0,1}",
+    "n": 4,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": 0,
+     "legal": 16
+    },
+    "engine_value": {
+     "S": 0,
+     "legal": 16
+    },
+    "ok": true
+   },
+   {
+    "label": "K5",
+    "n": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": 0,
+     "legal": 0
+    },
+    "engine_value": {
+     "S": 0,
+     "legal": 0
+    },
+    "ok": true
+   },
+   {
+    "label": "K6",
+    "n": 6,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": 0,
+     "legal": 0
+    },
+    "engine_value": {
+     "S": 0,
+     "legal": 0
+    },
+    "ok": true
+   },
+   {
+    "label": "(I1) anchor: U = {a,b}, add {g,a}",
+    "n": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S_aug_ga": 0,
+     "legal_aug_ga": 4
+    },
+    "engine_value": {
+     "S": -1,
+     "S_agb": 0,
+     "S_bga": 0,
+     "Vg": -1,
+     "Va": 0,
+     "Vb": 0,
+     "delta_ab": -1,
+     "S_aug_ga": 0,
+     "legal_aug_ga": 4,
+     "S_aug_ab": -2,
+     "legal_aug_ab": 2
+    },
+    "ok": true
+   },
+   {
+    "label": "(I2) anchor: U = {a,b}, add {a,b}",
+    "n": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": -1,
+     "delta_ab": -1,
+     "S_aug_ab": -2
+    },
+    "engine_value": {
+     "S": -1,
+     "S_agb": 0,
+     "S_bga": 0,
+     "Vg": -1,
+     "Va": 0,
+     "Vb": 0,
+     "delta_ab": -1,
+     "S_aug_ga": 0,
+     "legal_aug_ga": 4,
+     "S_aug_ab": -2,
+     "legal_aug_ab": 2
+    },
+    "ok": true
+   },
+   {
+    "label": "(I4) anchor: U = {a,b}",
+    "n": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "terminals": [
+     0,
+     1,
+     2
+    ],
+    "expected": {
+     "S": -1,
+     "S_agb": 0,
+     "S_bga": 0,
+     "Vg": -1,
+     "Va": 0,
+     "Vb": 0
+    },
+    "engine_value": {
+     "S": -1,
+     "S_agb": 0,
+     "S_bga": 0,
+     "Vg": -1,
+     "Va": 0,
+     "Vb": 0,
+     "delta_ab": -1,
+     "S_aug_ga": 0,
+     "legal_aug_ga": 4,
+     "S_aug_ab": -2,
+     "legal_aug_ab": 2
+    },
+    "ok": true
+   }
+  ],
+  "failure_count": 0,
+  "failures": [],
+  "all_match": true
+ },
+ "harness_self_test": {
+  "instances": 51,
+  "positive_control_mismatches": 0,
+  "detected": {
+   "I1_corrupted_rhs": 51,
+   "I2_corrupted_delta": 18,
+   "I3_corrupted_signs": 30,
+   "I4_corrupted_offset": 51,
+   "I4_corrupted_relabel": 14
+  },
+  "all_corruptions_detected": true,
+  "note": "the positive control must be 0 and every corrupted variant must be detected; otherwise the harness would be insensitive"
+ },
+ "conventions": {
+  "labelled_edge_convention_used": {
+   "S(U)": -1,
+   "Delta_ab": -1,
+   "S(U+{a,b})": -2,
+   "I2_rhs": -2,
+   "I2_holds": true
+  },
+  "unlabelled_multiset_division_convention": {
+   "S(U)": -1,
+   "Delta_ab": -1,
+   "S(U+{a,b})": -1,
+   "I2_rhs": -2,
+   "I2_holds": false
+  },
+  "conclusion": "the labelled-edge convention (edge copies distinct, 2^m colourings) satisfies (I2); the unlabelled multiset-division reading does not, so the stated identities force the labelled convention",
+  "example": "U = single edge {a,b}, terminals (g,a,b) = (0,1,2), added edge {a,b}"
+ },
+ "integrity_checks_ok": true,
+ "runtime_seconds": 1.87,
+ "quick_mode": false,
+ "verdict": "PASS: all four identities (I1)-(I4) hold with exact integer equality, zero mismatches over 147816 verdicts; DP cross-checked by DFS histogram enumeration and by networkx 2^m brute force, hand anchors match, and the harness self-test detects all corrupted variants"
+}

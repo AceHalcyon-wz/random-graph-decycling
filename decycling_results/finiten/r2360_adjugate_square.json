@@ -1,0 +1,465 @@
+{
+ "sympy": "1.14.0",
+ "rows": [
+  {
+   "graph": "E1",
+   "n": 2,
+   "m": 1,
+   "det_terms": 7,
+   "det_neg": 0,
+   "adj_entries_with_negative": 3,
+   "n_offdiag_products_with_negative": 0,
+   "all_products_nonneg": true,
+   "all_adj_entries_nonneg": false,
+   "pairs": [
+    {
+     "i": 0,
+     "j": 0,
+     "entry_terms": 3,
+     "entry_neg": 0,
+     "product_terms": 6,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 1,
+     "entry_terms": 2,
+     "entry_neg": 2,
+     "product_terms": 2,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 0,
+     "entry_terms": 1,
+     "entry_neg": 1,
+     "product_terms": 2,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 1,
+     "entry_terms": 3,
+     "entry_neg": 0,
+     "product_terms": 6,
+     "product_neg": 0,
+     "product_min": 1
+    }
+   ]
+  },
+  {
+   "graph": "P2",
+   "n": 3,
+   "m": 2,
+   "det_terms": 24,
+   "det_neg": 0,
+   "adj_entries_with_negative": 18,
+   "n_offdiag_products_with_negative": 0,
+   "all_products_nonneg": true,
+   "all_adj_entries_nonneg": false,
+   "pairs": [
+    {
+     "i": 0,
+     "j": 0,
+     "entry_terms": 10,
+     "entry_neg": 0,
+     "product_terms": 43,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 1,
+     "entry_terms": 6,
+     "entry_neg": 6,
+     "product_terms": 12,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 2,
+     "entry_terms": 4,
+     "entry_neg": 0,
+     "product_terms": 4,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 0,
+     "entry_terms": 3,
+     "entry_neg": 3,
+     "product_terms": 12,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 1,
+     "entry_terms": 9,
+     "entry_neg": 0,
+     "product_terms": 36,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 2,
+     "entry_terms": 6,
+     "entry_neg": 6,
+     "product_terms": 12,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 0,
+     "entry_terms": 1,
+     "entry_neg": 0,
+     "product_terms": 4,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 1,
+     "entry_terms": 3,
+     "entry_neg": 3,
+     "product_terms": 12,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 2,
+     "entry_terms": 10,
+     "entry_neg": 0,
+     "product_terms": 43,
+     "product_neg": 0,
+     "product_min": 1
+    }
+   ]
+  },
+  {
+   "graph": "P3",
+   "n": 4,
+   "m": 3,
+   "det_terms": 82,
+   "det_neg": 0,
+   "adj_entries_with_negative": 96,
+   "n_offdiag_products_with_negative": 0,
+   "all_products_nonneg": true,
+   "all_adj_entries_nonneg": false,
+   "pairs": [
+    {
+     "i": 0,
+     "j": 0,
+     "entry_terms": 34,
+     "entry_neg": 0,
+     "product_terms": 318,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 1,
+     "entry_terms": 20,
+     "entry_neg": 20,
+     "product_terms": 86,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 2,
+     "entry_terms": 12,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 3,
+     "entry_terms": 8,
+     "entry_neg": 8,
+     "product_terms": 8,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 0,
+     "entry_terms": 10,
+     "entry_neg": 10,
+     "product_terms": 86,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 1,
+     "entry_terms": 30,
+     "entry_neg": 0,
+     "product_terms": 258,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 2,
+     "entry_terms": 18,
+     "entry_neg": 18,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 3,
+     "entry_terms": 12,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 0,
+     "entry_terms": 3,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 1,
+     "entry_terms": 9,
+     "entry_neg": 9,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 2,
+     "entry_terms": 30,
+     "entry_neg": 0,
+     "product_terms": 258,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 3,
+     "entry_terms": 20,
+     "entry_neg": 20,
+     "product_terms": 86,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 0,
+     "entry_terms": 1,
+     "entry_neg": 1,
+     "product_terms": 8,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 1,
+     "entry_terms": 3,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 2,
+     "entry_terms": 10,
+     "entry_neg": 10,
+     "product_terms": 86,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 3,
+     "entry_terms": 34,
+     "entry_neg": 0,
+     "product_terms": 318,
+     "product_neg": 0,
+     "product_min": 1
+    }
+   ]
+  },
+  {
+   "graph": "K13",
+   "n": 4,
+   "m": 3,
+   "det_terms": 81,
+   "det_neg": 0,
+   "adj_entries_with_negative": 81,
+   "n_offdiag_products_with_negative": 0,
+   "all_products_nonneg": true,
+   "all_adj_entries_nonneg": false,
+   "pairs": [
+    {
+     "i": 0,
+     "j": 0,
+     "entry_terms": 27,
+     "entry_neg": 0,
+     "product_terms": 216,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 1,
+     "entry_terms": 18,
+     "entry_neg": 18,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 2,
+     "entry_terms": 18,
+     "entry_neg": 18,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 0,
+     "j": 3,
+     "entry_terms": 18,
+     "entry_neg": 18,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 0,
+     "entry_terms": 9,
+     "entry_neg": 9,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 1,
+     "entry_terms": 33,
+     "entry_neg": 0,
+     "product_terms": 304,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 2,
+     "entry_terms": 6,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 1,
+     "j": 3,
+     "entry_terms": 6,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 0,
+     "entry_terms": 9,
+     "entry_neg": 9,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 1,
+     "entry_terms": 6,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 2,
+     "entry_terms": 33,
+     "entry_neg": 0,
+     "product_terms": 304,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 2,
+     "j": 3,
+     "entry_terms": 6,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 0,
+     "entry_terms": 9,
+     "entry_neg": 9,
+     "product_terms": 72,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 1,
+     "entry_terms": 6,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 2,
+     "entry_terms": 6,
+     "entry_neg": 0,
+     "product_terms": 24,
+     "product_neg": 0,
+     "product_min": 1
+    },
+    {
+     "i": 3,
+     "j": 3,
+     "entry_terms": 33,
+     "entry_neg": 0,
+     "product_terms": 304,
+     "product_neg": 0,
+     "product_min": 1
+    }
+   ]
+  }
+ ],
+ "all_products_nonneg": true,
+ "all_adj_entries_nonneg": false,
+ "cauchy_binet_square_gate": true
+}

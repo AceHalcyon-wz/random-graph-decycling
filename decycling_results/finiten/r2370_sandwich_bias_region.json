@@ -1,0 +1,8 @@
+{
+ "n": 5472,
+ "caseA": 2797,
+ "caseA_zero": 1161,
+ "zero": 1836,
+ "zero_outside_bias": 1161,
+ "caseB": 2675
+}

@@ -1,0 +1,235 @@
+{
+ "script": "research/r2362/port_schur_master.py",
+ "D1_master_identity": {
+  "theorem": "LS_G = (1+sum_i u_i)/prod_i(1+u_i), u_i=alpha_i/beta_i",
+  "cases": [
+   {
+    "path_lengths": [
+     1,
+     1,
+     1
+    ],
+    "m": 3,
+    "N": 3,
+    "closed_form_residual_zero": true
+   },
+   {
+    "path_lengths": [
+     1,
+     1,
+     2
+    ],
+    "m": 4,
+    "N": 3,
+    "closed_form_residual_zero": true
+   },
+   {
+    "path_lengths": [
+     1,
+     2,
+     2
+    ],
+    "m": 5,
+    "N": 3,
+    "closed_form_residual_zero": true
+   },
+   {
+    "path_lengths": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "m": 4,
+    "N": 4,
+    "closed_form_residual_zero": true
+   },
+   {
+    "path_lengths": [
+     2,
+     1,
+     2
+    ],
+    "m": 5,
+    "N": 3,
+    "closed_form_residual_zero": true
+   },
+   {
+    "path_lengths": [
+     1,
+     1,
+     2,
+     1
+    ],
+    "m": 5,
+    "N": 4,
+    "closed_form_residual_zero": true
+   }
+  ],
+  "independent_engine": "all 2^m edge-subset enumeration, symbolic weights",
+  "domain": "parallel 2-sum of path networks, m<=6, all weights positive"
+ },
+ "D2_positivity": {
+  "identity": "prod(1+u) - (1+sum u) = sum_{|S|>=2} prod_{i in S} u_i",
+  "cases": [
+   {
+    "N": 2,
+    "monomials": 1,
+    "all_coefficients_nonnegative": true,
+    "min_coefficient": 1
+   },
+   {
+    "N": 3,
+    "monomials": 4,
+    "all_coefficients_nonnegative": true,
+    "min_coefficient": 1
+   },
+   {
+    "N": 4,
+    "monomials": 11,
+    "all_coefficients_nonnegative": true,
+    "min_coefficient": 1
+   },
+   {
+    "N": 5,
+    "monomials": 26,
+    "all_coefficients_nonnegative": true,
+    "min_coefficient": 1
+   },
+   {
+    "N": 6,
+    "monomials": 57,
+    "all_coefficients_nonnegative": true,
+    "min_coefficient": 1
+   },
+   {
+    "N": 7,
+    "monomials": 120,
+    "all_coefficients_nonnegative": true,
+    "min_coefficient": 1
+   },
+   {
+    "N": 8,
+    "monomials": 247,
+    "all_coefficients_nonnegative": true,
+    "min_coefficient": 1
+   }
+  ],
+  "conclusion": "LS<=1 unconditionally for all positive weights; no spectral gap, no cavity beta*, no cycle-count estimate needed on the parallel stratum"
+ },
+ "D3_hessian_identity": {
+  "theorem": "for e!=f, d^2/(dx_e dx_f) log Z = d^2/(dx_e dx_f) log LS; Kahn k=2 <=> log LS off-diagonally submodular in log-weights",
+  "cases": [
+   {
+    "pair": [
+     0,
+     1
+    ],
+    "hessian_difference_zero": true
+   },
+   {
+    "pair": [
+     0,
+     2
+    ],
+    "hessian_difference_zero": true
+   },
+   {
+    "pair": [
+     0,
+     3
+    ],
+    "hessian_difference_zero": true
+   },
+   {
+    "pair": [
+     1,
+     2
+    ],
+    "hessian_difference_zero": true
+   },
+   {
+    "pair": [
+     1,
+     3
+    ],
+    "hessian_difference_zero": true
+   },
+   {
+    "pair": [
+     2,
+     3
+    ],
+    "hessian_difference_zero": true
+   }
+  ],
+  "domain": "Theta(1,1,2), 4 edges, symbolic positive weights",
+  "mechanism": "log prod_e(1+w_e) is separable, so its off-diagonal Hessian is identically 0"
+ },
+ "D4_offdiagonal_sign": {
+  "pairs_evaluated": 72,
+  "positive_violations": 0,
+  "max_offdiagonal_hessian": 0.0,
+  "conclusion": "Kahn k=2 holds on this fan by the explicit closed form; the family is series-parallel (already covered by Erickson), so the content is the mechanism, not a new Kahn family"
+ },
+ "D5_rate": {
+  "rate_identity": "(1/n) log LS_N = -(1/n) sum_i log(1+u_i) + (1/n) log(1+sum_i u_i) -> -(1/m) log(1+u) < 0",
+  "rows": [
+   {
+    "c": 3,
+    "beta_star_HEURISTIC": "44.0",
+    "u_path_len2": "6.425800057e+18",
+    "per_block_rate_minus_log1pu": "-43.3068528194",
+    "gamma_eff_minus_log_r": "44.0",
+    "log_c": "1.09861228867",
+    "rate_abs_over_log_c": "39.419596218"
+   },
+   {
+    "c": 4,
+    "beta_star_HEURISTIC": "23.14",
+    "u_path_len2": "5604596039.0",
+    "per_block_rate_minus_log1pu": "-22.4468528196",
+    "gamma_eff_minus_log_r": "23.1400000001",
+    "log_c": "1.38629436112",
+    "rate_abs_over_log_c": "16.1919816232"
+   },
+   {
+    "c": 6,
+    "beta_star_HEURISTIC": "15.97",
+    "u_path_len2": "4311742.883",
+    "per_block_rate_minus_log1pu": "-15.2768529934",
+    "gamma_eff_minus_log_r": "15.970000116",
+    "log_c": "1.79175946923",
+    "rate_abs_over_log_c": "8.52617399587"
+   },
+   {
+    "c": 8,
+    "beta_star_HEURISTIC": "16.53",
+    "u_path_len2": "7548449.881",
+    "per_block_rate_minus_log1pu": "-15.8368529188",
+    "gamma_eff_minus_log_r": "16.5300000662",
+    "log_c": "2.07944154168",
+    "rate_abs_over_log_c": "7.61591638975"
+   },
+   {
+    "c": 10,
+    "beta_star_HEURISTIC": "12.97",
+    "u_path_len2": "214668.8001",
+    "per_block_rate_minus_log1pu": "-12.2768563132",
+    "gamma_eff_minus_log_r": "12.9700023292",
+    "log_c": "2.30258509299",
+    "rate_abs_over_log_c": "5.33177095194"
+   }
+  ],
+  "verdict": "the necessary condition gamma >= log kappa (R2351-A) is satisfied algebraically: the signed cycle family collapses to N+1 positive port terms, so no per-cycle exponential decay is required. Residual core = the 3-connected R-nodes of the SPQR tree (GAP-89).",
+  "numeric_discipline": "beta* are non-rigorous cavity readings; HEURISTIC scaling only"
+ },
+ "gates": {
+  "D1": true,
+  "D2": true,
+  "D3": true,
+  "D4": true,
+  "D5": true
+ },
+ "all_pass": true
+}

@@ -27,3 +27,19 @@ Thumbs.db
 
 # agent 私有目录（只放指针，不入库）
 .workbuddy/
+
+# 工具/IDE 产物（不入库）
+.qoder-credits/
+.screenshots/
+
+# 根目录散落的临时结果（权威结果一律落 decycling_results/ 主题子目录）
+/r[0-9]*.json
+*.npy
+
+# logs 内的下划线前缀临时草稿
+logs/_*
+
+# 大体积运行日志与外部资料快照（仅本地保留，不入库）
+/logs/
+/openai_math_survey/
+/google_math_survey/

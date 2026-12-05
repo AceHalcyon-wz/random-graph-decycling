@@ -1,0 +1,4746 @@
+{
+ "rows": [
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 112,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "term": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 124,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "term": [
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 112,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "term": [
+    2,
+    0,
+    5
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 112,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "term": [
+    5,
+    2,
+    4
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 80,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 132,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "term": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 104,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "term": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 112,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "term": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 24,
+   "ncomp": 24,
+   "iso_colorings": 24,
+   "iso_comps": 24,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 24,
+   "multiset_sym": 24,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 24,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "term": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 124,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "term": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 80,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "term": [
+    3,
+    0,
+    1
+   ]
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "ncolor": 80,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "term": [
+    3,
+    0,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 208,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "term": [
+    4,
+    1,
+    6
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 280,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "term": [
+    1,
+    6,
+    2
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 208,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "term": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 112,
+   "ncomp": 28,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 28,
+   "multiset_sym": 28,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 28,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 28,
+   "E": [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    4,
+    6,
+    0
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 288,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "term": [
+    6,
+    4,
+    5
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 256,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "term": [
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 112,
+   "ncomp": 28,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 28,
+   "multiset_sym": 28,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 28,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 28,
+   "E": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "term": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 96,
+   "ncomp": 24,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 24,
+   "multiset_sym": 24,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 24,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 24,
+   "E": [
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "term": [
+    5,
+    2,
+    6
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 312,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "term": [
+    5,
+    1,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 192,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "term": [
+    3,
+    0,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 232,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "term": [
+    6,
+    3,
+    1
+   ]
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncolor": 96,
+   "ncomp": 24,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 24,
+   "multiset_sym": 24,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 24,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 24,
+   "E": [
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "term": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 248,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "term": [
+    4,
+    2,
+    5
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 192,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "term": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 208,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "term": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 160,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    6,
+    1,
+    5
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 208,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 192,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "term": [
+    2,
+    1,
+    6
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 176,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "term": [
+    2,
+    0,
+    5
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 160,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "term": [
+    1,
+    0,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 248,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "term": [
+    1,
+    6,
+    4
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 224,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "term": [
+    4,
+    1,
+    2
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 216,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "term": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncolor": 160,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    0,
+    4,
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 480,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "term": [
+    0,
+    6,
+    5
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 528,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "term": [
+    0,
+    6,
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 912,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "term": [
+    7,
+    1,
+    2
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 928,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "term": [
+    4,
+    5,
+    2
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 832,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "term": [
+    6,
+    0,
+    3
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 480,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     7
+    ]
+   ],
+   "term": [
+    0,
+    4,
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 528,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "term": [
+    5,
+    6,
+    3
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 112,
+   "ncomp": 112,
+   "iso_colorings": 112,
+   "iso_comps": 112,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 112,
+   "multiset_sym": 112,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 112,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "term": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 192,
+   "ncomp": 48,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 48,
+   "multiset_sym": 48,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 48,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 48,
+   "E": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "term": [
+    0,
+    3,
+    2
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 552,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    6,
+    5,
+    7
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 800,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    1,
+    0,
+    2
+   ]
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncolor": 1024,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "term": [
+    3,
+    7,
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 608,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "term": [
+    2,
+    5,
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 640,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "term": [
+    3,
+    5,
+    2
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 672,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "term": [
+    5,
+    7,
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 512,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "term": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 608,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     2
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "term": [
+    6,
+    4,
+    5
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 784,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     1,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "term": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 672,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "term": [
+    7,
+    2,
+    0
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 720,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "term": [
+    0,
+    5,
+    7
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 576,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "term": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 576,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "term": [
+    6,
+    1,
+    3
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 576,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "term": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncolor": 648,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ]
+   ],
+   "term": [
+    1,
+    5,
+    4
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 2256,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "term": [
+    4,
+    8,
+    7
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 1792,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     2,
+     8
+    ]
+   ],
+   "term": [
+    7,
+    3,
+    6
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 344,
+   "ncomp": 344,
+   "iso_colorings": 344,
+   "iso_comps": 344,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 344,
+   "multiset_sym": 344,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 344,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "term": [
+    1,
+    7,
+    2
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 544,
+   "ncomp": 136,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 136,
+   "multiset_sym": 136,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 136,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 136,
+   "E": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "term": [
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 640,
+   "ncomp": 160,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 160,
+   "multiset_sym": 160,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 160,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 160,
+   "E": [
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "term": [
+    2,
+    7,
+    1
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 2308,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "term": [
+    2,
+    1,
+    8
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 356,
+   "ncomp": 356,
+   "iso_colorings": 356,
+   "iso_comps": 356,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 356,
+   "multiset_sym": 356,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 356,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "term": [
+    1,
+    3,
+    0
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 448,
+   "ncomp": 112,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 112,
+   "multiset_sym": 112,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 112,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 112,
+   "E": [
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "term": [
+    3,
+    5,
+    1
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 1264,
+   "ncomp": 1,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 1,
+   "tau_diff_comp": 0,
+   "multiset_sym": 1,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 0,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 1,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "term": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 272,
+   "ncomp": 272,
+   "iso_colorings": 272,
+   "iso_comps": 272,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 272,
+   "multiset_sym": 272,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 272,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 0,
+   "E": [
+    [
+     3,
+     7
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "term": [
+    6,
+    7,
+    0
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 576,
+   "ncomp": 48,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 48,
+   "multiset_sym": 48,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 48,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 48,
+   "E": [
+    [
+     2,
+     7
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "term": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncolor": 816,
+   "ncomp": 68,
+   "iso_colorings": 0,
+   "iso_comps": 0,
+   "tau_same_comp": 0,
+   "tau_diff_comp": 68,
+   "multiset_sym": 68,
+   "multiset_asym": 0,
+   "multiset_sym_but_tau_diff": 68,
+   "tau_same_but_multiset_asym": 0,
+   "same_comp_noniso": 0,
+   "diff_comp_noniso": 68,
+   "E": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     8
+    ]
+   ],
+   "term": [
+    1,
+    0,
+    6
+   ]
+  }
+ ],
+ "agg": {
+  "ncomp": 1841,
+  "iso_colorings": 1108,
+  "iso_comps": 1108,
+  "tau_same_comp": 57,
+  "tau_diff_comp": 1784,
+  "multiset_sym": 1841,
+  "multiset_asym": 0,
+  "multiset_sym_but_tau_diff": 1784,
+  "tau_same_but_multiset_asym": 0,
+  "same_comp_noniso": 57,
+  "diff_comp_noniso": 676,
+  "instances": 72
+ }
+}

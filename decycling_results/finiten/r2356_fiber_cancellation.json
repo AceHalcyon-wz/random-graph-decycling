@@ -1,0 +1,507 @@
+{
+ "sympy": "1.14.0",
+ "fibre_target_mults": [
+  [
+   0,
+   3,
+   3
+  ],
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   3,
+   1,
+   0
+  ]
+ ],
+ "fibre": {
+  "graph": "K3",
+  "n_forests": 7,
+  "n_z_coefficients": 23,
+  "engines_agree": true,
+  "all_fibre_coeff_nonneg": true,
+  "n_fibres_containing_negative_pairs": 8,
+  "rows": [
+   {
+    "z_monomial": [
+     0,
+     0,
+     0
+    ],
+    "n_ordered_pairs": 1,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "0"
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     1
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 1,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 0,
+      "j": 4,
+      "min_coefficient": -720,
+      "n_negative": 2,
+      "term": "-3*t**2*(2*t + 1)*(3*t + 1)*(4*t + 1)*(10*t**2 - 3*t - 3)"
+     }
+    ],
+    "sum_polynomial": "9*t**2*(2*t + 1)**2*(3*t + 1)**2"
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     2
+    ],
+    "n_ordered_pairs": 1,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "9*t**2*(2*t + 1)**2*(3*t + 1)**2"
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     0
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "0"
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     1
+    ],
+    "n_ordered_pairs": 4,
+    "n_pairs_with_negative": 2,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 0,
+      "j": 6,
+      "min_coefficient": -576,
+      "n_negative": 2,
+      "term": "-12*t**2*(2*t - 1)*(2*t + 1)*(3*t + 1)*(4*t + 1)"
+     },
+     {
+      "i": 2,
+      "j": 4,
+      "min_coefficient": -540,
+      "n_negative": 2,
+      "term": "-3*t**2*(3*t + 1)*(6*t + 1)*(10*t**2 - 3*t - 3)"
+     }
+    ],
+    "sum_polynomial": "3*t**2*(3*t + 1)**2*(16*t + 7)"
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     2
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "3*t**2*(3*t + 1)**2*(16*t + 7)"
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     0
+    ],
+    "n_ordered_pairs": 1,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "0"
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     1
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 1,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 2,
+      "j": 6,
+      "min_coefficient": -432,
+      "n_negative": 1,
+      "term": "-12*t**2*(2*t - 1)*(3*t + 1)*(6*t + 1)"
+     }
+    ],
+    "sum_polynomial": "12*t**2*(3*t + 1)*(4*t + 1)"
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     2
+    ],
+    "n_ordered_pairs": 1,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "12*t**2*(3*t + 1)*(4*t + 1)"
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     0
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 1,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 0,
+      "j": 1,
+      "min_coefficient": -720,
+      "n_negative": 2,
+      "term": "-3*t**2*(2*t - 1)*(2*t + 1)*(3*t + 1)*(4*t + 1)*(5*t + 1)"
+     }
+    ],
+    "sum_polynomial": "3*t**2*(t + 1)*(3*t + 1)*(4*t + 1)**2"
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     1
+    ],
+    "n_ordered_pairs": 4,
+    "n_pairs_with_negative": 1,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 0,
+      "j": 5,
+      "min_coefficient": -576,
+      "n_negative": 2,
+      "term": "-12*t**2*(2*t - 1)*(2*t + 1)*(3*t + 1)*(4*t + 1)"
+     }
+    ],
+    "sum_polynomial": "6*t**2*(3*t + 1)*(24*t**3 + 40*t**2 + 23*t + 4)"
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     2
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "3*t**2*(3*t + 1)**2*(16*t + 7)"
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     0
+    ],
+    "n_ordered_pairs": 4,
+    "n_pairs_with_negative": 2,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 0,
+      "j": 3,
+      "min_coefficient": -576,
+      "n_negative": 2,
+      "term": "-12*t**2*(2*t - 1)*(2*t + 1)*(3*t + 1)*(4*t + 1)"
+     },
+     {
+      "i": 2,
+      "j": 1,
+      "min_coefficient": -540,
+      "n_negative": 2,
+      "term": "-3*t**2*(2*t - 1)*(3*t + 1)*(5*t + 1)*(6*t + 1)"
+     }
+    ],
+    "sum_polynomial": "3*t**2*(3*t + 1)*(32*t**2 + 25*t + 5)"
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     1
+    ],
+    "n_ordered_pairs": 6,
+    "n_pairs_with_negative": 1,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 2,
+      "j": 5,
+      "min_coefficient": -432,
+      "n_negative": 1,
+      "term": "-12*t**2*(2*t - 1)*(3*t + 1)*(6*t + 1)"
+     }
+    ],
+    "sum_polynomial": "6*t**2*(3*t + 1)*(40*t**2 + 39*t + 8)"
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     2
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "24*t**2*(3*t + 1)*(4*t + 1)"
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     0
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 1,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [
+     {
+      "i": 2,
+      "j": 3,
+      "min_coefficient": -432,
+      "n_negative": 1,
+      "term": "-12*t**2*(2*t - 1)*(3*t + 1)*(6*t + 1)"
+     }
+    ],
+    "sum_polynomial": "12*t**2*(3*t + 1)*(4*t + 1)"
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     1
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "24*t**2*(3*t + 1)*(4*t + 1)"
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     0
+    ],
+    "n_ordered_pairs": 1,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "3*t**2*(t + 1)*(3*t + 1)*(4*t + 1)**2"
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     1
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "3*t**2*(3*t + 1)*(32*t**2 + 25*t + 5)"
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     2
+    ],
+    "n_ordered_pairs": 1,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "12*t**2*(3*t + 1)*(4*t + 1)"
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     0
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "3*t**2*(3*t + 1)*(32*t**2 + 25*t + 5)"
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     1
+    ],
+    "n_ordered_pairs": 2,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "24*t**2*(3*t + 1)*(4*t + 1)"
+   },
+   {
+    "z_monomial": [
+     2,
+     2,
+     0
+    ],
+    "n_ordered_pairs": 1,
+    "n_pairs_with_negative": 0,
+    "sum_n_negative": 0,
+    "sum_min_coefficient": 0,
+    "negative_pairs": [],
+    "sum_polynomial": "12*t**2*(3*t + 1)*(4*t + 1)"
+   }
+  ]
+ },
+ "symbolic_certificates": [
+  {
+   "name": "P4_shared",
+   "mode": "shared",
+   "n_vertices": 5,
+   "n_edges": 4,
+   "n_forests": 16,
+   "n_z_coefficients": 81,
+   "n_monomials": 6534,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "C4_shared",
+   "mode": "shared",
+   "n_vertices": 4,
+   "n_edges": 4,
+   "n_forests": 15,
+   "n_z_coefficients": 76,
+   "n_monomials": 2674,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "K13_shared",
+   "mode": "shared",
+   "n_vertices": 4,
+   "n_edges": 3,
+   "n_forests": 8,
+   "n_z_coefficients": 27,
+   "n_monomials": 1377,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "C5_shared",
+   "mode": "shared",
+   "n_vertices": 5,
+   "n_edges": 5,
+   "n_forests": 31,
+   "n_z_coefficients": 237,
+   "n_monomials": 13528,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "paw_shared",
+   "mode": "shared",
+   "n_vertices": 4,
+   "n_edges": 4,
+   "n_forests": 14,
+   "n_z_coefficients": 69,
+   "n_monomials": 2622,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "K4_shared",
+   "mode": "shared",
+   "n_vertices": 4,
+   "n_edges": 6,
+   "n_forests": 38,
+   "n_z_coefficients": 383,
+   "n_monomials": 8463,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "C4_partial",
+   "mode": "partial",
+   "n_vertices": 4,
+   "n_edges": 4,
+   "n_forests": 15,
+   "n_z_coefficients": 76,
+   "n_monomials": 28362,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "paw_partial",
+   "mode": "partial",
+   "n_vertices": 4,
+   "n_edges": 4,
+   "n_forests": 14,
+   "n_z_coefficients": 69,
+   "n_monomials": 31884,
+   "n_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  }
+ ],
+ "all_symbolic_nonneg": true,
+ "total_monomials": 95444
+}

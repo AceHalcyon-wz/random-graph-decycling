@@ -1,0 +1,1769 @@
+{
+ "A_symbolic": {
+  "bernstein_to_IH": true,
+  "gauge_exponent": true,
+  "asymptotic_matches_R2415": true,
+  "hatQ_factor_1_minus_p": true,
+  "bernstein_degree_elevation": true,
+  "symbolic_all": true
+ },
+ "A_detail": {
+  "Nup": [
+   "N0",
+   "2*N0 + N1",
+   "N0 + 2*N1 + N2",
+   "N1 + 2*N2 + N3",
+   "N2 + 2*N3",
+   "N3"
+  ],
+  "hatQ_at_1": "mu2*mu3*mu4*mu5*(1 - p)"
+ },
+ "C_main_identity": {
+  "rows": [
+   {
+    "name": "K4",
+    "n": 4,
+    "m": 6,
+    "K": 3,
+    "E0": 1,
+    "N": [
+     1,
+     4,
+     6,
+     4
+    ],
+    "tau": [
+     1,
+     12,
+     48,
+     64,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "C5",
+    "n": 5,
+    "m": 5,
+    "K": 5,
+    "E0": 0,
+    "N": [
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "tau": [
+     1,
+     10,
+     35,
+     50,
+     25,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "C6",
+    "n": 6,
+    "m": 6,
+    "K": 6,
+    "E0": 0,
+    "N": [
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "tau": [
+     1,
+     12,
+     54,
+     112,
+     105,
+     36,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "C8",
+    "n": 8,
+    "m": 8,
+    "K": 8,
+    "E0": 0,
+    "N": [
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "tau": [
+     1,
+     16,
+     104,
+     352,
+     660,
+     672,
+     336,
+     64,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "K5",
+    "n": 5,
+    "m": 10,
+    "K": 3,
+    "E0": 2,
+    "N": [
+     1,
+     5,
+     10,
+     10
+    ],
+    "tau": [
+     1,
+     20,
+     150,
+     500,
+     625,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "K33",
+    "n": 6,
+    "m": 9,
+    "K": 4,
+    "E0": 2,
+    "N": [
+     1,
+     6,
+     15,
+     20,
+     15
+    ],
+    "tau": [
+     1,
+     18,
+     126,
+     432,
+     729,
+     486,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "bowtie",
+    "n": 5,
+    "m": 6,
+    "K": 4,
+    "E0": 1,
+    "N": [
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "tau": [
+     1,
+     12,
+     50,
+     84,
+     45,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "diamond",
+    "n": 4,
+    "m": 5,
+    "K": 3,
+    "E0": 1,
+    "N": [
+     1,
+     4,
+     6,
+     4
+    ],
+    "tau": [
+     1,
+     10,
+     32,
+     32,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "Q3",
+    "n": 8,
+    "m": 12,
+    "K": 6,
+    "E0": 2,
+    "N": [
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     16
+    ],
+    "tau": [
+     1,
+     24,
+     240,
+     1296,
+     4080,
+     7488,
+     7424,
+     3072,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "theta222",
+    "n": 6,
+    "m": 6,
+    "K": 5,
+    "E0": 1,
+    "N": [
+     1,
+     6,
+     15,
+     20,
+     15,
+     5
+    ],
+    "tau": [
+     1,
+     12,
+     51,
+     92,
+     60,
+     0,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "P4",
+    "n": 4,
+    "m": 3,
+    "K": 4,
+    "E0": 0,
+    "N": [
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "tau": [
+     1,
+     6,
+     10,
+     4,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "prism",
+    "n": 6,
+    "m": 9,
+    "K": 4,
+    "E0": 2,
+    "N": [
+     1,
+     6,
+     15,
+     20,
+     15
+    ],
+    "tau": [
+     1,
+     18,
+     126,
+     428,
+     705,
+     450,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "W4",
+    "n": 5,
+    "m": 8,
+    "K": 4,
+    "E0": 1,
+    "N": [
+     1,
+     5,
+     10,
+     10,
+     1
+    ],
+    "tau": [
+     1,
+     16,
+     94,
+     240,
+     225,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "name": "K4_minus_e",
+    "n": 4,
+    "m": 5,
+    "K": 3,
+    "E0": 1,
+    "N": [
+     1,
+     4,
+     6,
+     4
+    ],
+    "tau": [
+     1,
+     10,
+     32,
+     32,
+     0
+    ],
+    "engine_agrees": true,
+    "identity_ok": 7,
+    "total": 7,
+    "residuals": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   }
+  ],
+  "all_engine_agree": true,
+  "all_identity": true,
+  "total_points": 98,
+  "graphs": 14
+ },
+ "_conv": [
+  {
+   "name": "K4",
+   "decreasing": true,
+   "errs": [
+    0.23799449147031934,
+    0.05987490819474367,
+    0.011994999253122314,
+    0.002399799994004999
+   ]
+  },
+  {
+   "name": "K5",
+   "decreasing": true,
+   "errs": [
+    0.2514544038781385,
+    0.06259303282803656,
+    0.012503744252524974,
+    0.00250014995400404
+   ]
+  },
+  {
+   "name": "K33",
+   "decreasing": true,
+   "errs": [
+    0.1037157928240567,
+    0.02673055609138855,
+    0.005389204441757241,
+    0.001079568035522815
+   ]
+  },
+  {
+   "name": "bowtie",
+   "decreasing": true,
+   "errs": [
+    0.026184517376975816,
+    0.00613912700543709,
+    0.001205593003201756,
+    0.00024022394400512057
+   ]
+  },
+  {
+   "name": "diamond",
+   "decreasing": true,
+   "errs": [
+    0.07978827680846892,
+    0.01998731359062698,
+    0.003999498501749,
+    0.0007999799880027997
+   ]
+  },
+  {
+   "name": "Q3",
+   "decreasing": true,
+   "errs": [
+    4.02338537166326,
+    1.0311931652082111,
+    0.20764475145209096,
+    0.041585766021519394
+   ]
+  },
+  {
+   "name": "theta222",
+   "decreasing": true,
+   "errs": [
+    0.23307869805102335,
+    0.059561869884952386,
+    0.011982414991803197,
+    0.002399296119986881
+   ]
+  },
+  {
+   "name": "prism",
+   "decreasing": true,
+   "errs": [
+    0.13571073266072406,
+    0.03473047632483042,
+    0.00698920380213061,
+    0.0013995680304034125
+   ]
+  },
+  {
+   "name": "W4",
+   "decreasing": true,
+   "errs": [
+    34.11124412993002,
+    9.620597711129308,
+    1.9922150268422418,
+    0.4012835213002973
+   ]
+  },
+  {
+   "name": "K4_minus_e",
+   "decreasing": true,
+   "errs": [
+    0.07978827680846892,
+    0.01998731359062698,
+    0.003999498501749,
+    0.0007999799880027997
+   ]
+  }
+ ],
+ "D_asymptotic": [
+  {
+   "name": "K4",
+   "lam": "50",
+   "E0": 1,
+   "ratio": "8120601/515201",
+   "target": "16",
+   "prod_mu": 64,
+   "NK": 4,
+   "abs_err": "122615/515201",
+   "err_float": 0.23799449147031934
+  },
+  {
+   "name": "K4",
+   "lam": "200",
+   "E0": 1,
+   "ratio": "513922401/32240801",
+   "target": "16",
+   "prod_mu": 64,
+   "NK": 4,
+   "abs_err": "1930415/32240801",
+   "err_float": 0.05987490819474367
+  },
+  {
+   "name": "K4",
+   "lam": "1000",
+   "E0": 1,
+   "ratio": "64048012001/4006004001",
+   "target": "16",
+   "prod_mu": 64,
+   "NK": 4,
+   "abs_err": "48052015/4006004001",
+   "err_float": 0.011994999253122314
+  },
+  {
+   "name": "K4",
+   "lam": "5000",
+   "E0": 1,
+   "ratio": "8001200060001/500150020001",
+   "target": "16",
+   "prod_mu": 64,
+   "NK": 4,
+   "abs_err": "1200260015/500150020001",
+   "err_float": 0.002399799994004999
+  },
+  {
+   "name": "K5",
+   "lam": "50",
+   "E0": 2,
+   "ratio": "3969126001/63762550",
+   "target": "125/2",
+   "prod_mu": 625,
+   "NK": 10,
+   "abs_err": "8016687/31881275",
+   "err_float": 0.2514544038781385
+  },
+  {
+   "name": "K5",
+   "lam": "200",
+   "E0": 2,
+   "ratio": "1004006004001/16080200200",
+   "target": "125/2",
+   "prod_mu": 625,
+   "NK": 10,
+   "abs_err": "1006508499/16080200200",
+   "err_float": 0.06259303282803656
+  },
+  {
+   "name": "K5",
+   "lam": "1000",
+   "E0": 2,
+   "ratio": "625500150020001/10010005001000",
+   "target": "125/2",
+   "prod_mu": 625,
+   "NK": 10,
+   "abs_err": "125162542499/10010005001000",
+   "err_float": 0.012503744252524974
+  },
+  {
+   "name": "K5",
+   "lam": "5000",
+   "E0": 2,
+   "ratio": "390687503750100001/6251250125005000",
+   "target": "125/2",
+   "prod_mu": 625,
+   "NK": 10,
+   "abs_err": "15629062712499/6251250125005000",
+   "err_float": 0.00250014995400404
+  },
+  {
+   "name": "K33",
+   "lam": "50",
+   "E0": 2,
+   "ratio": "156485565901/4814390050",
+   "target": "162/5",
+   "prod_mu": 486,
+   "NK": 15,
+   "abs_err": "499328281/4814390050",
+   "err_float": 0.1037157928240567
+  },
+  {
+   "name": "K33",
+   "lam": "200",
+   "E0": 2,
+   "ratio": "156689861043601/4832120240200",
+   "target": "162/5",
+   "prod_mu": 486,
+   "NK": 15,
+   "abs_err": "129165261121/4832120240200",
+   "err_float": 0.02673055609138855
+  },
+  {
+   "name": "K33",
+   "lam": "1000",
+   "E0": 2,
+   "ratio": "486729432126018001/15020015006001000",
+   "target": "162/5",
+   "prod_mu": 486,
+   "NK": 15,
+   "abs_err": "80945931585601/15020015006001000",
+   "err_float": 0.005389204441757241
+  },
+  {
+   "name": "K33",
+   "lam": "5000",
+   "E0": 2,
+   "ratio": "1519205679003150090001/46887501875150005000",
+   "target": "162/5",
+   "prod_mu": 486,
+   "NK": 15,
+   "abs_err": "50618248289928001/46887501875150005000",
+   "err_float": 0.001079568035522815
+  },
+  {
+   "name": "bowtie",
+   "lam": "50",
+   "E0": 1,
+   "ratio": "291875601/32525251",
+   "target": "9",
+   "prod_mu": 45,
+   "NK": 5,
+   "abs_err": "851658/32525251",
+   "err_float": 0.026184517376975816
+  },
+  {
+   "name": "bowtie",
+   "lam": "200",
+   "E0": 1,
+   "ratio": "72674002401/8080401001",
+   "target": "9",
+   "prod_mu": 45,
+   "NK": 5,
+   "abs_err": "49606608/8080401001",
+   "err_float": 0.00613912700543709
+  },
+  {
+   "name": "bowtie",
+   "lam": "1000",
+   "E0": 1,
+   "ratio": "45084050012001/5010010005001",
+   "target": "9",
+   "prod_mu": 45,
+   "NK": 5,
+   "abs_err": "6040033008/5010010005001",
+   "err_float": 0.001205593003201756
+  },
+  {
+   "name": "bowtie",
+   "lam": "5000",
+   "E0": 1,
+   "ratio": "28135501250060001/3126250250025001",
+   "target": "9",
+   "prod_mu": 45,
+   "NK": 5,
+   "abs_err": "751000165008/3126250250025001",
+   "err_float": 0.00024022394400512057
+  },
+  {
+   "name": "diamond",
+   "lam": "50",
+   "E0": 1,
+   "ratio": "40401/5101",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "407/5101",
+   "err_float": 0.07978827680846892
+  },
+  {
+   "name": "diamond",
+   "lam": "200",
+   "E0": 1,
+   "ratio": "641601/80401",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "1607/80401",
+   "err_float": 0.01998731359062698
+  },
+  {
+   "name": "diamond",
+   "lam": "1000",
+   "E0": 1,
+   "ratio": "16008001/2002001",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "8007/2002001",
+   "err_float": 0.003999498501749
+  },
+  {
+   "name": "diamond",
+   "lam": "5000",
+   "E0": 1,
+   "ratio": "400040001/50010001",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "40007/50010001",
+   "err_float": 0.0007999799880027997
+  },
+  {
+   "name": "Q3",
+   "lam": "50",
+   "E0": 2,
+   "ratio": "2518365662601201/13397228520050",
+   "target": "192",
+   "prod_mu": 3072,
+   "NK": 16,
+   "abs_err": "53902213248399/13397228520050",
+   "err_float": 4.02338537166326
+  },
+  {
+   "name": "Q3",
+   "lam": "200",
+   "E0": 2,
+   "ratio": "39799138698377604801/208406489824320200",
+   "target": "192",
+   "prod_mu": 3072,
+   "NK": 16,
+   "abs_err": "214907347891873599/208406489824320200",
+   "err_float": 1.0311931652082111
+  },
+  {
+   "name": "Q3",
+   "lam": "1000",
+   "E0": 2,
+   "ratio": "3079431492081296240024001/16056070056028008001000",
+   "target": "192",
+   "prod_mu": 3072,
+   "NK": 16,
+   "abs_err": "3333958676081296167999/16056070056028008001000",
+   "err_float": 0.20764475145209096
+  },
+  {
+   "name": "Q3",
+   "lam": "5000",
+   "E0": 2,
+   "ratio": "240116023402550162006000120001/1250875218785003500200005000",
+   "target": "192",
+   "prod_mu": 3072,
+   "NK": 16,
+   "abs_err": "52018604170510032400839999/1250875218785003500200005000",
+   "err_float": 0.041585766021519394
+  },
+  {
+   "name": "theta222",
+   "lam": "50",
+   "E0": 1,
+   "ratio": "386628101/1658787801",
+   "target": "0",
+   "prod_mu": 0,
+   "NK": 5,
+   "abs_err": "386628101/1658787801",
+   "err_float": 0.23307869805102335
+  },
+  {
+   "name": "theta222",
+   "lam": "200",
+   "E0": 1,
+   "ratio": "96738042401/1624160601201",
+   "target": "0",
+   "prod_mu": 0,
+   "NK": 5,
+   "abs_err": "96738042401/1624160601201",
+   "err_float": 0.059561869884952386
+  },
+  {
+   "name": "theta222",
+   "lam": "1000",
+   "E0": 1,
+   "ratio": "60092051012001/5015020015006001",
+   "target": "0",
+   "prod_mu": 0,
+   "NK": 5,
+   "abs_err": "60092051012001/5015020015006001",
+   "err_float": 0.011982414991803197
+  },
+  {
+   "name": "theta222",
+   "lam": "5000",
+   "E0": 1,
+   "ratio": "37511501275060001/15634377500375030001",
+   "target": "0",
+   "prod_mu": 0,
+   "NK": 5,
+   "abs_err": "37511501275060001/15634377500375030001",
+   "err_float": 0.002399296119986881
+  },
+  {
+   "name": "prism",
+   "lam": "50",
+   "E0": 2,
+   "ratio": "145085065901/4814390050",
+   "target": "30",
+   "prod_mu": 450,
+   "NK": 15,
+   "abs_err": "653364401/4814390050",
+   "err_float": 0.13571073266072406
+  },
+  {
+   "name": "prism",
+   "lam": "200",
+   "E0": 2,
+   "ratio": "13193766276691/439283658200",
+   "target": "30",
+   "prod_mu": 450,
+   "NK": 15,
+   "abs_err": "15256530691/439283658200",
+   "err_float": 0.03473047632483042
+  },
+  {
+   "name": "prism",
+   "lam": "1000",
+   "E0": 2,
+   "ratio": "150235142708672667/5006671668667000",
+   "target": "30",
+   "prod_mu": 450,
+   "NK": 15,
+   "abs_err": "34992648662667/5006671668667000",
+   "err_float": 0.00698920380213061
+  },
+  {
+   "name": "prism",
+   "lam": "5000",
+   "E0": 2,
+   "ratio": "1406690678503150090001/46887501875150005000",
+   "target": "30",
+   "prod_mu": 450,
+   "NK": 15,
+   "abs_err": "65622248649940001/46887501875150005000",
+   "err_float": 0.0013995680304034125
+  },
+  {
+   "name": "W4",
+   "lam": "50",
+   "E0": 1,
+   "ratio": "1436485801/7525251",
+   "target": "225",
+   "prod_mu": 225,
+   "NK": 1,
+   "abs_err": "256695674/7525251",
+   "err_float": 34.11124412993002
+  },
+  {
+   "name": "W4",
+   "lam": "200",
+   "E0": 1,
+   "ratio": "361923763201/1680401001",
+   "target": "225",
+   "prod_mu": 225,
+   "NK": 1,
+   "abs_err": "16166462024/1680401001",
+   "err_float": 9.620597711129308
+  },
+  {
+   "name": "W4",
+   "lam": "1000",
+   "E0": 1,
+   "ratio": "25026677112889/112223333889",
+   "target": "225",
+   "prod_mu": 225,
+   "NK": 1,
+   "abs_err": "223573012136/112223333889",
+   "err_float": 1.9922150268422418
+  },
+  {
+   "name": "W4",
+   "lam": "5000",
+   "E0": 1,
+   "ratio": "2870510252042449/12780617347449",
+   "target": "225",
+   "prod_mu": 225,
+   "NK": 1,
+   "abs_err": "5128651133576/12780617347449",
+   "err_float": 0.4012835213002973
+  },
+  {
+   "name": "K4_minus_e",
+   "lam": "50",
+   "E0": 1,
+   "ratio": "40401/5101",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "407/5101",
+   "err_float": 0.07978827680846892
+  },
+  {
+   "name": "K4_minus_e",
+   "lam": "200",
+   "E0": 1,
+   "ratio": "641601/80401",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "1607/80401",
+   "err_float": 0.01998731359062698
+  },
+  {
+   "name": "K4_minus_e",
+   "lam": "1000",
+   "E0": 1,
+   "ratio": "16008001/2002001",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "8007/2002001",
+   "err_float": 0.003999498501749
+  },
+  {
+   "name": "K4_minus_e",
+   "lam": "5000",
+   "E0": 1,
+   "ratio": "400040001/50010001",
+   "target": "8",
+   "prod_mu": 32,
+   "NK": 4,
+   "abs_err": "40007/50010001",
+   "err_float": 0.0007999799880027997
+  }
+ ],
+ "E_coeffwise": {
+  "rows": [
+   {
+    "name": "K4",
+    "n": 4,
+    "K": 3,
+    "Nup": [
+     1,
+     5,
+     10,
+     10,
+     4
+    ],
+    "tau": [
+     1,
+     12,
+     48,
+     64,
+     0
+    ],
+    "diff": [
+     0,
+     7,
+     38,
+     54,
+     -4
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "C5",
+    "n": 5,
+    "K": 5,
+    "Nup": [
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "tau": [
+     1,
+     10,
+     35,
+     50,
+     25,
+     0
+    ],
+    "diff": [
+     0,
+     5,
+     25,
+     40,
+     20,
+     -1
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "C6",
+    "n": 6,
+    "K": 6,
+    "Nup": [
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "tau": [
+     1,
+     12,
+     54,
+     112,
+     105,
+     36,
+     0
+    ],
+    "diff": [
+     0,
+     6,
+     39,
+     92,
+     90,
+     30,
+     -1
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "C8",
+    "n": 8,
+    "K": 8,
+    "Nup": [
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "tau": [
+     1,
+     16,
+     104,
+     352,
+     660,
+     672,
+     336,
+     64,
+     0
+    ],
+    "diff": [
+     0,
+     8,
+     76,
+     296,
+     590,
+     616,
+     308,
+     56,
+     -1
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "K5",
+    "n": 5,
+    "K": 3,
+    "Nup": [
+     1,
+     7,
+     21,
+     35,
+     30,
+     10
+    ],
+    "tau": [
+     1,
+     20,
+     150,
+     500,
+     625,
+     0
+    ],
+    "diff": [
+     0,
+     13,
+     129,
+     465,
+     595,
+     -10
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "K33",
+    "n": 6,
+    "K": 4,
+    "Nup": [
+     1,
+     8,
+     28,
+     56,
+     70,
+     50,
+     15
+    ],
+    "tau": [
+     1,
+     18,
+     126,
+     432,
+     729,
+     486,
+     0
+    ],
+    "diff": [
+     0,
+     10,
+     98,
+     376,
+     659,
+     436,
+     -15
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "bowtie",
+    "n": 5,
+    "K": 4,
+    "Nup": [
+     1,
+     6,
+     15,
+     20,
+     15,
+     5
+    ],
+    "tau": [
+     1,
+     12,
+     50,
+     84,
+     45,
+     0
+    ],
+    "diff": [
+     0,
+     6,
+     35,
+     64,
+     30,
+     -5
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "diamond",
+    "n": 4,
+    "K": 3,
+    "Nup": [
+     1,
+     5,
+     10,
+     10,
+     4
+    ],
+    "tau": [
+     1,
+     10,
+     32,
+     32,
+     0
+    ],
+    "diff": [
+     0,
+     5,
+     22,
+     22,
+     -4
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "Q3",
+    "n": 8,
+    "K": 6,
+    "Nup": [
+     1,
+     10,
+     45,
+     120,
+     210,
+     252,
+     198,
+     88,
+     16
+    ],
+    "tau": [
+     1,
+     24,
+     240,
+     1296,
+     4080,
+     7488,
+     7424,
+     3072,
+     0
+    ],
+    "diff": [
+     0,
+     14,
+     195,
+     1176,
+     3870,
+     7236,
+     7226,
+     2984,
+     -16
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "theta222",
+    "n": 6,
+    "K": 5,
+    "Nup": [
+     1,
+     7,
+     21,
+     35,
+     35,
+     20,
+     5
+    ],
+    "tau": [
+     1,
+     12,
+     51,
+     92,
+     60,
+     0,
+     0
+    ],
+    "diff": [
+     0,
+     5,
+     30,
+     57,
+     25,
+     -20,
+     -5
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "P4",
+    "n": 4,
+    "K": 4,
+    "Nup": [
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "tau": [
+     1,
+     6,
+     10,
+     4,
+     0
+    ],
+    "diff": [
+     0,
+     2,
+     4,
+     0,
+     -1
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "prism",
+    "n": 6,
+    "K": 4,
+    "Nup": [
+     1,
+     8,
+     28,
+     56,
+     70,
+     50,
+     15
+    ],
+    "tau": [
+     1,
+     18,
+     126,
+     428,
+     705,
+     450,
+     0
+    ],
+    "diff": [
+     0,
+     10,
+     98,
+     372,
+     635,
+     400,
+     -15
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "W4",
+    "n": 5,
+    "K": 4,
+    "Nup": [
+     1,
+     6,
+     15,
+     20,
+     11,
+     1
+    ],
+    "tau": [
+     1,
+     16,
+     94,
+     240,
+     225,
+     0
+    ],
+    "diff": [
+     0,
+     10,
+     79,
+     220,
+     214,
+     -1
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   },
+   {
+    "name": "K4_minus_e",
+    "n": 4,
+    "K": 3,
+    "Nup": [
+     1,
+     5,
+     10,
+     10,
+     4
+    ],
+    "tau": [
+     1,
+     10,
+     32,
+     32,
+     0
+    ],
+    "diff": [
+     0,
+     5,
+     22,
+     22,
+     -4
+    ],
+    "all_coeff_nonneg": false,
+    "Q_coeff_nonneg": true,
+    "hatQ_coeff_nonneg": true
+   }
+  ],
+  "all_Q_nonneg": true,
+  "all_hatQ_nonneg": true,
+  "all_diff_nonneg": false,
+  "diff_nonneg_count": 0,
+  "total": 14
+ },
+ "F_cycle_rate": {
+  "rows": [
+   {
+    "L": 4,
+    "K": 4,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.25851844188263463",
+    "abs_err_to_limit": "0.01075802768"
+   },
+   {
+    "L": 6,
+    "K": 6,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.268239652072350062",
+    "abs_err_to_limit": "0.001036817487"
+   },
+   {
+    "L": 8,
+    "K": 8,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269163167925172987",
+    "abs_err_to_limit": "0.0001133016341"
+   },
+   {
+    "L": 10,
+    "K": 10,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269263247729958912",
+    "abs_err_to_limit": "1.32218293e-5"
+   },
+   {
+    "L": 12,
+    "K": 12,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269274862072229825",
+    "abs_err_to_limit": "1.607487032e-6"
+   },
+   {
+    "L": 14,
+    "K": 14,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276268535063398",
+    "abs_err_to_limit": "2.010241982e-7"
+   },
+   {
+    "L": 16,
+    "K": 16,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276443896371162",
+    "abs_err_to_limit": "2.566289042e-8"
+   },
+   {
+    "L": 20,
+    "K": 20,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469122248551",
+    "abs_err_to_limit": "4.370130349e-10"
+   },
+   {
+    "L": 30,
+    "K": 30,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559242326",
+    "abs_err_to_limit": "1.925973583e-14"
+   },
+   {
+    "L": 40,
+    "K": 40,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261585",
+    "abs_err_to_limit": "9.549019591e-19"
+   },
+   {
+    "L": 60,
+    "K": 60,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "2.782030682e-27"
+   },
+   {
+    "L": 80,
+    "K": 80,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "9.118392331e-36"
+   },
+   {
+    "L": 120,
+    "K": 120,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "5.73971851e-41"
+   },
+   {
+    "L": 200,
+    "K": 200,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "2.295887404e-41"
+   },
+   {
+    "L": 400,
+    "K": 400,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "3.443831106e-41"
+   },
+   {
+    "L": 800,
+    "K": 800,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "8.035605914e-41"
+   },
+   {
+    "L": 1600,
+    "K": 1600,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "1.147943702e-41"
+   },
+   {
+    "L": 3200,
+    "K": 3200,
+    "E0": 0,
+    "NK": 1,
+    "tax_per_vertex": "0.269276469559261586",
+    "abs_err_to_limit": "1.721915553e-40"
+   }
+  ],
+  "limit": "0.269276469559261586",
+  "r2366_sigma_inf_w1": "0.269276469559",
+  "closed_form": "log((3+sqrt(5))/4)",
+  "last_abs_err": "1.721915553e-40"
+ },
+ "G_control": [
+  {
+   "name": "CORRECT: sympy 符号恒等式 5/5",
+   "verifier_output": true,
+   "expected": true,
+   "discriminating": true,
+   "detail": "{'bernstein_to_IH': True, 'gauge_exponent': True, 'asymptotic_matches_R2415': True, 'hatQ_factor_1_minus_p': True, 'bernstein_degree_elevation': True, 'symbolic_all': True}"
+  },
+  {
+   "name": "CORRECT: 圈族率极限闭合式 log((3+sqrt5)/4) 命中 R2366-A(iv)",
+   "verifier_output": true,
+   "expected": true,
+   "discriminating": true,
+   "detail": "limit=0.269276469559261586"
+  },
+  {
+   "name": "CORRECT: 主恒等式与双引擎在全部图/点成立",
+   "verifier_output": true,
+   "expected": true,
+   "discriminating": true,
+   "detail": "{'graphs': 14, 'total_points': 98, 'all_engine_agree': True, 'all_identity': True}"
+  },
+  {
+   "name": "CORRECT: Q 与 hatQ 的 Bernstein 系数非负整数",
+   "verifier_output": true,
+   "expected": true,
+   "discriminating": true,
+   "detail": ""
+  },
+  {
+   "name": "WRONG-REJECT: 漏 (1+lambda)^{E0} gauge 因子",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "lhs=729/65, hatQ/Q=243/65, E0=1"
+  },
+  {
+   "name": "WRONG-REJECT: 把 E0 写成 K",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "E0=1,K=3"
+  },
+  {
+   "name": "WRONG-REJECT: hatQ 用无根森林计数 Z^edge 代 all-minors tau",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "R2000-A: det(I+wL) 不数无根 Z_G; 用 I_k 会失配 (单独门验证)"
+  },
+  {
+   "name": "WRONG-REJECT: 无根森林 I_k 与 all-minors tau_k 相同",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "C4: I=[1, 4, 6, 4, 0] vs tau=[1, 8, 20, 16, 0]"
+  },
+  {
+   "name": "WRONG-REJECT: Q 的 Bernstein 系数有负项",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "all N_k>=0 by counting"
+  },
+  {
+   "name": "WRONG-REJECT: hatQ-Q 在 n 次 Bernstein 基下逐系数非负",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "only 0/14 graphs have all diff>=0"
+  }
+ ],
+ "G_all_discriminating": true,
+ "meta": {
+  "script": "research/r2422/bernstein_tax_identity.py",
+  "sympy": "1.14.0",
+  "numpy": "2.4.4",
+  "elapsed_s": 1.69,
+  "float_usage": "only for cycle-rate display; all identity assertions exact Fraction/sympy",
+  "domain": "finite simple graphs; vertex-graded I_H and edge-graded all-minors det(I+wL)"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "checks": {
+  "n_nonzero_monomials": "10",
+  "extra_monomials": "[(1, 1, 0, 0, 0, 0), (1, 0, 1, 0, 0, 0)]",
+  "Gw_equals_Gs": "True",
+  "Gw_equals_minus_L": "True",
+  "ac_equals_L": "True",
+  "bc_equals_L": "True",
+  "c2_equals_L": "True"
+ },
+ "A": "-D1*g2 - D2*g1 + al1*be2 + al1*ga2 + al2*be1 + al2*ga1 + be1*ga2 + be2*ga1 - ep1*g2 - ep2*g1 + g1*ga2 + g2*ga1 + 2*ga1*ga2",
+ "B": "-C1*g2 - C2*g1 + al1*g2 + al2*g1 + be1*g2 + be2*g1 + 2*g1*g2 + 2*g1*ga2 + 2*g2*ga1",
+ "L": "2*g1*g2",
+ "B_minus_L": "-C1*g2 - C2*g1 + al1*g2 + al2*g1 + be1*g2 + be2*g1 + 2*g1*ga2 + 2*g2*ga1"
+}

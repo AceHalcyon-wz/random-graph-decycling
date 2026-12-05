@@ -1,0 +1,22 @@
+{
+ "title": "R2179-D near-side three-certificate survey",
+ "cases": 1236,
+ "counterexamples": 0,
+ "first_counterexamples": [],
+ "min_of_each": [
+  {
+   "key": "minQv",
+   "worst": 0
+  },
+  {
+   "key": "minB",
+   "worst": 0
+  },
+  {
+   "key": "minQY",
+   "worst": 0
+  }
+ ],
+ "all_three_nonnegative_on_all_cases": true,
+ "interpretation": "all three 2-sum near-side certificates are coefficientwise nonnegative on this atlas; conditional on this, MTP holds for every 2-sum with arbitrary far side"
+}

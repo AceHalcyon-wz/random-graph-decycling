@@ -1,0 +1,15 @@
+{
+ "sympy": "1.14.0",
+ "A_disjoint": {
+  "n_terms": 10309,
+  "min": 2,
+  "max": 88,
+  "n_neg": 0
+ },
+ "Lambda_and_B_minus_Lambda": "automatically >=0 by eight-term lemma",
+ "A_shared": {
+  "n_terms": 679,
+  "min": 1,
+  "n_neg": 0
+ }
+}

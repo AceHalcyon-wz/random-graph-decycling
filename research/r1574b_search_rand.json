@@ -1,0 +1,28 @@
+{
+ "random_simple": {
+  "rand_core_simple_n8": {
+   "n_graphs": 250,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 250
+  },
+  "rand_core_simple_n9": {
+   "n_graphs": 200,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 200
+  },
+  "rand_core_simple_n10": {
+   "n_graphs": 150,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 150
+  },
+  "rand_core_simple_n11": {
+   "n_graphs": 100,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 100
+  }
+ }
+}

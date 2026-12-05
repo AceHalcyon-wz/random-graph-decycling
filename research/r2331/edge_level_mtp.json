@@ -1,0 +1,10 @@
+{
+ "checked": 261,
+ "all_nonnegative": 261,
+ "negative": [],
+ "summary": {
+  "checked": 261,
+  "all_monomials_nonnegative": 261,
+  "negative_cases": 0
+ }
+}

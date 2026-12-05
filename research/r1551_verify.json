@@ -1,0 +1,12236 @@
+{
+ "meta": {
+  "script": "research/r1551_verify.py",
+  "task": "task-3 (independent verification of R1551 (P1)-(P4))",
+  "seed": 20261023,
+  "python": "3.13.12",
+  "generated": "2026-10-23 19:12:26",
+  "reproduce": "PYTHONIOENCODING=utf-8 python research/r1551_verify.py",
+  "definitions": {
+   "Z_pi": "sum over forests F of H of t^|F| where pi(F) is the terminal partition",
+   "Z_-X": "sum over pi with 0 not~ 1",
+   "Z_-Y": "sum over pi with 2 not~ 3",
+   "Z_BAD": "Z_-X^-Y - Z_D1 - Z_D2",
+   "N": "Z_-X*Z_-Y - Z*Z_BAD",
+   "Xp": "Z_D1 - Z_D2",
+   "R": "N - Xp^2",
+   "D1": "{0,2}|{1,3}",
+   "D2": "{0,3}|{1,2}"
+  }
+ },
+ "sanity": {
+  "checks": [
+   {
+    "name": "tree n=2 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=2 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=2 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=2 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=2 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=2 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=3 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=3 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=3 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=3 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=3 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=3 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=4 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=4 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=4 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=4 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=4 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=4 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=5 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=5 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=5 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=5 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=5 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=5 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=6 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=6 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=6 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=6 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=6 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=6 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=7 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=7 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=7 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=7 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=7 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=7 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=8 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=8 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=8 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=8 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=8 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=8 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=9 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=9 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=9 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=9 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=9 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "tree n=9 Z=(1+t)^(n-1)",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "cycle C3 forest poly",
+    "pass": true,
+    "detail": "3t^2 + 3t + 1"
+   },
+   {
+    "name": "cycle C4 forest poly",
+    "pass": true,
+    "detail": "4t^3 + 6t^2 + 4t + 1"
+   },
+   {
+    "name": "cycle C5 forest poly",
+    "pass": true,
+    "detail": "5t^4 + 10t^3 + 10t^2 + 5t + 1"
+   },
+   {
+    "name": "cycle C6 forest poly",
+    "pass": true,
+    "detail": "6t^5 + 15t^4 + 20t^3 + 15t^2 + 6t + 1"
+   },
+   {
+    "name": "cycle C7 forest poly",
+    "pass": true,
+    "detail": "7t^6 + 21t^5 + 35t^4 + 35t^3 + 21t^2 + 7t + 1"
+   },
+   {
+    "name": "cycle C8 forest poly",
+    "pass": true,
+    "detail": "8t^7 + 28t^6 + 56t^5 + 70t^4 + 56t^3 + 28t^2 + 8t + 1"
+   },
+   {
+    "name": "cycle C9 forest poly",
+    "pass": true,
+    "detail": "9t^8 + 36t^7 + 84t^6 + 126t^5 + 126t^4 + 84t^3 + 36t^2 + 9t + 1"
+   },
+   {
+    "name": "cycle C10 forest poly",
+    "pass": true,
+    "detail": "10t^9 + 45t^8 + 120t^7 + 210t^6 + 252t^5 + 210t^4 + 120t^3 + 45t^2 + 10t + 1"
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=6 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=6 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=6 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=6 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=6 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=6 m=7",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=2 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=3 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=5 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=4 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive partitions n=6 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=7",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=7",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=4",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=6 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=3",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=5 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=2",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=5",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=6",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "fast-vs-naive ghosts n=4 m=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "star K1,4 leaves: ZD1=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "star K1,4 leaves: ZD2=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "star K1,4 leaves: ZBAD = Zdisc + 4 singles",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "star K1,4 leaves: literal P1 chain holds because ZD1=ZD2=0",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "name": "Z_-X^-Y decomposition lemma",
+    "pass": true,
+    "detail": ""
+   }
+  ],
+  "all_pass": true,
+  "trees": 48,
+  "cross_checks": 60,
+  "lemma_cases": 40,
+  "seconds": 0.02
+ },
+ "verdicts": {
+  "P1_A_Z00_eq_Z": "PASS",
+  "P1_B_dx_eq_ZnX": "PASS",
+  "P1_B_dy_eq_ZnY": "PASS",
+  "P1_C_dxdy_eq_ZBAD": "PASS",
+  "P1_D_N_eq_Z10Z01_minus_Z00Z11": "PASS",
+  "P1_control_dxdy_eq_ZnXnY": "FAIL",
+  "P1_control_N_eq_formula_plus_ZD1ZD2": "FAIL",
+  "P1_as_stated": "PASS",
+  "P2_R_nonneg": "PASS",
+  "P3_closed_form": "PASS",
+  "P4_R_nonneg": "PASS",
+  "P4_Xp_zero_rule_matches": "PASS"
+ },
+ "handcheck_P1": [
+  {
+   "n": 4,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "terms": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "A_Z00_eq_Z": true,
+   "B_dx_eq_ZnX": true,
+   "B_dy_eq_ZnY": true,
+   "C_dxdy_eq_ZBAD": true,
+   "C_dxdy_eq_ZnXnY": false,
+   "C_gap_eq_ZD1pZD2": false,
+   "D_N_eq_formula": true,
+   "D_N_eq_repaired": false,
+   "cross_zero": false,
+   "detail": {
+    "n": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "terms": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "pairing": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "Z": [
+     1,
+     4,
+     6,
+     4
+    ],
+    "Z10Z01_minus_Z00Z11": [
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "repaired_formula": [
+     0,
+     0,
+     2,
+     6,
+     7,
+     4
+    ],
+    "N": [
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "ZBAD": [
+     1,
+     2
+    ],
+    "Z11": [
+     1,
+     2
+    ],
+    "ZnXnY": [
+     1,
+     2,
+     1
+    ],
+    "ZD1": [
+     0
+    ],
+    "ZD2": [
+     0,
+     0,
+     1
+    ],
+    "Z10": [
+     1,
+     3,
+     3
+    ],
+    "Z01": [
+     1,
+     3,
+     3
+    ],
+    "Z00": [
+     1,
+     4,
+     6,
+     4
+    ],
+    "Zdisc": [
+     1
+    ],
+    "Nraw": [
+     0,
+     0,
+     0,
+     -2,
+     -5,
+     -4
+    ],
+    "ghost_coeffs": {
+     "Z00": [
+      1,
+      4,
+      6,
+      4
+     ],
+     "Z01": [
+      1,
+      3,
+      3
+     ],
+     "Z10": [
+      1,
+      3,
+      3
+     ],
+     "Z11": [
+      1,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "n": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "terms": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "A_Z00_eq_Z": true,
+   "B_dx_eq_ZnX": true,
+   "B_dy_eq_ZnY": true,
+   "C_dxdy_eq_ZBAD": true,
+   "C_dxdy_eq_ZnXnY": false,
+   "C_gap_eq_ZD1pZD2": false,
+   "D_N_eq_formula": true,
+   "D_N_eq_repaired": false,
+   "cross_zero": false,
+   "detail": {
+    "n": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "terms": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "pairing": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "Z": [
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "Z10Z01_minus_Z00Z11": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "repaired_formula": [
+     0,
+     0,
+     0,
+     2,
+     8,
+     13,
+     11,
+     5
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "ZBAD": [
+     1,
+     3,
+     3
+    ],
+    "Z11": [
+     1,
+     3,
+     3
+    ],
+    "ZnXnY": [
+     1,
+     3,
+     3,
+     1
+    ],
+    "ZD1": [
+     0
+    ],
+    "ZD2": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "Z10": [
+     1,
+     4,
+     6,
+     4
+    ],
+    "Z01": [
+     1,
+     4,
+     6,
+     4
+    ],
+    "Z00": [
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "Zdisc": [
+     1,
+     2
+    ],
+    "Nraw": [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     -7,
+     -9,
+     -5
+    ],
+    "ghost_coeffs": {
+     "Z00": [
+      1,
+      5,
+      10,
+      10,
+      5
+     ],
+     "Z01": [
+      1,
+      4,
+      6,
+      4
+     ],
+     "Z10": [
+      1,
+      4,
+      6,
+      4
+     ],
+     "Z11": [
+      1,
+      3,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "n": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "terms": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "A_Z00_eq_Z": true,
+   "B_dx_eq_ZnX": true,
+   "B_dy_eq_ZnY": true,
+   "C_dxdy_eq_ZBAD": true,
+   "C_dxdy_eq_ZnXnY": false,
+   "C_gap_eq_ZD1pZD2": false,
+   "D_N_eq_formula": true,
+   "D_N_eq_repaired": false,
+   "cross_zero": false,
+   "detail": {
+    "n": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "terms": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "pairing": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "Z": [
+     1,
+     6,
+     15,
+     19,
+     11
+    ],
+    "Z10Z01_minus_Z00Z11": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "repaired_formula": [
+     0,
+     0,
+     0,
+     2,
+     9,
+     18,
+     20,
+     11
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "ZBAD": [
+     1,
+     4,
+     5
+    ],
+    "Z11": [
+     1,
+     4,
+     5
+    ],
+    "ZnXnY": [
+     1,
+     4,
+     5,
+     1
+    ],
+    "ZD1": [
+     0
+    ],
+    "ZD2": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "Z10": [
+     1,
+     5,
+     9,
+     7
+    ],
+    "Z01": [
+     1,
+     5,
+     10,
+     8
+    ],
+    "Z00": [
+     1,
+     6,
+     15,
+     19,
+     11
+    ],
+    "Zdisc": [
+     1,
+     2
+    ],
+    "Nraw": [
+     0,
+     0,
+     0,
+     0,
+     -3,
+     -12,
+     -18,
+     -11
+    ],
+    "ghost_coeffs": {
+     "Z00": [
+      1,
+      6,
+      15,
+      19,
+      11
+     ],
+     "Z01": [
+      1,
+      5,
+      10,
+      8
+     ],
+     "Z10": [
+      1,
+      5,
+      9,
+      7
+     ],
+     "Z11": [
+      1,
+      4,
+      5
+     ]
+    }
+   }
+  }
+ ],
+ "P1": {
+  "coverage_graphs": 1480,
+  "by_n": {
+   "5": 968,
+   "6": 256,
+   "7": 256
+  },
+  "claims": {
+   "A_Z00_eq_Z": {
+    "checked": 1480,
+    "pass": 1480,
+    "fail": 0
+   },
+   "B_dx_eq_ZnX": {
+    "checked": 1480,
+    "pass": 1480,
+    "fail": 0
+   },
+   "B_dy_eq_ZnY": {
+    "checked": 1480,
+    "pass": 1480,
+    "fail": 0
+   },
+   "C_dxdy_eq_ZBAD": {
+    "checked": 1480,
+    "pass": 1480,
+    "fail": 0
+   },
+   "C_dxdy_eq_ZnXnY": {
+    "checked": 1480,
+    "pass": 607,
+    "fail": 873
+   },
+   "C_gap_eq_ZD1pZD2": {
+    "checked": 1480,
+    "pass": 607,
+    "fail": 873
+   },
+   "D_N_eq_formula": {
+    "checked": 1480,
+    "pass": 1480,
+    "fail": 0
+   },
+   "D_N_eq_repaired": {
+    "checked": 1480,
+    "pass": 607,
+    "fail": 873
+   }
+  },
+  "counterexamples": [
+   {
+    "claim": "C_dxdy_eq_ZBAD",
+    "examples": []
+   },
+   {
+    "claim": "D_N_eq_formula",
+    "examples": []
+   }
+  ],
+  "cross_zero_graphs": 607,
+  "seconds": 0.44
+ },
+ "P2": {
+  "configs": 19623,
+  "R_negative_configs": 0,
+  "R_identically_zero_configs": 7703,
+  "Rraw_negative_configs": 11920,
+  "min_R_coefficient": 0,
+  "min_R_witness": null,
+  "counterexamples": [],
+  "coverage": {
+   "n5_exhaustive": {
+    "graphs": 1024,
+    "four_sets": 5,
+    "pairings": 3,
+    "configs": 15360,
+    "note": "all labeled graphs on 5 vertices, m = 0..10, all 4-terminal subsets, all 3 pairings"
+   },
+   "n67_random": {
+    "samples": 1000,
+    "pairings": 3,
+    "configs": 3000,
+    "note": "random graph (m cycles 3..10), random 4-terminal subset, all 3 pairings"
+   },
+   "supplemental": {
+    "complete_graphs": "K4 (3 pairings), K5 and K6 (all 4-terminal subsets x 3 pairings)",
+    "random_m_11_12": "n=6,7 x 100 graphs, m in {11,12}",
+    "configs": 663
+   },
+   "supplemental_m13": {
+    "note": "n=6..9, m=13, 50 random graphs each, random 4-set, 3 pairings",
+    "configs": 600
+   }
+  },
+  "verdict": "ZERO_COUNTEREXAMPLE",
+  "seconds": 2.03
+ },
+ "P3": {
+  "coverage": "C_n, n=5..10, every gap type with g1=g3=1 (all g2+g4=n-2), pairing X=(t0,t1), Y=(t2,t3)",
+  "types": 27,
+  "failures": 0,
+  "verdict": "PASS",
+  "rows": [
+   {
+    "n": 5,
+    "g": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "terminals": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 5,
+    "g": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "terminals": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     3
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     1,
+     1,
+     3
+    ],
+    "terminals": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "terminals": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "terminals": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     4
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     1,
+     1,
+     4
+    ],
+    "terminals": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "terminals": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     3,
+     1,
+     2
+    ],
+    "terminals": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "terminals": [
+     0,
+     1,
+     5,
+     6
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     5
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     1,
+     1,
+     5
+    ],
+    "terminals": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "terminals": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     3,
+     1,
+     3
+    ],
+    "terminals": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "terminals": [
+     0,
+     1,
+     5,
+     6
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     5,
+     1,
+     1
+    ],
+    "terminals": [
+     0,
+     1,
+     6,
+     7
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     6
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     1,
+     1,
+     6
+    ],
+    "terminals": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     2,
+     1,
+     5
+    ],
+    "terminals": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     3,
+     1,
+     4
+    ],
+    "terminals": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     4,
+     1,
+     3
+    ],
+    "terminals": [
+     0,
+     1,
+     5,
+     6
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "terminals": [
+     0,
+     1,
+     6,
+     7
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     6,
+     1,
+     1
+    ],
+    "terminals": [
+     0,
+     1,
+     7,
+     8
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     7
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     1,
+     7
+    ],
+    "terminals": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     2,
+     1,
+     6
+    ],
+    "terminals": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     3,
+     1,
+     5
+    ],
+    "terminals": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "terminals": [
+     0,
+     1,
+     5,
+     6
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     5,
+     1,
+     3
+    ],
+    "terminals": [
+     0,
+     1,
+     6,
+     7
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     6,
+     1,
+     2
+    ],
+    "terminals": [
+     0,
+     1,
+     7,
+     8
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_ok": true,
+    "all_ok": true
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     7,
+     1,
+     1
+    ],
+    "terminals": [
+     0,
+     1,
+     8,
+     9
+    ],
+    "N": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8,
+     1
+    ],
+    "N_ok": true,
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Xp_ok": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_expected": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     70,
+     56,
+     28,
+     8
+    ],
+    "R_ok": true,
+    "all_ok": true
+   }
+  ],
+  "seconds": 0.02
+ },
+ "P4": {
+  "coverage": "C_n, n=5..10, all gap types (ordered compositions of n into 4 positive parts), cross pairing X=(t0,t2), Y=(t1,t3)",
+  "types": 209,
+  "R_negative_types": 0,
+  "Xp_zero_types": 17,
+  "Xp_zero_list": [
+   {
+    "n": 6,
+    "g": [
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "g": [
+     2,
+     1,
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "g": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     3,
+     1,
+     1
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     4,
+     4,
+     1
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     2,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     3,
+     2,
+     2
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     1,
+     1,
+     4
+    ]
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     4,
+     1,
+     1
+    ]
+   }
+  ],
+  "Xp_zero_pattern_fits": {
+   "g1_eq_g2": false,
+   "g1_eq_g3": false,
+   "g1_eq_g4": false,
+   "g2_eq_g3": false,
+   "g2_eq_g4": false,
+   "g3_eq_g4": false,
+   "g1_plus_g2_eq_g3_plus_g4": false
+  },
+  "Xp_zero_rule": {
+   "rule": "cyclic gap sequence is (a,a,b,b) up to rotation (two adjacent equal gap pairs); this forces n = 2(a+b), i.e. n even",
+   "rule_matches_all": true,
+   "rows_satisfying_rule": 17,
+   "by_n_parity": {
+    "odd_n_Xp_zero": 0,
+    "even_n_Xp_zero": 17
+   }
+  },
+  "verdict_R_nonneg": "PASS",
+  "rows": [
+   {
+    "n": 5,
+    "g": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     7,
+     15,
+     11
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 5,
+    "g": [
+     1,
+     1,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     7,
+     15,
+     11
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 5,
+    "g": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     7,
+     15,
+     11
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 5,
+    "g": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     7,
+     15,
+     11
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     1,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     8,
+     28,
+     52,
+     51,
+     22
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     2,
+     14,
+     38,
+     48,
+     24
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     1,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     8,
+     28,
+     52,
+     51,
+     22
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     4,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     10,
+     41,
+     84,
+     86,
+     36
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     2,
+     14,
+     38,
+     48,
+     24
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     1,
+     3,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     8,
+     28,
+     52,
+     51,
+     22
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     2,
+     1,
+     1,
+     2
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     2,
+     14,
+     38,
+     48,
+     24
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -4,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     10,
+     41,
+     84,
+     86,
+     36
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     2,
+     14,
+     38,
+     48,
+     24
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 6,
+    "g": [
+     3,
+     1,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     8,
+     28,
+     52,
+     51,
+     22
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     1,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     4,
+     6,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     10,
+     44,
+     113,
+     185,
+     194,
+     122,
+     37
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     1,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     1,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -2,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     1,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -4,
+     -6,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     10,
+     44,
+     113,
+     185,
+     194,
+     122,
+     37
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     2,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     5,
+     9,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     63,
+     189,
+     350,
+     400,
+     262,
+     77
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     12,
+     59,
+     154,
+     228,
+     184,
+     64
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -2,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     3,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     5,
+     9,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     63,
+     189,
+     350,
+     400,
+     262,
+     77
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     3,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     1,
+     4,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     4,
+     6,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     10,
+     44,
+     113,
+     185,
+     194,
+     122,
+     37
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     2,
+     1,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     2,
+     1,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     12,
+     59,
+     154,
+     228,
+     184,
+     64
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     2,
+     1,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     63,
+     189,
+     350,
+     400,
+     262,
+     77
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     12,
+     59,
+     154,
+     228,
+     184,
+     64
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     2,
+     2,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     12,
+     59,
+     154,
+     228,
+     184,
+     64
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -2,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     63,
+     189,
+     350,
+     400,
+     262,
+     77
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     3,
+     2,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -2,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     10,
+     44,
+     107,
+     152,
+     121,
+     43
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 7,
+    "g": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -4,
+     -6,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     10,
+     44,
+     113,
+     185,
+     194,
+     122,
+     37
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     1,
+     1,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     65,
+     210,
+     451,
+     676,
+     715,
+     520,
+     240,
+     56
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     1,
+     2,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     1,
+     3,
+     3
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     20,
+     90,
+     236,
+     390,
+     408,
+     252,
+     72
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     1,
+     4,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -5,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     1,
+     5,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -5,
+     -10,
+     -10,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     65,
+     210,
+     451,
+     676,
+     715,
+     520,
+     240,
+     56
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     2,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     6,
+     14,
+     16,
+     7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     88,
+     328,
+     805,
+     1358,
+     1583,
+     1236,
+     591,
+     134
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     2,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     8,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     2,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     22,
+     107,
+     298,
+     515,
+     556,
+     350,
+     100
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -5,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     3,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     6,
+     15,
+     18,
+     8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     90,
+     348,
+     892,
+     1572,
+     1905,
+     1532,
+     744,
+     168
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     3,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     8,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     3,
+     3,
+     1
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     20,
+     90,
+     236,
+     390,
+     408,
+     252,
+     72
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     4,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     6,
+     14,
+     16,
+     7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     88,
+     328,
+     805,
+     1358,
+     1583,
+     1236,
+     591,
+     134
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     4,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     1,
+     5,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     5,
+     10,
+     10,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     65,
+     210,
+     451,
+     676,
+     715,
+     520,
+     240,
+     56
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     1,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     1,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     22,
+     107,
+     298,
+     515,
+     556,
+     350,
+     100
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     1,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -8,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     1,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -16,
+     -7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     88,
+     328,
+     805,
+     1358,
+     1583,
+     1236,
+     591,
+     134
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     2,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     8,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     24,
+     124,
+     360,
+     640,
+     704,
+     448,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -8,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     3,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     8,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     3,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     22,
+     107,
+     298,
+     515,
+     556,
+     350,
+     100
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     2,
+     4,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     1,
+     1,
+     3
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     20,
+     90,
+     236,
+     390,
+     408,
+     252,
+     72
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     1,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -8,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     1,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -18,
+     -8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     90,
+     348,
+     892,
+     1572,
+     1905,
+     1532,
+     744,
+     168
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     2,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     22,
+     107,
+     298,
+     515,
+     556,
+     350,
+     100
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     2,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -8,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     270,
+     610,
+     907,
+     868,
+     492,
+     128
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     3,
+     3,
+     1,
+     1
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     20,
+     90,
+     236,
+     390,
+     408,
+     252,
+     72
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     4,
+     1,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -5,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     4,
+     1,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -16,
+     -7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     88,
+     328,
+     805,
+     1358,
+     1583,
+     1236,
+     591,
+     134
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     4,
+     2,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -5,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     56,
+     173,
+     354,
+     490,
+     449,
+     252,
+     68
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 8,
+    "g": [
+     5,
+     1,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -5,
+     -10,
+     -10,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     12,
+     65,
+     210,
+     451,
+     676,
+     715,
+     520,
+     240,
+     56
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     1,
+     1,
+     6
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     90,
+     352,
+     935,
+     1783,
+     2513,
+     2645,
+     2060,
+     1145,
+     417,
+     79
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     1,
+     2,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     9,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     1,
+     3,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     1,
+     4,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -3,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     1,
+     5,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -10,
+     -9,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     1,
+     6,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -20,
+     -15,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     90,
+     352,
+     935,
+     1783,
+     2513,
+     2645,
+     2060,
+     1145,
+     417,
+     79
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     2,
+     1,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     7,
+     20,
+     30,
+     25,
+     9
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     117,
+     518,
+     1550,
+     3311,
+     5187,
+     6001,
+     5060,
+     2985,
+     1121,
+     207
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     2,
+     2,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     14,
+     15,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     2,
+     3,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     2,
+     4,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     79,
+     294,
+     734,
+     1269,
+     1520,
+     1224,
+     608,
+     144
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     2,
+     5,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -10,
+     -9,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     3,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     7,
+     21,
+     34,
+     30,
+     11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1701,
+     3827,
+     6335,
+     7733,
+     6839,
+     4187,
+     1605,
+     295
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     3,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     17,
+     7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     451,
+     1315,
+     2716,
+     4019,
+     4205,
+     2981,
+     1299,
+     267
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     3,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     3,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -3,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     4,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     7,
+     21,
+     34,
+     30,
+     11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1701,
+     3827,
+     6335,
+     7733,
+     6839,
+     4187,
+     1605,
+     295
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     4,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     14,
+     15,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     4,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     5,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     7,
+     20,
+     30,
+     25,
+     9
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     117,
+     518,
+     1550,
+     3311,
+     5187,
+     6001,
+     5060,
+     2985,
+     1121,
+     207
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     5,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     9,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     1,
+     6,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     15,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     90,
+     352,
+     935,
+     1783,
+     2513,
+     2645,
+     2060,
+     1145,
+     417,
+     79
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     1,
+     1,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     9,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     1,
+     2,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     79,
+     294,
+     734,
+     1269,
+     1520,
+     1224,
+     608,
+     144
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     1,
+     3,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -6,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     1,
+     4,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -15,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     1,
+     5,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -7,
+     -20,
+     -30,
+     -25,
+     -9
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     117,
+     518,
+     1550,
+     3311,
+     5187,
+     6001,
+     5060,
+     2985,
+     1121,
+     207
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     2,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     14,
+     15,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     2,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     102,
+     412,
+     1089,
+     1957,
+     2402,
+     1956,
+     968,
+     224
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     2,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -5,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     102,
+     412,
+     1089,
+     1957,
+     2402,
+     1956,
+     968,
+     224
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     2,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -15,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     3,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     17,
+     7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     451,
+     1315,
+     2716,
+     4019,
+     4205,
+     2981,
+     1299,
+     267
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     3,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     102,
+     412,
+     1089,
+     1957,
+     2402,
+     1956,
+     968,
+     224
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     3,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -6,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     4,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     14,
+     15,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     4,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     79,
+     294,
+     734,
+     1269,
+     1520,
+     1224,
+     608,
+     144
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     2,
+     5,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     5,
+     10,
+     9,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     1,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     1,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -6,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     1,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -17,
+     -7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     451,
+     1315,
+     2716,
+     4019,
+     4205,
+     2981,
+     1299,
+     267
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     1,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -34,
+     -30,
+     -11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1701,
+     3827,
+     6335,
+     7733,
+     6839,
+     4187,
+     1605,
+     295
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     2,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     2,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -5,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     102,
+     412,
+     1089,
+     1957,
+     2402,
+     1956,
+     968,
+     224
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     2,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -17,
+     -7
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     451,
+     1315,
+     2716,
+     4019,
+     4205,
+     2981,
+     1299,
+     267
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     3,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     6,
+     3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     3,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -6,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     15,
+     100,
+     393,
+     1010,
+     1770,
+     2127,
+     1701,
+     828,
+     189
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     3,
+     4,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     4,
+     1,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -3,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     4,
+     1,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -15,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     4,
+     1,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -34,
+     -30,
+     -11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1701,
+     3827,
+     6335,
+     7733,
+     6839,
+     4187,
+     1605,
+     295
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     4,
+     2,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     79,
+     294,
+     734,
+     1269,
+     1520,
+     1224,
+     608,
+     144
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     4,
+     2,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -15,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     103,
+     429,
+     1206,
+     2399,
+     3428,
+     3483,
+     2418,
+     1044,
+     216
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     4,
+     3,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -3,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     13,
+     77,
+     275,
+     655,
+     1082,
+     1245,
+     969,
+     468,
+     109
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     5,
+     1,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -10,
+     -9,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     5,
+     1,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -7,
+     -20,
+     -30,
+     -25,
+     -9
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     117,
+     518,
+     1550,
+     3311,
+     5187,
+     6001,
+     5060,
+     2985,
+     1121,
+     207
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     5,
+     2,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -10,
+     -9,
+     -3
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     13,
+     78,
+     286,
+     715,
+     1283,
+     1684,
+     1605,
+     1071,
+     459,
+     99
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 9,
+    "g": [
+     6,
+     1,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -20,
+     -15,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     14,
+     90,
+     352,
+     935,
+     1783,
+     2513,
+     2645,
+     2060,
+     1145,
+     417,
+     79
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     1,
+     7
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1729,
+     4004,
+     7008,
+     9444,
+     9877,
+     7994,
+     4921,
+     2212,
+     665,
+     106
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     2,
+     6
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     14,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     3,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     9,
+     7,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     4,
+     4
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     26,
+     156,
+     572,
+     1426,
+     2536,
+     3272,
+     3040,
+     1960,
+     800,
+     160
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     5,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -7,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     6,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -20,
+     -14,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     1,
+     7,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -35,
+     -35,
+     -21,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1729,
+     4004,
+     7008,
+     9444,
+     9877,
+     7994,
+     4921,
+     2212,
+     665,
+     106
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     2,
+     1,
+     6
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     8,
+     27,
+     50,
+     55,
+     36,
+     11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     150,
+     768,
+     2703,
+     6930,
+     13375,
+     19784,
+     22573,
+     19762,
+     13006,
+     6152,
+     1900,
+     296
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     2,
+     2,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     20,
+     30,
+     24,
+     8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     13,
+     13,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     2,
+     4,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     2,
+     5,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -6,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     378,
+     1087,
+     2306,
+     3683,
+     4422,
+     3913,
+     2444,
+     982,
+     196
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     2,
+     6,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -20,
+     -14,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     3,
+     1,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     8,
+     28,
+     55,
+     65,
+     45,
+     14
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     152,
+     798,
+     2910,
+     7798,
+     15836,
+     24748,
+     29863,
+     27586,
+     19045,
+     9356,
+     2953,
+     458
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     3,
+     2,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     34,
+     29,
+     10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     3,
+     3,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     14,
+     15,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     121,
+     568,
+     1833,
+     4262,
+     7281,
+     9144,
+     8289,
+     5184,
+     2025,
+     378
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     3,
+     4,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     3,
+     5,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -7,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     4,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     8,
+     28,
+     56,
+     68,
+     48,
+     15
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     152,
+     800,
+     2936,
+     7952,
+     16385,
+     26056,
+     32044,
+     30168,
+     21190,
+     10552,
+     3356,
+     520
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     4,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     34,
+     29,
+     10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     4,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     13,
+     13,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     4,
+     4,
+     1
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     26,
+     156,
+     572,
+     1426,
+     2536,
+     3272,
+     3040,
+     1960,
+     800,
+     160
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     5,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     8,
+     28,
+     55,
+     65,
+     45,
+     14
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     152,
+     798,
+     2910,
+     7798,
+     15836,
+     24748,
+     29863,
+     27586,
+     19045,
+     9356,
+     2953,
+     458
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     5,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     20,
+     30,
+     24,
+     8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     5,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     9,
+     7,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     6,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     8,
+     27,
+     50,
+     55,
+     36,
+     11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     150,
+     768,
+     2703,
+     6930,
+     13375,
+     19784,
+     22573,
+     19762,
+     13006,
+     6152,
+     1900,
+     296
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     6,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     14,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     1,
+     7,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     1,
+     7,
+     21,
+     35,
+     35,
+     21,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1729,
+     4004,
+     7008,
+     9444,
+     9877,
+     7994,
+     4921,
+     2212,
+     665,
+     106
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     1,
+     1,
+     6
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     14,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     1,
+     2,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     9,
+     6,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     378,
+     1087,
+     2306,
+     3683,
+     4422,
+     3913,
+     2444,
+     982,
+     196
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     1,
+     3,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     1,
+     4,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -13,
+     -13,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     1,
+     5,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -20,
+     -30,
+     -24,
+     -8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     1,
+     6,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -8,
+     -27,
+     -50,
+     -55,
+     -36,
+     -11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     150,
+     768,
+     2703,
+     6930,
+     13375,
+     19784,
+     22573,
+     19762,
+     13006,
+     6152,
+     1900,
+     296
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     2,
+     1,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     20,
+     30,
+     24,
+     8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     2,
+     2,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     13,
+     12,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1723,
+     3932,
+     6623,
+     8238,
+     7432,
+     4656,
+     1840,
+     352
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     2,
+     3,
+     3
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     30,
+     206,
+     854,
+     2372,
+     4626,
+     6442,
+     6360,
+     4290,
+     1800,
+     360
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     2,
+     4,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -13,
+     -12,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1723,
+     3932,
+     6623,
+     8238,
+     7432,
+     4656,
+     1840,
+     352
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     2,
+     5,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -20,
+     -30,
+     -24,
+     -8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     3,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     34,
+     29,
+     10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     3,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     14,
+     14,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     121,
+     570,
+     1854,
+     4360,
+     7547,
+     9606,
+     8821,
+     5588,
+     2214,
+     420
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     3,
+     3,
+     2
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     30,
+     206,
+     854,
+     2372,
+     4626,
+     6442,
+     6360,
+     4290,
+     1800,
+     360
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     3,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -13,
+     -13,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     4,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     21,
+     34,
+     29,
+     10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     4,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     13,
+     12,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1723,
+     3932,
+     6623,
+     8238,
+     7432,
+     4656,
+     1840,
+     352
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     4,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     5,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     7,
+     20,
+     30,
+     24,
+     8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     5,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     9,
+     6,
+     1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     378,
+     1087,
+     2306,
+     3683,
+     4422,
+     3913,
+     2444,
+     982,
+     196
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     2,
+     6,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     1,
+     6,
+     15,
+     20,
+     14,
+     4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     1,
+     1,
+     5
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     9,
+     7,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     1,
+     2,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     1,
+     3,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -15,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     121,
+     568,
+     1833,
+     4262,
+     7281,
+     9144,
+     8289,
+     5184,
+     2025,
+     378
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     1,
+     4,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -34,
+     -29,
+     -10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     1,
+     5,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -8,
+     -28,
+     -55,
+     -65,
+     -45,
+     -14
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     152,
+     798,
+     2910,
+     7798,
+     15836,
+     24748,
+     29863,
+     27586,
+     19045,
+     9356,
+     2953,
+     458
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     2,
+     1,
+     4
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     13,
+     13,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     2,
+     2,
+     3
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     30,
+     206,
+     854,
+     2372,
+     4626,
+     6442,
+     6360,
+     4290,
+     1800,
+     360
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     2,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -14,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     121,
+     570,
+     1854,
+     4360,
+     7547,
+     9606,
+     8821,
+     5588,
+     2214,
+     420
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     2,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -34,
+     -29,
+     -10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     3,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     14,
+     15,
+     6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     121,
+     568,
+     1833,
+     4262,
+     7281,
+     9144,
+     8289,
+     5184,
+     2025,
+     378
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     3,
+     2,
+     2
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     30,
+     206,
+     854,
+     2372,
+     4626,
+     6442,
+     6360,
+     4290,
+     1800,
+     360
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     3,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -14,
+     -15,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     121,
+     568,
+     1833,
+     4262,
+     7281,
+     9144,
+     8289,
+     5184,
+     2025,
+     378
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     4,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     6,
+     13,
+     13,
+     5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     4,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -3,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     3,
+     5,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     5,
+     9,
+     7,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     1,
+     1,
+     4
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     26,
+     156,
+     572,
+     1426,
+     2536,
+     3272,
+     3040,
+     1960,
+     800,
+     160
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     1,
+     2,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -13,
+     -13,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     1,
+     3,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -34,
+     -29,
+     -10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     1,
+     4,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -8,
+     -28,
+     -56,
+     -68,
+     -48,
+     -15
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     152,
+     800,
+     2936,
+     7952,
+     16385,
+     26056,
+     32044,
+     30168,
+     21190,
+     10552,
+     3356,
+     520
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     2,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     2,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -13,
+     -12,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1723,
+     3932,
+     6623,
+     8238,
+     7432,
+     4656,
+     1840,
+     352
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     2,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -34,
+     -29,
+     -10
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     136,
+     677,
+     2337,
+     5900,
+     11184,
+     16059,
+     17359,
+     13801,
+     7683,
+     2704,
+     460
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     3,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     28,
+     181,
+     713,
+     1899,
+     3581,
+     4857,
+     4700,
+     3125,
+     1300,
+     260
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     3,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -13,
+     -13,
+     -5
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     16,
+     119,
+     544,
+     1702,
+     3834,
+     6357,
+     7776,
+     6900,
+     4252,
+     1651,
+     310
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     4,
+     4,
+     1,
+     1
+    ],
+    "Xp": [
+     0
+    ],
+    "Xp_zero": true,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     26,
+     156,
+     572,
+     1426,
+     2536,
+     3272,
+     3040,
+     1960,
+     800,
+     160
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     5,
+     1,
+     1,
+     3
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -7,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     5,
+     1,
+     2,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -20,
+     -30,
+     -24,
+     -8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     5,
+     1,
+     3,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -8,
+     -28,
+     -55,
+     -65,
+     -45,
+     -14
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     152,
+     798,
+     2910,
+     7798,
+     15836,
+     24748,
+     29863,
+     27586,
+     19045,
+     9356,
+     2953,
+     458
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     5,
+     2,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -6,
+     -1
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     378,
+     1087,
+     2306,
+     3683,
+     4422,
+     3913,
+     2444,
+     982,
+     196
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     5,
+     2,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -7,
+     -20,
+     -30,
+     -24,
+     -8
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     17,
+     134,
+     649,
+     2158,
+     5211,
+     9413,
+     12877,
+     13304,
+     10176,
+     5506,
+     1912,
+     328
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     5,
+     3,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -9,
+     -7,
+     -2
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     14,
+     92,
+     376,
+     1066,
+     2208,
+     3417,
+     3960,
+     3381,
+     2040,
+     793,
+     154
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     6,
+     1,
+     1,
+     2
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -20,
+     -14,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     6,
+     1,
+     2,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -8,
+     -27,
+     -50,
+     -55,
+     -36,
+     -11
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     18,
+     150,
+     768,
+     2703,
+     6930,
+     13375,
+     19784,
+     22573,
+     19762,
+     13006,
+     6152,
+     1900,
+     296
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     6,
+     2,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     0,
+     -1,
+     -6,
+     -15,
+     -20,
+     -14,
+     -4
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     0,
+     1,
+     15,
+     105,
+     454,
+     1354,
+     2948,
+     4836,
+     6069,
+     5830,
+     4216,
+     2202,
+     760,
+     136
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   },
+   {
+    "n": 10,
+    "g": [
+     7,
+     1,
+     1,
+     1
+    ],
+    "Xp": [
+     0,
+     0,
+     -1,
+     -7,
+     -21,
+     -35,
+     -35,
+     -21,
+     -6
+    ],
+    "Xp_zero": false,
+    "R": [
+     0,
+     0,
+     1,
+     16,
+     119,
+     546,
+     1729,
+     4004,
+     7008,
+     9444,
+     9877,
+     7994,
+     4921,
+     2212,
+     665,
+     106
+    ],
+    "R_negative": false,
+    "R_negative_coeffs": {}
+   }
+  ],
+  "seconds": 0.16
+ }
+}

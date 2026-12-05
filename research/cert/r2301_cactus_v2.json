@@ -1,0 +1,96 @@
+{
+ "cycles": [
+  {
+   "L": 3,
+   "identity_residual": "0",
+   "identity_exact": true,
+   "R_coeffs_all_nonnegative": true,
+   "R": "6*t*(t + 1)",
+   "total_coeffs_all_nonnegative": true
+  },
+  {
+   "L": 4,
+   "identity_residual": "0",
+   "identity_exact": true,
+   "R_coeffs_all_nonnegative": true,
+   "R": "12*t**2*(t + 1)**2",
+   "total_coeffs_all_nonnegative": true
+  },
+  {
+   "L": 5,
+   "identity_residual": "0",
+   "identity_exact": true,
+   "R_coeffs_all_nonnegative": true,
+   "R": "20*t**3*(t + 1)**3",
+   "total_coeffs_all_nonnegative": true
+  },
+  {
+   "L": 6,
+   "identity_residual": "0",
+   "identity_exact": true,
+   "R_coeffs_all_nonnegative": true,
+   "R": "30*t**4*(t + 1)**4",
+   "total_coeffs_all_nonnegative": true
+  },
+  {
+   "L": 7,
+   "identity_residual": "0",
+   "identity_exact": true,
+   "R_coeffs_all_nonnegative": true,
+   "R": "42*t**5*(t + 1)**5",
+   "total_coeffs_all_nonnegative": true
+  },
+  {
+   "L": 8,
+   "identity_residual": "0",
+   "identity_exact": true,
+   "R_coeffs_all_nonnegative": true,
+   "R": "56*t**6*(t + 1)**6",
+   "total_coeffs_all_nonnegative": true
+  }
+ ],
+ "cacti": [
+  {
+   "L1": 3,
+   "L2": 3,
+   "nv": 5,
+   "m_edges": 6,
+   "additivity_residual": "0",
+   "additivity_exact": true,
+   "total_all_coeffs_nonnegative": true,
+   "predicted": "12*t*(t + 1)*(3*t**2 + 3*t + 1)**2"
+  },
+  {
+   "L1": 3,
+   "L2": 4,
+   "nv": 6,
+   "m_edges": 7,
+   "additivity_residual": "0",
+   "additivity_exact": true,
+   "total_all_coeffs_nonnegative": true,
+   "predicted": "6*t*(t + 1)*(34*t**6 + 102*t**5 + 134*t**4 + 98*t**3 + 42*t**2 + 10*t + 1)"
+  },
+  {
+   "L1": 4,
+   "L2": 5,
+   "nv": 8,
+   "m_edges": 9,
+   "additivity_residual": "0",
+   "additivity_exact": true,
+   "total_all_coeffs_nonnegative": true,
+   "predicted": "4*t**2*(t + 1)**2*(155*t**8 + 620*t**7 + 1180*t**6 + 1370*t**5 + 1050*t**4 + 540*t**3 + 180*t**2 + 35*t + 3)"
+  },
+  {
+   "L1": 5,
+   "L2": 6,
+   "nv": 10,
+   "m_edges": 11,
+   "additivity_residual": "0",
+   "additivity_exact": true,
+   "total_all_coeffs_nonnegative": true,
+   "predicted": "10*t**3*(t + 1)**3*(147*t**10 + 735*t**9 + 1830*t**8 + 2910*t**7 + 3224*t**6 + 2574*t**5 + 1485*t**4 + 605*t**3 + 165*t**2 + 27*t + 2)"
+  }
+ ],
+ "theorem": "For every cactus G, sum_{e!=f} Delta_ef(t) = sum_{cycle blocks C_L} R_L(t) with R_L coefficientwise nonnegative; equality iff G forest. Hence average Kahn (value level) holds unconditionally on all cacti for every t>0, with an exact symbolic witness.",
+ "all_exact": true
+}

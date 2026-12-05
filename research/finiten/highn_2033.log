@@ -1,0 +1,16 @@
+graph 1 n=11 m=14 pairs=2
+graph 2 n=11 m=14 pairs=2
+graph 3 n=11 m=14 pairs=2
+graph 4 n=11 m=14 pairs=2
+graph 5 n=11 m=13 pairs=2
+graph 6 n=11 m=14 pairs=2
+graph 7 n=12 m=13 pairs=2
+graph 8 n=11 m=14 pairs=2
+graph 9 n=11 m=14 pairs=2
+graph 10 n=11 m=14 pairs=2
+graph 11 n=11 m=14 pairs=2
+graph 12 n=11 m=14 pairs=2
+graph 13 n=11 m=14 pairs=2
+graph 14 n=11 m=13 pairs=2
+graph 15 n=11 m=14 pairs=2
+DONE graphs=15 pairs=30 viol=0 t=491

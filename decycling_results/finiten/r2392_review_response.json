@@ -1,0 +1,377 @@
+{
+ "meta": {
+  "claim": "det(I-uB_G)=det(I-uB_{C_2(G)}) exactly (pendant edges carry no non-backtracking closed walk); BLM lambda_1(B)=c+o(1) transports to the 2-core",
+  "review_verdict": "NARROW (independent Review Worker)",
+  "no_cavity_inputs": true
+ },
+ "pendant_invariance": [
+  {
+   "name": "C5+leaf",
+   "n": 6,
+   "m": 6,
+   "n_core": 5,
+   "m_core": 5,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tr_core": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "C4+chain3",
+   "n": 7,
+   "m": 7,
+   "n_core": 4,
+   "m_core": 4,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    0,
+    8
+   ],
+   "tr_core": [
+    0,
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "name": "K4+2leaves",
+   "n": 6,
+   "m": 8,
+   "n_core": 4,
+   "m_core": 6,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    24,
+    24
+   ],
+   "tr_core": [
+    0,
+    0,
+    24,
+    24
+   ]
+  },
+  {
+   "name": "K4+chain",
+   "n": 6,
+   "m": 8,
+   "n_core": 4,
+   "m_core": 6,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    24,
+    24
+   ],
+   "tr_core": [
+    0,
+    0,
+    24,
+    24
+   ]
+  },
+  {
+   "name": "diamond+leaf",
+   "n": 5,
+   "m": 6,
+   "n_core": 4,
+   "m_core": 5,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    12,
+    8
+   ],
+   "tr_core": [
+    0,
+    0,
+    12,
+    8
+   ]
+  },
+  {
+   "name": "two_cycles_bridge+leaf",
+   "n": 7,
+   "m": 8,
+   "n_core": 6,
+   "m_core": 7,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    12,
+    0
+   ],
+   "tr_core": [
+    0,
+    0,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "tree_star7",
+   "n": 7,
+   "m": 6,
+   "n_core": 0,
+   "m_core": 0,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tr_core": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tree_path7",
+   "n": 7,
+   "m": 6,
+   "n_core": 0,
+   "m_core": 0,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tr_core": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "C6+3leaves",
+   "n": 9,
+   "m": 9,
+   "n_core": 6,
+   "m_core": 6,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tr_core": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "K33+leaf",
+   "n": 7,
+   "m": 10,
+   "n_core": 6,
+   "m_core": 9,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    0,
+    72
+   ],
+   "tr_core": [
+    0,
+    0,
+    0,
+    72
+   ]
+  },
+  {
+   "name": "theta+leaf",
+   "n": 6,
+   "m": 6,
+   "n_core": 5,
+   "m_core": 5,
+   "det_residual": "0",
+   "trace_sequences_equal": true,
+   "tr_G": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tr_core": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "controls_fixed": {
+  "arcG": {},
+  "arcH": {
+   "3": {
+    "adjacency_surrogate": "SKIP_identical_to_rho",
+    "E_D2_over_E_D": 1,
+    "mean_core_degree_minus1": 1,
+    "survival_times_c": 1,
+    "twice_sqrt_c": 1,
+    "mean_degree_c": "SKIP_ER_rho_equals_c_exactly"
+   },
+   "4": {
+    "adjacency_surrogate": "SKIP_identical_to_rho",
+    "E_D2_over_E_D": 1,
+    "mean_core_degree_minus1": 1,
+    "survival_times_c": 1,
+    "twice_sqrt_c": "SKIP_equals_c_at_4",
+    "mean_degree_c": "SKIP_ER_rho_equals_c_exactly"
+   },
+   "6": {
+    "adjacency_surrogate": "SKIP_identical_to_rho",
+    "E_D2_over_E_D": 1,
+    "mean_core_degree_minus1": 1,
+    "survival_times_c": 1,
+    "twice_sqrt_c": 1,
+    "mean_degree_c": "SKIP_ER_rho_equals_c_exactly"
+   },
+   "8": {
+    "adjacency_surrogate": "SKIP_identical_to_rho",
+    "E_D2_over_E_D": 1,
+    "mean_core_degree_minus1": 1,
+    "survival_times_c": 1,
+    "twice_sqrt_c": 1,
+    "mean_degree_c": "SKIP_ER_rho_equals_c_exactly"
+   },
+   "10": {
+    "adjacency_surrogate": "SKIP_identical_to_rho",
+    "E_D2_over_E_D": 1,
+    "mean_core_degree_minus1": 1,
+    "survival_times_c": 1,
+    "twice_sqrt_c": 1,
+    "mean_degree_c": "SKIP_ER_rho_equals_c_exactly"
+   }
+  },
+  "totals": {
+   "arcG_rejected": 0,
+   "arcG_required": 0,
+   "arcG_skipped": 0,
+   "arcH_rejected": 19,
+   "arcH_required": 19,
+   "arcH_skipped": 11
+  }
+ },
+ "finite_size": [
+  {
+   "c": 3,
+   "n": 2000,
+   "seeds": 3,
+   "lambda1_mean": 3.0159092241153744,
+   "lambda1_spread": 0.17468232555497742,
+   "abs_log_gap": 0.005289062919660914
+  },
+  {
+   "c": 3,
+   "n": 8000,
+   "seeds": 3,
+   "lambda1_mean": 2.9942725287934793,
+   "lambda1_spread": 0.08404338192198813,
+   "abs_log_gap": 0.0019109818320732774
+  },
+  {
+   "c": 3,
+   "n": 32000,
+   "seeds": 3,
+   "lambda1_mean": 3.003523269632131,
+   "lambda1_spread": 0.010934597238397181,
+   "abs_log_gap": 0.0011737341152449066
+  },
+  {
+   "c": 4,
+   "n": 2000,
+   "seeds": 3,
+   "lambda1_mean": 4.007474823873001,
+   "lambda1_spread": 0.13469545534154292,
+   "abs_log_gap": 0.0018669621094207223
+  },
+  {
+   "c": 4,
+   "n": 8000,
+   "seeds": 3,
+   "lambda1_mean": 3.9953222674757254,
+   "lambda1_spread": 0.06859371910923429,
+   "abs_log_gap": 0.0011701174515559298
+  },
+  {
+   "c": 4,
+   "n": 32000,
+   "seeds": 3,
+   "lambda1_mean": 3.9950220795830087,
+   "lambda1_spread": 0.03602021732495464,
+   "abs_log_gap": 0.0012452551126678202
+  },
+  {
+   "c": 6,
+   "n": 2000,
+   "seeds": 3,
+   "lambda1_mean": 5.976318959145394,
+   "lambda1_spread": 0.23849805841178995,
+   "abs_log_gap": 0.00395464947087576
+  },
+  {
+   "c": 6,
+   "n": 8000,
+   "seeds": 3,
+   "lambda1_mean": 5.993349503360669,
+   "lambda1_spread": 0.07469852466217031,
+   "abs_log_gap": 0.001109030853993831
+  },
+  {
+   "c": 6,
+   "n": 32000,
+   "seeds": 3,
+   "lambda1_mean": 5.997106734112838,
+   "lambda1_spread": 0.0397874106768219,
+   "abs_log_gap": 0.00048232728229824495
+  }
+ ],
+ "summary": {
+  "pendant_invariance_all_exact": true,
+  "independent_trace_engine_all_equal": true,
+  "pendant_graphs": 11,
+  "controls_arcG": "0/0 (skip 0)",
+  "controls_arcH": "19/19 (skip 11)",
+  "finite_size_runs": 9,
+  "blm_2core_transport": "CLOSED by exact pendant invariance",
+  "review_verdict_preserved": "NARROW: still no (U) or P1a progress; only the obstruction calibration is strict"
+ }
+}

@@ -1,0 +1,22 @@
+n<=4 done 4008
+n=5 simple done 25518
+n=5 mult done 32268
+named K33 32328
+named Petersen 32368
+named theta223 32428
+named K4+2 32440
+named C6+2ch 32500
+named dumbbell 32530
+named K5 32560
+n=6 mult 84 37600
+{
+  "records": 37600,
+  "tau_neg": 0,
+  "Bstar": 115283,
+  "wmove": 110722,
+  "vmove": 3078,
+  "blocked": 164,
+  "badland": 1319,
+  "collision_recs": 217,
+  "max_collision": 74
+}

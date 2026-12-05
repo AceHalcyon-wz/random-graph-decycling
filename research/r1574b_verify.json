@@ -1,0 +1,111 @@
+{
+ "G1": {
+  "n_graphs": 210,
+  "nonzero": 0,
+  "examples": [],
+  "maxabs": 0
+ },
+ "G2": {
+  "n_graphs": 5005,
+  "nonzero": 0,
+  "examples": [],
+  "maxabs": 0
+ },
+ "G3_n6": {
+  "n_graphs": 400,
+  "m": 8,
+  "nonzero": 0,
+  "examples": [],
+  "maxabs": 0
+ },
+ "G3_n7": {
+  "n_graphs": 400,
+  "m": 10,
+  "nonzero": 0,
+  "examples": [],
+  "maxabs": 0
+ },
+ "G4": {
+  "n_graphs": 400,
+  "m": 8,
+  "nonzero": 0,
+  "examples": [],
+  "maxabs": 0
+ },
+ "G5_positive_controls": {
+  "n5_m5": {
+   "nonzero": 15,
+   "total": 150,
+   "maxabs": 2,
+   "vals": [
+    0,
+    1,
+    2
+   ]
+  },
+  "n5_m4": {
+   "nonzero": 6,
+   "total": 150,
+   "maxabs": 2,
+   "vals": [
+    0,
+    1,
+    2
+   ]
+  },
+  "n6_m7": {
+   "nonzero": 17,
+   "total": 150,
+   "maxabs": 4,
+   "vals": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "n6_m6": {
+   "nonzero": 14,
+   "total": 150,
+   "maxabs": 4,
+   "vals": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "n7_m9": {
+   "nonzero": 16,
+   "total": 150,
+   "maxabs": 12,
+   "vals": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    12
+   ]
+  },
+  "n7_m8": {
+   "nonzero": 23,
+   "total": 150,
+   "maxabs": 12,
+   "vals": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    12
+   ]
+  }
+ },
+ "G6_engine_agreement": 40
+}

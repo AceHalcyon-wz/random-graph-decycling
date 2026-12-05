@@ -1,0 +1,32 @@
+{
+ "orders": {
+  "path3": {
+   "cases": 30,
+   "sumneg": 0,
+   "negterms": 190,
+   "totterms": 240,
+   "maxnegfrac": 1.0
+  },
+  "tri3": {
+   "cases": 30,
+   "sumneg": 19,
+   "negterms": 38,
+   "totterms": 240,
+   "maxnegfrac": 0.25
+  },
+  "star3": {
+   "cases": 30,
+   "sumneg": 0,
+   "negterms": 186,
+   "totterms": 240,
+   "maxnegfrac": 1.0
+  },
+  "mix4": {
+   "cases": 30,
+   "sumneg": 0,
+   "negterms": 450,
+   "totterms": 480,
+   "maxnegfrac": 1.0
+  }
+ }
+}

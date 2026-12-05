@@ -1,0 +1,236 @@
+{
+ "P1_port_collision": {
+  "2,2": {
+   "n": 4,
+   "m": 4,
+   "resid_zero": false,
+   "resid": "-lam*(9*lam**3 - lam**2 + 4*lam + 2)"
+  },
+  "2,3": {
+   "n": 5,
+   "m": 5,
+   "resid_zero": false,
+   "resid": "-lam*(13*lam**4 + 3*lam**3 + 5*lam**2 + 6*lam + 2)"
+  },
+  "3,3": {
+   "n": 6,
+   "m": 6,
+   "resid_zero": false,
+   "resid": "-lam*(19*lam**5 + 12*lam**4 + 11*lam**3 + 13*lam**2 + 8*lam + 2)"
+  },
+  "3,4": {
+   "n": 7,
+   "m": 7,
+   "resid_zero": false,
+   "resid": "-lam*(25*lam**6 + 34*lam**5 + 26*lam**4 + 27*lam**3 + 23*lam**2 + 10*lam + 2)"
+  },
+  "2,2,2": {
+   "n": 5,
+   "m": 6,
+   "resid_zero": false,
+   "resid": "-lam*(19*lam**4 + 5*lam**3 + 5*lam + 2)"
+  },
+  "2,2,3": {
+   "n": 6,
+   "m": 7,
+   "resid_zero": false,
+   "resid": "-lam*(27*lam**5 + 21*lam**4 + 2*lam**3 + 7*lam**2 + 7*lam + 2)"
+  },
+  "2,3,3": {
+   "n": 7,
+   "m": 8,
+   "resid_zero": false,
+   "resid": "-lam*(39*lam**6 + 50*lam**5 + 18*lam**4 + 11*lam**3 + 16*lam**2 + 9*lam + 2)"
+  },
+  "3,3,3": {
+   "n": 8,
+   "m": 9,
+   "resid_zero": false,
+   "resid": "-lam*(57*lam**7 + 101*lam**6 + 66*lam**5 + 33*lam**4 + 34*lam**3 + 27*lam**2 + 11*lam + 2)"
+  },
+  "1,2,2": {
+   "n": 4,
+   "m": 5,
+   "resid_zero": false,
+   "resid": "-lam*(11*lam**3 - lam**2 + 2)"
+  },
+  "1,1,2": {
+   "n": 3,
+   "m": 4,
+   "resid_zero": false,
+   "resid": "-lam*(7*lam**2 - lam + 2)"
+  },
+  "2,3,4": {
+   "n": 8,
+   "m": 9,
+   "resid_zero": false,
+   "resid": "-lam*(51*lam**7 + 106*lam**6 + 69*lam**5 + 28*lam**4 + 31*lam**3 + 27*lam**2 + 11*lam + 2)"
+  },
+  "3,4,5": {
+   "n": 11,
+   "m": 12,
+   "resid_zero": false,
+   "resid": "-lam*(123*lam**10 + 538*lam**9 + 920*lam**8 + 814*lam**7 + 508*lam**6 + 369*lam**5 + 300*lam**4 + 183*lam**3 + 72*lam**2 + 17*lam + 2)"
+  },
+  "2,2,2,2": {
+   "n": 6,
+   "m": 8,
+   "resid_zero": false,
+   "resid": "-lam*(35*lam**5 + 25*lam**4 + 24*lam**3 + 6*lam**2 + 6*lam + 2)"
+  },
+  "2,2,3,3": {
+   "n": 8,
+   "m": 10,
+   "resid_zero": false,
+   "resid": "-lam*(75*lam**7 + 118*lam**6 + 145*lam**5 + 89*lam**4 + 41*lam**3 + 24*lam**2 + 10*lam + 2)"
+  },
+  "2,2,2,2,2": {
+   "n": 7,
+   "m": 10,
+   "resid_zero": false,
+   "resid": "-lam*(67*lam**6 + 55*lam**5 + 115*lam**4 + 70*lam**3 + 15*lam**2 + 7*lam + 2)"
+  }
+ },
+ "P2_control": {
+  "accept_correct": false,
+  "reject_no_correction": true,
+  "reject_s_only": true,
+  "reject_t_only": true,
+  "reject_t_wrong_power": true,
+  "reject_trace_product": true,
+  "reject_sum_paths": true
+ },
+ "P3_shape_dependence": {
+  "groups": {
+   "5,6": {
+    "n_distinct_polys": 1,
+    "reps": [
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   },
+   "6,7": {
+    "n_distinct_polys": 1,
+    "reps": [
+     [
+      2,
+      2,
+      3
+     ]
+    ]
+   },
+   "7,8": {
+    "n_distinct_polys": 2,
+    "reps": [
+     [
+      2,
+      2,
+      4
+     ],
+     [
+      2,
+      3,
+      3
+     ]
+    ]
+   },
+   "8,9": {
+    "n_distinct_polys": 2,
+    "reps": [
+     [
+      2,
+      2,
+      5
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   "9,10": {
+    "n_distinct_polys": 3,
+    "reps": [
+     [
+      2,
+      3,
+      5
+     ],
+     [
+      2,
+      4,
+      4
+     ],
+     [
+      3,
+      3,
+      4
+     ]
+    ]
+   },
+   "10,11": {
+    "n_distinct_polys": 3,
+    "reps": [
+     [
+      2,
+      4,
+      5
+     ],
+     [
+      3,
+      3,
+      5
+     ],
+     [
+      3,
+      4,
+      4
+     ]
+    ]
+   },
+   "11,12": {
+    "n_distinct_polys": 3,
+    "reps": [
+     [
+      2,
+      5,
+      5
+     ],
+     [
+      3,
+      4,
+      5
+     ],
+     [
+      4,
+      4,
+      4
+     ]
+    ]
+   },
+   "12,13": {
+    "n_distinct_polys": 2,
+    "reps": [
+     [
+      3,
+      5,
+      5
+     ],
+     [
+      4,
+      4,
+      5
+     ]
+    ]
+   }
+  },
+  "all_same_within_group": false
+ },
+ "P4_spectral_finite_closed_form": {
+  "charpoly": "z*(lam**2*z - lam**2 - 2*lam*z**2 + lam*z + z**3 - z**2)"
+ }
+}

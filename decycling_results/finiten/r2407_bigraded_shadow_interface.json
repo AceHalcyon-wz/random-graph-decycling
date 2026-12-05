@@ -1,0 +1,177 @@
+{
+ "G1": {
+  "n": 6,
+  "m": 7,
+  "K": 5,
+  "K_edge": 5,
+  "N": [
+   1,
+   6,
+   15,
+   20,
+   15,
+   5,
+   0
+  ],
+  "I": [
+   1,
+   7,
+   21,
+   35,
+   32,
+   12,
+   0,
+   0
+  ],
+  "nu": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "1/6",
+   "5/6"
+  ],
+  "eta": [
+   "0",
+   "0",
+   "0",
+   "3/35",
+   "12/35",
+   "4/7"
+  ],
+  "nu_nonneg": true,
+  "eta_nonneg": true,
+  "nu_sums_to_one": true,
+  "eta_sums_to_one": true,
+  "vertex_identity": true,
+  "edge_identity": true,
+  "vertex_prob": "211/243",
+  "edge_LS": "27/32",
+  "charpoly_det_rI_plus_L": "r**6 - 14*r**5 + 73*r**4 - 176*r**3 + 192*r**2 - 72*r",
+  "lambda": "2",
+  "w": "1"
+ },
+ "G2": {
+  "n": 6,
+  "m": 7,
+  "K": 5,
+  "K_edge": 5,
+  "N": [
+   1,
+   6,
+   15,
+   20,
+   15,
+   6,
+   0
+  ],
+  "I": [
+   1,
+   7,
+   21,
+   34,
+   30,
+   12,
+   0,
+   0
+  ],
+  "nu": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "1"
+  ],
+  "eta": [
+   "0",
+   "0",
+   "1/35",
+   "4/35",
+   "2/7",
+   "4/7"
+  ],
+  "nu_nonneg": true,
+  "eta_nonneg": true,
+  "nu_sums_to_one": true,
+  "eta_sums_to_one": true,
+  "vertex_identity": true,
+  "edge_identity": true,
+  "vertex_prob": "665/729",
+  "edge_LS": "105/128",
+  "charpoly_det_rI_plus_L": "r**6 - 14*r**5 + 73*r**4 - 176*r**3 + 192*r**2 - 72*r",
+  "lambda": "2",
+  "w": "1"
+ },
+ "controls": {
+  "cospectral_det_rI_plus_L": true,
+  "same_N_vertex_spectrum": false,
+  "same_I_edge_spectrum": false,
+  "same_nu": false,
+  "same_eta": false,
+  "both_vertex_identities": true,
+  "both_edge_identities": true,
+  "both_nu_probability_vectors": true,
+  "both_eta_probability_vectors": true,
+  "accept_correct_cospectral_separation": true,
+  "reject_spectral_determines_nu": false,
+  "reject_vertex_grading_equals_edge_grading": false,
+  "reject_raw_count_differences_nonneg": false,
+  "reject_shadow_identity_violated": false
+ },
+ "second_point": {
+  "lambda": "5",
+  "w": "3",
+  "vertex_identity_G1": true,
+  "edge_identity_G1": true,
+  "vertex_identity_G2": true,
+  "edge_identity_G2": true,
+  "nu_probability_G1": true,
+  "eta_probability_G1": true
+ },
+ "extra_instances": [
+  {
+   "name": "C4",
+   "n": 4,
+   "m": 4,
+   "vertex_identity": true,
+   "edge_identity": true,
+   "nu_prob": true,
+   "eta_prob": true
+  },
+  {
+   "name": "K4",
+   "n": 4,
+   "m": 6,
+   "vertex_identity": true,
+   "edge_identity": true,
+   "nu_prob": true,
+   "eta_prob": true
+  },
+  {
+   "name": "bowtie",
+   "n": 5,
+   "m": 6,
+   "vertex_identity": true,
+   "edge_identity": true,
+   "nu_prob": true,
+   "eta_prob": true
+  },
+  {
+   "name": "C5",
+   "n": 5,
+   "m": 5,
+   "vertex_identity": true,
+   "edge_identity": true,
+   "nu_prob": true,
+   "eta_prob": true
+  }
+ ],
+ "summary": {
+  "all_vertex_identities": true,
+  "all_edge_identities": true,
+  "all_shadow_measures_probability": true,
+  "cospectral_pair_separated": true,
+  "controls_discriminating": true
+ }
+}

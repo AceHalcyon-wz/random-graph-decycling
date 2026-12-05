@@ -1,0 +1,1115 @@
+{
+ "meta": {
+  "claim": "det(I-uB) = (1-u^2)^(m-n) det(diag((1-u)(1-(d_v-1)u)) + u L_G) = (1-u^2)^(m-n) sum_{F forest} u^|F| prod_{C in pi(F)} sum_{v in C} y_v(u)",
+  "engines": [
+   "sympy_berkowitz",
+   "full_2^m_forest_enumeration",
+   "Fraction_rational_det",
+   "numpy_screening"
+  ],
+  "controls": "correct accepted; 6 deliberately wrong variants rejected",
+  "no_cavity_inputs": true
+ },
+ "graphs": [
+  {
+   "name": "C4",
+   "n": 4,
+   "m": 4,
+   "degrees": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 8,
+   "detM_degree": 8,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 16,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 15,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_required": 4,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "SKIP_degenerate_2regular",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "SKIP_degenerate_m_eq_n"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.0,
+   "u_star": 1.0,
+   "gamma_alg": -0.0,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "C5",
+   "n": 5,
+   "m": 5,
+   "degrees": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 10,
+   "detM_degree": 10,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 32,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 31,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_required": 4,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "SKIP_degenerate_2regular",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "SKIP_degenerate_m_eq_n"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.0,
+   "u_star": 1.0,
+   "gamma_alg": -0.0,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "C6",
+   "n": 6,
+   "m": 6,
+   "degrees": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 12,
+   "detM_degree": 12,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 64,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 63,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_required": 4,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "SKIP_degenerate_2regular",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "SKIP_degenerate_m_eq_n"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.0,
+   "u_star": 1.0,
+   "gamma_alg": -0.0,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "C7",
+   "n": 7,
+   "m": 7,
+   "degrees": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 14,
+   "detM_degree": 14,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 128,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 127,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_required": 4,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "SKIP_degenerate_2regular",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "SKIP_degenerate_m_eq_n"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.0,
+   "u_star": 1.0,
+   "gamma_alg": -0.0,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "C8",
+   "n": 8,
+   "m": 8,
+   "degrees": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 16,
+   "detM_degree": 16,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 256,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 255,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_required": 4,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "SKIP_degenerate_2regular",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "SKIP_degenerate_m_eq_n"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.0,
+   "u_star": 1.0,
+   "gamma_alg": -0.0,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "K4",
+   "n": 4,
+   "m": 6,
+   "degrees": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 12,
+   "detM_degree": 8,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 64,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 15,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 2.0,
+   "u_star": 0.5,
+   "gamma_alg": 0.693147181,
+   "gamma_vs_logrho": 0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "K33",
+   "n": 6,
+   "m": 9,
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 18,
+   "detM_degree": 12,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 512,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 63,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 2.0,
+   "u_star": 0.5,
+   "gamma_alg": 0.693147181,
+   "gamma_vs_logrho": 0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "diamond",
+   "n": 4,
+   "m": 5,
+   "degrees": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 10,
+   "detM_degree": 8,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 32,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 15,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.521379707,
+   "u_star": 0.657298106,
+   "gamma_alg": 0.419617625,
+   "gamma_vs_logrho": 0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "paw",
+   "n": 4,
+   "m": 4,
+   "degrees": [
+    2,
+    2,
+    3,
+    1
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 6,
+   "detM_degree": 6,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 16,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 15,
+   "controls_rejected": 5,
+   "controls_skipped": 1,
+   "controls_required": 5,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "SKIP_degenerate_m_eq_n"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.0,
+   "u_star": 1.0,
+   "gamma_alg": -0.0,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "path5",
+   "n": 5,
+   "m": 4,
+   "degrees": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 0,
+   "detM_degree": 2,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 16,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 31,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 0.0,
+   "u_star": null
+  },
+  {
+   "name": "star5",
+   "n": 5,
+   "m": 4,
+   "degrees": [
+    4,
+    1,
+    1,
+    1,
+    1
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 0,
+   "detM_degree": 2,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 16,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 31,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 0.0,
+   "u_star": null
+  },
+  {
+   "name": "K4_plus_leaf",
+   "n": 5,
+   "m": 7,
+   "degrees": [
+    3,
+    3,
+    3,
+    4,
+    1
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 12,
+   "detM_degree": 8,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 128,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 31,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 2.0,
+   "u_star": 0.5,
+   "gamma_alg": 0.693147181,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "tree_branch",
+   "n": 6,
+   "m": 5,
+   "degrees": [
+    1,
+    3,
+    1,
+    3,
+    1,
+    1
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 0,
+   "detM_degree": 2,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 32,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 63,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 0.0,
+   "u_star": null
+  },
+  {
+   "name": "nonreg6",
+   "n": 6,
+   "m": 8,
+   "degrees": [
+    3,
+    2,
+    4,
+    2,
+    3,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 16,
+   "detM_degree": 12,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 256,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 63,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.719284561,
+   "u_star": 0.581637283,
+   "gamma_alg": 0.541908251,
+   "gamma_vs_logrho": 0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "nonreg7",
+   "n": 7,
+   "m": 10,
+   "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 20,
+   "detM_degree": 14,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 1024,
+   "bigraded_min_coeff": 1,
+   "bigraded_monomials": 127,
+   "controls_rejected": 6,
+   "controls_skipped": 0,
+   "controls_required": 6,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "1",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "1"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.882663753,
+   "u_star": 0.531162295,
+   "gamma_alg": 0.632687664,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  },
+  {
+   "name": "C10",
+   "n": 10,
+   "m": 10,
+   "degrees": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "folding_identity_residual": "0",
+   "detB_degree": 20,
+   "detM_degree": 20,
+   "allminors_forest_enum_residual": "0",
+   "forest_subsets_total": 1024,
+   "bigraded_min_coeff": "SKIP",
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_required": 4,
+   "controls_detail": {
+    "y_const1": "1",
+    "y_sq": "SKIP_degenerate_2regular",
+    "y_lin": "1",
+    "y_deg_not_degminus1": "1",
+    "y_swap_sign": "1",
+    "no_prefactor": "SKIP_degenerate_m_eq_n"
+   },
+   "fraction_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "1/2",
+     "ok": true
+    },
+    {
+     "u": "5/11",
+     "ok": true
+    }
+   ],
+   "fraction_all_ok": true,
+   "rho_B_numeric": 1.0,
+   "u_star": 1.0,
+   "gamma_alg": -0.0,
+   "gamma_vs_logrho": -0.0,
+   "u_star_times_rho": 1.0
+  }
+ ],
+ "summary": {
+  "graphs_total": 16,
+  "symbolic_det_gates": 16,
+  "full_2^m_enum_gates": 16,
+  "fraction_points": 96,
+  "bigraded_positive_gates": 15,
+  "controls_accepted": 16,
+  "controls_rejected_total": 83,
+  "folding_residuals_all_zero": true,
+  "allminors_residuals_all_zero": true,
+  "fraction_all_points_ok": true,
+  "bigraded_all_nonnegative": true,
+  "cancellation_exponents": [
+   {
+    "name": "C4",
+    "d": "regular",
+    "rho": 1.0,
+    "gamma": -0.0,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "C5",
+    "d": "regular",
+    "rho": 1.0,
+    "gamma": -0.0,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "C6",
+    "d": "regular",
+    "rho": 1.0,
+    "gamma": -0.0,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "C7",
+    "d": "regular",
+    "rho": 1.0,
+    "gamma": -0.0,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "C8",
+    "d": "regular",
+    "rho": 1.0,
+    "gamma": -0.0,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "K4",
+    "d": "regular",
+    "rho": 2.0,
+    "gamma": 0.693147181,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "K33",
+    "d": "regular",
+    "rho": 2.0,
+    "gamma": 0.693147181,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "diamond",
+    "d": "irregular",
+    "rho": 1.521379707,
+    "gamma": 0.419617625,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "paw",
+    "d": "irregular",
+    "rho": 1.0,
+    "gamma": -0.0,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "K4_plus_leaf",
+    "d": "irregular",
+    "rho": 2.0,
+    "gamma": 0.693147181,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "nonreg6",
+    "d": "irregular",
+    "rho": 1.719284561,
+    "gamma": 0.541908251,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "nonreg7",
+    "d": "irregular",
+    "rho": 1.882663753,
+    "gamma": 0.632687664,
+    "u_star_rho": 1.0
+   },
+   {
+    "name": "C10",
+    "d": "regular",
+    "rho": 1.0,
+    "gamma": -0.0,
+    "u_star_rho": 1.0
+   }
+  ]
+ }
+}

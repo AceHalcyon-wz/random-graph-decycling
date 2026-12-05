@@ -1,0 +1,10 @@
+{
+ "bad": [],
+ "stats": {
+  "pairs": 1095,
+  "ok": 1095,
+  "zero_ident": 731,
+  "value_neg": 0,
+  "graphs": 18
+ }
+}

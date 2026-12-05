@@ -1,0 +1,7 @@
+progress graphs=5 triples=30 neg=0 tid=30 t=119
+progress graphs=10 triples=60 neg=0 tid=60 t=196
+progress graphs=15 triples=90 neg=0 tid=90 t=287
+progress graphs=20 triples=120 neg=0 tid=120 t=388
+progress graphs=25 triples=150 neg=0 tid=150 t=451
+progress graphs=30 triples=180 neg=0 tid=180 t=562
+DONE graphs=31 triples=186 neg=0 Tidentity=186 t=609

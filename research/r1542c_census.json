@@ -1,0 +1,20 @@
+{
+ "n5_exhaustive": {
+  "graphs": 1023,
+  "usable": 960,
+  "nogood": [],
+  "Rneg": []
+ },
+ "rand_n6": {
+  "graphs": 150,
+  "usable": 149,
+  "nogood": [],
+  "Rneg": []
+ },
+ "rand_n7": {
+  "graphs": 90,
+  "usable": 90,
+  "nogood": [],
+  "Rneg": []
+ }
+}

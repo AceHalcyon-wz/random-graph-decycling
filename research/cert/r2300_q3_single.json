@@ -1,0 +1,47 @@
+{
+ "pair": [
+  0,
+  5
+ ],
+ "e": [
+  0,
+  1
+ ],
+ "f": [
+  5,
+  7
+ ],
+ "Delta_A_terms": 7167,
+ "Delta_B_terms": 7167,
+ "Delta_engines_agree": true,
+ "groups_A_S": 191,
+ "groups_B_S": 191,
+ "groups_S_sets_agree": true,
+ "groups_A_members": 1120,
+ "groups_B_members": 1120,
+ "groups_members_agree": true,
+ "C2_A": {
+  "name": "Q3-A",
+  "nvars": 1120,
+  "nconstraints": 7167,
+  "C1_failures": 0,
+  "C2_consistent": false,
+  "gf2_rank": 909,
+  "contradiction": "(0, 1)",
+  "first_C1_failures": []
+ },
+ "C2_B": {
+  "name": "Q3-B",
+  "nvars": 1120,
+  "nconstraints": 7167,
+  "C1_failures": 0,
+  "C2_consistent": false,
+  "gf2_rank": 909,
+  "contradiction": "(0, 1)",
+  "first_C1_failures": []
+ },
+ "ising": {
+  "objective": 1872,
+  "exact": false
+ }
+}

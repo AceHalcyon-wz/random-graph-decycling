@@ -1,0 +1,1063 @@
+{
+ "meta": {
+  "claim": "zeta_G(u)=1/det(I-uB) has all Taylor coefficients >=0 by the exact recursion k c_k = sum_{j=1}^k tr(B^j) c_{k-j}; Bass folding writes it as (1-u^2)^{n-m}/det M_G(u)",
+  "engines": [
+   "integer_trace_recursion",
+   "formal_series_inversion",
+   "Bass_folding_forest_determinant"
+  ],
+  "no_cavity_inputs": true
+ },
+ "graphs": [
+  {
+   "name": "C4",
+   "n": 4,
+   "m": 4,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 4,
+   "controls_skipped": 3,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "SKIP_m_eq_n",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 1.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.0,
+     "log_zeta_over_n": 5.0003e-05,
+     "envelope": 0.210721031,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.000800641,
+     "envelope": 0.446287103,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.004066492,
+     "envelope": 0.713349888,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "C5",
+   "n": 5,
+   "m": 5,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 6,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "SKIP_m_eq_n",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 1.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.0,
+     "log_zeta_over_n": 4e-06,
+     "envelope": 0.210721031,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.00012802,
+     "envelope": 0.446287103,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.000973183,
+     "envelope": 0.713349888,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "C6",
+   "n": 6,
+   "m": 6,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 4,
+   "controls_skipped": 3,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "SKIP_m_eq_n",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 1.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.0,
+     "log_zeta_over_n": 3.33e-07,
+     "envelope": 0.210721031,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.0,
+     "log_zeta_over_n": 2.1334e-05,
+     "envelope": 0.446287103,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.000243089,
+     "envelope": 0.713349888,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "C7",
+   "n": 7,
+   "m": 7,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 6,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "SKIP_m_eq_n",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 1.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.0,
+     "log_zeta_over_n": 2.9e-08,
+     "envelope": 0.210721031,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.0,
+     "log_zeta_over_n": 3.657e-06,
+     "envelope": 0.446287103,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.0,
+     "log_zeta_over_n": 6.2493e-05,
+     "envelope": 0.713349888,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "C8",
+   "n": 8,
+   "m": 8,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 4,
+   "controls_skipped": 3,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "SKIP_m_eq_n",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 1.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.0,
+     "log_zeta_over_n": 3e-09,
+     "envelope": 0.210721031,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.0,
+     "log_zeta_over_n": 6.4e-07,
+     "envelope": 0.446287103,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.0,
+     "log_zeta_over_n": 1.6403e-05,
+     "envelope": 0.713349888,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "K4",
+   "n": 4,
+   "m": 6,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    8,
+    6,
+    0,
+    48,
+    72,
+    39,
+    272,
+    600,
+    624,
+    1772,
+    4416,
+    6528,
+    13488,
+    32157,
+    57504,
+    110064
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 7,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 2.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.002154671,
+     "envelope": 0.669430654,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.018758228,
+     "envelope": 1.532476871,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.071352279,
+     "envelope": 2.748872196,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "K33",
+   "n": 6,
+   "m": 9,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    18,
+    0,
+    12,
+    0,
+    243,
+    0,
+    396,
+    0,
+    3228,
+    0,
+    8424,
+    0,
+    45621,
+    0,
+    151624
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 5,
+   "controls_skipped": 2,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 2.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.000302138,
+     "envelope": 0.669430654,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.004966199,
+     "envelope": 1.532476871,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.026906831,
+     "envelope": 2.748872196,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "diamond",
+   "n": 4,
+   "m": 5,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    4,
+    2,
+    0,
+    12,
+    12,
+    3,
+    32,
+    52,
+    24,
+    84,
+    192,
+    136,
+    232,
+    645,
+    640,
+    728
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 7,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 1.521379707,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.521379707,
+     "log_zeta_over_n": 0.001051104,
+     "envelope": 0.412593394,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.521379707,
+     "log_zeta_over_n": 0.008878467,
+     "envelope": 0.907005412,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.521379707,
+     "log_zeta_over_n": 0.032062599,
+     "envelope": 1.523917974,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "paw",
+   "n": 4,
+   "m": 4,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    3,
+    0,
+    0,
+    4,
+    0,
+    0,
+    5,
+    0,
+    0,
+    6,
+    0,
+    0,
+    7
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 6,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "SKIP_m_eq_n",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 1.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.00050025,
+     "envelope": 0.210721031,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.004016086,
+     "envelope": 0.446287103,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.013685598,
+     "envelope": 0.713349888,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "path5",
+   "n": 5,
+   "m": 4,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_detail": {
+    "no_1_over_k": "0",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 0.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "star5",
+   "n": 5,
+   "m": 4,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_detail": {
+    "no_1_over_k": "0",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 0.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "K4_plus_leaf",
+   "n": 5,
+   "m": 7,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    8,
+    6,
+    0,
+    48,
+    72,
+    39,
+    272,
+    600,
+    624,
+    1772,
+    4416,
+    6528,
+    13488,
+    32157,
+    57504,
+    110064
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 7,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 2.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.001723737,
+     "envelope": 0.624801944,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.015006582,
+     "envelope": 1.430311747,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 2.0,
+     "log_zeta_over_n": 0.057081823,
+     "envelope": 2.565614049,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "tree_branch",
+   "n": 6,
+   "m": 5,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 4,
+   "controls_skipped": 2,
+   "controls_detail": {
+    "no_1_over_k": "0",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 0.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 0.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.0,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "nonreg6",
+   "n": 6,
+   "m": 8,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    2,
+    6,
+    4,
+    3,
+    20,
+    39,
+    44,
+    54,
+    158,
+    309,
+    388,
+    601,
+    1326,
+    2471,
+    3512,
+    5739
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 7,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 1.719284561,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.719284561,
+     "log_zeta_over_n": 0.000440325,
+     "envelope": 0.503081927,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.719284561,
+     "log_zeta_over_n": 0.004515099,
+     "envelope": 1.123670379,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.719284561,
+     "log_zeta_over_n": 0.019363009,
+     "envelope": 1.933938711,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "nonreg7",
+   "n": 7,
+   "m": 10,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    4,
+    2,
+    8,
+    20,
+    16,
+    59,
+    104,
+    148,
+    388,
+    660,
+    1152,
+    2376,
+    4256,
+    8149,
+    15568,
+    28664
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 7,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "1",
+    "sign_of_u": "1",
+    "sign_flipped_traces": "1"
+   },
+   "rho_B": 1.882663753,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.882663753,
+     "log_zeta_over_n": 0.000613298,
+     "envelope": 0.595951546,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.882663753,
+     "log_zeta_over_n": 0.005531024,
+     "envelope": 1.349882978,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.882663753,
+     "log_zeta_over_n": 0.02242592,
+     "envelope": 2.376993071,
+     "holds": true
+    }
+   ]
+  },
+  {
+   "name": "C10",
+   "n": 10,
+   "m": 10,
+   "first_20_zeta_coeffs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "min_coeff": 0,
+   "engine_1_eq_engine_2": true,
+   "engine_1_eq_engine_3": true,
+   "all_nonnegative": true,
+   "controls_rejected": 4,
+   "controls_skipped": 3,
+   "controls_detail": {
+    "no_1_over_k": "1",
+    "wrong_initial_c0": "1",
+    "perturbed_traces_plus1": "1",
+    "spurious_prime_factor": "1",
+    "folding_missing_euler": "SKIP_m_eq_n",
+    "sign_of_u": "SKIP_even_determinant",
+    "sign_flipped_traces": "SKIP_even_traces"
+   },
+   "rho_B": 1.0,
+   "rate_bound": [
+    {
+     "u": 0.1,
+     "rho": 1.0,
+     "log_zeta_over_n": 0.0,
+     "envelope": 0.210721031,
+     "holds": true
+    },
+    {
+     "u": 0.2,
+     "rho": 1.0,
+     "log_zeta_over_n": 2e-08,
+     "envelope": 0.446287103,
+     "holds": true
+    },
+    {
+     "u": 0.3,
+     "rho": 1.0,
+     "log_zeta_over_n": 1.181e-06,
+     "envelope": 0.713349888,
+     "holds": true
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "graphs_total": 16,
+  "series_terms": 18,
+  "all_coefficients_nonnegative": true,
+  "trace_recursion_equals_series_inversion": true,
+  "bass_folding_equals_both": true,
+  "controls_rejected_total": 86,
+  "controls_total": 89,
+  "rate_bound_holds_all": true
+ }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "n": 10,
+    "m": 15,
+    "trial": 0,
+    "nstates": 5020,
+    "nvalid": 9528,
+    "ntriples": 29,
+    "maxS": -116,
+    "npos": 0,
+    "nzero": 0,
+    "nneg": 29,
+    "enum_s": 0.05
+  },
+  {
+    "n": 10,
+    "m": 15,
+    "trial": 1,
+    "nstates": 3290,
+    "nvalid": 6776,
+    "ntriples": 27,
+    "maxS": 0,
+    "npos": 0,
+    "nzero": 3,
+    "nneg": 24,
+    "enum_s": 0.04
+  },
+  {
+    "n": 12,
+    "m": 18,
+    "trial": 0,
+    "nstates": 54026,
+    "nvalid": 79608,
+    "ntriples": 75,
+    "maxS": -740,
+    "npos": 0,
+    "nzero": 0,
+    "nneg": 75,
+    "enum_s": 0.5
+  },
+  {
+    "n": 12,
+    "m": 18,
+    "trial": 1,
+    "nstates": 41520,
+    "nvalid": 61588,
+    "ntriples": 73,
+    "maxS": -358,
+    "npos": 0,
+    "nzero": 0,
+    "nneg": 73,
+    "enum_s": 0.39
+  },
+  {
+    "n": 14,
+    "m": 21,
+    "trial": 0,
+    "nstates": 403846,
+    "nvalid": 559812,
+    "ntriples": 152,
+    "maxS": -3518,
+    "npos": 0,
+    "nzero": 0,
+    "nneg": 152,
+    "enum_s": 3.92
+  },
+  {
+    "n": 14,
+    "m": 21,
+    "trial": 1,
+    "nstates": 402362,
+    "nvalid": 572316,
+    "ntriples": 152,
+    "maxS": -6130,
+    "npos": 0,
+    "nzero": 0,
+    "nneg": 152,
+    "enum_s": 4.04
+  }
+]

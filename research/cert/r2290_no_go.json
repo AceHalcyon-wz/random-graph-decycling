@@ -1,0 +1,38 @@
+{
+ "statement": "T_c = ab+ac+bc+c^2+cn-ne admits no sum_i mu_i Q_i^2 with coeff(mu_i)>=0",
+ "exposing_weight": [
+  2,
+  -2,
+  -2,
+  -2,
+  2
+ ],
+ "w_degrees": {
+  "ab": -4,
+  "ac": -4,
+  "bc": -4,
+  "c2": -4,
+  "cn": 0,
+  "ne": 4
+ },
+ "unique_max_exponent": "ne",
+ "initial_form": "-n*e (coefficient -1, strictly negative on positive orthant)",
+ "value_level_witness": {
+  "(n,a,b,c,e)=(T,1,1,1,T)": {
+   "2": 2,
+   "3": -2,
+   "4": -8,
+   "5": -16,
+   "10": -86
+  }
+ },
+ "s_substitution_expr": "-s**4 + 1 + 4/s**4",
+ "proof_steps": [
+  "in_w(mu_i Q_i^2) = in_w(mu_i) * in_w(Q_i)^2 >= 0 pointwise on x>0",
+  "highest w-degree terms of the sum cannot cancel unless each vanishes",
+  "so in_w(T_c) >= 0 pointwise, contradicting in_w(T_c) = -n e",
+  "therefore any certificate needs equality multipliers carrying w-degree 4 (the n e direction)"
+ ],
+ "sympy_check_Tc": "a*b + a*c + b*c + c**2 + c*n - e*n",
+ "independent_check": "K4 explicit certificate in the full multivariate edge-weight ring is NOT a contradiction: the five class counts are not free variables there"
+}

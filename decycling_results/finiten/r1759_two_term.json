@@ -1,0 +1,310 @@
+{
+ "pairs": 1225,
+ "d12_bad": 0,
+ "d2_bad": 298,
+ "d1_bad": 0,
+ "point_transfer_bad": 0,
+ "families": [
+  {
+   "tag": "K4",
+   "n": 4,
+   "m": 6,
+   "pairs": 12,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "K5",
+   "n": 5,
+   "m": 10,
+   "pairs": 30,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "K6",
+   "n": 6,
+   "m": 15,
+   "pairs": 60,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "K33",
+   "n": 6,
+   "m": 9,
+   "pairs": 18,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "K44",
+   "n": 8,
+   "m": 16,
+   "pairs": 48,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "K4chain3",
+   "n": 8,
+   "m": 15,
+   "pairs": 72,
+   "d1_bad": 0,
+   "d2_bad": 30,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "K4chain4",
+   "n": 10,
+   "m": 20,
+   "pairs": 128,
+   "d1_bad": 0,
+   "d2_bad": 56,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "diamond3",
+   "n": 8,
+   "m": 12,
+   "pairs": 36,
+   "d1_bad": 0,
+   "d2_bad": 30,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "diamond5",
+   "n": 12,
+   "m": 20,
+   "pairs": 100,
+   "d1_bad": 0,
+   "d2_bad": 90,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "theta222",
+   "n": 5,
+   "m": 6,
+   "pairs": 9,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "theta333",
+   "n": 8,
+   "m": 9,
+   "pairs": 12,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "theta235",
+   "n": 9,
+   "m": 10,
+   "pairs": 13,
+   "d1_bad": 0,
+   "d2_bad": 2,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "theta444",
+   "n": 11,
+   "m": 12,
+   "pairs": 15,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "theta555",
+   "n": 14,
+   "m": 15,
+   "pairs": 18,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "Q3",
+   "n": 8,
+   "m": 24,
+   "pairs": 96,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "Petersen",
+   "n": 10,
+   "m": 15,
+   "pairs": 30,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand9_12_s0",
+   "n": 9,
+   "m": 12,
+   "pairs": 28,
+   "d1_bad": 0,
+   "d2_bad": 1,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand9_12_s1",
+   "n": 9,
+   "m": 12,
+   "pairs": 31,
+   "d1_bad": 0,
+   "d2_bad": 3,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand10_14_s0",
+   "n": 10,
+   "m": 14,
+   "pairs": 28,
+   "d1_bad": 0,
+   "d2_bad": 6,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand10_14_s1",
+   "n": 10,
+   "m": 14,
+   "pairs": 33,
+   "d1_bad": 0,
+   "d2_bad": 1,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand12_16_s0",
+   "n": 12,
+   "m": 16,
+   "pairs": 38,
+   "d1_bad": 0,
+   "d2_bad": 7,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand12_16_s1",
+   "n": 12,
+   "m": 16,
+   "pairs": 37,
+   "d1_bad": 0,
+   "d2_bad": 8,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand12_18_s0",
+   "n": 12,
+   "m": 18,
+   "pairs": 41,
+   "d1_bad": 0,
+   "d2_bad": 10,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand12_18_s1",
+   "n": 12,
+   "m": 18,
+   "pairs": 44,
+   "d1_bad": 0,
+   "d2_bad": 13,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand13_18_s0",
+   "n": 13,
+   "m": 18,
+   "pairs": 39,
+   "d1_bad": 0,
+   "d2_bad": 4,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand13_18_s1",
+   "n": 13,
+   "m": 18,
+   "pairs": 44,
+   "d1_bad": 0,
+   "d2_bad": 12,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand14_20_s0",
+   "n": 14,
+   "m": 20,
+   "pairs": 54,
+   "d1_bad": 0,
+   "d2_bad": 17,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "rand14_20_s1",
+   "n": 14,
+   "m": 20,
+   "pairs": 47,
+   "d1_bad": 0,
+   "d2_bad": 8,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "reg10_3",
+   "n": 10,
+   "m": 15,
+   "pairs": 28,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  },
+  {
+   "tag": "reg12_3",
+   "n": 12,
+   "m": 18,
+   "pairs": 36,
+   "d1_bad": 0,
+   "d2_bad": 0,
+   "d12_bad": 0,
+   "pt_bad": 0
+  }
+ ],
+ "bad12": []
+}

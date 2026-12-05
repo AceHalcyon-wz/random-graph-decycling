@@ -1,0 +1,208 @@
+{
+ "definition": "T(z)=sum_A sgn(tau(A),tau(Abar)) z^{cA+cB} over ALL A (doc R1576-B)",
+ "graphs": [
+  {
+   "name": "g1",
+   "n": 5,
+   "m": 6,
+   "edges": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "2n-m": 4,
+   "n_nonzero_colorings": 24,
+   "T": "0",
+   "U": "0",
+   "T_double_forest_only": "0",
+   "Delta": 0,
+   "coeff_all": {
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "claimed_T": "0",
+   "ok_claim_full_T": true,
+   "ok_T_eq_zbase_times_U": true,
+   "ok_Tdf_eq_Delta_zbase": true,
+   "Tdf_identically_zero": true,
+   "coeff_z_base": 0,
+   "coeff_z_base_plus_1": 0
+  },
+  {
+   "name": "g2",
+   "n": 5,
+   "m": 6,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "2n-m": 4,
+   "n_nonzero_colorings": 8,
+   "T": "2*z**6 + 6*z**5",
+   "U": "2*z**2 + 6*z",
+   "T_double_forest_only": "0",
+   "Delta": 0,
+   "coeff_all": {
+    "5": 6,
+    "6": 2
+   },
+   "claimed_T": "2*z**6 + 6*z**5",
+   "ok_claim_full_T": true,
+   "ok_T_eq_zbase_times_U": true,
+   "ok_Tdf_eq_Delta_zbase": true,
+   "Tdf_identically_zero": true,
+   "coeff_z_base": 0,
+   "coeff_z_base_plus_1": 6
+  },
+  {
+   "name": "g3",
+   "n": 5,
+   "m": 6,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "2n-m": 4,
+   "n_nonzero_colorings": 19,
+   "T": "z**6 + 6*z**5",
+   "U": "z**2 + 6*z",
+   "T_double_forest_only": "0",
+   "Delta": 0,
+   "coeff_all": {
+    "4": 0,
+    "5": 6,
+    "6": 1
+   },
+   "claimed_T": "z**6 + 6*z**5",
+   "ok_claim_full_T": true,
+   "ok_T_eq_zbase_times_U": true,
+   "ok_Tdf_eq_Delta_zbase": true,
+   "Tdf_identically_zero": true,
+   "coeff_z_base": 0,
+   "coeff_z_base_plus_1": 6
+  },
+  {
+   "name": "g4",
+   "n": 5,
+   "m": 7,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "2n-m": 3,
+   "n_nonzero_colorings": 20,
+   "T": "z**6 + 5*z**5 + 6*z**4",
+   "U": "z**3 + 5*z**2 + 6*z",
+   "T_double_forest_only": "0",
+   "Delta": 0,
+   "coeff_all": {
+    "4": 6,
+    "5": 5,
+    "6": 1
+   },
+   "claimed_T": "z**6 + 5*z**5 + 6*z**4",
+   "ok_claim_full_T": true,
+   "ok_T_eq_zbase_times_U": true,
+   "ok_Tdf_eq_Delta_zbase": true,
+   "Tdf_identically_zero": true,
+   "coeff_z_base": 0,
+   "coeff_z_base_plus_1": 6
+  }
+ ],
+ "verdicts": {
+  "all_four_closed_forms_match_full_T": true,
+  "card_parenthetical_double_forest_only_would_be_zero": true
+ }
+}

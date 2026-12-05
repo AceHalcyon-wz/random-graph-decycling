@@ -1,0 +1,12 @@
+D:\Users\15272\Desktop\AI4MATH\research\finiten\r2136_buckets.py:5: SyntaxWarning: invalid escape sequence '\ '
+  A = {a} subset of G \ F,  F+a forest, class(G-a) in {uv,vw,uw}, (cls(F+a),cls(G-a)) in GOOD
+Traceback (most recent call last):
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\r2136_buckets.py", line 126, in <module>
+    analyse(nm, n, E, *tr)
+    ~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\r2136_buckets.py", line 80, in analyse
+    A = min((sorted(x[0]) for x in rec['sing']))
+  File "D:\Users\15272\Desktop\AI4MATH\research\finiten\r2136_buckets.py", line 80, in <genexpr>
+    A = min((sorted(x[0]) for x in rec['sing']))
+             ~~~~~~^^^^^^
+TypeError: 'int' object is not iterable

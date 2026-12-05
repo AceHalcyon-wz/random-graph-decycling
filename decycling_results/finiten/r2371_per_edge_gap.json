@@ -1,0 +1,10 @@
+{
+ "stats": {
+  "cases": 142,
+  "edges": 767,
+  "homog_fail": 0,
+  "per_edge_neg": 0,
+  "phi_monotone_fail": 0
+ },
+ "negatives": []
+}

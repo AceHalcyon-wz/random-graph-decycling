@@ -1,0 +1,38 @@
+{
+ "graphs": 912,
+ "id_fail": 912,
+ "cands": {
+  "R_pos": {
+   "fail": 0,
+   "worst": 0
+  },
+  "i2_no4d12": {
+   "fail": 193,
+   "worst": -256
+  },
+  "i3_4d12": {
+   "fail": 704,
+   "worst": -2162
+  },
+  "i4_dsumZ": {
+   "fail": 0,
+   "worst": 0
+  },
+  "i6_all": {
+   "fail": 0,
+   "worst": 0
+  },
+  "i7_pq_part": {
+   "fail": 912,
+   "worst": -3764
+  },
+  "i8_PQ_ge_bZ4": {
+   "fail": 704,
+   "worst": -2344
+  },
+  "i9_PQ_ge_AZ4": {
+   "fail": 704,
+   "worst": -3256
+  }
+ }
+}

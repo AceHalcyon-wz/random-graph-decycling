@@ -1,5 +1,0 @@
-d=5: R_inf(1-theta)=-0.00234 (2p -0.00240) sign=NEG | slope=-inf | 1-a1_est=0.37838 (theta 0.37838, dev -0.00000) resid=9.9e-07
-d=6: R_inf(1-theta)=+0.00840 (2p +0.00871) sign=POS | slope=-9.51 | 1-a1_est=0.42448 (theta 0.4236, dev +0.00088) resid=6.1e-05
-d=8: R_inf(1-theta)=+0.01229 (2p +0.01345) sign=POS | slope=-7.54 | 1-a1_est=0.49532 (theta 0.49369, dev +0.00163) resid=4.4e-06
-d=10: R_inf(1-theta)=+0.01788 (2p +0.01780) sign=POS | slope=-6.81 | 1-a1_est=0.54887 (theta 0.54625, dev +0.00262) resid=3.5e-07
-saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\firstmoment\pf_rate_extrap_point.json

@@ -1,7 +1,0 @@
-c=6.0 n=400 sd=0 LP*=273.907 dens=0.68477 1-th=0.66548 floor=0.63540 tax=0.04936 sat=0.703 t=1.6s
-c=6.0 n=400 sd=1 LP*=273.962 dens=0.68491 1-th=0.66548 floor=0.63879 tax=0.04612 sat=0.718 t=3.1s
-c=6.0 n=800 sd=0 LP*=550.250 dens=0.68781 1-th=0.66548 floor=0.63819 tax=0.04962 sat=0.696 t=12.8s
-c=6.0 n=800 sd=1 LP*=551.202 dens=0.68900 1-th=0.66548 floor=0.63972 tax=0.04928 sat=0.704 t=22.3s
-c=6.0 n=1600 sd=0 LP*=1093.354 dens=0.68335 1-th=0.66548 floor=0.63311 tax=0.05024 sat=0.714 t=145.7s
-c=6.0 n=1600 sd=1 LP*=1086.527 dens=0.67908 1-th=0.66548 floor=0.63204 tax=0.04704 sat=0.729 t=222.5s
-saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\lp_load_field_c6.json

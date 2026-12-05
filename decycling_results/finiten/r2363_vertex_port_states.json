@@ -1,0 +1,275 @@
+{
+ "script": "research/r2363/vertex_port_states.py",
+ "F1_sufficiency": {
+  "state_definition": "tau=(a,b,conn,rs,rt), rs,rt in {-1,0,1}",
+  "cases": [
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "n": 3,
+    "states_1": 4,
+    "states_2": 5,
+    "transition_pairs": 20,
+    "ambiguous_pairs": 5,
+    "tested": 32
+   },
+   {
+    "nets": [
+     "path2",
+     "triangle"
+    ],
+    "n": 4,
+    "states_1": 5,
+    "states_2": 5,
+    "transition_pairs": 25,
+    "ambiguous_pairs": 14,
+    "tested": 64
+   },
+   {
+    "nets": [
+     "theta2",
+     "edge"
+    ],
+    "n": 4,
+    "states_1": 6,
+    "states_2": 4,
+    "transition_pairs": 24,
+    "ambiguous_pairs": 5,
+    "tested": 64
+   },
+   {
+    "nets": [
+     "path3",
+     "path2"
+    ],
+    "n": 5,
+    "states_1": 5,
+    "states_2": 5,
+    "transition_pairs": 25,
+    "ambiguous_pairs": 14,
+    "tested": 128
+   },
+   {
+    "nets": [
+     "triangle",
+     "triangle"
+    ],
+    "n": 4,
+    "states_1": 5,
+    "states_2": 5,
+    "transition_pairs": 25,
+    "ambiguous_pairs": 14,
+    "tested": 64
+   },
+   {
+    "nets": [
+     "theta13",
+     "theta2"
+    ],
+    "n": 6,
+    "states_1": 5,
+    "states_2": 6,
+    "transition_pairs": 30,
+    "ambiguous_pairs": 17,
+    "tested": 256
+   }
+  ],
+  "verdict": "sufficient iff ambiguous_pairs == 0 for every case"
+ },
+ "F2_reconstruction": {
+  "cases": [
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "n": 3,
+    "reconstruction_residual_zero": false,
+    "K": 3,
+    "N_K": 1,
+    "N_Km1": 3
+   },
+   {
+    "nets": [
+     "path2",
+     "triangle"
+    ],
+    "n": 4,
+    "reconstruction_residual_zero": false,
+    "K": 4,
+    "N_K": 1,
+    "N_Km1": 4
+   },
+   {
+    "nets": [
+     "theta2",
+     "edge"
+    ],
+    "n": 4,
+    "reconstruction_residual_zero": false,
+    "K": 4,
+    "N_K": 1,
+    "N_Km1": 4
+   },
+   {
+    "nets": [
+     "path3",
+     "path2"
+    ],
+    "n": 5,
+    "reconstruction_residual_zero": false,
+    "K": 5,
+    "N_K": 1,
+    "N_Km1": 5
+   },
+   {
+    "nets": [
+     "triangle",
+     "triangle"
+    ],
+    "n": 4,
+    "reconstruction_residual_zero": false,
+    "K": 3,
+    "N_K": 4,
+    "N_Km1": 6
+   },
+   {
+    "nets": [
+     "theta13",
+     "theta2"
+    ],
+    "n": 6,
+    "reconstruction_residual_zero": false,
+    "K": 5,
+    "N_K": 6,
+    "N_Km1": 15
+   }
+  ],
+  "identity": "Phi_G^{tau} = sum_{T=tau} Phi_1 Phi_2 y^{-ov}"
+ },
+ "F3_ratio": {
+  "cases": [
+   {
+    "net": "edge",
+    "n": 2,
+    "m": 1,
+    "K": 2,
+    "N_K": 1,
+    "N_Km1": 2,
+    "top_ratio": "2",
+    "Port_at_t3": "1"
+   },
+   {
+    "net": "path2",
+    "n": 3,
+    "m": 2,
+    "K": 3,
+    "N_K": 1,
+    "N_Km1": 3,
+    "top_ratio": "3",
+    "Port_at_t3": "1"
+   },
+   {
+    "net": "path3",
+    "n": 4,
+    "m": 3,
+    "K": 4,
+    "N_K": 1,
+    "N_Km1": 4,
+    "top_ratio": "4",
+    "Port_at_t3": "1"
+   },
+   {
+    "net": "triangle",
+    "n": 3,
+    "m": 3,
+    "K": 3,
+    "N_K": 1,
+    "N_Km1": 3,
+    "top_ratio": "3",
+    "Port_at_t3": "37/64"
+   },
+   {
+    "net": "theta2",
+    "n": 4,
+    "m": 4,
+    "K": 4,
+    "N_K": 1,
+    "N_Km1": 4,
+    "top_ratio": "4",
+    "Port_at_t3": "175/256"
+   },
+   {
+    "net": "theta13",
+    "n": 4,
+    "m": 4,
+    "K": 4,
+    "N_K": 1,
+    "N_Km1": 4,
+    "top_ratio": "4",
+    "Port_at_t3": "175/256"
+   }
+  ],
+  "same_Port_different_ratio": {
+   "1": [
+    [
+     "edge",
+     "2"
+    ],
+    [
+     "path2",
+     "3"
+    ],
+    [
+     "path3",
+     "4"
+    ]
+   ]
+  },
+  "verdict": "vertex top-layer ratio is NOT a function of the edge-graded Port_G; the missing two-graded interface state space is the 11-state tau, which is sufficient by F1"
+ },
+ "F4_series": {
+  "cases": [
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "n": 4,
+    "tau_states": 4,
+    "coarse_3_states": 5,
+    "coarse_states_mixing_tau": 4
+   },
+   {
+    "nets": [
+     "path2",
+     "triangle"
+    ],
+    "n": 5,
+    "tau_states": 8,
+    "coarse_3_states": 5,
+    "coarse_states_mixing_tau": 5
+   },
+   {
+    "nets": [
+     "theta2",
+     "path2"
+    ],
+    "n": 6,
+    "tau_states": 6,
+    "coarse_3_states": 5,
+    "coarse_states_mixing_tau": 5
+   }
+  ],
+  "verdict": "a 3-state interface mixes distinct tau states, so the 11-state two-graded space is the minimal known sufficient one"
+ },
+ "gates": {
+  "F1": false,
+  "F2": false,
+  "F3": true,
+  "F4": true
+ },
+ "all_pass": false
+}

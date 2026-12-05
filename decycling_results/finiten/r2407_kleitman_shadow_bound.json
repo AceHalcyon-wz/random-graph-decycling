@@ -1,0 +1,1985 @@
+{
+ "symbolic": {
+  "Z_minus_Zshadow": "0",
+  "L_identity_residual": "0",
+  "muK_minus_dK": "0",
+  "all_zero": true
+ },
+ "instances": [
+  {
+   "name": "P4",
+   "n": 4,
+   "m": 3,
+   "K": 4,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0986122886681098,
+     "log_LKl": 1.0986122886681098,
+     "log_L2406": 1.0435968174739092
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6931471805599453,
+     "log_LKl": 0.6931471805599453,
+     "log_L2406": 0.6770125502755525
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4054651081081644,
+     "log_LKl": 0.4054651081081644,
+     "log_L2406": 0.40235947810852507
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.18232155679395462,
+     "log_LKl": 0.18232155679395462,
+     "log_L2406": 0.18212858109930916
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.04879016416943201,
+     "log_LKl": 0.04879016416943201,
+     "log_L2406": 0.04878887869351026
+    }
+   ]
+  },
+  {
+   "name": "C3",
+   "n": 3,
+   "m": 3,
+   "K": 3,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0986122886681098,
+     "log_LKl": 1.0986122886681098,
+     "log_L2406": 1.0986122886681098
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6931471805599453,
+     "log_LKl": 0.6931471805599453,
+     "log_L2406": 0.6931471805599453
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4054651081081644,
+     "log_LKl": 0.4054651081081644,
+     "log_L2406": 0.4054651081081644
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.18232155679395465,
+     "log_LKl": 0.18232155679395465,
+     "log_L2406": 0.18232155679395465
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.04879016416943197,
+     "log_LKl": 0.04879016416943197,
+     "log_L2406": 0.04879016416943197
+    }
+   ]
+  },
+  {
+   "name": "C4",
+   "n": 4,
+   "m": 4,
+   "K": 4,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0986122886681098,
+     "log_LKl": 1.0986122886681098,
+     "log_L2406": 1.0435968174739092
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6931471805599453,
+     "log_LKl": 0.6931471805599453,
+     "log_L2406": 0.6770125502755525
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4054651081081644,
+     "log_LKl": 0.4054651081081644,
+     "log_L2406": 0.40235947810852507
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.18232155679395462,
+     "log_LKl": 0.18232155679395462,
+     "log_L2406": 0.18212858109930916
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.04879016416943201,
+     "log_LKl": 0.04879016416943201,
+     "log_L2406": 0.04878887869351026
+    }
+   ]
+  },
+  {
+   "name": "C5",
+   "n": 5,
+   "m": 5,
+   "K": 5,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0986122886681096,
+     "log_LKl": 1.0986122886681096,
+     "log_L2406": 0.9750394646402303
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6931471805599453,
+     "log_LKl": 0.6931471805599453,
+     "log_L2406": 0.6516193076042964
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.40546510810816433,
+     "log_LKl": 0.40546510810816433,
+     "log_L2406": 0.39620029377331667
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.18232155679395462,
+     "log_LKl": 0.18232155679395462,
+     "log_L2406": 0.18165171203537817
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.048790164169431986,
+     "log_LKl": 0.048790164169431986,
+     "log_L2406": 0.04878521809934767
+    }
+   ]
+  },
+  {
+   "name": "C6",
+   "n": 6,
+   "m": 6,
+   "K": 6,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0986122886681098,
+     "log_LKl": 1.0986122886681098,
+     "log_L2406": 0.9085064089276167
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6931471805599453,
+     "log_LKl": 0.6931471805599453,
+     "log_L2406": 0.6229449363805614
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4054651081081644,
+     "log_LKl": 0.4054651081081644,
+     "log_L2406": 0.38787961759740286
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.18232155679395465,
+     "log_LKl": 0.18232155679395465,
+     "log_L2406": 0.18086487805599483
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.048790164169432,
+     "log_LKl": 0.048790164169432,
+     "log_L2406": 0.04877826899380334
+    }
+   ]
+  },
+  {
+   "name": "K4",
+   "n": 4,
+   "m": 6,
+   "K": 3,
+   "N_K": 4,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.5756462732485115,
+     "log_LKl": 0.5756462732485115,
+     "log_L2406": 0.5037257551355662
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.3304389599955799,
+     "log_LKl": 0.3304389599955799,
+     "log_L2406": 0.25290022791961997
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.17716284177397765,
+     "log_LKl": 0.17716284177397765,
+     "log_L2406": 0.11652243248114981
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.07354025963737253,
+     "log_LKl": 0.07354025963737253,
+     "log_L2406": 0.0418019797459766
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.018668136223848077,
+     "log_LKl": 0.018668136223848077,
+     "log_L2406": 0.00966240916464945
+    }
+   ]
+  },
+  {
+   "name": "K33",
+   "n": 6,
+   "m": 9,
+   "K": 4,
+   "N_K": 15,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4132226007897575,
+     "log_LKl": 0.4132226007897575,
+     "log_L2406": 0.2768996085608019
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.22250017778872333,
+     "log_LKl": 0.22250017778872333,
+     "log_L2406": 0.10987427148071066
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.11307607752499028,
+     "log_LKl": 0.11307607752499028,
+     "log_L2406": 0.039398129677371725
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.04500113012862877,
+     "log_LKl": 0.04500113012862877,
+     "log_L2406": 0.011504737735070521
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.011154447138833325,
+     "log_LKl": 0.011154447138833325,
+     "log_L2406": 0.002377407335617412
+    }
+   ]
+  },
+  {
+   "name": "theta222",
+   "n": 7,
+   "m": 8,
+   "K": 6,
+   "N_K": 7,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.7215387627316037,
+     "log_LKl": 0.7215387627316037,
+     "log_L2406": 0.5043647718394568
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4140395624861825,
+     "log_LKl": 0.4140395624861825,
+     "log_L2406": 0.27504155169322536
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.21788321065897207,
+     "log_LKl": 0.21788321065897207,
+     "log_L2406": 0.12031182281720475
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.08750703873877264,
+     "log_LKl": 0.08750703873877264,
+     "log_L2406": 0.035265725418789404
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.021589534176755798,
+     "log_LKl": 0.021589534176755798,
+     "log_L2406": 0.006775527653015832
+    }
+   ]
+  },
+  {
+   "name": "bowtie",
+   "n": 5,
+   "m": 6,
+   "K": 4,
+   "N_K": 5,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6372705266325281,
+     "log_LKl": 0.6372705266325281,
+     "log_L2406": 0.5249337184326318
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.3649098584102092,
+     "log_LKl": 0.3649098584102092,
+     "log_L2406": 0.267000213346468
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.193966299760437,
+     "log_LKl": 0.193966299760437,
+     "log_L2406": 0.11755733298042381
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.07952959341071904,
+     "log_LKl": 0.07952959341071904,
+     "log_L2406": 0.038850025531845675
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.0199919163673919,
+     "log_LKl": 0.0199919163673919,
+     "log_L2406": 0.008439409739957656
+    }
+   ]
+  },
+  {
+   "name": "Petersen",
+   "n": 10,
+   "m": 15,
+   "K": 7,
+   "N_K": 90,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4399375273008495,
+     "log_LKl": 0.41157798429421655,
+     "log_L2406": 0.1423108334242607
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.23439402786759594,
+     "log_LKl": 0.20877403444945308,
+     "log_L2406": 0.04219944100593749
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.11814555582841021,
+     "log_LKl": 0.0991151768617833,
+     "log_L2406": 0.010379679368164356
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.046977480306702235,
+     "log_LKl": 0.0371374186779044,
+     "log_L2406": 0.0020782539182528413
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.011686423561016169,
+     "log_LKl": 0.008890344452183348,
+     "log_L2406": 0.00033848897913594806
+    }
+   ]
+  },
+  {
+   "name": "ER_n8_c3_s1",
+   "n": 8,
+   "m": 13,
+   "K": 7,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0066961461418176,
+     "log_LKl": 0.7520196449622942,
+     "log_L2406": 0.48454947847312435
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6677917814956014,
+     "log_LKl": 0.43272775043482375,
+     "log_L2406": 0.27290479192018496
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4160013074463179,
+     "log_LKl": 0.22720330534994584,
+     "log_L2406": 0.1213769539454252
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.19698733344139827,
+     "log_LKl": 0.09048292137771248,
+     "log_L2406": 0.03422958320371598
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.051408850779370664,
+     "log_LKl": 0.02212578712781272,
+     "log_L2406": 0.006201035225109118
+    }
+   ]
+  },
+  {
+   "name": "ER_n8_c3_s2",
+   "n": 8,
+   "m": 10,
+   "K": 7,
+   "N_K": 3,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.8738971108901512,
+     "log_LKl": 0.7520196449622942,
+     "log_L2406": 0.48454947847312435
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.5498194920781365,
+     "log_LKl": 0.43272775043482375,
+     "log_L2406": 0.27290479192018496
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.32840867173290206,
+     "log_LKl": 0.22720330534994584,
+     "log_L2406": 0.1213769539454252
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.15610733386510647,
+     "log_LKl": 0.09048292137771248,
+     "log_L2406": 0.03422958320371598
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.04490172366964268,
+     "log_LKl": 0.02212578712781272,
+     "log_L2406": 0.006201035225109118
+    }
+   ]
+  },
+  {
+   "name": "ER_n8_c4_s1",
+   "n": 8,
+   "m": 16,
+   "K": 6,
+   "N_K": 3,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.7769093178706691,
+     "log_LKl": 0.5084756258734361,
+     "log_L2406": 0.2785596401050405
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.509692180488215,
+     "log_LKl": 0.27214797830659665,
+     "log_L2406": 0.11273774930275694
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.315768153024184,
+     "log_LKl": 0.13509789489650717,
+     "log_L2406": 0.03568092933129557
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.15168374540065796,
+     "log_LKl": 0.052148986171254755,
+     "log_L2406": 0.008457331059226858
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.04227246379369729,
+     "log_LKl": 0.012650951266240386,
+     "log_L2406": 0.0015087155109163178
+    }
+   ]
+  },
+  {
+   "name": "ER_n8_c4_s2",
+   "n": 8,
+   "m": 12,
+   "K": 7,
+   "N_K": 2,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.9202513189074667,
+     "log_LKl": 0.7520196449622942,
+     "log_L2406": 0.48454947847312435
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.5852664033905275,
+     "log_LKl": 0.43272775043482375,
+     "log_L2406": 0.27290479192018496
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.3470913154688577,
+     "log_LKl": 0.22720330534994584,
+     "log_L2406": 0.1213769539454252
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.15835233672129664,
+     "log_LKl": 0.09048292137771248,
+     "log_L2406": 0.03422958320371598
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.04265954353712108,
+     "log_LKl": 0.02212578712781272,
+     "log_L2406": 0.006201035225109118
+    }
+   ]
+  },
+  {
+   "name": "ER_n10_c3_s1",
+   "n": 10,
+   "m": 12,
+   "K": 9,
+   "N_K": 2,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.9585552436913327,
+     "log_LKl": 0.7990373677895898,
+     "log_L2406": 0.44355674016019114
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6156978985585555,
+     "log_LKl": 0.4627909672957581,
+     "log_L2406": 0.2631888840136646
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.3758858167623914,
+     "log_LKl": 0.24277195131090842,
+     "log_L2406": 0.12237754316221157
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.18383855563280802,
+     "log_LKl": 0.09539210314515065,
+     "log_L2406": 0.03301666840579362
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.05483322888881257,
+     "log_LKl": 0.022935561924825074,
+     "log_L2406": 0.005358815916992873
+    }
+   ]
+  },
+  {
+   "name": "ER_n10_c3_s2",
+   "n": 10,
+   "m": 14,
+   "K": 9,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.027280721400794,
+     "log_LKl": 0.7990373677895898,
+     "log_L2406": 0.44355674016019114
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6806829360392176,
+     "log_LKl": 0.4627909672957581,
+     "log_L2406": 0.2631888840136646
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4307674492087986,
+     "log_LKl": 0.24277195131090842,
+     "log_L2406": 0.12237754316221157
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.21922658712494356,
+     "log_LKl": 0.09539210314515065,
+     "log_L2406": 0.03301666840579362
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.06750971472033092,
+     "log_LKl": 0.022935561924825074,
+     "log_L2406": 0.005358815916992873
+    }
+   ]
+  },
+  {
+   "name": "ER_n10_c4_s1",
+   "n": 10,
+   "m": 14,
+   "K": 9,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0250157614133788,
+     "log_LKl": 0.7990373677895898,
+     "log_L2406": 0.44355674016019114
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6728628613084702,
+     "log_LKl": 0.4627909672957581,
+     "log_L2406": 0.2631888840136646
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4147866815945587,
+     "log_LKl": 0.24277195131090842,
+     "log_L2406": 0.12237754316221157
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.19730975025212957,
+     "log_LKl": 0.09539210314515065,
+     "log_L2406": 0.03301666840579362
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.05398490485722947,
+     "log_LKl": 0.022935561924825074,
+     "log_L2406": 0.005358815916992873
+    }
+   ]
+  },
+  {
+   "name": "ER_n10_c4_s2",
+   "n": 10,
+   "m": 19,
+   "K": 7,
+   "N_K": 16,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6046485261028051,
+     "log_LKl": 0.41157798429421655,
+     "log_L2406": 0.1423108334242607
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.37669972333778884,
+     "log_LKl": 0.20877403444945308,
+     "log_L2406": 0.04219944100593749
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.22309904861322657,
+     "log_LKl": 0.0991151768617833,
+     "log_L2406": 0.010379679368164356
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.10391951375654115,
+     "log_LKl": 0.0371374186779044,
+     "log_L2406": 0.0020782539182528413
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.028968658798299306,
+     "log_LKl": 0.008890344452183348,
+     "log_L2406": 0.00033848897913594806
+    }
+   ]
+  },
+  {
+   "name": "ER_n12_c3_s1",
+   "n": 12,
+   "m": 20,
+   "K": 10,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.9796553167010504,
+     "log_LKl": 0.633945943154493,
+     "log_L2406": 0.24348811453914423
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6719481518639189,
+     "log_LKl": 0.3437443791077625,
+     "log_L2406": 0.10792851595535245
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.4483431536119749,
+     "log_LKl": 0.1672299626198439,
+     "log_L2406": 0.032302520039344175
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.2508756776031629,
+     "log_LKl": 0.061407687745895966,
+     "log_L2406": 0.005803260605429909
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.091369988216693,
+     "log_LKl": 0.014286323836031073,
+     "log_L2406": 0.0007885552673127964
+    }
+   ]
+  },
+  {
+   "name": "ER_n12_c3_s2",
+   "n": 12,
+   "m": 16,
+   "K": 10,
+   "N_K": 14,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.7620624890940336,
+     "log_LKl": 0.633945943154493,
+     "log_L2406": 0.24348811453914423
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.46502239702423603,
+     "log_LKl": 0.3437443791077625,
+     "log_L2406": 0.10792851595535245
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.26728578547382537,
+     "log_LKl": 0.1672299626198439,
+     "log_L2406": 0.032302520039344175
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.12019243624726184,
+     "log_LKl": 0.061407687745895966,
+     "log_L2406": 0.005803260605429909
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.03255402958176093,
+     "log_LKl": 0.014286323836031073,
+     "log_L2406": 0.0007885552673127964
+    }
+   ]
+  },
+  {
+   "name": "ER_n12_c4_s1",
+   "n": 12,
+   "m": 30,
+   "K": 8,
+   "N_K": 2,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.7901831578400826,
+     "log_LKl": 0.3501948310337972,
+     "log_L2406": 0.06431585898992154
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.5631261346376328,
+     "log_LKl": 0.169784066471926,
+     "log_L2406": 0.014205588104950519
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.3958415654457072,
+     "log_LKl": 0.07785522777661218,
+     "log_L2406": 0.0029765068835066037
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.24265507292686914,
+     "log_LKl": 0.028586229539521422,
+     "log_L2406": 0.0005316339136699157
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.10390500122289868,
+     "log_LKl": 0.006788581883113296,
+     "log_L2406": 8.026436368134946e-05
+    }
+   ]
+  },
+  {
+   "name": "ER_n12_c4_s2",
+   "n": 12,
+   "m": 22,
+   "K": 9,
+   "N_K": 4,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.8038450566567016,
+     "log_LKl": 0.4758112019652949,
+     "log_L2406": 0.13056001522907884
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.546987960544344,
+     "log_LKl": 0.24205525733391006,
+     "log_L2406": 0.03845369798750547
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.3666055077999686,
+     "log_LKl": 0.11263119463551985,
+     "log_L2406": 0.008628389911736697
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.21071902972630507,
+     "log_LKl": 0.04092679638119582,
+     "log_L2406": 0.001468797597603087
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.08098688351228987,
+     "log_LKl": 0.009596315175072987,
+     "log_L2406": 0.0002082622713034278
+    }
+   ]
+  },
+  {
+   "name": "ER_n14_c3_s1",
+   "n": 14,
+   "m": 25,
+   "K": 10,
+   "N_K": 74,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.5890107353751025,
+     "log_LKl": 0.4070383791110676,
+     "log_L2406": 0.05496939837083324
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.36058014307144637,
+     "log_LKl": 0.19758569461587566,
+     "log_L2406": 0.011508524938810829
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.21040874366463766,
+     "log_LKl": 0.08840188148649678,
+     "log_L2406": 0.0021958132464985
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.09656991115914888,
+     "log_LKl": 0.031439162625151194,
+     "log_L2406": 0.0003388553067130171
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.02658482410177898,
+     "log_LKl": 0.0073221158447279566,
+     "log_L2406": 4.476262314213919e-05
+    }
+   ]
+  },
+  {
+   "name": "ER_n14_c3_s2",
+   "n": 14,
+   "m": 13,
+   "K": 14,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 1.0986122886681098,
+     "log_LKl": 1.0986122886681098,
+     "log_L2406": 0.5787994108775562
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.6931471805599453,
+     "log_LKl": 0.6931471805599453,
+     "log_L2406": 0.4394809067645789
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.40546510810816433,
+     "log_LKl": 0.40546510810816433,
+     "log_L2406": 0.30957267253482296
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.18232155679395462,
+     "log_LKl": 0.18232155679395462,
+     "log_L2406": 0.16694140983989605
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.048790164169432,
+     "log_LKl": 0.048790164169432,
+     "log_L2406": 0.04853965907431988
+    }
+   ]
+  },
+  {
+   "name": "ER_n14_c4_s1",
+   "n": 14,
+   "m": 29,
+   "K": 10,
+   "N_K": 6,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.7643771423585352,
+     "log_LKl": 0.4070383791110676,
+     "log_L2406": 0.05496939837083324
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.5237250839106957,
+     "log_LKl": 0.19758569461587566,
+     "log_L2406": 0.011508524938810829
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.3506347394733499,
+     "log_LKl": 0.08840188148649678,
+     "log_L2406": 0.0021958132464985
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.19725634382355442,
+     "log_LKl": 0.031439162625151194,
+     "log_L2406": 0.0003388553067130171
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.07200437177839925,
+     "log_LKl": 0.0073221158447279566,
+     "log_L2406": 4.476262314213919e-05
+    }
+   ]
+  },
+  {
+   "name": "ER_n14_c4_s2",
+   "n": 14,
+   "m": 20,
+   "K": 12,
+   "N_K": 9,
+   "kleitman_nonneg": true,
+   "nu_probability_vector": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.8408901900083798,
+     "log_LKl": 0.6773865793227734,
+     "log_L2406": 0.22551672875468257
+    },
+    {
+     "lambda": "1",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.5247661999271531,
+     "log_LKl": 0.37087750533053604,
+     "log_L2406": 0.103765702650114
+    },
+    {
+     "lambda": "2",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.30644251423298846,
+     "log_LKl": 0.1802971412946261,
+     "log_L2406": 0.031278598847237014
+    },
+    {
+     "lambda": "5",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.13778470156344697,
+     "log_LKl": 0.06497037818604214,
+     "log_L2406": 0.005147505037422969
+    },
+    {
+     "lambda": "20",
+     "Z_eq_Zshadow": true,
+     "L_eq_shadow_sum": true,
+     "L_ge_LKl_ge_L2406": true,
+     "log_L": 0.03662737971239932,
+     "log_LKl": 0.01481393194419301,
+     "log_L2406": 0.0006193634589725874
+    }
+   ]
+  }
+ ],
+ "rate": [
+  {
+   "lambda": 0.5,
+   "predicted": 0.609768102938385,
+   "vals": {
+    "200": 0.6217427358335273,
+    "1000": 0.6125549522206423,
+    "5000": 0.6105862071249943,
+    "20000": 0.6100053673702196
+   }
+  },
+  {
+   "lambda": 1.0,
+   "predicted": 0.29773854162252067,
+   "vals": {
+    "200": 0.30985249710095564,
+    "1000": 0.30066471348807045,
+    "5000": 0.29855733895631054,
+    "20000": 0.2979764992015359
+   }
+  },
+  {
+   "lambda": 2.0,
+   "predicted": 0.10349201596303992,
+   "vals": {
+    "200": 0.11574529402457358,
+    "1000": 0.10655751041188227,
+    "5000": 0.10431150644401041,
+    "20000": 0.10373066668923547
+   }
+  },
+  {
+   "lambda": 5.0,
+   "predicted": 0.003863539014734352,
+   "vals": {
+    "200": 0.015804439002631055,
+    "1000": 0.00711062306803251,
+    "5000": 0.004683945786390177,
+    "20000": 0.00410310603166181
+   }
+  },
+  {
+   "lambda": 6.41,
+   "predicted": 1.013004331529288e-07,
+   "vals": {
+    "200": 0.009317208741811953,
+    "1000": 0.0026307070637717517,
+    "5000": 0.0006895311070951721,
+    "20000": 0.00020801506528587196
+   }
+  },
+  {
+   "lambda": 6.5,
+   "predicted": 0.0,
+   "vals": {
+    "200": 0.009069934432521621,
+    "1000": 0.002518346148513274,
+    "5000": 0.0006397126649044367,
+    "20000": 0.0001843257203403482
+   }
+  },
+  {
+   "lambda": 20.0,
+   "predicted": 0.0,
+   "vals": {
+    "200": 0.00181048026759413,
+    "1000": 0.0003809444940970934,
+    "5000": 7.718750464700861e-05,
+    "20000": 1.9337273743440165e-05
+   }
+  },
+  {
+   "lambda": 429338.10025710246,
+   "predicted": 0.0,
+   "vals": {
+    "200": 7.195508942459128e-08,
+    "1000": 1.481429353589192e-08,
+    "5000": 2.9854956665076315e-09,
+    "20000": 7.472044671885669e-10
+   }
+  }
+ ],
+ "controls": [
+  {
+   "instance": "K4",
+   "lambda": "2",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 3.0,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "K4",
+   "lambda": "5",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 3.0,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "K33",
+   "lambda": "2",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 1.9999999999999998,
+   "lambda_star_residual": 2.220446049250313e-16,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "K33",
+   "lambda": "5",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 1.9999999999999998,
+   "lambda_star_residual": 2.220446049250313e-16,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "bowtie",
+   "lambda": "2",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 4.000000000000001,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "bowtie",
+   "lambda": "5",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 4.000000000000001,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "theta222",
+   "lambda": "2",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 5.999999999999997,
+   "lambda_star_residual": 2.220446049250313e-16,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "theta222",
+   "lambda": "5",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 5.999999999999997,
+   "lambda_star_residual": 2.220446049250313e-16,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "Petersen",
+   "lambda": "2",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 2.333333333333333,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "Petersen",
+   "lambda": "5",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 2.333333333333333,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "ER_n12_c3_s1",
+   "lambda": "2",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 5.000000000000002,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  },
+  {
+   "instance": "ER_n12_c3_s1",
+   "lambda": "5",
+   "correct_C1_C2_C3": true,
+   "reject_raw_Nk_difference": false,
+   "reject_reverse_monotone": false,
+   "reject_Kl_monotone_in_lambda": false,
+   "reject_KK_stronger_than_Kleitman": false,
+   "reject_inverted_lambda_star": false,
+   "lambda_star": 5.000000000000002,
+   "lambda_star_residual": 0.0,
+   "reject_no_phase_transition": false
+  }
+ ],
+ "boundary": [
+  {
+   "name": "empty",
+   "n": 3,
+   "K": 3,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "1",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "20",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    }
+   ]
+  },
+  {
+   "name": "single_vertex",
+   "n": 1,
+   "K": 1,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "1",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "20",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    }
+   ]
+  },
+  {
+   "name": "single_edge",
+   "n": 2,
+   "K": 2,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "1",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "20",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    }
+   ]
+  },
+  {
+   "name": "tree_P5",
+   "n": 5,
+   "K": 5,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "1",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "20",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    }
+   ]
+  },
+  {
+   "name": "K5",
+   "n": 5,
+   "K": 3,
+   "N_K": 10,
+   "kleitman_nonneg": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "1",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "20",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    }
+   ]
+  },
+  {
+   "name": "C3",
+   "n": 3,
+   "K": 3,
+   "N_K": 1,
+   "kleitman_nonneg": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "1",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "20",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    }
+   ]
+  },
+  {
+   "name": "bowtie",
+   "n": 5,
+   "K": 4,
+   "N_K": 5,
+   "kleitman_nonneg": true,
+   "lam": [
+    {
+     "lambda": "1/2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "1",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "2",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    },
+    {
+     "lambda": "20",
+     "identity": true,
+     "L_ge_LKl": true,
+     "LKl_ge_L2406": true,
+     "equality_L_eq_LKl": true
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "exact_gates_pass": 130,
+  "exact_gates_total": 130,
+  "kleitman_nonneg_instances": 26,
+  "instances": 26,
+  "strict_strengthening_points": 125,
+  "controls_all_discriminating": true,
+  "symbolic_all_zero": true,
+  "engine_mismatches": 0,
+  "nu_probability_vector_gates_pass": 26
+ },
+ "rate_meta": {
+  "kappa": 0.865201,
+  "lambda_star": 6.418452659144355,
+  "H_kappa": 0.3954086389374246,
+  "beta_star_c3_degenerate": 44.0,
+  "beta_star_c10": 12.97
+ }
+}

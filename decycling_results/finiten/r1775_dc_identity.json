@@ -1,0 +1,11 @@
+{
+ "identity": {
+  "ok": 20,
+  "bad": 0,
+  "skip": 5
+ },
+ "forest": {
+  "ok": 40,
+  "bad": 0
+ }
+}

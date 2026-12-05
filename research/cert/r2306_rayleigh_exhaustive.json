@@ -1,0 +1,96 @@
+{
+ "blocks": [
+  {
+   "block": "exhaustive_n6",
+   "graphs": 32752,
+   "pairs": 860160,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 25.8
+  },
+  {
+   "block": "multigraph_n5_parallel",
+   "graphs": 1012,
+   "pairs": 16575,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 26.2
+  },
+  {
+   "block": "random_n7",
+   "graphs": 50,
+   "pairs": 4411,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 26.5
+  },
+  {
+   "block": "random_n8",
+   "graphs": 50,
+   "pairs": 5904,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 27.4
+  },
+  {
+   "block": "random_n9",
+   "graphs": 50,
+   "pairs": 7029,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 29.6
+  },
+  {
+   "block": "random_n10",
+   "graphs": 50,
+   "pairs": 7472,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 34.9
+  },
+  {
+   "block": "random_n12",
+   "graphs": 50,
+   "pairs": 7500,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 52.3
+  },
+  {
+   "block": "random_n14",
+   "graphs": 50,
+   "pairs": 7500,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 76.9
+  },
+  {
+   "block": "random_n16",
+   "graphs": 50,
+   "pairs": 7500,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 96.6
+  },
+  {
+   "block": "named_dense",
+   "graphs": 7,
+   "pairs": 698,
+   "negative_coeff_pairs": 0,
+   "worst_coeff": 0,
+   "seconds": 96.6
+  }
+ ],
+ "negatives": [],
+ "summary": {
+  "graphs": 34121,
+  "pairs": 924749,
+  "negative_coeff_pairs": 0,
+  "value_grid": 124930,
+  "value_negative": 0,
+  "worst_coeff": 0,
+  "memo_states": 4770990,
+  "seconds": 96.6,
+  "negative_examples": 0
+ }
+}

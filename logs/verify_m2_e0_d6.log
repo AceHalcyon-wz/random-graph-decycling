@@ -1,2 +1,0 @@
-{"kind": "reg", "d": 6, "n": 100, "seed": 1, "m": 300, "E0": 43, "E0_n": 0.43, "phi": null, "gap": null, "t_E0": 342.4, "sampler": "swap", "status": "ok"}
-{"kind": "reg", "d": 6, "n": 150, "seed": 1, "m": 450, "status": "timeout", "err": "pf milp failed: Time limit reached. (HiGHS Status 13: Time l", "t_E0": 420.0, "sampler": "swap"}

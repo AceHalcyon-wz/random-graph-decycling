@@ -1,0 +1,12 @@
+{
+ "checked": 200,
+ "identity_ok": 200,
+ "lower_bound_ok": 200,
+ "failures": [],
+ "summary": {
+  "checked": 200,
+  "identity_ok": 200,
+  "extra_term_coeffwise_nonnegative": 200,
+  "failures": 0
+ }
+}

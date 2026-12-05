@@ -1,0 +1,862 @@
+{
+ "meta": {
+  "claim": "coefficient-level polynomial carrier N(u) = Xi'^2 - Xi Xi'' = Delta(u) Xi(u)^2; decide N <=_coeff 0",
+  "P1a_effect": "DECISION: N <=_coeff 0 is FALSE on every cyclic graph although N(u) < 0 on [0,1] (value level). Formal no-go: no coefficient-level signed certificate of the >= half exists; (U) requires value/analytic methods (zeros, contour, argument principle). This explains the project-wide failure of coefficient SOS (section 0.4(c), 10.2)",
+  "scope": "fixed finite graphs, exact-rational surrogate gauge; NOT a general theorem, NOT a rate proof, NOT (U)/(L)/P1a",
+  "arithmetic": "exact Fraction polynomial algebra; no float in gates"
+ },
+ "graphs": {
+  "P4": {
+   "n": 4,
+   "m": 3,
+   "Xi_coeffs": [
+    "1"
+   ],
+   "N_coeffs": [],
+   "N_all_coefficients_nonpositive": true,
+   "positive_coefficient_degrees": [],
+   "positive_coefficient_count": 0,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": false,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": true,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    }
+   ]
+  },
+  "C3": {
+   "n": 3,
+   "m": 3,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "N_coeffs": [
+    "0",
+    "-14/125",
+    "0",
+    "0",
+    "49/46875"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    4
+   ],
+   "positive_coefficient_count": 1,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-16125648/576336049",
+     "Delta_R2402": "-16125648/576336049",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-503412/9042049",
+     "Delta_R2402": "-503412/9042049",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-5354832/65011969",
+     "Delta_R2402": "-5354832/65011969",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-15603/145924",
+     "Delta_R2402": "-15603/145924",
+     "match": true
+    }
+   ]
+  },
+  "C4": {
+   "n": 4,
+   "m": 4,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "31/5625"
+   ],
+   "N_coeffs": [
+    "0",
+    "0",
+    "-124/1875",
+    "0",
+    "0",
+    "0",
+    "3844/31640625"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    6
+   ],
+   "positive_coefficient_count": 1,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-8570818496/2073689280961",
+     "Delta_R2402": "-8570818496/2073689280961",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-133904624/8105580961",
+     "Delta_R2402": "-133904624/8105580961",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-951766464/25689357841",
+     "Delta_R2402": "-951766464/25689357841",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-130541/1999396",
+     "Delta_R2402": "-130541/1999396",
+     "match": true
+    }
+   ]
+  },
+  "C6": {
+   "n": 6,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "19/1265625"
+   ],
+   "N_coeffs": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "-38/84375",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "722/533935546875"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    10
+   ],
+   "positive_coefficient_count": 1,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-47278079965344/26873856196992000361",
+     "Delta_R2402": "-47278079965344/26873856196992000361",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-184679991336/6561003078000361",
+     "Delta_R2402": "-184679991336/6561003078000361",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-583679688096/4096021888029241",
+     "Delta_R2402": "-583679688096/4096021888029241",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-180351021/400463683684",
+     "Delta_R2402": "-180351021/400463683684",
+     "match": true
+    }
+   ]
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "N_coeffs": [
+    "0",
+    "-136/375",
+    "-508/5625",
+    "-1624/50625",
+    "4724/421875",
+    "17272/6328125",
+    "58316/94921875",
+    "412496/4271484375",
+    "160264/12814453125",
+    "-1624/12814453125",
+    "8/21357421875"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+   ],
+   "positive_coefficient_count": 6,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-26004697296777504/269263074639733801",
+     "Delta_R2402": "-26004697296777504/269263074639733801",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-13589500090616/66674002122225",
+     "Delta_R2402": "-13589500090616/66674002122225",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-40798514106208/129923431415067",
+     "Delta_R2402": "-40798514106208/129923431415067",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-7535001759/18324224689",
+     "Delta_R2402": "-7535001759/18324224689",
+     "match": true
+    }
+   ]
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "128/16875",
+    "0",
+    "16/253125"
+   ],
+   "N_coeffs": [
+    "0",
+    "0",
+    "-512/5625",
+    "0",
+    "-32/16875",
+    "0",
+    "65536/284765625",
+    "0",
+    "4096/1423828125",
+    "0",
+    "512/21357421875"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    6,
+    8,
+    10
+   ],
+   "positive_coefficient_count": 3,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-23918739885984/4199288965290241",
+     "Delta_R2402": "-23918739885984/4199288965290241",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-23445802056/1026130506361",
+     "Delta_R2402": "-23445802056/1026130506361",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-33125600416/643090121041",
+     "Delta_R2402": "-33125600416/643090121041",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-5938568544/65056113721",
+     "Delta_R2402": "-5938568544/65056113721",
+     "match": true
+    }
+   ]
+  },
+  "K33": {
+   "n": 6,
+   "m": 9,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "83/1875",
+    "0",
+    "3059/1265625",
+    "2021/3796875",
+    "494/18984375",
+    "332/1423828125"
+   ],
+   "N_coeffs": [
+    "0",
+    "0",
+    "-332/625",
+    "0",
+    "-6118/84375",
+    "-28294/1265625",
+    "605692/94921875",
+    "-2656/158203125",
+    "507794/791015625",
+    "335486/7119140625",
+    "16254842/533935546875",
+    "122652764/8009033203125",
+    "37657963/14416259765625",
+    "355524428/1802032470703125",
+    "12445328/1802032470703125",
+    "2624128/27030487060546875",
+    "110224/225254058837890625"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "positive_coefficient_count": 10,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-291719357587694631556249584/8710151670360009981656180689",
+     "Delta_R2402": "-291719357587694631556249584/8710151670360009981656180689",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-4581295788866842602696/33401906328396493998289",
+     "Delta_R2402": "-4581295788866842602696/33401906328396493998289",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-5338627092601591025904/16862916335178749580481",
+     "Delta_R2402": "-5338627092601591025904/16862916335178749580481",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-1254816503347944759/2223357982751065924",
+     "Delta_R2402": "-1254816503347944759/2223357982751065924",
+     "match": true
+    }
+   ]
+  },
+  "two_C3_bridge": {
+   "n": 7,
+   "m": 7,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "14/375",
+    "0",
+    "0",
+    "49/140625"
+   ],
+   "N_coeffs": [
+    "0",
+    "-28/125",
+    "0",
+    "0",
+    "-98/15625",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "4802/6591796875"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    10
+   ],
+   "positive_coefficient_count": 1,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-32251296/576336049",
+     "Delta_R2402": "-32251296/576336049",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-1006824/9042049",
+     "Delta_R2402": "-1006824/9042049",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-10709664/65011969",
+     "Delta_R2402": "-10709664/65011969",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-15603/72962",
+     "Delta_R2402": "-15603/72962",
+     "match": true
+    }
+   ]
+  },
+  "C3_tail": {
+   "n": 5,
+   "m": 5,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "N_coeffs": [
+    "0",
+    "-14/125",
+    "0",
+    "0",
+    "49/46875"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    4
+   ],
+   "positive_coefficient_count": 1,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-16125648/576336049",
+     "Delta_R2402": "-16125648/576336049",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-503412/9042049",
+     "Delta_R2402": "-503412/9042049",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-5354832/65011969",
+     "Delta_R2402": "-5354832/65011969",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-15603/145924",
+     "Delta_R2402": "-15603/145924",
+     "match": true
+    }
+   ]
+  },
+  "bowtie": {
+   "n": 5,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "23/1125",
+    "0",
+    "0",
+    "104/1265625"
+   ],
+   "N_coeffs": [
+    "0",
+    "-46/375",
+    "0",
+    "0",
+    "-511/421875",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "21632/533935546875"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    10
+   ],
+   "positive_coefficient_count": 1,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-12879042767983776/420172331702382169",
+     "Delta_R2402": "-12879042767983776/420172331702382169",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-1573846452111/25760131797136",
+     "Delta_R2402": "-1573846452111/25760131797136",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-5912527853984/65110649159689",
+     "Delta_R2402": "-5912527853984/65110649159689",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-198428419479/1668240892816",
+     "Delta_R2402": "-198428419479/1668240892816",
+     "match": true
+    }
+   ]
+  },
+  "barbell_C4": {
+   "n": 8,
+   "m": 9,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "58/5625",
+    "0",
+    "0",
+    "0",
+    "31/1171875",
+    "-763/474609375"
+   ],
+   "N_coeffs": [
+    "0",
+    "0",
+    "-232/1875",
+    "0",
+    "0",
+    "0",
+    "-33416/31640625",
+    "6104/52734375",
+    "0",
+    "0",
+    "-7192/6591796875",
+    "177016/889892578125",
+    "0",
+    "0",
+    "7688/1373291015625",
+    "-378448/556182861328125",
+    "582169/25028228759765625"
+   ],
+   "N_all_coefficients_nonpositive": false,
+   "positive_coefficient_degrees": [
+    7,
+    11,
+    14,
+    16
+   ],
+   "positive_coefficient_count": 4,
+   "N_value_negative_on_unit_interval": true,
+   "value_coefficient_separation": true,
+   "N_constant_term": "0",
+   "Xi_prime_0_zero": true,
+   "degenerate_tree": false,
+   "controls": {
+    "accept_N_identity": true,
+    "reject_XiXipp_only": true,
+    "reject_Xip2_only": true,
+    "reject_sign_flip": true,
+    "reject_wrong_gauge": true
+   },
+   "crosscheck_N_over_Xi2_equals_Delta": [
+    {
+     "u": "0",
+     "N_over_Xi2": "0",
+     "Delta_R2402": "0",
+     "match": true
+    },
+    {
+     "u": "1/4",
+     "N_over_Xi2": "-119710786008747707844144624/15480588040337505344282794849",
+     "Delta_R2402": "-119710786008747707844144624/15480588040337505344282794849",
+     "match": true
+    },
+    {
+     "u": "1/2",
+     "N_over_Xi2": "-1827503469929326426236/59125143963828073176409",
+     "Delta_R2402": "-1827503469929326426236/59125143963828073176409",
+     "match": true
+    },
+    {
+     "u": "3/4",
+     "N_over_Xi2": "-18290459855761396250736/263858609357575680174769",
+     "Delta_R2402": "-18290459855761396250736/263858609357575680174769",
+     "match": true
+    },
+    {
+     "u": "1",
+     "N_over_Xi2": "-28083455453332719/229934555625516889",
+     "Delta_R2402": "-28083455453332719/229934555625516889",
+     "match": true
+    }
+   ]
+  }
+ },
+ "crosscheck": {
+  "P4": true,
+  "C3": true,
+  "C4": true,
+  "C6": true,
+  "K4": true,
+  "Theta222": true,
+  "K33": true,
+  "two_C3_bridge": true,
+  "C3_tail": true,
+  "bowtie": true,
+  "barbell_C4": true
+ },
+ "summary": {
+  "gates": {
+   "all_controls_reject": true,
+   "all_Xi_prime_0_zero": true,
+   "all_crosschecks_match": true,
+   "all_value_level_N_negative": true,
+   "coefficient_level_no_go_established": true,
+   "value_coefficient_separation_on_cyclic_graphs": true,
+   "graphs_at_least_10": true
+  },
+  "all_gates_pass": true,
+  "graphs_tested": 11,
+  "total_positive_N_coefficients": 29,
+  "smallest_positive_coefficient_witness": {
+   "graph": "C3",
+   "degree": 4,
+   "coefficient": "49/46875"
+  },
+  "verdict": "EXACT polynomial carrier N(u) = Xi'^2 - Xi Xi'' = Delta(u)Xi(u)^2, cross-checked against R2402 Gibbs moments at all rational points. FORMAL NO-GO: N is value-negative on [0,1] on every graph (so log Xi is convex and log LS >= 0), yet N has POSITIVE coefficients on every cyclic graph, so NO coefficient-level signed certificate of the >= half exists. The smallest witness is C3: N(u) = -14u/125 + 49u^4/46875. Hence (U) needs value-level / analytic methods (zeros, contour, argument principle), not coefficient SOS. Rate \"<=\" half remains GAP.",
+  "status": "COMPUTATIONALLY_VERIFIED (fixed graphs) + GAP (all-graph proof, ER rate, P1a)"
+ }
+}

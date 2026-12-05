@@ -1,0 +1,67 @@
+{
+ "sympy": "1.14.0",
+ "rows": [
+  {
+   "graph": "E1",
+   "n_vertices": 2,
+   "n_edges": 1,
+   "n_ansatze": 4,
+   "n_hits": 2,
+   "n_symmetric_hits": 0,
+   "symmetric_example": null,
+   "adjugate": null
+  },
+  {
+   "graph": "P2",
+   "n_vertices": 3,
+   "n_edges": 2,
+   "n_ansatze": 16,
+   "n_hits": 4,
+   "n_symmetric_hits": 0,
+   "symmetric_example": null,
+   "adjugate": null
+  },
+  {
+   "graph": "P3",
+   "n_vertices": 4,
+   "n_edges": 3,
+   "n_ansatze": 64,
+   "n_hits": 8,
+   "n_symmetric_hits": 0,
+   "symmetric_example": null,
+   "adjugate": null
+  },
+  {
+   "graph": "K13",
+   "n_vertices": 4,
+   "n_edges": 3,
+   "n_ansatze": 64,
+   "n_hits": 8,
+   "n_symmetric_hits": 0,
+   "symmetric_example": null,
+   "adjugate": null
+  },
+  {
+   "graph": "K3",
+   "n_vertices": 3,
+   "n_edges": 3,
+   "n_ansatze": 64,
+   "n_hits": 0,
+   "n_symmetric_hits": 0,
+   "symmetric_example": null,
+   "adjugate": null
+  },
+  {
+   "graph": "C4",
+   "n_vertices": 4,
+   "n_edges": 4,
+   "n_ansatze": 256,
+   "n_hits": 0,
+   "n_symmetric_hits": 0,
+   "symmetric_example": null,
+   "adjugate": null
+  }
+ ],
+ "any_symmetric_master": false,
+ "forest_graphs_all_symmetric": false
+}

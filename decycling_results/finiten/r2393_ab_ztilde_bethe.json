@@ -1,0 +1,402 @@
+{
+ "meta": {
+  "task": "R2393 (A)+(B): exact Ztilde, Zhou-2013 BP Bethe, LS on K4 and Theta(2,2,2)",
+  "gauge": "Z(beta)=lam^-n Ztilde(lam), mu=e^-beta=1/lam; Z_B(G;lam)=lam^n Z_B^cav(beta); LS=Ztilde/Z_B(G;lam)=Z(beta)/Z_B^cav",
+  "precision": "sympy exact coefficients; mpmath 60 dps BP",
+  "no_progress_claim": "no claim about (U) or P1a"
+ },
+ "A": {
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "Ztilde_coeffs": [
+    1,
+    4,
+    12,
+    8,
+    0
+   ],
+   "Ztilde_poly": "8*lam**3 + 12*lam**2 + 4*lam + 1",
+   "engines": {
+    "E1_DSU_closed_form": [
+     1,
+     4,
+     12,
+     8,
+     0
+    ],
+    "E2_full_orientation_enumeration": [
+     1,
+     4,
+     12,
+     8,
+     0
+    ],
+    "E3_full_Zhou_state_enumeration": [
+     1,
+     4,
+     12,
+     8,
+     0
+    ],
+    "E1_eq_E2": true,
+    "E1_eq_E3": true
+   },
+   "controls": {
+    "accept_correct": true,
+    "reject_noreweight": true,
+    "reject_tree2": true,
+    "reject_drop_factor2": true,
+    "reject_forest_only": true,
+    "reject_edge_forest_model": true,
+    "reject_no_pseudoforest_constraint": true
+   },
+   "wrong_variants": {
+    "noreweight": [
+     1,
+     4,
+     6,
+     4,
+     0
+    ],
+    "tree2": [
+     1,
+     4,
+     24,
+     8,
+     0
+    ],
+    "drop_factor2": [
+     1,
+     4,
+     12,
+     4,
+     0
+    ],
+    "forest_only": [
+     1,
+     4,
+     12,
+     0,
+     0
+    ],
+    "edge_forest_model": [
+     1,
+     6,
+     15,
+     16,
+     0
+    ],
+    "no_pseudoforest_constraint": [
+     1,
+     4,
+     6,
+     4,
+     1
+    ]
+   },
+   "note": "top coefficient zero: K4 / K_{2,3} have m>n so the full vertex set is not a pseudoforest (M(A)=0)"
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "Ztilde_coeffs": [
+    1,
+    5,
+    16,
+    28,
+    14,
+    0
+   ],
+   "Ztilde_poly": "14*lam**4 + 28*lam**3 + 16*lam**2 + 5*lam + 1",
+   "engines": {
+    "E1_DSU_closed_form": [
+     1,
+     5,
+     16,
+     28,
+     14,
+     0
+    ],
+    "E2_full_orientation_enumeration": [
+     1,
+     5,
+     16,
+     28,
+     14,
+     0
+    ],
+    "E3_full_Zhou_state_enumeration": [
+     1,
+     5,
+     16,
+     28,
+     14,
+     0
+    ],
+    "E1_eq_E2": true,
+    "E1_eq_E3": true
+   },
+   "controls": {
+    "accept_correct": true,
+    "reject_noreweight": true,
+    "reject_tree2": true,
+    "reject_drop_factor2": true,
+    "reject_forest_only": true,
+    "reject_edge_forest_model": true,
+    "reject_no_pseudoforest_constraint": true
+   },
+   "wrong_variants": {
+    "noreweight": [
+     1,
+     5,
+     10,
+     10,
+     5,
+     0
+    ],
+    "tree2": [
+     1,
+     5,
+     28,
+     82,
+     38,
+     0
+    ],
+    "drop_factor2": [
+     1,
+     5,
+     16,
+     28,
+     11,
+     0
+    ],
+    "forest_only": [
+     1,
+     5,
+     16,
+     28,
+     8,
+     0
+    ],
+    "edge_forest_model": [
+     1,
+     6,
+     15,
+     20,
+     12,
+     0
+    ],
+    "no_pseudoforest_constraint": [
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ]
+   },
+   "note": "top coefficient zero: K4 / K_{2,3} have m>n so the full vertex set is not a pseudoforest (M(A)=0)"
+  }
+ },
+ "B": {
+  "K4": {
+   "n": 4,
+   "LS_rows": [
+    {
+     "lambda": 1,
+     "iter_seed0": 310,
+     "iter_seed137": 311,
+     "bp_residual_seed0": "7.50481519026369248494940954778e-49",
+     "bp_residual_seed137": "7.77466191370058394654889847018e-49",
+     "delta_logZB_two_seeds": "3.11150763893057085357203202689e-61",
+     "ZB_tilde_gauge": "25.2836798546134229266630413074",
+     "LS": "0.98878011997285826750763034628",
+     "sign_LS_minus_1": "-",
+     "one_over_V_logLS": "-0.00282082442156644235179928072176",
+     "cavity_float_engine_rel": "9.12578275447611972828577708705e-16"
+    },
+    {
+     "lambda": 2,
+     "iter_seed0": 313,
+     "iter_seed137": 313,
+     "bp_residual_seed0": "7.44229749622390688809139661554e-49",
+     "bp_residual_seed137": "9.61222213804799336737614895413e-49",
+     "delta_logZB_two_seeds": "4.66726145839585628035804804034e-61",
+     "ZB_tilde_gauge": "114.958394813190113499995907887",
+     "LS": "1.05255471074233096285677514104",
+     "sign_LS_minus_1": "+",
+     "one_over_V_logLS": "0.012805066731581202445613648173",
+     "cavity_float_engine_rel": "4.0449420129497146529479005564e-16"
+    },
+    {
+     "lambda": 5,
+     "iter_seed0": 304,
+     "iter_seed137": 304,
+     "bp_residual_seed0": "7.28488382080583402502250761714e-49",
+     "bp_residual_seed137": "9.55625082958259743864667582642e-49",
+     "delta_logZB_two_seeds": "0.0",
+     "ZB_tilde_gauge": "1108.22203354526426873709019584",
+     "LS": "1.19199940085476113102858606111",
+     "sign_LS_minus_1": "+",
+     "one_over_V_logLS": "0.0439080165011021205326768891824",
+     "cavity_float_engine_rel": "1.20123680083957677964544549321e-15"
+    },
+    {
+     "lambda": 20,
+     "iter_seed0": 282,
+     "iter_seed137": 282,
+     "bp_residual_seed0": "7.534881591480776741412648876e-49",
+     "bp_residual_seed137": "7.77997562935001025344129005061e-49",
+     "delta_logZB_two_seeds": "1.55575381946528542678601601345e-61",
+     "ZB_tilde_gauge": "47433.7901935520846447037337536",
+     "LS": "1.45215045474825545809686808861",
+     "sign_LS_minus_1": "+",
+     "one_over_V_logLS": "0.0932613825017892869465506757336",
+     "cavity_float_engine_rel": "1.25132940091965979583484857156e-15"
+    }
+   ],
+   "max_delta_logZB_over_lambdas": "4.66726145839585628035804804034e-61"
+  },
+  "Theta222": {
+   "n": 5,
+   "LS_rows": [
+    {
+     "lambda": 1,
+     "iter_seed0": 350,
+     "iter_seed137": 348,
+     "bp_residual_seed0": "7.74965127521982619815098441185e-49",
+     "bp_residual_seed137": "9.81119060220337408511851696047e-49",
+     "delta_logZB_two_seeds": "6.22301527786114170714406405378e-61",
+     "ZB_tilde_gauge": "63.6997120493496559342811218342",
+     "LS": "1.00471411786630532915098678498",
+     "sign_LS_minus_1": "+",
+     "one_over_V_logLS": "0.000940608242028812892885507243469",
+     "cavity_float_engine_rel": "2.50146831268084350449147681038e-16"
+    },
+    {
+     "lambda": 2,
+     "iter_seed0": 351,
+     "iter_seed137": 351,
+     "bp_residual_seed0": "8.3605004110450705683054634559e-49",
+     "bp_residual_seed137": "8.50325980556339569738399020843e-49",
+     "delta_logZB_two_seeds": "3.11150763893057085357203202689e-61",
+     "ZB_tilde_gauge": "522.676804769465682693765057941",
+     "LS": "1.00061834622769775929065023404",
+     "sign_LS_minus_1": "+",
+     "one_over_V_logLS": "0.000123631026088245165075463123278",
+     "cavity_float_engine_rel": "3.57654383882338087114786017674e-17"
+    },
+    {
+     "lambda": 5,
+     "iter_seed0": 335,
+     "iter_seed137": 333,
+     "bp_residual_seed0": "8.02388282548225137179709112967e-49",
+     "bp_residual_seed137": "8.02583491741511678547599208495e-49",
+     "delta_logZB_two_seeds": "0.0",
+     "ZB_tilde_gauge": "13168.8412214272448499985531233",
+     "LS": "0.962575202089510006263210935136",
+     "sign_LS_minus_1": "-",
+     "one_over_V_logLS": "-0.00762861676625946916651936873492",
+     "cavity_float_engine_rel": "8.35303983568022478540148718895e-17"
+    },
+    {
+     "lambda": 20,
+     "iter_seed0": 332,
+     "iter_seed137": 334,
+     "bp_residual_seed0": "7.62711894580397890102781589626e-49",
+     "bp_residual_seed137": "7.67834686891003765961883435344e-49",
+     "delta_logZB_two_seeds": "7.77876909732642713393008006723e-62",
+     "ZB_tilde_gauge": "3112640.81659076570870436673607",
+     "LS": "0.793699352277307424363511798443",
+     "sign_LS_minus_1": "-",
+     "one_over_V_logLS": "-0.0462101077931271738669283331398",
+     "cavity_float_engine_rel": "1.14735231069016430459250019524e-15"
+    }
+   ],
+   "max_delta_logZB_over_lambdas": "6.22301527786114170714406405378e-61"
+  }
+ },
+ "symmetric_closed_form": {
+  "K4": {
+   "BP_polynomial": "Q**5 + Q**4 + Q*mu**2 - mu**2",
+   "unknown": "Q = q0+qR of the unique symmetric message",
+   "roots_in_0_1": [
+    {
+     "lambda": 1,
+     "Q": "0.6679607074962346057572402",
+     "LS_algebraic": "0.988780119972858267507630346280441196296693391"
+    },
+    {
+     "lambda": 2,
+     "Q": "0.5273823084226593655021258",
+     "LS_algebraic": "1.05255471074233096285677514104009026642441753"
+    },
+    {
+     "lambda": 5,
+     "Q": "0.3685766901734642209349322",
+     "LS_algebraic": "1.19199940085476113102858606110532442032458651"
+    },
+    {
+     "lambda": 20,
+     "Q": "0.2018562285703815625591539",
+     "LS_algebraic": "1.45215045474825545809686808860804541793804145"
+    }
+   ]
+  },
+  "Theta222": {
+   "BP_system": [
+    "U*Zu-(mu+V^2)=0, Zu=mu+V^2+2V(1-v0), u0=mu*U/(mu+V^2)",
+    "V*Zv-(mu+U)=0, Zv=mu+U+(1-u0), v0=mu*V/(mu+U)"
+   ],
+   "unknowns": "U (hub->mid), V (mid->hub)",
+   "sols": [
+    {
+     "lambda": 1,
+     "U": "0.65439931980839557837",
+     "V": "0.74120545747251469382",
+     "LS_algebraic": "1.00471411786630532915098678497822514128659789"
+    },
+    {
+     "lambda": 2,
+     "U": "0.50423402406582057718",
+     "V": "0.58852703385497427015",
+     "LS_algebraic": "1.00061834622769775929065023403989761246306629"
+    },
+    {
+     "lambda": 5,
+     "U": "0.34536945572729448970",
+     "V": "0.40260403707776234829",
+     "LS_algebraic": "0.962575202089510006263210935135952496540393425"
+    },
+    {
+     "lambda": 20,
+     "U": "0.18982226721835516727",
+     "V": "0.21051928816740784554",
+     "LS_algebraic": "0.793699352277307424363511798443151410708275938"
+    }
+   ]
+  }
+ },
+ "controls_B": {
+  "accept_tree_Bethe_exact_lam1": true,
+  "accept_tree_Bethe_exact_lam2": true,
+  "accept_tree_Bethe_exact_lam5": true,
+  "reject_broken_BP_drop_wX": true,
+  "delta_logZB_drop_wX": "1.49644113551599222034995272887",
+  "reject_broken_BP_wrong_exponent": true,
+  "delta_logZB_wrong_exponent": "0.123232038665763338010561890721",
+  "reject_no_lam_power_gauge": true,
+  "gauge_factor_lam5_computed": "625.0",
+  "gauge_factor_lam5_expected": 625,
+  "reject_perron_as_Bethe": true,
+  "reject_forest_GF_as_Bethe": true,
+  "logZB_diff_perron": "0.997738748266497606930430191526",
+  "logZB_diff_forest": "0.775208658016707349968261296295",
+  "note": "All four wrong references are now COMPUTED (cavity gauge, Perron root, arboreal forest GF, broken BP), each compared numerically against the BP-message Z_B; no hardcoded verdict."
+ },
+ "verdict": {
+  "A": "PASS: three independent exact engines agree; 6 wrong variants rejected",
+  "B": "PASS: two seeds converge to the same Z_B (max |Delta log Z_B| < 1e-59); symmetric algebraic closed form matches general BP to 1e-40; cavity float engine agrees"
+ }
+}

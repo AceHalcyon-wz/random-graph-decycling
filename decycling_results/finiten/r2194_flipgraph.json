@@ -1,0 +1,244 @@
+[
+ {
+  "n": 22,
+  "c": 3,
+  "seed": 772277,
+  "K": 18,
+  "NK": 5,
+  "xdist_min": 2,
+  "xdist_max": 4,
+  "xdist_mean": 2.6,
+  "n_comp": 1,
+  "comp_sizes": [
+   5
+  ],
+  "swap_diam": 2,
+  "deg_max": 4,
+  "deg_mean": 2.8,
+  "ball_diam": 991,
+  "log_ball": 6.898714534329988,
+  "slack_vs_NK": 5.289276621895888
+ },
+ {
+  "n": 22,
+  "c": 3,
+  "seed": 772332,
+  "K": 18,
+  "NK": 13,
+  "xdist_min": 2,
+  "xdist_max": 6,
+  "xdist_mean": 3.5128205128205128,
+  "n_comp": 1,
+  "comp_sizes": [
+   13
+  ],
+  "swap_diam": 3,
+  "deg_max": 9,
+  "deg_mean": 4.615384615384615,
+  "ball_diam": 4255,
+  "log_ball": 8.355850041007475,
+  "slack_vs_NK": 5.790900683545939
+ },
+ {
+  "n": 24,
+  "c": 3,
+  "seed": 772279,
+  "K": 21,
+  "NK": 1,
+  "xdist_min": null,
+  "xdist_max": null,
+  "xdist_mean": null,
+  "n_comp": 1,
+  "comp_sizes": [
+   1
+  ],
+  "swap_diam": 0,
+  "deg_max": 0,
+  "deg_mean": 0.0,
+  "ball_diam": 1,
+  "log_ball": 0.0,
+  "slack_vs_NK": 0.0
+ },
+ {
+  "n": 24,
+  "c": 3,
+  "seed": 772334,
+  "K": 19,
+  "NK": 9,
+  "xdist_min": 2,
+  "xdist_max": 8,
+  "xdist_mean": 3.7777777777777777,
+  "n_comp": 1,
+  "comp_sizes": [
+   9
+  ],
+  "swap_diam": 4,
+  "deg_max": 4,
+  "deg_mean": 2.888888888888889,
+  "ball_diam": 30876,
+  "log_ball": 10.337734462069745,
+  "slack_vs_NK": 8.140509884733525
+ },
+ {
+  "n": 26,
+  "c": 3,
+  "seed": 772281,
+  "K": 20,
+  "NK": 31,
+  "xdist_min": 2,
+  "xdist_max": 6,
+  "xdist_mean": 4.068817204301075,
+  "n_comp": 1,
+  "comp_sizes": [
+   31
+  ],
+  "swap_diam": 4,
+  "deg_max": 14,
+  "deg_mean": 7.483870967741935,
+  "ball_diam": 98446,
+  "log_ball": 11.49726345348056,
+  "slack_vs_NK": 8.063276248995415
+ },
+ {
+  "n": 26,
+  "c": 3,
+  "seed": 772336,
+  "K": 23,
+  "NK": 7,
+  "xdist_min": 2,
+  "xdist_max": 2,
+  "xdist_mean": 2.0,
+  "n_comp": 1,
+  "comp_sizes": [
+   7
+  ],
+  "swap_diam": 1,
+  "deg_max": 6,
+  "deg_mean": 6.0,
+  "ball_diam": 70,
+  "log_ball": 4.248495242049359,
+  "slack_vs_NK": 2.302585092994046
+ },
+ {
+  "n": 22,
+  "c": 4,
+  "seed": 772277,
+  "K": 16,
+  "NK": 7,
+  "xdist_min": 2,
+  "xdist_max": 4,
+  "xdist_mean": 2.761904761904762,
+  "n_comp": 1,
+  "comp_sizes": [
+   7
+  ],
+  "swap_diam": 2,
+  "deg_max": 6,
+  "deg_mean": 3.7142857142857144,
+  "ball_diam": 1897,
+  "log_ball": 7.5480289699350145,
+  "slack_vs_NK": 5.602118820879701
+ },
+ {
+  "n": 22,
+  "c": 4,
+  "seed": 772332,
+  "K": 17,
+  "NK": 2,
+  "xdist_min": 2,
+  "xdist_max": 2,
+  "xdist_mean": 2.0,
+  "n_comp": 1,
+  "comp_sizes": [
+   2
+  ],
+  "swap_diam": 1,
+  "deg_max": 1,
+  "deg_mean": 1.0,
+  "ball_diam": 86,
+  "log_ball": 4.454347296253507,
+  "slack_vs_NK": 3.761200115693562
+ },
+ {
+  "n": 24,
+  "c": 4,
+  "seed": 772279,
+  "K": 19,
+  "NK": 20,
+  "xdist_min": 2,
+  "xdist_max": 6,
+  "xdist_mean": 3.6526315789473682,
+  "n_comp": 1,
+  "comp_sizes": [
+   20
+  ],
+  "swap_diam": 3,
+  "deg_max": 11,
+  "deg_mean": 6.8,
+  "ball_diam": 11496,
+  "log_ball": 9.34975442775886,
+  "slack_vs_NK": 6.35402215420487
+ },
+ {
+  "n": 24,
+  "c": 4,
+  "seed": 772334,
+  "K": 17,
+  "NK": 68,
+  "xdist_min": 2,
+  "xdist_max": 12,
+  "xdist_mean": 5.381913959613696,
+  "n_comp": 1,
+  "comp_sizes": [
+   68
+  ],
+  "swap_diam": 7,
+  "deg_max": 22,
+  "deg_mean": 8.647058823529411,
+  "ball_diam": 346104,
+  "log_ball": 12.754494586910017,
+  "slack_vs_NK": 8.53498688173391
+ },
+ {
+  "n": 26,
+  "c": 4,
+  "seed": 772281,
+  "K": 17,
+  "NK": 96,
+  "xdist_min": 2,
+  "xdist_max": 16,
+  "xdist_mean": 6.624122807017544,
+  "n_comp": 2,
+  "comp_sizes": [
+   95,
+   1
+  ],
+  "swap_diam": 8,
+  "deg_max": 17,
+  "deg_mean": 6.979166666666667,
+  "ball_diam": 3100240,
+  "log_ball": 14.94699008581349,
+  "slack_vs_NK": 10.382641894345653
+ },
+ {
+  "n": 26,
+  "c": 4,
+  "seed": 772336,
+  "K": 21,
+  "NK": 2,
+  "xdist_min": 6,
+  "xdist_max": 6,
+  "xdist_mean": 6.0,
+  "n_comp": 2,
+  "comp_sizes": [
+   1,
+   1
+  ],
+  "swap_diam": 0,
+  "deg_max": 0,
+  "deg_mean": 0.0,
+  "ball_diam": 1,
+  "log_ball": 0.0,
+  "slack_vs_NK": -0.6931471805599453
+ }
+]

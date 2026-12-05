@@ -1,0 +1,60 @@
+{
+ "tested": 2418,
+ "ok_nf": 2418,
+ "ok_bins": 2418,
+ "ok_ab": 2418,
+ "ok_rf": 2418,
+ "ab_fail": [],
+ "rows": [
+  {
+   "n": 5,
+   "e": 0,
+   "f": 1,
+   "ok_nf": true,
+   "ok_bins": true,
+   "ok_ab": true,
+   "ok_rf": true,
+   "ab_ok": true
+  },
+  {
+   "n": 5,
+   "e": 0,
+   "f": 2,
+   "ok_nf": true,
+   "ok_bins": true,
+   "ok_ab": true,
+   "ok_rf": true,
+   "ab_ok": true
+  },
+  {
+   "n": 5,
+   "e": 0,
+   "f": 3,
+   "ok_nf": true,
+   "ok_bins": true,
+   "ok_ab": true,
+   "ok_rf": true,
+   "ab_ok": true
+  },
+  {
+   "n": 5,
+   "e": 1,
+   "f": 2,
+   "ok_nf": true,
+   "ok_bins": true,
+   "ok_ab": true,
+   "ok_rf": true,
+   "ab_ok": true
+  },
+  {
+   "n": 5,
+   "e": 1,
+   "f": 3,
+   "ok_nf": true,
+   "ok_bins": true,
+   "ok_ab": true,
+   "ok_rf": true,
+   "ab_ok": true
+  }
+ ]
+}

@@ -178,6 +178,11 @@
 `census_threshold.py`（R579：**census 重构阈值 c\* 定位**——矩阵法扫大 c 的 ρ(C1) 曲线；c\*≈7.0（ρ 穿越 1，c=7 种子双峰=相变签名，c≥7.1 一致超临界）；与有限 β β_l<β\* 失稳交叉验证；用法 `python research/finiten/census_threshold.py [M] [N] [iters] [seeds]`；落盘 `finiten/census_threshold.json`）。
 `census_phasediagram.py`（R581：**census 完整相图**——ρ(C1)/天花板 θ_max/序参量 P(d>0) 三曲线 c∈[1.5,10]；两阶段结构：天花板坍缩 c_ceiling≈4.2–4.5（光滑）+ 重构相变 c\*≈7.0（一阶）；用法 `python research/finiten/census_phasediagram.py [N] [M] [burn] [seeds]`；落盘 `finiten/census_phasediagram.json`）。
 `skeleton_girth.py`（R586/R587：**MV tropical L3 骨架 Moore 界验证**——ER c=3 2-核建分支骨架（压缩度-2 顶点，每核心边无向处理一次），测骨架 girth=min 环上分支顶点数；实测 girth=2.00 恒（80 实例全 2，无纯环/无单分支环）、|B|≈n/2（Θ(n)）、远优于 Moore 界 2log₂|B|+3≈14.5–20.5 ⟹ min δ(C)=2 常数，相位自由下 gap≤2=O(1)；R587 修正两处 bug（骨架边双计数伪影、度-2 路径误判纯环），结论不变；用法 `python research/finiten/skeleton_girth.py`；落盘 `finiten/skeleton_girth.json`）。
+`r2220_core_layer.py`（R2220-A：**最大伪森林层指数的 2-核边界恒等式**——$t_G(A)=t_{C_2}(A_c)+\kappa_B+i_F$、$e_G(A)=e_{C_2}(A_c)+\nu+\sum_{a\in A_c}m_a$，层多项式为 $C_2$ 的顶点加权形态 $F_K^{(G)}=\lambda^{\nu}\sum_{A_c}\lambda^{e(A_c)}\prod_{a\in A_c}\lambda^{m_a}$；$n\le34$、$c\in\{3,4\}$ 共 $15$ 例双穷举零失配；另含 $\eta/n$、$i(G)/n$ 的大 $n$ 标度模式 `bulk`；落盘 `finiten/r2220_core_layer.json`、`finiten/r2220_eta_scaling.json`）
+`r2230_lipschitz.py`（R2230-A：**层指数对交换距离的 Lipschitz 律加单交换图连通性普查**——$\vert t(A)-t(A')\vert\le\partial(A\triangle A')\le2D\,\mathrm{dist}$，$30$ 例 $\binom N2$ 全对零违例、比值实测 $\le0.25$；同时给出单交换图不连通的两枚反例；落盘 `finiten/r2230_lipschitz.json`）
+`r2230b_jswap.py`（R2230-A(ii)：**$j$-交换 token 图的连通阈值**——两枚反例的阈值分别为 $j=2$ 与 $j=3$，供 R2240-A 的 Hamming 形态对照）
+`r2240_hamming.py`（R2240-A：**最大伪森林族的 Hamming 直径** $\Delta=\max\vert A\setminus A'\vert$——判据 $N_K\le\sum_{i\le\Delta}\binom Ki\binom{n-K}{i}$，故 $(L)\Leftarrow\Delta=o(n/\log n)$ 且无需连通性；$30$ 例 $\Delta\le6$、$10/30$ 例 $\Delta\le1$；落盘 `finiten/r2240_hamming.json`）
+`r2250_ceiling.py`（R2250-A：**伪森林微正则熵与计入极大性的一阶矩天花板**——精确整数 DP $P(n,j)=\sum_k\binom{n-1}{k-1}[k^{k-2}P(n-k,j-k+1)+U_kP(n-k,j-k)]$（$P(4,4)=15$、$P(6,6)=3\,670$）；$\Sigma(w')=-(1-w')\log(1-w')+(1-w')(1-\log2)$；天花板 $c=3/4/6/8/10$ 给 $0.1937/0.2380/0.2611/0.2466/0.2288$（原锚 $0.24374$）；落盘 `finiten/r2250_ceiling.json`）
 `mindelta_dichotomy.py`（R588：**min-δ 二分实验**——K_{2,3}/链/环/网格/K_n 的骨架 girth 对照；min δ=2 于链/环〔gap=Θ(n)〕与网格〔gap=O(1)〕不区分两区制，判别量是相位 s(F)（链/环短环被割点相位锁定、ER/网格自由）；K_n min δ=3 为稠密第三通道；修第三处 bug〔parallel-edge 检测按顶点重数〕；用法 `python research/finiten/mindelta_dichotomy.py`；落盘 `finiten/mindelta_dichotomy.json`）。
 `theta_sensitivity.py`（R594：**theta K_{2,q} 重构敏感度闭式 + 饱和定理**——闭式 K_theta=[2α²f²+α⁴g'(α²)]/p²（f=≥2 spoke 概率、p=P(S 森林)、g' 显式），4-state 蛮力枚举独立验证（q=2..5 差 <1e-6，与 R591 实测 0.545/1.349/2.03/2.48 吻合）；**饱和定理 R594-B**：q→∞ 时 K_theta→2α²/(1−α²)² 有界（=单坏边敏感度），naive C(q,2)·K_single→∞、抑制因子~q²α⁴/(1+α²)²→∞；首版漏 (1,1) 交叉项被蛮力抓出修正（D-16）；用法 `python research/finiten/theta_sensitivity.py`；落盘 `finiten/theta_sensitivity.json`）。
 `cluster_sensitivity.py`（R595：**一般环簇 K_H 通用计算 + 骨架归约**——森林对剖面 N[s][t][o] 精确 Fraction 算术算 K_H=(1/p²)∂Z/∂ν；验证 naive「分支顶点计数」K≤|B|·α²/(1−α²)² 被饱和骨架证伪（饱和 triangle K_sat=8.82>4.32），正确界=骨架归约 K_H≤K_sat(skel(H))（骨架独立集敏感度，theta/triangle/square 骨架各 2.88/8.82/7.97）；K_sat 有界 ⟺ 骨架有界度（连接 MV 条件）；用法 `python research/finiten/cluster_sensitivity.py`）。
@@ -265,6 +270,10 @@
 `verify_concavity_cut.py`（R1075：**失效机制的割结构分层检验**——$K_{2,q}$／叶环／三角并集／ER 各规模对照，含 `networkx.node_connectivity` 读数）。
 `verify_concavity_family.py`（R1076：**反例族 $H_t$ 参数化**——2 hub $+$ $t$ 片叶三角（$n=2+3t$），$t\ge2$ 全失效且 margin 随 $t$ 逼近 1；对照族 $H'_t$ 仅 $t=2$ 失效）。
 `../bounds/b12_one.py`（R1067b：**逐 $(d,K)$ 独立后台的 $b(d)$ 一阶矩阈值探针**——每次只算一个 $(d,K)$ 并写独立 JSON，避免并行写冲突（D-69c）；用法 `python research/bounds/b12_one.py 12 1200`）。
+`r2200_teprofile.py`（R2193-A：**层剖面与单点夹逼**——zeta-max 位掩码精确算 $(k,e)$ 全谱，得 $c_t$、$t_{\max}$、$e_{\min}$、$\Delta(\lambda)$ 与 $J(B)=r+t$ 恒等式；$n\le28$）。
+`r2200b_brute.py`（R2193-A 门：**逐子集 DSU 暴搜的独立实现对撞**，$18/18$ 全 $(k,e)$ 直方图相等；并给纯度数下界 $q^\ast_c$）。
+`r2200c_sweep.py`（R2193-A 门：$n=26,28$ 的 $t_{\max}$ 扫描，$36$ 图共 $1\,358$ 个最大伪森林）。
+`r2194_components.py`（R2193-A(vii)：最大伪森林的分量结构、连通计数 $M^{\rm conn}_k$ 与一步熵崖 $N_{K-1}/N_K$）。
 ## 运行约定
 
 - 脚本路径引导为三级 `dirname`（项目根 = `research/<子包>/<脚本>.py` 的上两级），
@@ -453,3 +462,629 @@
 - `r1490k_final_gates.py`（R1490 收尾三闸）：(a) $n\le5$ **全图穷举** $10\,504$ 判决零违例；(b) 平行对归约 $S(U)=2S(U/uv)$（$62/62$）；(c) 环闭式 $k\le9$ 全弧长零失配。
 - `r1490l_delcon.py`（R1490-G，**删-缩判决**）：`S`（终端可重合、环丢弃）、`delete_edge`、`contract_edge`；判据 $S(U)\le S(U-e)+S(U/e)$——非孤立终端实例 $322/322$ 存在该边（逐边全成立仅 $205/322$）。
 - `r1490m_contraction_gate.py`（R1490-A，**收缩归约机器门**）：$\nu=2\mathbf1_B+1\mathbf1_U$ 下逐 $(\pi,\sigma)$ 对表 $\#\{(F,G)\}=\#$ 商图双森林染色；$453$ 可行 $\nu$ 零失配、$39$ 个"$U$-边为 $B$-内部边"的不可行 $\nu$ 左侧恒空。
+- `r1500_split_sym.py`（R1500-A，**split 桶对称化机器**）：输出 $(S;g,a,b)$ 的完整 $5\times5$ 桶矩阵并核验对称化恒等式；用于稠密定理与桶结构普查。
+- `r1500b_bucket_identity.py` / `r1500c_bi_scan.py`（R1500-B/C，**桶恒等式判决**）：检验 $c_{SI}=c_{P,T1}+c_{P,T2}+c_{T1T2}$（普遍为假：$82/1886$ 失败，$n\le5$ 的 $1032/31467$ 失败例**全为 SP**）；非 SP 上亦非普遍（采样 $1/8$ 失败）⟹ 正确形式必须含 $c_{PS}+c_{PP}$（$=$ GAP-59）。
+- `r1500_paths.py` / `r1500e_absorb_match.py`（R1500-D，**路径吸收 + 商树分类 + 匹配判决**）：`absorb_path_safe`（受限贪心，拒绝使三终端同分量的边）、`all_negative_images`（三路径 × 两方向 × 全停止时刻）、二部匹配（Kuhn）；读数 $3846/4190$（$91.8\%$），失败 $344$ 例 ⟹ 单射/Hall 仍开。
+- `r1500d_dc_scan.py`（R1500-E，**(DC) 逐边判决**）：3-连通简单图上 (DC) 非逐边成立（$18/402$ 边级失败，全部 $S_0=0$）；$S_0<0$ 时"存在 DC 边"零反例。
+- `r1501a_bucket_reduction.py`（R1501-A，**桶级归约判决**）：L1 $\mathbf c(U)=2\mathbf c(U-e)$（$140/140$）、L2 $\mathbf c(U)=\mathbf c(U^*)+2\mathbf c(U-v)$（$295/295$），逐桶精确 ⟹ 归约到"最小度 $\ge3$"核。
+- `r1501c_m2n4_injection.py`（R1501-C，**$m=2n-4$ 商图二分**）：路径商图显式单射（规则 A/B）；三角形商图单边移动全给 $\eta=0$（GAP-60）；$Q_3$/$C_4$ 全部落三角形型。
+- `r1509a_pp_engine.py`（R1509-A，**划分对引擎**）：枚举合法二染并输出划分对分布 $\pi(P,Q)$ 与任意三元组的 $5\times5$ 类型矩阵；`stats()` 给 $S,\Delta,c_{PS},c_{PP}$；自检 = $C_4/K_4/K_4-e/K_{3,3}$。
+- `r1509b_scan.py`（R1509-F，**(CS) 全域普查**）：atlas $n\le7$、$m\le2n-4$ 的 $13597$ 个 $(\text{图},\text{三元组})$ 上 $S>0$ 与 $\Delta<0$ 均零例；每 $(n,m)$ 类 $S_{\max}=0$（紧性）。落盘 `r1509b_scan.json`。
+- `r1509c_m2n4_matching.py` / `r1509d_goodedge.py`（R1509-C，**匹配与好边普查**）：Kuhn 匹配 + 逐染色好边度数分布（注意：目标类必须用有序版，见 D-171）。
+- `r1509e_kernel.py`（R1509-B，**类型矩阵守恒律搜索**）：固定 $(n,m)$ 遍历连通图收集 $25$ 维类型向量，Q 上求核；$n=6,m=8$ 得秩 $10/25$ 与恒等式 $c_{SI}=c_{T1T2}+c_{T1P}+c_{T2P}$。
+- `r1509b2_m2n4_ext.py`（R1509-B′，**恒等式定义域扩展**）：$n=8,9$（$m=12,14$）各 $60$ 图（$40\%$ 多重图）× $20$ 三元组，$\Delta\equiv0$、$S_{\max}=0$。落盘 `r1509b2_m2n4_ext.json`。
+- `r1509f_target_fix.py` / `r1509g_rules.py`（R1509-C/D，**有序目标类 + 规范选边碰撞率**）：单调邻域在 $K_{3,3}-e$ 上 $8/12$ 无邻居；$P_{ab}$ 负翻转对首/末/近-a/近-b 四规则 nosel$=0$、碰撞 $4$–$188$。
+- `r1509h_nosel_scan.py`（R1509-D，**$P_{ab}$ 负翻转引理全域门**）：atlas $n\le7$ 全三元组；nosel$=0$ **当且仅当** $m=2n-4$（$5119$ 三元组），$m\le2n-5$ 起失败。落盘 `r1509h_nosel.json`。
+- `r1509e_climb.py`（R1509-E，**爬升引理判决**）：$8478$ 例零违例；"非终端边"版 $114$ 例失败、"非边平均"版 $1230$ 例失败。落盘 `r1509e_climb.json`。
+- `r1509e2_climb_n8.py`（R1509-E 补充，**$n=8$ 随机抽样**）：$40$ 图 × $8$ 三元组 $=320$ 例零违例。落盘 `r1509e2_climb_n8.json`。
+- `r1509g_core_scan.py`（R1509-F，**核残余区判决**）：$n=10,12$ 立方图各 $20$ 图 × 全三元组（$2400/4400$）$\max S=0$、$\min\Delta=0$。落盘 `r1509g_core.json`。
+
+### R1511–R1514（Δ 侧：终端边恒等式 / GPL / 归约定理 / (CS-R) 扫描）
+
+- `r1511a_split_lab.py`（R1511，**独立暴力引擎**）：按类型桶输出 $S$ 与 $5\times5$ 矩阵；`S_buckets(n,E,g,a,b)` 供 R1512–R1514 复用。
+- `r1511b_probe.py` / `r1511c_m2n4_flip.py` / `r1511d_climb_edge.py` / `r1511e_mono.py`（R1511，**结构探针**）：单边翻转像统计、$m=2n-4$ 翻转结构、爬升边统计、单调邻域判决（皆为否证/结构记录）。
+- `r1511f_ttable.py`（R1511-F，**$T$-表**）：加边 $ga$ 的逐类 $\Delta$ 系数表与数值对撞（$0$ 失配）。
+- `r1511verify_engine.py`（R1511，**独立审计门**）：从零重写（DP $+$ DFS $+$ networkx），$147816$ 判决零失配、$13$ 个手算锚点、$5$ 类破坏自测；落盘 `r1511_verify.json`、`r1511_verify_notes.md`。
+- `r1512a_orderings.py`（R1512-A，**三有序口径**）：$V_g/V_a/V_b$ 桶公式、vanish 规则、和式符号读数。
+- `r1513a_tree_ext.py`（R1513-A）：终端叶/2-路径/树附着扩展读数（终端叶加倍律 FALSE）。
+- `r1513b_trim.py`（R1513-C）：非终端叶 trim（$S=2S(U-x)$，$60/60$）与终端叶对照。
+- `r1513c_pathlaw.py`（R1513-B，**$GPL$ 门**）：路径附着 $S(U\cup P_h(x,y))=(2^h-2)S(U)+S(U+xy)$ 的因子/修正项读数。
+- `r1510c_engine.py`（R1510-A，**前推划分对 DP 引擎**）：`pi_dp(n,E)`、`eval_all_triples(n,pl,tb,triples)`；自检 $+$ bench（$n=10..16$）。
+- `r1514a_residual.py`（R1514-A，**(CS-R) 扫描**）：残余类（互异终端、两两不邻、非终端度 $\ge3$）判决；落盘 `r1514a_residual.json`。
+- `r1514b_ttable_proof.py`（R1514-B，**$T$-表机器证明**）：$25$ 类扩展的精确代数核验（模色交换对称）+ 反事实检查。
+- `r1515a_cuts.py`（R1515-A，**死枝乘法引理门**）：割点粘贴、终端单侧附着块读数（$S(U)=S(U_2)F(U_1)$ 门 $200/200$）；含跨侧读数（$120$ 例 $S\le0$）。落盘 `r1515a_cuts.json`。
+- `r1515d_csprime.py`（R1515-B/C，**(CS′) 判决**）：全简单图 $n\le5$ + $n=6$ 抽样、全有序三元组；$\Delta\ge0$、$\Delta\le c_{PS}$、桶恒等式核对；落盘 `r1515c_csprime.json`。
+- `r1512b_scan.py`（R1512-B，**(CS)/GAP-60 大域扫描**）：$657$ 图 / $365901$ 三元组判决 + $102555$ 行 GAP-60 复核；落盘 `r1512b_cs_scan.json`、`r1512b_notes.md`。
+- `r1516a_delta_injection.py`、`r1516b_singleflip.py`、`r1516c_cs_matching.py`（R1516-A，**单边翻转注入 no-go**）：bad$\to$SI 与 SI$\to$负类五元组的单边翻转/匹配判决。
+- `r1516d_rank.py`（R1516-B，**桶泛函秩**）：$15$ 个对称桶计数 $1207$ 实例秩 $15$、零空间 $0$（线性证书唯一性）；落盘 `r1516d_rank.json`。
+- `r1517a_median.py` / `r1517b_matching.py` / `r1517c_structured.py` / `r1517d_simple.py` / `r1517e_branches.py`（R1517-A/B，**分支边分类引理 $+$ 单边翻转匹配 no-go**）：$m=2n-4$ 极值层单边翻转像分类（$334004$ 门）与 $(S,I)\leftrightarrow$ 负类完美匹配判决（$240$ 实例，$102$ 失败）。
+- `r1517f_components.py` / `r1517g_comp_all.py` / `r1517h_comp_S.py` / `r1517i_component_anatomy.py` / `r1517j_split_anatomy.py` / `r1517k_fixed_flex.py`（R1517-C，**分量级 $\Delta/S$ 律**）：翻转图连通分量分解与逐分量 $25$ 桶计数（$2272$ 分量零违例）。
+- `r1518a_deg2.py`（R1518-A，**度 $2$ 消去门**，$290/290$）、`r1518b_core_census.py`（核类普查）、`r1518c_degcheck.py`（翻转度数）、`r1518e_types.py`（类型转移矩阵）、`r1518f_census.py`（分量结构律普查：$\tau$-不变 / $\#L_3=\#L_1$ / $L_2=2L_3$ 否证）。
+
+**R1519（$\Delta$ 侧整族判死）**：`r1519b_rules.py`（有序目标规则：负类$\to$SI 目标型全错、SI$\to$负类覆盖 $0/36$）、`r1519c_injection.py`（$60$ 实例 $12$ 条规范选边失效 $9$–$24$）、`r1519d_injection.py`（$72$ 实例：完美匹配 $32/72$ 失败、规则失效 $13$–$26$，`bad`$=0$）、`r1519e_good.py`（无好边 SI 占 $15.2\%$；规则碰撞 $572$–$688$）、`r1519f_divergence.py` / `r1519h_divergence2.py`（$\eta$ 散度表示：$PP$ 吸收后恒可行，无信息量）、`r1519a_si_bijection.py`（截面映射普查）。结论：单边注入/匹配/守恒律族**原理上不可能**（R1519-A/B）。
+
+**R1520（分量结构与孤立染色）**：`r1520a_tau.py`（真 $\tau$-不变性判决：$79/7915$ 假；类型多重集对称 $7915/7915$）、`r1520b_isolated.py`（孤立染色结构定理：无合法翻转 $\iff$ 分块双生成树；$(S,I)\to$ 负类翻转距离 $\le3$）、`r1520b_doc_update.py` / `r1520c_doc_update.py`（入档脚本）。结论：R1518-C 的「$\tau$-不变」表述已撤销（R1520-A）。
+
+**R1521（翻转图分层）**：`r1521a_middle.py`（分层引理 PROVED：翻转改 $c_A$ 恰 $\pm1$；"中点块/跨界边恒 2"猜想否证 $2800/2992$；$m=2n-4$ 上 $\Delta=0$ $42/42$；负类染色 $(S,I)$ 前驱分布）、`r1521b_doc_update.py`（入档脚本）。
+
+**R1522（自同构二分与 no-go 族）**：`r1522a_symmetry.py`（独立复核：类型多重集 $\tau$-对称 $318/318$；$\tau$-闭 $30/318$ 与 $\tau$-自由 $288$，验证 $\tau$ 为翻转图自同构导出的分量二分）、`r1522b_twostep.py`（二步配对二部图最大匹配：失败 $218/292$ 分量，二步注入判死）、`r1522c_threefold.py`（桶计数 $S_3$ 对称否证：$c_{T1T2}=c_{T1P}=c_{PT2}$ 违反 $30/72$ 等）、`r1522d_layers.py`（$(c_A,c_B)$ 分层局部化否证：$D_{\rm cell}<0$ $87$ 次、$E_{\rm cell}>0$ $82$ 次）、`r1522e_delcon.py`/`r1522e2_delcon.py`（非终端边删除-收缩：$S=S(U-e)+S(U/e)$ 仅 $30/40$）、`r1522g_doc_update.py`（本批入档脚本）。结论：R1522-A PROVED；其余为 `COMPUTATIONALLY_VERIFIED` 的 no-go，用于封死层内/两步证明路线。
+
+**R1523（距离阶梯注入）**：`r1523a_distmatch.py`（首版三档 $K$ 扫描）、`r1523b_distmatch.py`（固定实例集 $27$ 图 / $1962$ 个 $(S,I)$：到负类距离直方图 $\{1{:}1815,2{:}68,3{:}75,4{:}4\}$；$\le K$ 步饱和匹配 $K=1/2/3$ 失败 $9/7/1$，$K=4$ 全饱和）、`r1523c_doc_update.py`（入档脚本）。结论：多步注入须全局计数，非常数窗口局部匹配。
+
+**R1524（$\Delta$ 端点谱与最小代价双射）**：`r1524a_delta_inv.py`（$\Delta$ 与 $\tau,c_{PS},c_{PP}$ 关系：$\Delta\ne0$ 的 $7$ 例均端点值 $\Delta=c_{PS}$ 且 $S=0$）、`r1524b_delta_ps.py`（端点律 $\Delta\in\{0,c_{PS}\}$ 否证：$88$ 实例中 $1$ 个中间值反例 $n=9,m=10$，$\Delta=12,c_{PS}=20$）、`r1524c_matching.py`（scipy 最小 Hamming 代价完美匹配：代价谱 $\{1,3,5\}$）、`r1524d_doc_update.py`（入档脚本）。
+
+**R1525（局部化证明路线否证）**：`r1525a_local_eta.py`（$\eta$ 与层度数的精确分数拟合：最优系数仍 $400/3028$ 失配）、`r1525b_flow.py`（$\eta+[PP]$ 作按特征类常权散度：非平凡实例精确高斯消元全不可行）、`r1525c_doc_update.py`（入档脚本）。结论：$S=-\#PP$ 的层握手/按类散度路线判死。
+
+**R1526（补偿侧 $(CL)$/CL-a 的 $t$-量词缺失与大 $t$ 反例）**：`r1526a_cl_a.py`（CL-a 系数级检验：$707$ 三元组中 $8$ 例负系数）、`r1526b_cl_a_check.py`（负例多项式展开）、`r1526c_cl_t.py`（$t=1$ vs $t=100$ 的 $(CL)$ 例外搜索：$t=100$ 出 $3$ 例非 $K_4$ 异常对）、`r1526d_cl_verify.py`（独立实现：直接枚举森林 + 导数直接求和，复现 K4 锚点 $t+t^2-2t^3$，核验反例）、`r1526e_doc_update.py`（本批入档脚本）。结论：$(CL)$ 与 CL-a 缺 $t$ 量词、大 $t$ 假；$Q\ge0$ 本身不受影响。
+
+**R1527（$(CL)$ 有限族分类否证）**：`r1527a_cl_family.py`（初版族检验）、`r1527b_cl_family_fast.py`（快速引擎：同一森林枚举求 $Q_G,Q_{G-g},Q_{G/g}$；$t\in\{10,100,1000\}$、$7908$ 对：异常对 $10$ 例中 $7$ 例在有限族外）、`r1526d_cl_verify.py`（独立收缩图引擎复核：删除-收缩恒等式 gap $=0$；K4 锚点复现）。结论：$(CL)$ 有限族分类在 $n=6$、$t\ge6$ 被显式反例否证；$Q\ge0$ 本身不受影响。
+
+**R1528/R1529（3-连通「存在好边」与 $t$ 边界）**：`r1528a_3conn.py`（3-连通族初测：$K_4$ 对边 3 例外、其余零）、`r1528b_conn.py`（numpy 向量化引擎，DFS 回滚 DSU 枚举森林）、`r1528c_clpp.py`（$(CL″)$：$\kappa\ge3$ 零例外 $720$ 对、$\kappa=2$ 对照零例外）、`r1529a_3conn_t.py`（$t$ 大边界：$n=8,m=16$ 在 $t\ge1000$、$n=9,m=17$ 在 $t\ge3000$ 出现 3-连通例外，$Q$ 系数全非负）。结论：$(CL″)$ 仅在 $t\le t_c$ 成立；§4.5 删-缩归纳对一般 $t$ 失效。
+
+**R1531/R1532（$R$-残差的删-缩归纳蓝图）**：`r1531a_Rrec.py`（四终端图 $N,X,R$ 的精确多项式引擎；锚点 $N(C_4)=2t^2+4t^3$）、`r1531b_Rdeep.py`（$M_R=M_N-2X(H-e)X(H/e)$ 复现 $150/150$；$M_R$ 符号统计 $92/94$ 非负）、`r1532a_verifier.py`（递归归纳验证器：$258/260$ 闭环、基例 $619/619$）、`r1532b_badedges.py`（坏边特征）、`r1532c_stalldiag.py`（停滞诊断：最小停滞图 $n=7,m=8$）、`r1532d_doc_update.py`（入档脚本）。结论：$(L)$ 核心的 $R$-残差归纳蓝图（缺坏边/停滞族纸面刻画）。
+
+**R1590（GAP-60 关闭：终端叶引理 + 形状定理全量）**：`r1590a_leaflemma.py`（确定性 xorshift 种子 20261023）——G1 终端叶引理 $u=C(G'),v=-C(G')$ 于 $G'=G-\ell$（水平 3）$360/360$ 含三角色中间恒等式；G2 孤立终端 $23/23$、G3 非终端叶 $65/65$ 均零；G4 度 2 律（含平行邻）$470/470$；G5 度 3 律（异邻三光滑图和 / 重复邻 $\{x,x,y\}$ 的 $2S((G-z)+xy)$ / 三重平行鸽笼零）$539/539$；G6 全归约管线 $=$ 直接枚举（$n=5$ 全 $210$ + $n=6..9$ 随机 $240$，简单+多重）零失配且 $u+v=0$；G7 判别性（错计数 $226/300$ 误配）；G8 双引擎 $150/150$；另与 r1580a_shape 引擎对撞 $120/120$（logs/r1590b_crosscheck.log）。结论：$S_{\rm both}=c_Gx^2y(x-y)$ 对一切水平 4 多重图成立 ⟹ $\Delta\equiv0$（GAP-60）PROVED。落盘 `r1590a_leaflemma.json`、`logs/r1590a_leaflemma.log`。
+
+**R1591（爬升引理 GAP-61 瓶颈刻画）**：`r1591b_sfix_probe.py`（六项 S 口径与 r1490e2 权威求解器对撞 120/120；level 5–7 300 图：S≤0 零正例、Δ≥0 零反例、爬升存在性零 NOGOOD、R_TN/R_minterm 300/300）；`r1591c_peredge.py`（逐边普适 H1–H4 全假：226/3085、312/3966、327/3239、111/1701）；`r1591d_rules2.py`（规范选边全败：距离 24/501、度数 7–30/501；lex 504/504 系循环伪象）；`r1591e_ttpairs.py`（TT_ga/TT_gb 0/400 为循环（R1511-A(I1) S(U+ga)=0 ⟺ (CS)）；TT_ab 63/198 假）。落盘 `r1591b_sfix_probe.json` 等 4 个 JSON。
+
+**R1592（叶情形 (CS)：三角色恒等式 + 开关构造与单取证伪）**：`r1592b_leaffix.py`（三角色叶恒等式任意水平 275/275；正项 N₂ 统一）；`r1592c_inject.py`/`r1592d_coll.py`/`r1592e_minu.py`/`r1592f_stress.py`（贪心吸收开关：negmiss=0；小样零碰撞）；`r1592i_bigstress.py`（种植叶大样 177/4075 碰撞，稠密核）；`r1592j_rules.py`（八决胜规则 33708 元素全有碰撞 2218–4846 ⟹ 吸收式单射架构证伪，negmiss 恒 0）；`r1592h_roundtrip.py`（逆规则 35/63）；`r1592a_leafD5.py`（终端度 2 无二项拟合 24/244）；logs/r1592g_par.log（平行对 2S 一般水平假 52/786 → 勘误 41）。落盘 r1592*.json。
+
+**R1593（S 的色对分解）**：`r1593b_pairdec.py`（S_q = N_SI − K − A_q − 2B_q，N_SI/K 标号无关；384 图 × 3 标号零失配；(CS) ⟺ N_SI ≤ K + min_q(A_q+2B_q)）；`r1593a_exact.py`（τ-部分交换对合 no-go：τ(pos)∩M₁=∅）；logs/r1593c_strong.log（强猜想 N_SI ≤ K 假 13/384，最小例 K_{1,3}）。落盘 r1593b_pairdec.json。
+
+**R1594（(CS) 交换型注入族判死）**：`r1594a_deg3_2flip.py`（六项 S 度 3 分裂一般水平假 13/363；≤2 翻 Hall 一般域 7/305 全在已闭域）；logs/r1594b/c（真残余域含环无终端边终端度≥2：12/39 失败、亏量 250，R>L 仍缺配 ⟹ 固定 k 交换邻接无望）。结论：吸收/τ-部分交换/有界翻转三族全灭，转全局计数或 M2-P1a。落盘 r1594a_deg3_2flip.json。
+
+**R1595（(A4) 开工：精确双对二阶矩引擎）**：`r1595a_overlap.py`（d-正则图上逐 (A₁,A₂) 双伪森林对精确枚举 + 位掩码重叠直方图；d4 阈值 ratio 1.005–1.039 无发散；重叠峰位随 n 移动（n12=R900 下界、n18=超几何均值）⟹ Laplace 中心非常数）。落盘 `r1595a_overlap.json`。
+
+**R1596（(A4) ρ(r) 剖面）**：`r1596a_rho.py`（可交换性分解 E[X²]=Σ c(r)p(r)，对角门与计数门全过；d4/k=2n/3、n=12..21、30 图/点：ρ 三区制——中部 0.55–0.8 负相关、近分离端 ~0.21n 增长但权重 e^{−0.174n}、对角 1/p₀；ratio 1.062→1.031 缓降）。落盘 `r1596a_rho.json`。
+
+**R1597（ρ(r) 的 d 依赖）**：d5/d6 扩测（d6 用环面初始化 C(n;1,2,3)+swap，避开 D-20 拒绝采样伪影——首测单图 ratio≡1 已拦截）。中部 ρ≈0.55–0.8 与 d 无关（普适 0.6）；翼增长 d4 线性 0.21n、d6 二次 ≈0.15n² 但权重指数压制；d5 ratio 1.014–1.062、d6 1.008–1.022。落盘 r1597a_rho56.json、r1597b_d6fix.json、r1597c_d6circ.json。
+
+**R1598（(A4) 预算耦合核判决）**：`r1598a_budget.py`（固定 (n,d,k,r) CM 配对采样测 corr(e₁,e₂)；闭式 E[e₁]=dk(dk−1)/(2(dn−1)) 门全过；核 U 形：中间 ≈0、r_min 翼 0.23/0.37/0.56 随 d 增 ⟹ 中部 ρ≈0.6 抑制 = 分量级结构相关，翼 = 预算耦合）。落盘 `r1598a_budget.json`。
+
+**R1599（(A4) 率重合推论）**：`r1599a_analysis.py`（中心 ρ 表 n=12..21 单调升 0.535→0.618、1/n 外推 ≈0.70；推论 Φ₂=2Φ₁+O(1/n) ⟹ (A4) = 翼区率占优 + 中区 O(1) Hessian 控制；下一动作 = n∼30 成对 MC 采样器）。
+
+**R1600（(A4) 混合 ansatz 否证）**：`r1600a_mixture.py`（N_RR-混合模型预测 ρ_center≈1.0–1.05 vs 实测 0.54–0.62；Jensen 一般性 ⟹ 密度混合只能正相关 ⟹ 中部抑制 = 分量拓扑级条件负依赖；下一诊断 = R-块森林结构条件化）。
+
+**R1601（(A4) 固定对诊断）**：`r1601b_cond2.py`（修正 |A₂| 与 pf 判据双 bug 后：ρ_fixedpair=0.174、P[A₂|A₁]=0.25%≪1.42%；e(R) 分桶桶内仍 0.17–0.35、eR≥3 桶联合≡0 ⟹ 负依赖载体 = R-块环结构约束，(A4) 分解变量应取 e(R)；首版 bug 记录 logs/r1601a）。
+
+**R1602（e(R)-分层独立性否证 + CI 声明）**：`r1602a_phi2.py`（ρ_model≈3.2>1 vs 实测 0.174 的 95% CI [0.04,0.5]（联合仅 3 事件，已声明不得作定量常数）；载体收窄到 R-块边位置（环路由）共享交互；下一动作 = 2×10⁶ 样本 + τ(G[R]) 分桶）。
+
+**R1603（2×10⁶ 固定对诊断）**：`r1603a_big.py`（11 联合事件，ρ=0.133 CI [0.066,0.237] 钉死；(eR,cR) 指纹桶内 ρ_b=0.05–0.11 比总体更深 ⟹ 交互在指纹残余自由度（R-边位置环路由）；六连判 R1598–R1603 收官）。落盘见 logs/r1603a_big.log。
+
+**R1604（全 E_R 条件化 + 消元定载体）**：`r1604a_erfull.py`（1020 个 E_R 哈希、top-400 覆盖 73%；混合模型 ρ_model=2.19 vs 实测 0.121 ⟹ 七连判收官：负依赖唯一可能载体 = R-stub 的 S/T/U 定向分配；Φ₂ 交互项定型为共享分裂参数 γ 的变分式）。落盘见 logs/r1604a_erfull.log。
+
+**R1605（γ-分裂分层）**：`r1605a_gamma.py`（1.2e6 样本按 (n_RS,n_RT) 分层：ρ=0.079；4/4 联合事件在平衡分裂 n_RS=n_RT∈{5,6,7}；层内正相关（预测 0 vs 实测 4）、跨层反相关主导 ⟹ Φ₂=inf_γ[·] 鞍点在平衡分裂、抑制来自 γ 竞争重排；收官条件 = 平衡分裂鞍点存在性）。
+
+**R1606（平衡分裂鞍点对称化引理）**：`r1606a_saddle.py`（F 凸 + 熵凹 + S↔T 可交换 ⟹ Φ₂ 下确界在对角线 γ_S=γ_T；二次族门 200/200 PASS ⟹ (A4) 化为单变量不等式 inf_x[Ent+2F(x)] ≥ 2Φ₁；诚实项 = F（ψ-重路由率）的凸性未纸面）。
+
+**R1607（F 显式 + 强化凸性）**：`r1607a_F.py`（F(x)=kψ(μ₀+2x/k)；ψ″=(λ−1)/λ³>0 ∀λ>1 ⟹ F 全超临界域严格凸（无 √3 阈，脚本注释误式被 sympy 纠正）⟹ R1606 对称化引理前提全部无条件成立；(A4) 剩 O(1) 前因子记账 + S–S 边一阶修正）。
+
+**R1608（鞍点 O(1) 记账）**：`r1608a_o1.py`（均场核变分：鞍点在平衡分裂（n=12..96）；Δ=−0.38→+41.8 随 n 增长 ⟹ 中区率级压制 ρ<1；(A4) 率级组件全就位，剩 S–S 边一阶修正 + Δ 增长阶 + Laplace 前因子换元）。
+
+**R1609（勘误 R1608 + 修正 F）**：`r1609a_growth.py`（S–S 预算一阶修正并入 F：μ 仿射、凸性保持；发现 R1608 变分对象符号错误（应为 Φ₂=min_γ[F₁+F₂−Ent]），原 Δ 表作废、(A4) 率级状态回退至 R1606+R1607；D-272 固化：变分对象符号须由概率–指数对应逐项核验）。
+
+**R1610（正确对象评估 + 双重计费识别）**：`r1610a_correct.py`（Φ₂=min[F₁+F₂−Ent] 对角化简评估：logρ_rate/n→−1.70 与实测 Θ(1) 矛盾 ⟹ 核模型把共享 R-环率计了两次；修正结构 Φ₂=Φ₁(RS)+Φ₁(RT)−Φ₁(R)（容斥，下轮对撞）。
+
+**R1611（容斥不足 + 条件超额分解识别）**：`r1611a_inex.py`（容斥版 logρ/n→−1.688 与未修正同 ⟹ 双重计费假说否证；正确分解 = 共享结构率 + 两侧条件超额率（O(√n)/O(1) 级，自然给 ρ=Θ(1)）；整集 ψ-率组合原理上不适配精确共享事件；下动作 = 引擎测条件超额率剖面）。
+
+**R1612（条件超额剖面：预算守恒定量闭合）**：`r1612a_excess.py`（600k 样本：P[pf₂|exc₁] 单调升 0.0017→0.021；pf₁⟺exc₁=1；P[pf₂|exc₁=1]=0.123·P₂ ≈ ρ⁻¹ 量级吻合；exc₁+exc₂ 近守恒 ⟹ 负依赖 = 预算守恒下的超额反相关，机制链 R1598–R1612 定量闭合于固定对层面）。落盘见 logs/r1612a_excess.log。
+
+**R1613（n-标度设计 no-go）**：`r1613a_nscale.py`（固定连续区间对 P₁ 指数饥饿 0.0029→1.3e-5、exc₁=1 事件 838→2，条件无分辨率 ⟹ 设计不适用；正确设计 = 引擎内随机对 (exc₁,exc₂) 分桶，未跑）。
+
+**R1614（随机对 exc 律 + 带结构）**：`r1614a_randpairs.py`（随机 k-子集对按 exc₁ 分桶：n=21 联合质量全部集中于 exc₁=6、七个邻桶全零、低超额桶恒零（与固定对符号相反）⟹ ρ<1 由带宽窄度决定；Φ₂ 剖面式定型 = 带概率 × 条件带概率 / 单点²；警示：n=21 仅 ~4 联合事件，带宽定量需 10²× 样本）。
+
+**R1615（40× 带宽测量推翻窄带）**：`r1615a_band.py`（1.2–2.4e5 对/点：rel(e) 光滑单调升曲线 0.47→1.84，R1614 窄带系 4 事件伪象；rel(1)=0.471 ≈ ρ_center=0.535（n=12）⟹ ρ=rel(1)、(A4) 化为「联合超额剖面 1-平移占优 rel(1)≤1+O(1/n)」；n≥15 端点桶仍噪声级）。
+
+**R1616（锚定增强 rel(1) 三点闭合）**：`r1616a_bigrun.py`（拒绝式锚定 exc₁=1、每锚 400 条件 A₂：rel(1)=0.537/0.442 @ n=15/18 与 ρ_center=0.549/0.568 吻合 ⟹ ρ=rel(1) 三点全立、(A4) 数值面闭合；剩余 = 剖面平移比解析式 + 系综校正）。
+
+**R1617（独立对阴性对照）**：`r1617a_excprof.py`（独立 k-子集对：P(exc₂|exc₁=1)≈P(exc₂) 逐桶成立（比值 0.95–1.02、平移 ≈0）vs 重叠对 rel(1)≈0.5 ⟹ 压制全部重叠中介、与图级涨落无关；(A4) 解析载体定型 = R-块条件接线律（Θ(r) 规模））。
+
+**R1717（爬升引理等价性 no-go；非边平均恒等式）**：`r1717_sigma.py`（δ-演算逐染色恒等式 $\Sigma=\sum_\chi[\eta(N_A+N_B-N)+\sum a\delta_A+\sum b\delta_B]$，$800$ 例零失配；同脚本并列 $S$ 与 25 桶引擎，另含 `S_of`/`Sigma_direct`/`Sigma_identity` 三实现互校）；`r1717_gate2.py`（加权版 $+$ $n=8,9$ 稠密域，$60$ 例正有理权零失配）；`r1717_main.py`（合并门：C1 恒等式 $500/500$、C3 终端边归零 $213/213$、C5 平凡归零 $500/500$、$S>0$ 零例、爬升零失败、$\Sigma<0$ $224/500$；落盘 `decycling_results/finiten/r1717_round.json`）；`r1717_weights.py`（十族结构权重的加权平均：全部仍失败，$46$–$221/400$ ⟹ 权重族无法救活平均路线）；`r1717_ge_dc.py`（(GE)/(DC) 与齐次版对撞：$S<0$ 域零失败、齐次版失败 $36$–$44/278$ ⟹ (GE*)/(DC*) 是真归纳步）。
+
+**R1720（Kahn $k{=}2$ 的 2×2 行列式形态）**：`r1720a_plucker.py`（恒等式 $\mathrm{Cov}=\frac{t^2}{Z^2}(z_{00}z_{11}-z_{10}z_{01})$，`Fraction` 精确、$23$ 例 $\times4$ 个 $t$ 与暴力协方差零失配；含 `zS`/`pmul`/`psub`/`is_forest` 工具）；`r1720b_plucker_stress.py`（圈上闭式 $\Delta=[t(1+t)]^{L-2}$，$L\le8$；$220$ 随机多重图系数级零违例）；`r1720c_plucker_wide.py`（$K_4/K_{3,3}/W_4/Q_3/C_L+$弦/$\theta$ 图全对 $+140$ 随机，$461$ 对零违例）；`r1720d_plucker_large.py`（掩码全枚举版：三次图 $n=10,12$ 全对，$330$ 对零违例；无缩并簿记）。落盘 `decycling_results/cavity/r1720*.json`。
+**方法学读本**：`reference/openai_math/METHOD_TRANSFER.md`（local smoothing 2026-10-25 六动作 $+$ Wang–Zahl 三动作 $+$ 与 $(U)/(L)$ 对表）。
+
+**R1722（ND-立方：Kahn 的 minor-闭强化；混合引理判死）**：`r1722a_lattice_lsm.py`（立方 $\{0,1\}^F$ 上的对数次模检验；`z_S` 用原顶点并查集构造 minor，含"$S$ 成圈 $\Rightarrow0$"守卫；$k\le6$、$14$ 图零违例）；`r1722b_cube_high.py`（$2$-面形式，$k\le6$；$k{=}7,8$ 另见命令行核查，$256/512$ 状态零违例）；混合/倾斜引理的反例扫描在同一轮命令行中完成（$14/300$、$67/300$、$96/200$、$183/200$）。
+**R1725（不相交对 Kahn 的二点割分解与 $3$-连通归约）**：`r1725a_twocut.py`（二和恒等式 $Z(N)=Z_d(M)Z(H)+Z_c(M)Z_d(H)$ 与同侧坍缩 $\Delta_{ef}(N)=Z_d(M)^2\Delta_{ef}(H+st^w)$ 的首版门，$40/40$；含 `RDSU`/`enum_forests`/`connected_pred`/多项式工具）；`r1725b_2sumfactor.py`（跨侧因子化 $\Delta_{ef}=A_HA_M$ 与 $C(e;s,t)$ 符号普查的首版，6 族 $288$ 个非零 $A$ 系数级零负）；`r1725_twocut_kahn.py`（结构化族 $+$ 随机图 $+$ $K_4$ 二和树的合并普查）；`r1725_final.py`（定稿四定理门：同侧 $60/60$、跨侧 $49/49$、一点割 $19/19$、$A\ge_{\rm coeff}0$ 七族 $396$ 例零负 $+$ 值级 $1116$ 正$/\ 342$ 零$/\ 0$ 负、$K_4$ 二和树 $n{=}10$、$m{=}21$ 的 $30$ 对 $\times3$ 个 $t$ 零负值；落盘 `decycling_results/cavity/r1725_2cut_kahn.json`）；`r1726_threecut.py`（$3$-割跨侧 $40$ 例逐系数非负、$K_5/K_{3,3}/$Petersen 全对系数级零违例）；`r1727_kcut.py`（任意点割的 $2\times2$ 余子式展开 $\Delta=\sum_{\{\pi,\sigma\}}(A_\pi a_\sigma-A_\sigma a_\pi)(w_\pi u_\sigma-u_\pi w_\sigma)$，$k{=}3$ 的 $24/24$ 零失配 $+$ $Z$ 的五模式分解 $24/24$）；`r1728_coeff_stress.py`（$3$-连通族系数级压力测试：三次 $n{=}10,12$、$4$-正则 $n{=}9$、$W_5,W_6,K_{4,4}$，共 $187$ 对零负系数）；`r1729_reduce.py`（端到端归约算法：找割 $\to$ 跨侧判 FREE / 否则坍缩成有效边，$48/48$ 精确，状态 CORE $6$ / FREE $42$）；`r1730_k3signs.py`（$k{=}3$ 的 $10$ 项符号普查：正 $60$ / 负 $22$ / 零 $218$，$\Delta$ 本身 $0/30$ 负 $\Longrightarrow$ 割方法在 $k{=}2$ 结构性终止）；`r1731_indep.py`（R1725-B 的第二实现：全 $2^m$ 位掩码 $+$ BFS 森林/连通判据，无并查集无递归，$20/20$ 零失配）；`r1732_multivar.py`（多变量（逐边权）$A$ 的系数普查，显式反例 $n{=}6$：$6$ 个 $-2$ 单项式 $\Longrightarrow$ 多变量形态为假，且与单变量引擎按总次数聚合逐位相同）；`r1733_chain_entropy.py`（核 $+$ 一条链的顶层剖面：$K_4$ 加链 $N_{k_{\max}}\equiv2$、$K_{3,3}$ 加链 $\equiv12$，链长 $2..12$ 不变）；`r1734_chain_invariance.py`（$7$ 个核 $\times$ 单/双链 $132$ 例：$k_{\max}$ 加性 $132/132$，$N_{k_{\max}}$ 均不增）；`r1735_chain_factor.py`（链因子精确式 $Z^{pf}=\sum_{A_K}t^{\vert A_K\vert}F(A_K)$、$F=(1+t)^m$ 或 $(1+t)^m-t^m$，$30/30$）；`r1736_multichain.py`（多链顶层过滤公式 $99/99$；$K_4+\{(0,3),(1,2)\}$ 是加性失效反例）；`r1737_er_chains.py`（ER 2-核链/核统计：$c{=}3$ 给 $n_2/n{=}0.7726$、$m_2/n{=}1.3270$、分支点 $0.5372$、$d_2{=}0.2354$、链数 $0.1931$、平均链长 $1.219$）；`r1738_lagrange.py`（**Lagrange 塌缩**：$k$ 割的 $\binom{\vert\Pi\vert}2$ 项 $=\langle A,w\rangle\langle a,u\rangle-\langle A,u\rangle\langle a,w\rangle=-(\sum_\pi A_\pi u_\pi)^2\operatorname{Cov}_m(\partial_f\log Z^\pi_M,\partial_e\log Z^{\lnot\pi}_H)$，$k{=}3$ 的 $24/24$ 零失配；协方差负 $18$/正 $0$；另给「全对反向」判决 $172/190$ $\Longrightarrow$ 需加权重排）；`r1739_k5_shape.py`（$k{=}5$ 首版分级普查 $n\le10$：$30/30$ 给 $b\le0$、$a>0$、$S\le0$）；`r1740_k5_layers.py`（$k{=}5$ 三层分解 $S=A+B+C$：层 $(4,1)$ 只正、$(2,3)$ 只负、$(1,4)$ 恒零；完整残余域 $n{=}10,11,12$ 共 $144$ 例，$c_{SI}^{(3,2)}\le c_{\mathrm{neg}}^{(3,2)}$ 与 $S\le0$ 均 $144/144$；$A\in[612,836]$、$\vert B\vert\in[276,450]$、$\vert C\vert\in[608,866]$、$S\in[-500,-132]$，无一为零）；`r1741_k5_carrier.py`（层 $(3,2)$ 的载体普查 $334$ 例：$c_{SI}^{(3,2)}\le c_{\rm neg}^{(3,2)}$ 的单项/双项候选命中率 $14$–$331/334$，而 $c_{SI}^{(3,2)}\le c_{SI}^{(4,1)}$ 为 $334/334$（正–正比较，不含符号））；`r1742_2sum_blocks.py`（$2$-割胶合使顶层计数坍缩：$K_4$ 链 $r{=}1..5$ 给 $4,9,1,1,1$、$K_{3,3}$ 链 $15,1,1$、$K_4$ 星 $9,1,1$，对照 $r$ 个不交 $K_4$ 给 $4^r$；块型/共享对相邻性/胶合拓扑全交叉后恒 $O(1)$）；`r1743_deficit.py`（度数赤字必要条件 $\sum_B\deg-e(G[B])\ge e-k_{\max}$ 的首版门）；`r1744_deficit_rate.py`（**R1744**：该界 $\equiv\#\{A://vert A\vert{=}k,e(A){\le}k\}$ 的双向门 $150/150$；率 $\Xi_c(\kappa)$ 的闭式 $+$ 二项律核验（$\log\mathbb E/n\Xi\to1$，差 $O(\log n)$）；$\Xi_c(\kappa_q)$ 七点表 $0.0711..0.4343$ 全正；临界松紧 $\varepsilon_c{=}0.54/0.49/0.40$；落盘 `finiten/r1744_deficit_rate.json`）；`r1744b_deficit_finite.py`（$n\le34$、$c{=}3$、每点 $2$ seed 的精确 $N_{k_{\max}}$ 与 $R_{k_{\max}}$：$R/N\in[3,400]$、$\log R/n\in[0.11,0.31]$；落盘 `finiten/r1744b_deficit_finite.json`）；`r1744c_beta_profile.py`（**R1744-G**：松弛索引集按圈度剖面分类——含恰一个环分量者占 $96\%$–$100\%$（$n{=}32$：$1185/1193$、$125/125$；$n{=}28$：$2282/2371$），即超额质量全部由「一个圈度 $\beta\ge2$ 的团 $+$ 树」承担；给出 $(L)$ 的等价形态 $N_k=R_k-D_k$ $\iff$ 单团族与松弛计数的加法相消；落盘 `finiten/r1744c_beta_profile.json`）；`r1745_deficit_identity.py`（**R1745**：赤字恒等式 $e(G[B])=\sum_B(\deg-1)-r-\#\{\text{tree}\}$ 的门 $14\,769/0$；最大伪森林上 $e(G[B])\in\{0,1,2,3\}$、$37\%$ 为零、树分量 $0$–$7$（$n\le34$）；落盘 `finiten/r1745_deficit_identity.json`）；`r1746_component_profile.py`（**R1746**：最大伪森林的分量剖面——分量数 $2$–$8$、最大分量 $0.35n$–$0.84n$、树分量全为孤立点；典型 $[28,1]$、$[15,12,1,1,1,1,1]$（$n\le34$）；落盘 `finiten/r1746_component_profile.json`）；`r1746c_blob_injective.py`（**R1746-C**：巨块顶点集 $\mapsto$ 最大伪森林近单射——$8/10$ 单射，例外仅 $38$ vs $32$、$56$ vs $55$；落盘 `finiten/r1746c_blob_injective.json`）；`r1746d_blob_rate.py`（**R1746-D**：单环诱导子图一阶矩率 $\Xi^{\rm blob}_c(s)=H(s)+s\log(sc)-cs^2/2$，与 $u_N=N!/(2N)\sum_{j\le N-3}N^j/j!$ 的精确值对表（$u_3..u_6=1,15,222,3660$）；$c{=}3$ 零点 $s^\dagger=0.90138$；落盘 `finiten/r1746d_blob_rate.json`）；`r1748_coeff_kahn.py`（**R1748-A** 系数级 Kahn：全部 $n\le5$ 简单图 $+$ $n=6..9$ 随机稀疏图，$20\,688$ 边对逐系数零反例；`r1748b_coeff_kahn_stress.py`：$K_5,K_6,K_{3,3},K_{3,4},Q_3,$Petersen,$W_5$、$3$-正则随机、倍边多重图，$880$ 对零反例；`r1748c_coeff_kahn_sparse.py`：$18$ 个 $n=10..12$、excess $1$–$2$、围长 $\ge4$ 稀疏图，$1095$ 对零反例（其中 $731$ 恒零 $=$ 块局部性）；`r1748d_conv_identity.py`：**R1748-D** 卷积重排恒等式 $\Delta=(\sum A t^i)^2-(\sum N_0t^i)(\sum Gt^i)$ 的门 $30/30$）；`r1748h_dense_girth.py`（危险族反例猎取：$K_7$、Heawood（$m{=}21$）、$K_{4,4}$、$K_{3,5}$、钻石、$K_4$ 二割链，$16$ 对，$\min$ 系数全 $0$）；`r1748i_type_decomp.py`（**R1748-I** 五型分解 $\Delta=E N_0+BB'-D(A+E)$ 的门 $8/8$；**R1748-J**：$D\preceq E$ 在 $7/8$ 例失败，$K_6{-}3$ 的 $D_4{=}72>E_4{=}54$）；`r1748l_theta.py`（**R1748-L**：$\theta_{a,b,c}$，$2\le a\le b\le c\le5$，三种 $e,f$ 位置，$60$ 对零反例；`finiten/r1748l_theta.json`）
+
+**R1749（相邻对 $\Delta$ 的顶点删除原子分解；相邻对块不等式二分）**：`r1749_vertex_atoms.py`（三种模式）——`gate`：五型经 $G-v$ 的森林 $+$ 附着多项式表出（R1749-A）、$\Delta$ 的原子核与**各向同性**（R1749-B）、逐原子各向同性门（R1749-C）、四块分解，全部与暴力枚举逐系数对撞（落盘 `finiten/r1749_gates.json`）；`census 30 seed`：$43$ 族 $1249$ 边对（$n\le14$、$m\le24$：$K_7,K_{4,4},K_{3,5},14$ 点 $21$ 边图、$K_4$ 二和链、钻石链、$\theta_{a,b,c}$ 九族、$C_{10},C_{12},Q_3$、随机稀疏 $6$ 族 $\times3$、三次 $10/12$、倍边）系数级 $\Delta\ge0$ 零反例（R1749-D，落盘 `finiten/r1749_census.json`）；`splits 40 seed`：两条块不等式 `(i)` $BB'\succeq AD_{\rm I}$ 与 `(ii)` $E(A+E+B+B')\succeq AD_{\rm II}$ 的判决——(i) $818/818$ 零反例、(ii) 失败 $178/818$（失败面 $=$ 二和链/钻石链/随机稀疏）（R1749-E，落盘 `finiten/r1749_splits.json`）。`orient` 为相邻对的 $(u,v,w)$ 规范化（D-277）。
+
+**R1751（相邻对 $\Delta$ 的顶壳 $=\tau^2\mathrm{TI}^2$ 与平方律）**：`r1751_top_shell_square.py`（对每个相邻/非相邻边对算 $[t^{2n-4}]\Delta$，判完全平方并记录 $\tau(E_0)$；结果：相邻 $959/959$、非相邻 $1026/1026$ 全为平方；另有 sympy 有理数精确门 $6/6$ 核验三终端恒等式 $A^{(n-3)}=\tau(R_{uv}R_{vw}-\mathrm{TI}^2)$，见 R1751-A/D-279；落盘 `finiten/r1751_top_shell.json`）。**R1751-A 已升 `PROVED`**（三行：all-minors 矩阵树 $+$ Jacobi 互补子式 $+$ $ac-b^2=(a+c-2b)c-(b-c)^2$；R1752-B 为可复用子式引理）；**R1752-A** 排除"第二壳 $=$ 单电流乘积平方和"（$K_4$ $19/9$ vs $10/9$；Petersen $253/24$ vs $41/36$）。**R1753-A/B（壳层尺寸偏置诊断）**：矩阵-森林定理只给 $\prod_C\vert C\vert$-加权的 $k$-森林计数，而第二壳需要**无偏**计数（$K_4$ $\#2$-森林 $15$ vs $\sum_{x<y}\det L[V\setminus\{x,y\}]=48$；Petersen $4680$ vs $66\,000$）⟹ 顶壳是最后一个可根化（行列式可表达）的壳，GAP-73/93 的障碍 $=$ R1715/R1721-E 的尺寸偏置税首次显形于第二壳；"纯电学"证明整族 no-go（numbers in the doc §9.8）。**R1754（链侧计数不等式的反例 + 加性验证）**：`r1754_chain_additivity.py`（精确枚举 ER 2-核的 $k_{\max}$ 与核 $k_{\max}$：$c=3$、$n_{\rm core}\le20$；**反例**：$n_{\rm core}=20$ 时 $k_{\max}=16=11+5$（加性成立）但 $N_{k_{\max}}(2\text{-核})=28>23=N_{k_{\max}}(\text{核})$，机制 $=$ 割链（$|A_K|=k_{\max}+1$、少一个内部点、$K[A_K]$ 超额度 $1$）；加性 $4/4$ 成立；落盘 `finiten/r1754_chain_additivity.json`）。**R1755-A/B（链–核顶层公式，修正版）**：$k_{\max}(K+\text{链})=\sum_im_i+\max_{A_K}[\vert A_K\vert-\mathrm{Exc}_K(A_K)]$，$\mathrm{Exc}_K=\sum_{\text{comp}}(e_c-v_c)^+$（割链偿付超额度）；精确门 $7/7$（$n_{\rm core}=12..20$）；顶层计数 $=$「argmax 数 $\times$ 最小割选择数」之和（R1754-A 见证：$25$ 个 argmax、$N_{k_{\max}}=28$，重数 $3$ 与 $2$）。
+
+**R1757（链条的收缩图形态：加性与顶层精确恒等式）**：`r1757_chain_cut.py`（`lemma` 模式：伪森林点删除上界引理 $\mathrm{pdel}(C)\le(e-v)^+$ 的三层门——$n\le6$ 全部 $26\,704$ 个连通简单图、随机 $n=7,8$ 共 $1\,447$、随机多重图 $3\,000$ 零违例；`formula` 模式：R1755-A 的 $\mathrm{Exc}_K$ 公式在 $K_4$ 两链见证给 $6\ne5$、$8/8$ 随机 ER 2-核全败，而修正的收缩图加性 $k_{\max}(K+\text{链})=\sum_im_i+k_{\max}(M)$ 与顶层恒等式 $N_{k_{\max}}(G)=\sum_{A\in\mathcal A^\ast}\sum_{S\in\mathcal C(A)}\prod_{i\in S}m_i$ 在结构化 $7/7$ 与 $4\,620/4\,620$ 小核上精确命中；落盘 `decycling_results/finiten/r1757_chain_cut.json`）。
+
+**R1776（$(H_2)$ 的双图交叉形态与拆分判决）**：`r1776_h2_split.py`（$(H_2)=\Delta_{\rm cross}+\Delta_{\rm cross}^{\,(f,e)}$；交换半 $20/20$、原半 $16/20$、合计 $20/20$；落盘 `finiten/r1776_h2_split.json`）。
+**R1778（$(H_2)$ 的五型核与直径瓶颈）**：`r1778_avg_h2.py`（对 $g$ 平均 $S\succeq0$；$344/344$）、`r1779_refined_h2.py`（收缩型变 $+$ 精确核公式，门 $1087/1087$；平均 $375/375$）、`r1780_kernel_table.py`（$5\times5$ 核表，唯二负元 $(A,D),(D,A)$）；落盘 `finiten/r1778_avg_h2.json`、`finiten/r1779_refined_h2.json`、`finiten/r1780_kernel_table.json`。
+**R1779（$(H_2)$ 的双线性型与型差瓶颈）**：`r1781_bilinear.py`（双线性型公式 $(H_2)=A(E_h-D_h)+A_h(E-D)+\cdots$，门 $393/393$；型差 $E-D$、$E_h-D_h$ 的闭式；落盘 `finiten/r1781_bilinear.json`）。
+**R1780（$K_{2,n}$ 上 $(H_2)$ 的列转移证明）**：`r1782_k2n_proof.py`（列引理 $+$ 符号 $m$ 的双线性型零余项 $+$ $n\le6$ 的 $10$ 个 $g$ 核验；$(H_2)=2t^2(1+t)^3(2t+1)^{2(n-3)}$；落盘 `finiten/r1782_k2n_proof.json`）。
+**R1781（$(H_2)$ 对一切 $g$ 的门）**：`r1783_allg_gate.py`（$g$ 遍历 $E_0$ 全部取法，含接终端/平行边：$584/584$；接终端 $434/434$、干净 $150/150$；落盘 `finiten/r1783_allg_gate.json`）。
+**R1782（扇族 $(H_2)$ 完全闭式）**：`r1784_fan_family.py`（列代数 $+$ 符号 $(X,Y)$ 零余项 $+$ $11$ 个扇核验；$(H_2)=2t^2(1+t)^3\prod_i((1+t)^{L_i}-t^{L_i})^2$；落盘 `finiten/r1784_fan_family.json`）。
+**R1783（领圈定理）**：`r1785_uvw_core.py`（$u,w,c_0$ 为 $v,x$ 的三个度 $2$ 公共邻点：$(H_2)=2t^2(1+t)^3Y_H^2$ 对任意核；$11$ 核门 $+$ 两条必要性见证；落盘 `finiten/r1785_uvw_core.json`）。
+**R1784（领圈弱化）**：`r1786_collar_weak.py`（$u,w$ 同邻 $y$ $+$ $v,y$ 有度 $2$ 公共邻点：$(H_2)\succeq2t^2(1+t)^3Y_H^2$，额外边只加非负修正；$11/11$；落盘 `finiten/r1786_collar_weak.json`）。
+**R1785（领圈去度约束）**：`r1787_collar_free.py`（纯局部模式「$u,w$ 同邻 $y\ne v$ $+$ $v,y$ 有公共邻点」：$(H_2)\succeq2t^2(1+t)^3Y_H^2$，$c_0$ 余边任意；$17/17$；落盘 `finiten/r1787_collar_free.json`）。
+**R1786（领圈的多图稳健性）**：`r1788_collar_multi.py`（平行边在核/$v$–$y$/$u$/$w$ 处：$(H_2)\succeq2t^2(1+t)^3Y_H^2$ 仍成立，$6/6$；落盘 `finiten/r1788_collar_multi.json`）。
+**R1787（覆盖率与两条路线判死）**：`r1789_collar_coverage.py`（ER $n=2\times10^4$、$c=3$：领圈 $0/40\,000$、弱条件 $22/40\,000$；型单调 LP 极值 $-z_A(z_B+z_{B'}+2z_D)$；顶壳 $2\times$平方 $4/22$；落盘 `finiten/r1789_collar_coverage.json`）。
+**R1789（割点处 $(H_2)$ 因子化 $+$ 2-连通归约）**：`r1790_h2_block.py`（$(H_2)(G,g)=2\Delta_{ef}(B)Z_{R-g}Z'_R$ for $g\notin B$；$11/11$；落盘 `finiten/r1790_h2_block.json`）。
+**R1791（2-和恒等式 $+$ 52 状态障碍）**：`r1791_2sum.py`（$Z_G=Z_AZ_B-a_1b_1$，$3/3$；五型界面需 Bell(5)$=52$ 分区；落盘 `finiten/r1791_2sum.json`）。
+
+**R1775（删除–收缩恒等式与森林基例）**：`r1775_dc_identity.py`（$\Delta(G)=\Delta(G-g)+t(H_2)+t^2\Delta(G/g)$ 门 $20/20$；森林基例三分情形 $40/40$；(H2) $\succeq0$ ⟹ 一般 Kahn；落盘 `finiten/r1775_dc_identity.json`）。
+
+**R1774（$(H_1)$ $=$ 收缩图上的 Kahn）**：`r1774_contraction.py`（含 $g$ 的森林 $\leftrightarrow$ 收缩图 $(E_0+g)/g$ 的森林；$u_X=z_X(H')$ 门 $15/15+18/18$；(H2) 两分 $18/18$ vs $15/18$；落盘 `finiten/r1774_contraction.json`）。
+
+**R1773（单调性增量的两分）**：`r1773_increment.py`（恒等式 $23/23$；$u_{10}u_{01}\succeq u_{00}u_A$ 与 $u_{10}z_{01}+u_{01}z_{10}\succeq u_{00}z_A+u_Az_{00}$ 各 $23/23$；第一半 $=$ 条件化 Kahn；落盘 `finiten/r1773_increment.json`）。
+
+**R1772（$\Delta$ 的边加法单调性与生成树归约）**：`r1772_monotone.py`（(M1)：$116$ 个单步加边零反例；端到端 $\Delta(G)\succeq\Delta(T\cup\{e,f\})$：$97/97$；(M1) $+$ R1764-A ⟹ 系数级 Kahn 对一切 $E_0$ 连通图成立；落盘 `finiten/r1772_monotone.json`）。
+
+**R1771（割点的块因子化与仙人掌定理）**：`r1771_block_factor.py`（$\Delta(G)=\Delta(B)Z_R^2$（同块）/ $\equiv0$（异块）；三例逐项相等；⟹ 仙人掌的 $\Delta$ 全为平方形态，`PROVED`；落盘 `finiten/r1771_block_factor.json`）。
+
+**R1770（仙人掌背景的平方形态）**：`r1770_cactus_scan.py`（树边替换为边不交圈得到的仙人掌，$n\le11$、$130$ 个相邻边对：$\Delta=t^p(1+t)^pS^2$（$S\succeq0$）$130/130$；失效条件定位为「存在非单圈的 2-连通块」，$K_4$ 为最小见证；落盘 `finiten/r1770_cactus_scan.json`）。
+
+**R1769（纯圈背景 $\Delta$ 的完全闭式）**：$\Delta=t^{x_3}(1+t)^{x_3}D_{x_1}^2D_{x_2}^2$（$D_k=(1+t)^k-t^k$，$x_3$ 为不过 $v$ 的弧），Möbius 换元 $r=t/(1+t)$ 四行证明；门 $363/363$ 暴力 $+$ $451/451$ 符号核对 ⟹ 系数级 Kahn 在纯圈背景全壳成立（`PROVED`，脚本 `research/r1768_cycle_closed_form.py`）。
+
+**R1768（纯圈背景四型闭式）**：`r1768_cycle_closed_form.py`（$E_0=C_n$：$z_{00}=U-V$、$z_{10}=U+V-a_1-b_1$、$z_{01}=U+V-a_2-b_2$、$z_A=U-V+\sum(b_i-a_i)$，容斥三行；门 $363/363$；落盘 `finiten/r1768_cycle_closed_form.json`）。
+
+**R1767（$\Delta$ 的因子级系数正性）**：`r1767_factor_positivity.py`（$530$ 个相邻边对：每个不可约因子系数全非负，零反例；重复因子库以 $16t^3+19t^2+8t+1$、$K_{3,3}$ 型 $162t^6+\cdots+1$、$3t^2+3t+1$ 为首；落盘 `finiten/r1767_factor_positivity.json`）。
+
+**R1766（平方形态的边界与取边/加边口径陷阱）**：`r1766_unicyclic_scan.py`（正确加边口径：随机单圈 $E_0$ 上 $37/90$ 过、$53/90$ 败，最小反例 $K_4$ 给 $\Delta=t(16t^3+19t^2+8t+1)$；落盘 `finiten/r1766_unicyclic_scan.json`，另见附录 B 的 D-282）。
+
+**R1765（单圈背景的平方形态与稠密图的边界）**：`r1765_cycle_background.py`（$E_0=C_n$、$n\le10$：$34/34$ 个互异构型 $\Delta=t^p(1+t)^pS^2$（$S\succeq0$）；$K_4,K_5,K_{3,3},W_4$,Petersen 上无平方分解（$15/15$ 否）⟹ 平方机制止于圈秩 $3$；落盘 `finiten/r1765_cycle_background.json`）。
+
+**R1764（树背景族的 $\Delta$ 是精确平方）**：`r1764_tree_background.py`（$G=T\cup\{uv,vw\}$：$\Delta=t^{Y-\alpha}(1+t)^{2N-Y-\alpha}((1+t)^\alpha-t^\alpha)^2$ 为精确平方 $\Rightarrow$ 系数级 Kahn 在全族成立；闭式门 $14/14$ 暴力 $+$ 平方分解 $121\,027/121\,027$；落盘 `finiten/r1764_tree_background.json`）。
+
+**R1763（第二壳的无偏森林计数解剖）**：`r1763_second_shell.py`（$E_0$ 连通时 $[t^{2n-5}]\Delta=\tau R_{uv}\sigma_{01}+\tau R_{vw}\sigma_{10}-\tau A_4-\sigma_{00}A_3$，门 $204/204$；拆分失败 $6/204$ 与 $192/204$；落盘 `finiten/r1763_second_shell.json`）。
+
+**R1762（最大伪森林的局部最优性引理 $+$ 超额次数扫描扩深）**：`r1762_local_optimality.py`（引理 $\mathrm{Exc}(A'+x)=\max(0,d_e-1-t)\ge1$：$10$ 族 $357$ 检查零违例；$q_{\max}\in\{0,1\}$ 于 $10$ 个更深 ER 核（$n_{\rm core}\le29$、$n_K\le21$），累计 $24/24$；落盘 `finiten/r1762_local_optimality.json`）。
+
+**R1761（$K_4$ 链的有限状态转移与三阶递推）**：`r1761_k4chain_transfer.py`（$8$ 个可达状态；DP $=$ 精确枚举 $k\le12$；$N_k=2N_{k-1}+N_{k-2}+2N_{k-3}$ 于 $k=4..40$ 全等，$N_{40}\approx1.26\times10^{17}$，$\lambda\approx2.659$；落盘 `finiten/r1761_k4chain_transfer.json`）。
+
+**R1760（链侧 $(L)$ 的最终归约与超额次数实测）**：`r1760_excess_degree.py`（$14$ 个随机 ER 2-核：$q_{\max}=\max_{\mathcal A^\ast}\mathrm{Exc}_M\in\{0,1\}$、无 $\ge2$；$N_{k_{\max}}(G)\le N_{k_{\max}}(M)(q_{\max}+1)(n_Khm_{\max})^{q_{\max}}$ 为 PROVED 归约，落盘 `finiten/r1760_excess_degree.json`）。
+
+**R1759（$\Delta=d_1+d_2$ 精确两项与零余量 no-go）**：`r1759_two_term.py`（$29$ 族 $1225$ 对：$d_1\succeq0$ $1225/1225$、$d_2\succeq0$ $927/1225$、$\Delta\succeq0$ 全过；$(ii)$ 的负系数跨 $k=7..22$，故"只补高壳"不成立；落盘 `finiten/r1759_two_term.json`）。
+
+**R1758（连通核的顶层计数可以指数多）**：`r1758_kernel_degeneracy.py`（$K_4$ 共享边链 $k\le10$：$N_{k_{\max}}=4,9,24,65,172,457,1216,3233,8596,22857$，$k=4..10$ 满足 $N_k=2N_{k-1}+N_{k-2}+2N_{k-3}$；$K_4$ 桥串链 $N=3k+1$；两者最小度均 $3$；落盘 `finiten/r1758_kernel_degeneracy.json`）。
+
+**R1750（deg-4 正规形 + (AB) 重排与判决普查）**：`r1750_deg4_normal_form.py`（`deg_G(v)=4$ 时 $\Delta$ 压缩为九箱多项式 $X_{00},X_{10},X_{01},X_{11},X_{20},X_{02},Y_0,Y_1,Y_2$ 的显式式（R1750-A），并核验 $(AB)$ 的重排恒等式 $BB'-AD_{\rm I}=t^2[X_{10}X_{01}+X_{02}(2X_{10}+X_{11})+X_{20}(2X_{01}+X_{11})+4X_{20}X_{02}-X_{00}X_{11}]$（R1750-B，**无 $X_{11}^2$ 项**，见 D-278）；门 $2418/2418$，落盘 `finiten/r1750_deg4.json`）；`r1750_ab_search.py`（$(AB)$ 判决普查：$n\le5$ 全部简单图、树/单圈 $n=6..8$、随机稀疏 $n=6..10$、三次图、对抗族（$v$ 连 $u,w,x,y$ 且 $x$–$u$、$y$–$w$ 有意并联），合计 $23\,036$ 对零反例（R1750-C）；`adv_*` 族落盘 `finiten/r1750_ab_adv.json`；`full` 模式含四正则，单机较慢）。
+
+**R1817（终端三分与退化行归一形；口径勘误）**：`r1817_normalform.py`（钻石二和的双重边读法：R1795-A $\Delta$ 三分解 $2/2$、R1804-A $C$ 三元组对全部非合并 $g$ $9/9$、$t=1$ 整数暴力逐项核验；落盘 `finiten/r1817_normalform.json`）；`r1817_terminal_class.py`（终端分类：增量恒等式 $254/254$、$(H_1)=\Delta(G/g)$ $234/234$、终端弦 $34/34$、平行类 $119/119$；落盘 `finiten/r1817_terminal_class.json`）；`r1818_terminal_uw.py`（终端弦/平行类的结构恒等式与符号普查 $172/172$ 零负例；落盘 `finiten/r1818_terminal_uw.json`）；`r1819_uw_split.py`（逐项路线判死：$u_E\succeq u_D$ $6/53$、$u_B\succeq u_D$ $0/119$；落盘 `finiten/r1819_uw_split.json`）。\n\n**R1822（$(H_2)$ 的互补型与单侧判决）**：`r1822_complement_form.py`（恒等式 $84/84$；$Y\succeq0$ $84/84$、$X\succeq0$ $80/84$、逐项 $73/84$ 与 $82/84$；落盘 `finiten/r1822_complement_form.json`）。\n\n**R1823（交叉配对判否）**：`r1823_cross_pair.py`（$X+Y$ 与 $X^\prime+Y^\prime$ 各 $85/85$，交叉配对 $81/85$；$n=5$ 穷举 $7620$ 元组零反例；落盘 `finiten/r1823_cross_pair.json`）。\n\n**R1824（值级扫描与 AD 工具缺口）**：整数枚举扫描 $3254$ 次零负例（$n\le9$、$m\le15$、$t\in\{1,2\}$）；GAP-96 $=$ Ahlswede–Daykin 四函数定理未进入 $(H_2)$ 证明带。\n\n**R1826（$\Delta$ 四量闭式）**：$\Delta_{ef}=C_{uv}C_{vw}+ZC_{uw}-2ZC_{uvw}$（Möbius 一行，门 $25/25$）；弱于 $k=2$ 负相关，余项为 $Z\cdot\#\{u\sim w,v\ \text{分离}\}$。\n\n**R1827（$k=2$ 负相关反例）**：加权森林测度（$t=1$）上 $u\sim v$ 与 $v\sim w$ **正相关**（$n=7$，八边，$0.0803<0.1827$，缺陷 $-4432$），同一图 $\Delta=5968>0$ ⟹ $\Delta\succeq0$ 严格更弱。\n\n**R1828（Kahn $k=2$ 的单图形态）**：$\mathrm{Cov}(e,f)=-t^2\Delta/Z_G^2$、$\Delta=C_{uv}C_{vw}+Z_HC_{uw}-2Z_HC_{uvw}$ $\Longrightarrow$ Kahn $\Longleftrightarrow$ 单图不等式；三角形与 $n=7$ 双重核验。\n\n**R1829（AM–GM 判否与三事件不等式）**：充分条件 $C_{uv}C_{vw}C_{uw}\ge Z^2C_{uvw}^2$ 违反 $5814/7500$（D-298）；$p_{uv}p_{vw}p_{uw}\ge p_{uvw}^2$ $9000$ 组零违反、树族等号。\n\n**R1830（$E/D$ 二分）**：$\Delta=C_{uv}C_{vw}-Z(D-E)$；$E\ge D$ 自动成立，困难只剩 $D>E$。\n\n**R1831（$\Delta$ 最终简化形）**：$\Delta=(B+E)(B^\prime+E)-A(D-E)$；$D\le E$ 自动，残余 $=D>E$ 的对数凹型不等式。\n\n**R1832（Kahn $k=2$ 归纳骨架 $+$ Lemma C）**：型递推（$522/522$）、极化恒等式、基例 $\Delta=mt(1+mt)$ 已证；唯一缺口 $\Xi(h)\succeq0$（$760$ 多项式 $+$ $6639$ 整数门零违例）。\n\n**R1833（Lemma C 的叶边情形）**：叶边 $h$ 给 $\Xi(h)=2\Delta(H-h)\succeq0$；缺口缩到 $\delta\ge2$。\n\n**R1834（$\Xi$ 子族分解）**：$\Xi(h)=2\Delta(H/h)+\Xi_{\rm cross}$；$\Xi_{\rm cross}$ 可负（$154/672$，D-299），Lemma C 化为定量吸收。\n\n**R1835（平均横截不等式）**：$\sum_h\Xi_h(t)\ge0$ 足以推出点态 Kahn；$1040$ 次求和零负例，$14$ 图系数级非负。\n\n**R1836（D-300）**：$\sum_h\Xi_{{\rm cross},h}$ 可负（$254/1200$）；平均式不能拆。\n\n**R1838（圈上 $\Xi$ 闭式）**：$C_5/C_6$ 各弧型给 $2t(1+t)^2(2t+1)^2$ 等正乘积 ⟹ Lemma C 在圈图成立。\n\n**R1839（单图 $\Delta$ 块因子化）**：同块 $\Delta(H)=Z(R)^2\Delta(B)$；混合终端 $\Delta=ZC_{uw}$ ⟹ 困难只剩 2-连通。\n\n**R1840（$\theta$ 图上的 Lemma C）**：$4$ 族 $\theta$ 图 $\Xi\succeq0$；耳分解前两级（圈、$\theta$）已覆盖。\n\n**R1841（文献核对 arXiv:2610.00549）**：仅大 $\lambda$ 边负相关；连通相关一般不正（§6, $\mathcal{S}_8$）；全 $\lambda$ 仍开。\n\n**R1842（2-耳/3-连通族）**：$K_4,K_{3,3},K_4+$耳、Petersen 上 $\Delta$ 与全部 $\Xi$ 系数级非负。\n\n**R1843（$(M1)$ 扩门与等价）**：$2000/2000$；$(M1)\Longleftrightarrow(H_2)+t\Delta(G/g)\ge0$，弱于 $(H_2)\succeq0$，且 $(M1)\Rightarrow\Delta\ge0$。\n\n**R1844（$(M1)$ 悬边情形）**：悬边增边 $\Delta(H+g)=(1+t)^2\Delta(H)$；$(M1)$ 残余 $=$ 两端已在图中的增边。\n\n**R1845（单圈图判决）**：$\Delta$ 非负 $40/40$；平方形态 $29/40$ 判否。\n\n**R1846（树上 $\Delta$ 闭式）**：$\Delta(T)=t^{\alpha+\gamma}(1+t)^{2m-\alpha-\gamma-2\beta}((1+t)^\beta-t^\beta)^2$，门 $30/30$；树基例免费，$(M1)$ 成为唯一缺口。\n\n**R1847（树 $+$ 弦的 $\Xi$）**：三平方和；$\Xi\succeq0$ $50/50$，平方形态 $22/50$。\n\n**R1848（三事件不等式）**：Kahn $k=2$ 的新充分目标 $p_{uv}p_{vw}p_{uw}\ge p_{uvw}^2$（AM–GM，门 $16500$ 零反例）；D-298 撤回。\n\n**R1849（$R_p$ 比值）**：$R_p=d^2Z/(abc)\le1$，树族取等号 $200/200$；非单调（D-301，$325/1028$）。\n\n**R1850（三事件不等式扩门）**：$n\le9$ 上 $1770$ 次零违反、$R_p$ 最大恰 $1.0$；累计 $\approx18\,270$ 零反例。\n\n**R1851（代数正规形）**：三事件不等式 $\Longleftrightarrow$ $xy+xz+yz+xyz\ge w$（$x=B/D$ 等）；树族为恒等式。\n\n**R1852（$\Phi$ 的零集）**：$\Phi=xy+xz+yz+xyz-w\ge0$，零集 $=$ 树（$200/200$）。\n\n**R1853（$\Phi$ 在圈上的闭式）**：平方分子/正分母立方，$C_4..C_7$ 全正；猜想一般图 $\Phi=P^2/Q^3$。\n\n**R1854（多项式化）**：$\Phi=N/D^3$、$N\succeq0$（$56/56$）；D-302 分子非平方（$K_4$ 反例）。\n\n**R1855（$N$ 的稠密图门）**：$K_4,K_{3,3},$Petersen、$K_4+$耳上 $N\succeq0$。\n\n**R1856（逐壳账本）**：`r1856_shell_ledger.py`（$K_4,K_{3,3}$,Petersen,$K_{1,3}$ 逐壳 $+$ $120$ 随机；D-303）。\n**R1857（顶壳恒等式）**：`r1857_top_shell.py`（$\deg N\le3n-6$，顶壳 $94/94$ 为零）、`r1858_schur_top.py`（Schur 证明 $8$ 项检查，$46/46$）。\n**R1859（恒等式门）**：`r1859_identities.py`（$N=(D+E)\Delta-ZE^2$ $40/40$；F3/F4 $0/40$；行列式表述仅极大秩）。\n**R1860（$(M1)$ 系数级）**：`r1860_m1_coeffwise.py`（$400/400$ 零违例）。\n**R1861（收缩递推与 $(BL)$）**：`r1861_bilinear_reduction.py`（递推 $229/229$、$(BL)$ $0/229$）。\n**R1862（终端对边跳变）**：`r1862_invariance_bl.py`（$(BL)$ $0/310$；$\Delta(G)\succeq\Delta(T)$ $0/22$；终端对边 $27/90$ 非零，全为 $(u,w)$）。\n**R1863（$(BL)$ 结构）**：`r1863_bl_structure.py`（分块恒等式、$\Phi$ 因式、$\Phi=0$ 例）。\n**R1864（$\Phi$ 拆分与 D-305）**：`r1864_bl2.py`（$\Phi=2\Delta(H/g)+\mathrm{polar}(\delta,c')$；$\delta\succeq0$ $18/233$；$(BL2)$ $117/233$ 违例）。\n**R1865（$\Phi$ 四项形）**：见 `r1863_bl_structure.py` / `r1864_bl2.py` 的恒等式核对。\n**R1866（$(BL)$ 扩门）**：`r1866_bl_shell.py`（$331$ 例 $\Phi\succeq0$；$\deg\Phi\le2n-5$；leading 公式否证）。\n**R1867（$(BL)$ 超加性）**：sympy 恒等式 $\Phi=Q(c+c')-Q(c)-Q(c')$、悬边 $\Phi=2\Delta(H)$。\n**R1868（D-306）**：两图超加性测试（$200$ 对，$55$ 违例）。\n**R1869（$n\le10$ 三门联测）**：`r1869_wide_gate.py`（$\Delta$ $0/300$、$(M1)$ $0/290$、$(BL)$ $0/233$）。\n**R1870（树 $+$ 弦的 $\Phi$）**：`r1870_tree_chord.py`（路/星全弦枚举与因式；零集）。\n**R1871（路族闭式）**：`r1871_path_formula.py`（$35/35$ 闭式核对 $+$ 四种终端配置因式）。\n**R1872（D-307 圈因式否证）**：因式测试（$9/39$；五个反例因式）。\n**R1873（路的五型闭式）**：$A=B/t=(1+t)^{n-2}-t^{n-2}$、$B'=t^{n-2}$、$E=0$、$D=t^{n-1}$（`PROVED`，$8/8$）。\n**R1874（路族 $(BL)$ 闭式证明）**：引理 1/2 $+$ 代数；门 $240/240$；R1871-A 升级 `PROVED`。\n**R1875（路族 $(0,1,2)$）**：`r1875_path_012.py`（$45/45$ 闭式 $+$ $165/165$ 零）。\n**R1876（$(0,1,2)$ 族 $i\ge3$ 的零定理）**：两图因子化 $+$ 相消；门 $83/83$。\n**R1877（成比例分裂）**：`r1877_proportional.py`（$9/143$ 成比例、$9/9$ 恒等式；$(0,1,2)$ 族 $0/34$）。\n**R1878（$n=5$ 穷举）**：`r1878_census5.py`（$3584$ 例零违例、$816$ 零、$2768$ 正）。\n**R1879（$\Phi$ 割点乘性）**：核 $+$ 六种尾的精确因式；归约到 2-连通核；$\Phi(K_4-g)=t(16t^2+13t+3)$。\n**R1880（$2$-连通核表格）**：$n=5$ 全 $2$-连通图 $518$ 例、$59$ 因式、零违例；零 $30$；最小正值 $3t$。\n**R1881（$(BL)$ 对抗审查）**：已证 $6$、硬伤 $5$、升档 $3$；甲路径 $=$ $\Phi$ 的有限不变量。\n**R1882（$\Phi$ 三层粗化）**：$506\to254\to59$；计数塌缩不构成局部性证据。\n**R1883（$\Delta$ 的 $2$-连通表）**：$2380$ 例、$31$ 因式、零违例；路线判决转乙。\n**R1884（D-308）**：$K_4$ 因子判据否证（交叉表 $40/160/280/1900$）。\n**R1885（D-309）**：粗终端不变量不决定 $K_4$ 因子（$21$ 键、$6$ 混合）。\n**R1886（圈族 $(BL)$）**：零集 $i\ge1$；弦 $(0,j)$ 闭式 $t^{j-2}(1+t)^{j-2}(1+2t)E_{n-j}$（$E_k$ 表 $k\le4$）。\n**R1887（$E_k$ 勘误与扩表）**：$k\le7$ 正确表；$E_k$ 含 $Z(C_k)$ 分圆部分；even-law 撤回。\n**R1888（近弧因子律的终端依赖）**：$(0,1,5)$ 终端下律失效（$C_6$、弦 $(0,2)$，不可约 $6$ 次因子）。\n**R1889（承重公式复核）**：五项形 $6/6$、顶壳 $4/4$、树闭式 $11/11$。\n**R1890（$\Delta$ 形态爆炸）**：$n=6$ 采样 $220$ 例、$146$ 种因式（$0.66$）；$146/146$ 含平方因子；有限张表判死。\n**R1891（圈秩 $2$ 穷举）**：$5911$ 图 / $116\,074$ 例 / 零违例；覆盖拼图与下一步（$n=6,m=8$）。\n**R1892（圈秩 $3$、$n=6$ 穷举）**：$6165$ 图 / $123\,300$ 例 / 零违例；session 穷举合计 $245\,856$。\n**R1893（稀疏闭合）**：$n\le6,m\le9$ 穷举全通过；合计 $415\,404$ 例零违例。\n**R1894（$n\le6$ 闭合）**：全部图穷举，$514\,278$ 例零违例。\n**R1895（$\mathrm{Cov}$ 恒等式复核）**：森林测度 vs 四量公式，符号 $t$ 上 $25/25$；推论：系数级 Kahn $k=2$ 在 $n\le6$ 穷举成立。\n**R1896（本段审计）**：$40$ 条、$3483$ 行、三处索引一致；三类结果账本。\n**R1897（队首改写）**：主靶 $=$ 统一代数恒等式；D-303..D-310 八支路判死；两个下一动作。\n**R1898（$n=7$ 平方结构）**：含平方 $60/60$、全平方 $12/60$ ⟹ 主靶改平方和。\n**R1899（$(BL)$ 扩门 $n=8,9$）**：$149$ 例零违例，累计 $1\,019$。\n**R1900（终检）**：$44$ 块齐备；本段 $+436$ 行 / $+90\,536$ B；三处索引一致。\n**R1901（$\Phi$ 的 $u\leftrightarrow w$ 对称）**：`PROVED`，门 $61/61$（$\Delta$ 同批 $40/40$）。\n**R1902（$(BL)$ 在 $2$-连通类）**：$70$ 例零违例、$2$ 例零（$2.9\%$）。\n**R1903（零机制三种）**：$n=8$ 零例不满足四分量比例与成比例；第三种机制未刻画。\n**R1904（具名稠密图收口）**：$190$ 例零违例；Petersen 全 $120$ 三元组。\n**R1905（门账本总表）**：正向 $515\,949$ 例零违例 $+$ 否证 $9$ 组；复核入口。\n**R1906（双线性靶作废）**：$\mathrm{polar}(\delta,c')\succeq-2\Delta(H/g)\iff\Phi\succeq0$，与 $(BL)$ 等价。
+
+**R1907–R1919（孪生族与 VC-3：闭式、两级塌缩与系数级 $(BL)$）**：`type_engine.py`（独立子集枚举引擎，$40/40$ 对 Fraction 暴力）；`vc3_transfer.py`/`vc3_sym.py`/`vc3_closed.py`（5 态转移与 VC-3 $\Delta$ 闭式，$122/122$）；`three_event_mono.py`（D-311：三事件缺陷非单调）；`n7_gate.py`（$n=7$ 2-连通穷举门）；`Kmn_delta.py`（$\mathrm{Bell}(m)$ 参数化，$m\le6$）与 `K4n_verify.py`/`K5n_delta.py`/`K6n_verify.py`；`Kmn_BL.py`（$(BL)$ 闭式，$K_{3,n}$..$K_{6,n}$，$m=5,6$ 由 `K5n_BL.log`/`K6n_BL.log` 留档）；`K4n_BL_verify.py`/`K4n_BL_check.py`/`K5n_BL_verify.py`（引擎对撞）；`Kmn_BL_exact_core.py`/`Kmn_BL_exact.py`/`Kmn_BL_parser.py`（符号闭式与 $\lambda$ 指数律门）；`Kmn_BL_grading.py`（幂零分级逐项消失的否证）；`vc3_BL_general_sym.py`（18 型极点）、`vc3_BL_K3n_sym.py`/`vc3_BL_gate.py`、`vc3_BL_coeff_scan.py`（$3720$ 例系数级扫）、`vc3_BL_crosscheck.py`；`vc3_BL_full_sym.py`（七计数框架与二阶截断）、`vc3_BL_formal.py`（形式核心，$23/24$ 型）、`vc3_BL_small_window.py`（小计数角 $6144$ 例）、`vc3_BL_grid7.py`；`twin_mono_vc3.py`/`twin_lemma_lp.py`（孪生单调边界）；`vc4_lumping.py`（R1916 投影非集总 no-go）；`n7_square_census.py`（R1915 平方形态普查）。落盘 `decycling_results/`：`n7_gate_m78.json`、`n7_gate_m9.json`、`vc4_lumping.json`、`bl_twin_family.json`、`vc3_BL_full_sym.json`、`vc3_BL_formal.json`、`vc3_BL_small_window.json`、`vc3_BL_grid7.json`。
+
+**R1920–R1927（孪生扩展与 VC-4）**：`Kmn_BL_exact_core.py`/`Kmn_BL_exact.py`/`Kmn_BL_parser.py`（$K_{m,n}$ 闭式对撞与指数律）、`Kmn_BL_grading.py`（幂零分级逐项消失否证）、`vc3_BL_formal.py`（形式核心 $23/24$ 型）、`vc3_BL_small_window.py`（小计数角 $6144$ 例）、`vc3_BL_grid7.py`、`vc3_BL_crosscheck.py`；`twin_mono_vc3.py`/`twin_lemma_lp.py`；`vc4_lumping.py`；`n7_square_census.py`；孪生核与 VC-4：`logs/twin_core_sym3.log`、`logs/twin_core_small.log`、`logs/twin_core_nonvc3.log`、`logs/twin_core_gate.log`、`logs/twin_phi_quad.log`、`logs/twin_phi_ident.log`、`logs/vc4_T_sym.log`、`logs/vc4_T_gate.log`、`logs/vc4_T_engine.log`、`logs/vc4_T_BL.log`、`logs/vc4_T_BL_n4.log`、`logs/vc4_T_BL_sym.log`、`logs/vc4_T_BL_ident.log`。落盘 `decycling_results/`：`vc3_BL_formal.json`、`vc3_BL_small_window.json`、`vc3_BL_grid7.json`、`vc3_BL_full_sym.json`、`bl_twin_family.json`。
+
+**R1928–R1938（孪生扩展、$\Phi$–$\Delta$ 恒等式与终域星形加点引理）**：`mono_check.py`（权威 `type_engine.delta_poly` 复核：终域星形差式 $150/150$、随机加点单调 $600/600$、路径与圈全终端邻域 $2016/2016$）；`vertex_mono_fast.py`（草稿版；其本地重推 $\Delta$ 口径已由 `mono_check.py` 取代，勿再使用）；`_doc_update_r1938.py`（R1938-A 与 §11.6 审稿结论的原子写入）。
+
+**R1939–R1940（VC-3 的 $\Delta\succeq0$ 与 $(BL)$ 无条件闭合）**：`vc3_delta_proof.py`（传输积 $19/19$、随机计数 $\Delta\succeq0$ $300/300$、$15$ 态 LP no-go）；`vc3_bl_proof.py`（单因子边差门 $149/149$、VC-3 $(BL)$ 系数级门 $149/149$）。
+
+**R1941（链式复合不塌缩：no-go）**：`chain_collapse_test.py`（正确扩展算子 $E^{(3)}_S$ 的对撞：$2$-链塌缩仅在 $15/64$ 成立；反例图 $\Delta=t(1{+}t)(1{+}4t{+}5t^2)^2$ 与塌缩预测相差 $-4t^4(1{+}t)(t^3{+}5t^2{+}4t{+}1)$）。
+
+**R1942–R1943（审计与叶剥离）**：`vc3_bl_engine_gate.py`（VC-3 $(BL)$ 的直接引擎门 $98/98$）；`chain_collapse_test.py`（$2$-链塌缩仅在 $15/64$ 成立的复核，正确扩展算子 $E^{(3)}_S$）；`leaf_core_class.py`（叶剥离律 $200/200$、VC-3 核 $+$ 树 $197/197$）。
+
+**R1944（VC-3 多重图闭环）**：`vc3_multi.py`（乘数版星形引理：顶点差式 $4/4$、边差式 $8/8$ 符号核验；随机 VC-3 多重图 $\Delta\succeq0$ $230/230$、$(BL)$ $230/230$；三顶点重数基例 $63/63$）。
+
+**R1945（块级闭包）**：`vc3_block_tree.py`（VC-3 核 $+$ 非终端割点挂链的图在核边上的 $(BL)$ $300/300$；对照含终端挂点 $224/224$ 不入链）。
+
+**R1946（VC-4 四投影）**：`vc4_proj_lp.py`（四投影 $\Delta\succeq0$ 观测 $282\times4$ 零违例；四投影生成元 LP 仅单点邻接可行、6 个多邻接全部不可行）。
+
+**R1946 补充（合并生成元）**：`vc4_merge_lp.py`（四投影 $+$ 三个“$z$ 并入 $u/v/w$”的合并投影为生成元、$\alpha\ge0$：仅空集与单点邻接对四投影同时可行；$T$-族外侧点 $S=\{u,w,z\}$ 四投影全不可行）。
+
+**R1947（族谱归并）**：`vc3_subsumption.py`（VC-3 核 $+3$–$6$ 个全邻域孪生点：$\Delta\succeq0$ $145/145$、$(BL)$ $145/145$；孪生族并入 VC-3 的门）。
+
+**R1948（$\Phi$ 加点单调性 PROVED）**：`vc3_phi_mono.py`（VC-3 上 $\Phi(H{+}v,g)=(1{+}Kt)^2\Phi(H,g)+[R(H)-R(H-g)+t^2R(H/g)]/t$ 恒等式与单调性各 $150/150$；$R=\alpha A^2+\beta AE$）。
+
+**R1949（向上封闭与 VC-4 归约）**：`phi_upward.py`（任意 $H$（含非终端边）上 $\Phi$ 向上封闭恒等式与单调性各 $247/247$；$z$-枢纽归约门 $\Phi(G)\succeq\Phi(G{-}Y_1)$ $48/48$）。
+
+**R1950（z-枢纽锥结构）**：`cone_classes.py`（混 twin 类锥：$\Delta\succeq0$ $118/118$、$(BL)$ $118/118$；$K_{4,n}$ 与 R1910-A 逐项一致）。
+
+**R1951（混类锥标度律判否）**：`cone_two_class_scaling.py`（$(T_1,T_2)=(\{u,v,w\},\{u\})$、$t=2$ 网格比值 $4,1196/135,2108/135,190600/6561,\dots$ 非整；$\lambda^{2n}$ 朴素推广无解）。
+
+**R1952（勘误）**：`cone_tilt_z.py`（锥的倾斜因子化：总量 $Z$ $4/4$ 逐系数相等，逐型 $4/4$ 失配；正确形态须计经 $z$ 的 join）。
+
+**R1953（锥的正确逐型转移）**：`cone_typed_transfer.py`（辐条标记森林 $+$ 末端 $z$-join 的 $22$ 态转移，对引擎逐型 $80/80$；补正 R1950-A/R1952-A）。
+
+**R1954（锥的删–缩递推）**：`cone_dc_pairs.py`（(i) $c(G-e)=M_T c(\mathrm{cone}{-}y)$ $167/167$；(ii) $c(G/e)\ne$ 锥（平行准边）$0/167$ 预期失败；(iii) $B(c(G{-}e),c(G/e))\succeq0$ $167/167$）。
+
+**R1955（审计$+$跨度 no-go）**：`cone_span.py`（$z\in S$ 的锥矩阵自 $e(K_4)$ 出发：长 $1$ 跨度 $8$、长 $2$ 满 $15$）。
+
+**R1956（多重边锥类）**：`multicone_delta.py`（准边重数 $0$–$2$ 的多重边锥 $\Delta\succeq0$ $148/148$；标记转移的乘数推广；删–缩在类内闭合）。
+
+**R1957（$B$ 门$+$汇合归约）**：`multicone_B.py`（多重边锥对 $B\succeq0$ $86/86$；与 `cone_dc_pairs.py` 的 $167/167$ 合计 $253/253$）。
+
+**R1958（缩边终端 labeling 引理与锥类 (BL) 修正门）**：`cone_BL_correct_labels.py`（缩边须用像三元组 (u*,v,w)；重标号探针的 12/200 边 B<0、3/200 边 Φ<0 全为假警报，实例伪值 t^10 系数 −22；修正后简单锥 1728/1728 边、多重边锥 1130/1130 边 Φ⪰0，删–缩与三图恒等式各自同数；附 `cone_edges_B.py`/`cone_edges_compensation.py` 两处重标号探针作对照）。
+
+**R1959（第二壳电学表达式）**：`second_shell_electrical.py`（$\Delta_{ef}=R_{ef}$ 两式与五型引擎逐位 $28/28$；$H_0=\tau^2u_e(f)^2$；$H_1=A[Q(G-e)+Q(G-f)]-B[Q(G)+Q(G-e-f)]$ 有理精确 $28/28$；RSW 公式 $Q=(1/4)\sum r^2+(3/4)\sum(r(x,o)-r(y,o))^2$ 在每个出现图上逐个相等；附 $\Delta Q<0$ $246/249$ 与比值 $H_0(Q_e+Q_f)/(B|\Delta Q|)$ 的最小 $1.9157$、中位 $3.24$（$4484$ 个 $2$-连通相邻对））。
+
+**R1960（第二壳穷举窗与 $K_4$ 极值）**：`h1_ratio_fast.py`（电学快算 $K_4$–$K_{12}$、$K_{a,b}$、$C_n$、轮图、稠密随机共 $3298$ 例：$H_1\ge0$ 零违例，比值最小 $40/21$ 仅 $K_4$、中位约 $3.2$、最大 $122.7$）；`second_shell_electrical.py` 附精确有理核（$n=5$ 全部 $603$ 连通图 $3660$ 相邻对，$H_1\ge0$、最小 $3$；$K_4$ 的 $\Delta=[0,1,8,19,16]$、$H_1=19$、比值 $40/21$）。
+
+**R1961（第二壳对任意边对；不相交退化类的平方和闭合）**：`second_shell_electrical.py` 扩展核（$K_4,K_5,K_6$ 对边与 $K_{3,3}$ 三类：$H_1=A[Q_e+Q_f]-B[Q_G+Q_{ef}]$ 逐位 $6/6$；退化 $u_e(f)=0$ 的 Lemma 4.7 平方和归一化门 $K_4=4$、$K_5=100$、$K_6=5184$ 与 5 个随机退化对 $5/5$；$K_n$ 对边闭式 $H_0=0$、$H_1=4\tau\tau_d/(n^2(n-2)^2)$，$n=4..8$ 值 $4,100,5184,470596,67108864$）。
+
+**R1962（$Q$ 删边符号二分）**：相邻对 $n=5$ 穷举 $3660/3660$ 为次模（$\Delta Q<0$）；不相交对 $390$ 例（$n=5..8$，$m\le11$）$\Delta\succeq_{\rm coeff}0$、$H_1\ge0$、$H_1$ 的 $Q$-式恒等式零违例；超模侧自动强，比值门只在次模侧（R1960-A）。
+
+**R1963（40/21 门大样本与单调性 no-go）**：`h1_ratio_fast.py`（随机 $n=5..12$、完全多部 $12$ 族、循环/正则 $15$ 族共 $65\,788$ 个相邻对：min $864/451$、无低于 $40/21$；固定 $(e,f)$ 加边 $300$ 次升 $68$/降 $122$、加点 $200$ 次升 $119$/降 $13$ ⟹ 单调性归约不通）。
+
+**R1964（$\Delta$ 门扩到 $n=7$ 稠密档与 $n=8$ 中稠密档）**：`type_engine.delta_poly`（$n=7,m=10$–$12$；$n=8,m=12$–$14$；随机 $2$-连通与随机相邻终端对）共 $4366$ 例，$\Delta\succeq_{\rm coeff}0$ 零违例、五型双式零失配。
+
+**R1965（$(BL)$ 逐壳分解）**：`phi_shells.py`（五项形 $\Phi$；$[t^{2n-4-k}](t\Phi)=H_k(H)-H_k(H-g)+H_k(H/g)$ 逐壳 $36/36$；$k=0,1,2$ 三壳样本内全 $\ge0$；顶壳=R1857-A、第二壳电学显式、$\ge3$ 壳需 $\tau_3$）；`phi_convention.py`（五项形=polar5 在 numpy 输入下；list 输入触发 $2*E$ 列表重复，D-312）。
+
+**R1966（$(BL)$ 前四壳带号门）**：`phi_shells.py` 扩展扫描（$n=5..9$、$m\le13$、$1727$ 个 $(H,g)$）：$S_0,S_1,S_2,S_3$ 全 $\ge0$ 零违例，$83$ 例 $\Phi\equiv0$，其余 $1644$ 例四壳全严格正；$(BL)_k$ 谱系：$(BL)_0$ 已证（R1857-A）、$(BL)_1$ 电学显式、$(BL)_{k\ge2}$ 需 $\tau_{k+1}$。
+
+**R1967（$K_n$ 前四壳值 + 一次闭式证伪）**：`phi_shells.py`/`phi_convention.py` 得 $K_4[16,13,3,0]$、$K_5[500,495,204,40]$、$K_6[31104,33264,16272,4593]$；`h1_closed_probe.py` 证伪 $H_1=\tau^2[-f/2+2u^2(Q_G+Q_{ef})]$（$1830/1842$ 失败）。
+
+**R1968（多重图双门）**：`multigraph_gate.py`（$n=4..7$、边重数 $1$–$3$、$m\le12$：$\Delta\succeq_{\rm coeff}0$ $658/0$（相邻非平行终端对）、$(BL)$ 前四壳 $380/0$）。
+
+**R1969（$\Delta$ 对抗搜索）**：`delta_adversarial.py`（$3$-连通 $n=7..9$ 爬山，目标=相邻终端对 $\Delta$ 的最小系数；全局最小 $0$、无负系数；方法学注记：该目标奖励退化对，故为对抗性证据而非证明）。
+
+**R1970（H_1 加边近单调 no-go + (BL)_1 收缩主导）**：`s1_ratio_probe.py` 与前一探针（$H_1$ 加边 $2/208$ 微降、量级 $10^{-14}$；收缩侧 $266/266$ 满足 $H_1(H)\ge H_1(H-g^{-})$ 即 $S_1\ge H_1(H/g)$）。
+
+**R1970 勘误（$H_1$ 加边单调）**：`h1_mono_engine.py`（权威引擎 $[t^{2n-5}]\Delta$；$367/367$ 无下降；撤回 float 假反例）＋推论 $(BL)_1\Leftarrow[H_1$ 加边单调$]+[H_1\ge0]$。
+
+**R1971（$H_1$ 加边单调对抗门）**：`h1_mono_adversarial.py`（$n=6,7$ 爬山、目标 $H_1(H+g)-H_1(H)$ 的最小值；全局最小 $0$、无负值；等号例存在）。
+
+**R1972（R1958–R1971 弧审计）**：14 块齐备、§0.0 指 R1971-A、README 索引齐全、勘误状态核对（“2/208”仅存于勘误块）、门累计约 $7.3\times10^4$ 例；文档 2156→2162 行。
+
+**R1973（(BL) 前四壳门扩到 n=8–10）**：`phi_shells.py` 扩展（$n=8$–$10$、$m\le14$；$393/0$；累计 $2120$ 例）。
+
+**R1974（逐壳加边单调 SM）**：四壳（$k=0..3$）加边单调 $4\times265$ 零下降（引擎）；SM + 各壳非负 ⟹ $(BL)$。
+
+**R1975（顶壳整数化 + 无终端端点 H_0 单调性；PROVED）**：$H_0=\frac14N^2$、$N$ 删–缩、$S_0=\frac12N(X{+}g)N(X/g)$；门 $37$ 例全等 + $120$ 例 $N$ 单调。
+
+**R1976（$H_1$ 交叉项分解）**：$H_1(X{+}g)=H_1(X)+B_c+H_1(X/g)$，$B_c\ge0$ 门 $177/177$；$B_c\ge0+$H1-DOM ⟹ $(BL)_1$；对照 $H_0$ 线性无交叉项。
+
+**R1979（三项关系 T3 与 τ 的精确差）**：`b_c_structure.py` 追加运行（T3 = Br(a;bc)+Br(b;ac)−Br(c;ab)⪰0，相邻二边+无环第三边：稀疏随机 656/656、稠密穷举 K₅ 110/110、K₆ 420/420、K₆−e 336/336，共 866/866；无邻接 13/503 反例 ⟹ 相邻性本质；恒等式 T3 = τ + 2tΔ_{a,b}(Y/c) 门 250/250，故 T3 门只是 τ⪰0 的相容读数；τ 的跨图读数 τ/(Z_XZ_{X/g}) = t⁻²[P_X(e)P_{X/g}(f′)+P_X(f)P_{X/g}(e′)−P_X(e∧f)−P_{X/g}(e′∧f′)]）。
+
+**R1991（圈×路 Plücker 恒等式 + θ 跨路径闭式；三路径型判否）**：Z_{C_{b+c}}R_{b−j,c} − R_{b,c}Z_{C_{b−j+c}} = t^{b−j}(1+t)^{b−j}Z_{C_j}Z_{C_c}²（140/140；证明用 w=(1+t)/t 代入），是 R1989/R1990 非负性的统一来源；θ 跨路径对（e∈P₁、f∈P₂）：g∈P₁ 或 P₂ 时 Φ = t^{a+b−3}(1+t)^{a+b−3}(1+2t)Z_{C_c}²（128/128）⟹ (BL) 成立；三路径型（e,f,g 分居三路径）朴素代入 64/64 失败，仍只有 R1986-A 族门。
+
+**R1989（2-和森林公式 + θ 族甲切片 (BL) 的证明；PROVED）**：2-和公式 Z_G=Z₁Z₂−R₁ˢᵗR₂ˢᵗ（Rˢᵗ = 含 s–t 路的森林多项式），由此重证 θ 的 Z 容斥式；甲切片收缩后 Z_S=(1+t)^{a−s}Z_C−t^{a−s}Rᶜˢᵗ，代入纯-H 括号得 Φ=t^{a−3}(1+t)^{a−3}(1+2t)Z_{C_{b+c}}Rˢᵗ_C，其中 Rˢᵗ_C=t^b(1+t)^c+t^c(1+t)^b−2t^{b+c}⪰0（逐系数证明）⟹ (BL) 对一切 a≥3、g 在对路径的 Θ(a,b,c) 成立；门 a,b,c∈[3,6] 共 64/64 闭式精确。
+
+**R1988（θ 族甲切片：Φ 整除旁观圈的 Z）**：e,f 在 Θ(a,b,c) 的 P₁ 上且 g 也在 P₁ 时，Φ = Q·Z_{C_{b+c}}，商 Q∈ℕ[t]：a,b,c∈[2,5]、a≥3 共 48 例整除 48/48、商系数全非负 48/48（商例已列：Q=2t⁴(1+t)(1+2t)Z_{C₃} 等）；g 在 P₂/P₃ 时 0/64 不整除。读法：旁观圈（不含对的那条圈）整体因子化，与 R1980-A 割边、R1984-A 异块同族。
+
+**R1987（R1981/R1984/R1985 的独立引擎复核；审计）**：三条承重恒等式全部改在权威引擎 `delta_poly` + `contract_full` 上重算（与收缩式加自建并查集标号不同路径）：Φ=纯-H 括号 177/177、割点跨块分解 144/144、圈 Δ=[t(1+t)]^{ℓ−2}（ℓ=3..10）8/8，零失配；唯一未闭合约定缺口仍是 D-313（`five_term`）。
+
+**R1986（θ 族：Z 容斥闭式 + 族穷举门 + 位置无关性）**：Z_Θ(a,b,c) = (1+t)^{a+b+c} − t^{a+b}(1+t)^c − t^{a+c}(1+t)^b − t^{b+c}(1+t)^a + 2t^{a+b+c}（容斥，125/125 精确，a,b,c≤5）；Θ(a,b,c) a,b,c∈[2,4] 全部相邻对与合法 g 穷举 2322/2322 零违例（首个非圈 2-连通族门）；固定 e,f 后 Φ 只依赖 g 所在路径（Θ(4,3,3)/Θ(3,4,3) 逐路径单值；含 K_{2,3} 闭式 t(1+2t)(12t³+14t²+7t+1)）；一般 Θ 闭式仍开（符号推导指数记账误差待修）。
+
+**R1985（圈上 Δ 的精确幂 + 仙人掌族 (BL) 完整证明；PROVED）**：圈 C_ℓ 相邻对 Δ_ef = [t(1+t)]^{ℓ−2}（ℓ=3..8 精确；ℓ≥4 由 Z=(1+t)^ℓ−t^ℓ 直接代入，ℓ=3 特判 Z_ef=1）；仙人掌族按 g 与 (e,f) 同块（R1878-A + R1983-A）还是异块（R1984-A + 本条圈 Δ）两类分别闭合 ⟹ (BL) 对整个仙人掌族成立（比 R1771-A 的 Δ 块乘性更强一档）；门：仙人掌 250/250、哑铃三型闭式相符。
+
+**R1984（割点跨块分解与哑铃族闭环；PROVED）**：`b_c_structure.py` 追加运行（割点 v 把 e,f 与 g 分到两侧块时 Φ(H,g)=2Z(H₂)Z_{H₂/g}Δ_{ef}(H₁)，门 288/288，两行因式分解；跨块 (BL) ⟺ 块内 Kahn；合并 R1878-A 得割点两侧归约；哑铃族 D(3,3)/D(3,4)/D(4,4) 三位置型闭式相符 ⟹ (BL) 对一切哑铃图成立）。
+
+**R1983（单圈族 (BL) 全程闭式；PROVED）**：`b_c_structure.py` 追加运行（H 单圈、圈长 ℓ：e,f 同为圈边且 g 树边时 Φ=2t^{ℓ−2}(1+t)^{2n−3−ℓ}，g 圈边（ℓ≥4）时 Φ=t^{ℓ−3}(1+t)^{2n−3−ℓ}(1+2t)，其余型 Φ≡0；随机单圈图 286/286 与闭式逐位相等；仙人掌族门 250/250 ⟹ (BL) 在单圈/仙人掌族无条件）。
+
+**R1982（Φ 的三事件概率形与森林恒零）**：`b_c_structure.py` 追加运行（Φ/Z² = t⁻³[P(e)P(f∧g)+P(f)P(e∧g)−P(g)P(e∧f)−P(e∧f∧g)]，即 (BL) 的三事件形；森林上 Φ≡0，随机树 200/200；n=9–10 对抗门 307/307，累计 Φ/T3 门 2193 例零违例；i.i.d. 反例 p=q=0.1,r=0.5 ⟹ 非一般概率不等式）。
+
+**R1981（Φ 的纯 H 三项括号；PROVED）**：`b_c_structure.py` 追加运行（Φ(H,g) = Z_{H/e}Z_{H/fg}+Z_{H/f}Z_{H/eg}−Z_{H/g}Z_{H/ef}−Z_HZ_{H/efg}，门 364/364；故 (BL) ⟺ 该纯 H 括号 ⪰0；five_term 须配 contract_full 标号，D-313）。
+
+**R1980（割边 g 的 (BL) 闭式；PROVED）**：`b_c_structure.py` 追加运行（X 不连通、g 连接含终端分量 C₁ 与 C₂：Δ_{ef}(X+xg)=(1+xt)²Δ_{ef}(X)，门 177/177；推论 τ=2Δ(X)、S_k=2(H_k+H_{k+1})、Δ(X)=Z(C₂)²Δ(C₁) ⟹ (BL) 归约到较小分量）。
+
+**R1978（(1,2)-集负相关 SNC 与三项分解；R1977-A 勘误）**：`b_c_structure.py` 追加运行（$E_1,E_2,E_3\succeq0$ 于 $(BL)$ 定义域 $475/475$、$397/397$、$330/330$；恒等式 $\tau=E_1+E_2-E_3$ 精确 $330/330$；$\mathrm{SNC}_{12}$ 无环三边 $1018/1018$ 零违例、三角形样本 $79/79$ 失败为收缩约定伪影；R1977-A 的 $D_1$ 判否 $24/342$ 系 $g=uw$ 退化样本）。
+
+**R1977（壳的双变量二次结构与 $\tau$ 混合行列式）**：`b_c_structure.py`（$\Delta_{ef}(X{+}xg)=\Delta_{ef}(X)+xt\tau+x^2t^2\Delta_{ef}(X/g)$，$x=0,1,2,3$ 精确整数门 $117/117$；$(BL)\iff\partial_x\Delta|_{x=1}\succeq0$，$S_k=C_k+2H_k(X/g)$；$C_0=\frac12N(X)N(X/g)$ 门 $90/90$；$\tau\succeq0$ 门 $253/253$，值级 $t\in\{\frac13,1,2,\frac52,4\}$；$D_1/D_2$ 各自非负判否 $24/342$、$81/342$；$B_c\ge0$ 于 $(BL)$ 定义域 $328/0/36$，合前批 $677$ 例零负）。
+
+**R1992（theta 族三路径闭式与全 theta 族闭合；2-和分离因子化；边界不等式导数读数）**：`theta3_1992.py`（三路径切片 Phi=2[t(1+t)]^{a+b-2}Z_{c-1}Z_c，a,b,c in [2,4] 全位置 729/729 逐位精确；`theta3_sweep_1992.py` a,b,c in [2,6] 首位 125/125）；`twosum_split_1992.py`（2-和分离两恒等式各 38/38）；`boundary_1992.py`（一阶 D1=Z_0 R_e - Z_e R_0 系数级 643/643 零违例；二阶 D2 系数级 1630/1635，5 例域外反例）；`boundary2_1992.py`（D2 关联域 ss 181/181、st 456/456、ts 456/456、sfree 615/615 零违例）；`conv_audit_1992.py`/`conv_audit2_1992.py`（Delta 三口径互核；D-314：shift 负位移 no-op，探针返回 t Phi）。
+
+**R1993（路径侧 2-和定理：任意第二侧的 (BL) 乘积闭式）**：`path_side_1992.py`（G=P_a glue G2 at {s,t}，e,f=P_a 相邻边；g 在路径：Phi=(1+2t)[t(1+t)]^{a-3}Z2 R2；g 在 G2：Phi=t^{a-2}(1+t)^{a-2}(Z2 R_{2,g}+R2 Z_{2,g})；均位置无关；随机非圈 G2、a in [3,7]：(i) 1216/1216、(ii) 1114/1114 逐位精确；`brackets_ABC_1992.py`/`brackets_ABC2_1992.py`（A=Phi_{G1} 系数级非负 13841/13841；B、C 无定号）；`ear_extension_1992.py`（无标记 2-和延拓 135/135 零违例、无证明）。
+
+**R1994（割点跨块相邻对 Phi=0；割点归约完备化）**：`cutvertex_straddle_1992.py`（e,f 在割点 v 的不同块内：Delta=0、Phi=0，815/815 恒零；推论：BL 全图 <= BL 全 2-连通）。
+**R1995（无标记 2-和延拓定理）**：`extension_identity_1992.py`（Phi_G = w^2 A + r w (2A-B) + r^2 (A-B+C)，w=Z-R；恒等式 540/540；三系数各 540/540）；`wbracket_1992.py`（w-括号 276/276）；`decomp_1992.py`（2A-B 269/269）；`mechanism_1992.py`（rC-zB 684/1338 失败，排除该机制）；`unmarked_adv_1992.py`（C 负侧延拓 380/380 零负）、`ear_extension_1992.py`（135/135）。
+**R1996（(BL+) 与 2-和传递性）**：`blplus_1992.py`（Phi_{G+lambda st} = w^2 A1(lam)+ r w A1'(lam)+ (r^2/2) A1''(lam)，lambda=t 恒等式 120/120）。
+**R1997（(BL+) 素块基例）**：`blplus_base_1992.py`（K4 432、K5 480、K3,3 480、Petersen 200、W5 640、Q3 320，三系数全零违例）。
+`blplus_random3conn_1992.py`（R1997 补充：随机 3-连通 $n=7$–$9$ 的 25 图 1125 三元组，三系数零违例）、`blplus_exhaustive_1992.py`（$n=4,5$ 全部 2-连通图 $(BL^+)$ 穷举）、圈 $C_4$–$C_9$ 全部三元组 $9810/9810$（内联脚本，见会话记录）。
+
+**R1998（(e;fg) 分裂的 lambda-稳定性）**：`efg_lambda_1992.py` 前身内联脚本（Phi_{G+lambda st} ≡ D1*D2，lambda=t 门 36/36；两处 lambda 修正项相消）。
+**R1999（(ef;g) 分裂的三组 lambda-系数）**：`efg_lambda_1992.py`（三组各 117/117 零违例）。
+**R2000（no-go：矩阵森林定理只给有根森林；D-315）**：`kn_family_1992.py`（商矩阵公式 det 给 1+18t+105t^2+200t^3，真 Z(K5/e)=1+9t+33t^2+50t^3；K_n 决定性路线判死）。
+**R2001（K7 的 (BL+) 门，后台）**：`k7_gate_1992.py`（e=(0,1), f=(1,2), g=(3,4)，A/2A-B/A-B+C 暴力核验）。
+`propagation_1992.py`（R2003：K4/K5/K33 基座经无标记 2-和延拓后 (BL+) 三系数 60/60 零违例）、`k7_batch_1992.py`（R2003：K7 五种 g 形态 × 三端子对，13/13 全过）、`hunt`/`hessian_1992.py`（R2002：(SUP) 权二重导数非负 180/180，含 ±1 权重精确提取与引擎自检）、`sup_named_1992.py`（R2004：(SUP) 于 K5/K6/K33/Petersen/W5 共 34/34）。
+
+**R2005（(SUP_3) 与 (TP^d)）**：`sup3_1992.py`（三阶权混合导 47/47 系数级非负；森林上一切阶 PROVED）、`tp_3conn_1992.py`（随机 3-连通 $n=7$–$9$ 的 $k=2,3$ 各 48/48）、`named3_1992.py`（K4/K5/K33/Petersen/W5 的 $k=3$ 混合导）。
+**R2009（顶点分裂删缩恒等式；朴素分裂归纳判否）**：`split_decomp_1992.py`（split 恒等式 + 反例 56/106）。
+**R2012（MTP：多元全正性主猜想；塌缩定理；槽位双射）**：`mtp_2012.py`（多元 Δ 引擎：收缩形式 + 森林枚举 + 字典多项式；与五型引擎 $t$-特化逐位一致 68/68）、`mtp_gate_2012.py`（槽位双射逐步精确；MTP 门 K4 12、W5 25、K33 18、K5 30 全零违例）、`vertex_elim_2012.py`（顶点消去同/异分量恒等式 300/300）。
+**R2013（三顶点多重图闭式 R+R^2；深情形分解；D-317）**：`deepcase_2013.py`（深情形单边交换候选的失效计数与碰撞；Map A 全非深对零失效）。
+**R2014（端口和分解；端口不等式 (i)；D-318）**：`port_2014.py`（同/异分量端口和 S,E,D1,Du,Dw,Duw；分解恒等式；DuDw>=D1Duw 192/192；两项分裂判否）。
+**R2015（度二闭式 Delta = Z(G-v) R^{uw}(G-v)；MTP 第三族）**：内联引擎脚本（37/37 逐单项：C4–C7、K4+度二点两种接法、随机 n=6,7）。
+**R2016（MTP 多图门与 n=8 门；D-319）**：内联门（多重图 620 对、n=8 m=11 6 对零违例）；`kronecker_2016.py`（Kronecker 位压缩精确门的尝试，大整数版本仅供小 m 使用）。
+
+## R2034–R2065 脚本（MTP 三顶点形与本原口归约）
+
+- `finiten/mtp_2012.py`：多元 Δ 引擎（森林枚举、收缩、字典多项式）。
+- `finiten/factor_2034.py` / `factor_2034b.py`：四分解 Δ=b_e b_f−a c；不相邻对反例；拟阵级 F7 判否。
+- `finiten/conn_2035.py` / `conn3b_2037.py`：连接形恒等式与 3-连通门。
+- `finiten/pairsplit_2035.py` / `part3_2036.py` / `block3_2036.py` / `domain_2036.py`：逐单项瓶颈、分拆恒等式、块因子化。
+- `finiten/cross_2039.py` / `edge2_2040.py` / `edgeelim_2037.py`：边消去恒等式（含 x_g 因子）与 CROSS0。
+- `finiten/core_2041.py` / `fac_2044.py` / `suff_2038.py` / `lc2_2038.py`：剥叶、平方因子定理、加强判否。
+- `finiten/phi3_2048.py` / `phibz2_2047.py` / `phifac_2049.py` / `mono_2057.py`：Φ 形态、B·Z 分解、不可约普查、单调性。
+- `finiten/xbblock2_2052.py` / `cyc_2054.py` / `xb_2043.py`：1-和 XB 恒等式、圈族闭式、XB 数值门。
+- `finiten/deg2_2056.py`：度二闭式误用判否（D-338）。
+- `finiten/_doc_update_r20*.py`：原子化文档更新脚本（备份 + 定点统计 + 完整性断言）。
+- `inj_2069.py` — R2069：$T$ 两森林注入形的第一版探针（坏对→好对单边转移；判否 $ab\succeq n_1e$ 的机检数据）。
+- `swap_2070.py` — R2069：加基交换 $(F-e'+e,G-e+e')$ 的移动族与逐边重集 Hall 匹配检验。
+- `rep_2071.py` — R2069：Steiner 臂重分配移动 $(F\cup A_u,G-A_u)$ 与完整移动族的覆盖/匹配门（8 具名图 + 18 随机例）。
+- `_doc_update_r2069.py` — R2069 文档原子写入（含 §0.0 重复段折叠与自指统计定点）。
+- `finiten/inj_2069.py` / `swap_2070.py` / `rep_2071.py`：$T$ 两森林注入形（坏对→好对移动族、基交换、Steiner 臂重分配、Hall 匹配门）。
+- `finiten/arm_2076.py`：臂映射 $
+ho$ 的总定义率/碰撞数/紧桶双射（圈族 $C_4$--$C_9$ 零碰撞）。
+- `finiten/tgate_2072.py`：$T\succeq0$ 的边重集符号扫描（$n=7$--$9$、含 $3$-连通；$22$ 例 $1\,222\,549$ 单项零负）。
+- `finiten/_doc_update_r2069.py` … `_doc_update_r2075.py`：R2069--R2075 原子写入（备份 + 重复段折叠 + 自指统计定点）。
+- `finiten/hall3c.py` / `finiten/w2.py`：Hall 门（含 $3$-连通图）与宽度 $2$ 集合搬移的修复测试（R2082--R2084）。
+- `finiten/_doc_update_r2081.py` … `_doc_update_r2086.py`：R2081--R2086 原子写入。
+- `finiten/strict.py` / `strict_hall.py`：$T$ 的**正确类对口径**（$\mathrm{GOOD}=\{(vw,uv),(uv,uw),(vw,uw),(1,uw)\}$）与在该口径下的 Hall 门。
+- `finiten/pathmove.py` / `caseC.py` / `compterm.py` / `unif.py` / `q3run.py` / `w2.py`：端边与路径转移、情形 C 解剖、均匀搬移结构、$Q_3$ 与宽度 $2$ 的门（均需以 `strict.py` 口径重跑）。
+- `cert/r2290_*.py` — R2281：自由五计数环 Farkas no-go、多元/均匀口径分离、$K_4$ 首张全权 Wagner 证书、受限锥精确有理 Farkas 不可行、Newton 中点 witness（脚本与同名 JSON 均在 `research/cert/`）。
+- `cert/r2290_subdivision_cert.py` / `r2290_transport_general.py` — R2281-E：串联链有效边权 transport 恒等式与非 SP 无穷族显式证书；`cert/r2290_trinomial.py` — R2281-D：$\le3$ 项平方锥的精确 Farkas 不可行。
+- `cert/r2290_2sum_gate.py` / `r2290_2sum_transport.py` — R2281-F：一般 2-点割有效边权 transport 与证书迁移（$4/4$ 实例）；`cert/r2290_fourterm.py` — R2281-D：四项平方锥精确 Farkas。
+- `cert/r2300_*.py` — R2300：全协方差分层诊断、2026 一手文献迁移复核、$(L)$ 熵/散度恒等式、Wagner 原始坐标的 Ising 符号求解与 sympy 独立验证（脚本与同名 JSON 在 `research/cert/`）。
+- `cert/r2301_*.py` — R2301：$Q_3$ 障碍边对的 Kahn 值级门、rank-2 分组 no-go、弱 Wagner 对角占优 Gram LP 与一般实系数分组平方残差、靶心纠正（脚本与同名 JSON 在 `research/cert/`）。
+- `cert/r2301_cov_identity.py` — R2301-A(v)：平均版 Kahn 的三矩恒等式 $\sum_{e\ne f}Q_{ef}=A^2(\sum_e\mathrm{Var}(X_e)-\operatorname{Var}(m))$ 与 G4 精确对撞。
+- `cert/r2301_cactus_v2.py` / `r2301_turan_closed.py` — R2301-A(vi)：全 $L$ Turán 型显号证书 $L(L-1)t^{L-2}(1+t)^{L-2}$ 与仙人掌族块割树归纳。
+- `cert/r2302_theta_turan.py` / `r2302_theta_closed.py` — R2302-A：theta 块一般符号闭式 $S_\theta=(Z')^2-Z''Z-\sum_i\ell_iZ_{G/e}^2$、$31$ 例网格与 $12$ 例 brute 对撞；`reference/` 另存 Liu arXiv:2611.00100v2 一手全文复核笔记。
+- `cert/r2302_theta_pairwise.py` / `r2302_theta_induction.py` — R2303-A：theta $19$ 块 $474$ 边对逐对系数零负、平均版 $S_\theta$ 的 $t(1+t)$ 型精确归纳递推候选；`reference/liu_2611.00100_method_note.md` 为 Liu v2 一手全文复核笔记。
+- `cert/r2304_theta_symbolic.py` — R2304-A：$Z_\theta=U_1U_2U_3-\sum U_iT_jT_k+2T_1T_2T_3$ 精确相消闭式、$27$ 例归纳余项与 Euler no-go；`reference/cao_2610.36749_method_note.md` 为 Cao 未审稿预印本一手全文复核笔记。
+- `cert/r2305_completing_square.py` / `r2305_theta_poly.py` — R2305-A：配方恒等式 $Q=(N_e-\theta A)(N_f-\theta A)-AP_2$ 的符号验证、常数与线性 $\theta$ 系数级 $33$/$27$ 例零命中 no-go、条件化与加权 SOS 修复方向。
+- `cert/r2306_schur_cert.py` / `r2306_univariate_rayleigh.py` / `r2306_rayleigh_exhaustive.py` / `r2306_class_identity.py` / `r2306_crossing_bottleneck.py` / `r2306_maximal_pf.py` — R2306-A：Schur LP 证书锥空性、$n=6$ 全简单图 $860\,160$ 对与合计 $924\,749$ 对的均匀权系数级 Rayleigh 精确门、平行边口径修正、五类单负项恒等式与交叉类承重、极大伪森林首矩充分条件否决。
+- `cert/r2307_delta_h.py` / `r2307_bicycle_cross.py` — R2307-A：最小去环集的极小自行车分支 FPT 精确枚举、全顶点子集独立引擎 $18/18$ 对撞、$56$ 个 ER 图 $n=12..36$ 的 $\delta_{\rm H}$ 增长率与 2-核不变性 $6/6$；交替区自行车穿跨引理 $36$ 图 $5\,481$ 对 $12\,209$ 顶点零违例。
+- `cert/r2308_triple_rate.py` / `r2308_flex.py` / `r2309_flip.py` — R2309-A：最小去环集作为自行车 clutter 最小横截集，$\mathrm{core}/\mathrm{supp}/\tau$ 精确门、$N_K\le2^\tau$ 与 $\delta_{\rm H}\le\tau$ 全例成立、退火率负斜率与 $\tau/n$ 正斜率、$\chi_2\le1$ 的翻转分量否决。
+- R2310-A 为纯对象定义轮（无新脚本）：$\mu$-桶 Hall 代数 $\mathcal H_G$、分次 Gram 对应范畴 $\mathcal G_G$、桶级 Parseval–Plücker 恒等式与六个跨族对象源的失效点对照，全文在 `随机图去环数.md` §2.1 末。
+- `cert/r2311_syzygy.py` — R2311-A：$\kappa$-对称化无条件恒等式的 sympy 残差 $0$、$\Phi$ 的 $25$ 格表（唯一负格 $(n,e)$ 与 $(e,n)$）、$40$ 精确实例 $163\,586$ 个 $\mu$ 桶上 $\sum\phi\equiv T_{\rm c}$ 与 $\sum\Phi\equiv2\sum\phi$ 逐系数门；对应 R2311-A 的必要性定理与劈裂构造。
+- `cert/r2312_projection.py` — R2312-A：$\Phi$ 的精确特征多项式与惯性 $(2,2,1)$、Farkas 权 $w^\top\Phi w>0$ 的负锥否证、$e\to c$ 幂等投影 $P$、一维障碍压缩恒等式与 $24$ 个精确实例的逐系数门；另登记六个新对象源的逐字替换与终端中心紧化复形新定义。
+- 编号说明：R2308 的脚本门并入 R2309-A，正文不另设 R2308 台账；`cert/_doc_update_r2308.py` 是未执行的废稿，禁止运行（其锚点已由 `_doc_update_r2309.py` 取代）。小写 `r2308_*` 仅为脚本名，仍属 R2309-A 的门。
+
+### R2362-A / R2363-A / R2364-A 脚本（2026-11-07；恒等式化协议弧与跨模型口径转换弧）
+
+- `r2362/theta_ls_cert.py` — R2362-A(i)(ii)：theta 块 $\mathrm{LS}_\Theta=1-(xy+xz+yz)+2xyz=\det M_\Theta$ 的 $125$ 参数点闭式、六条显号拆分、$2$-和 $\mathrm{LS}=\sigma_1\sigma_2-\rho_1\rho_2$ 与 Farkas 暴露权 $(1,1,-1)$；门 A1–A6 全 PASS，JSON `finiten/r2362_theta_ls_cert.json`。
+- `r2362/ls_cert_extended.py` — R2362-A(i)(iv)(v)：$N$ 折并联 $2$-和显号正和 $\prod\delta_i+\sum_i\rho_i\prod_{j\ne i}\delta_j$、率级 $\limsup\frac1n\log\mathrm{LS}\le0$ 与精确误差 $\log(1+N\rho/\delta)/(Nm)$、$\det(A+zB)$ 极化；门 B1–B5 全 PASS，JSON `finiten/r2362_ls_cert_extended.json`。
+- `r2362/port_schur_master.py` — R2362-A(i)(iii)：主恒等式 $\mathrm{Port}_G=(1+\sum u_i)/\prod(1+u_i)$、$u_i=\alpha_i/\beta_i$、初形式 $\sum_{\vert S\vert\ge2}\prod u_i\succeq_{\rm coeff}0$、Hessian 等价 $\partial_{ef}\log Z=\partial_{ef}\log\mathrm{LS}$；门 D1–D5 全 PASS，JSON `finiten/r2362_port_schur_master.json`。
+- `r2362/spqr_composition_law.py` — R2362-A(iv)：SPQR 的 S 结点 $\mathrm{LS}$ 可乘、P 结点 $\Delta_P\le0$、$x_{\rm ser}=x_1x_2/(1+x_1+x_2)$；门 E1–E4 全 PASS，JSON `finiten/r2363_spqr_composition.json`（文件名沿用 r2363 前缀，内容属 R2362-A）。
+- `r2362/toplevel_polarization.py` — R2362-A(vi)：$7$ 个 theta 及并联图的 $N_K,N_{K-1}$ 与极大／最大比，两引擎对撞；判定边分次 $\mathrm{Port}_G$ 不直接极化顶层计数比，JSON `finiten/r2362_toplevel_polarization.json`。
+- `r2363/vertex_port_states.py` / `diagnose_f1.py` / `two_graded_sufficient.py` — **未闭合探针，`NO-GO` 留档，不得当证书引用**：F1/F2 判 $5$ 态端口 $\tau=(a,b,\mathrm{conn},rs,rt)$ 不充分，G2/G3 判 $(v,e)$ 双分次端口 $\tau^\ast$ 仍不充分；根因是 $\mathrm{rank}=e-v+1$ 在并联 $2$-和下不可加，须携带完整端口划分分布（R1724-A 的 Bell 型联合分区）；显式见证在 `finiten/r2363_f1_witness.json`。三份 JSON 的 `all_pass=false` 是**预期负结果**，不是脚本故障；G1/G4/G5 与 F3/F4 为正。
+- `r2363/theta_sidebond.py` / `fit_theta.py` — R2363-A(i)：1-定向 site–bond 模型 $\tilde Z_G(\lambda)=\sum_A\lambda^{\vert A\vert}M(A)$ 的双引擎重建（DSU 与 networkx MultiGraph，含平行边 64 例），$C_n$ 上 $\tilde Z=\mathrm{tr}(T^n)$ 逐系数零残差；JSON `finiten/r2363_theta_sidebond.json`、`r2363_spectral_fit.json`。
+- `r2363/recurrence.py` / `finite_closed_form.py` — R2363-A(ii)(iii)：theta 关于路径长的三阶特征递推、$27$ 项 $\Gamma_{jkl}$ 有限指数闭式与判别性 control；JSON `r2363_recurrence.json`、`r2363_finite_closed_form.json`。
+- `r2363/pnode_closed.py` / `pnode_rate.py` / `spqr_correct_gauge.py` — R2363-A(iv)(v)：P 结点扇 $\Theta_N(2^N)$ 两个模型精确闭式、Perron 比较 $\lambda_1>1+\lambda$ 与正确口径 $\Delta_P^{\rm sb}<0$；JSON 同名。
+- `r2363/bigraded_cert.py` — R2363-A(vi)(vii)：跨模型率恒等式的 $\mathbb Z[\lambda,W]$ 消元证书 $F(\lambda,W)=0$、双分次接口 $\det(xI+yL_G)$ 与根化税 $o(n)$ 判定；JSON `r2363_bigraded_cert.json`。
+- `r2363/port_identity.py` — **负结果留档，不得当证书引用**：四态模型的朴素对角端口收缩在 15 例全失败，根因是 $s,t$ 处端口态非对角耦合（队首④ 的显式缺口）；JSON `r2363_port_identity.json`。
+- 口径禁令（R2363-A 审稿硬伤①）：$\lambda_1^n$ 是单环 $2$-正则链 Perron 归一化参照、不是 P 扇 Bethe 配分函数，$\mathrm{LS}^{\rm sb}$ 不等于 §2.1 的 $F_F/F_B$；S/P 扇 $\Delta_P^{\rm sb}<0$ 由谱隙免费、该扇对 $(U)$ 严格不紧，不得读作 $(U)$ 或 P1a 进展。
+- `r2364/bethe_gauge.py` — R2364-A(i)(ii)：精确口径转换恒等式 $Z(\beta)=\lambda^{-n}\tilde Z_G(\lambda)$（$4392$ 例全枚举对撞）、P 扇对称 BP 不动点与 `cavity.py` 通用 BP 对撞、正确 BP-Bethe 参照下的率级读数及单环 Perron 参照的符号相反误判；JSON `finiten/r2364_bethe_gauge.json`。
+- `r2364/fourstate_nogo.py` — R2364-A(iii)：R2348-A 四态转移矩阵向一般图外推的形式化 no-go（$K_4$/$K_5$/$K_{3,6}$ 上全 $2^m$ 定向无一匹配）；JSON `finiten/r2364_fourstate_nogo.json`。
+- `r2365/perron_audit.py` — R2364-A(iv)：R2348-A(iv) 逐图 Bethe 反例在正确 BP-Bethe 口径下的复核（$C_3$ 上 $Z>Z_B$ 仍成立、$r\to0$）；JSON `finiten/r2365_counterexample_audit.json`。
+- `r2365/rnode_bethe.py` / `rnode_rate.py` — R2364-A(v)：3-连通 R 结点正确口径首批证书，稀疏 3-正则族 $r_R=o(1)$ 的 $n$-标度；$K_8$ 稠密图 BP-Bethe 失效按 H5 剔除；JSON `finiten/r2365_rnode_bethe.json`、`r2365_rnode_rate.json`。
+- `r2366/er_core_bethe.py` — R2364-A(ii)：真实 ER 2-核（P1a 定义域，$c=3,4$、$135$ 例）正确口径 $r\sim10^{-3}$ 与单环 Perron 参照 $-0.795$ 至 $-3.511$ 的符号不一致裁决；JSON `finiten/r2366_er_core_bethe.json`。
+- 口径禁令（R2364-A 审稿）：§2.1 的 $F_B$ 必须由 BP 消息 $\prod_i z_i/\prod_{ij}z_{ij}$ 给出，禁止用 $\lambda_1^n$ 或 $\prod_e(1+w_e)$；禁止把四态 $T$ 外推到一般图；禁止把 $r\sim10^{-3}$ 的有限枚举读数读作 $(U)$ 的率级证明。
+
+### R2365-A 验证器审计脚本（2026-11-08；BP 收敛性 no-go 与撤回）
+
+- `r2365/perron_audit.py` / `rnode_bethe.py` / `rnode_rate.py` — 撤回后仍有效：R2348-A(iv) 逐图反例在正确 BP-Bethe 口径下仍成立（$C_3$ 上 $Z>Z_B$）、3-连通 R 结点 $r_R=o(1)$ 的 $n$-标度；JSON `finiten/r2365_*.json`。
+- `r2366/er_core_bethe.py` — 撤回后仍有效：真实 ER 2-核（P1a 定义域）正确口径 $r\sim10^{-3}$ 与单环 Perron 参照的符号不一致裁决；JSON `finiten/r2366_er_core_bethe.json`。
+- `r2367/ls_positive_sum.py` / `ls_nogo_final.py` / `exponent_rescale.py` — **被 R2365-A 撤回，不得当证书引用**：其 $\alpha(\mu)=\log(1+1/\mu)$ 闭式、显号证书 no-go 的 $u_N$ 漂移值、相消指数重定标全部依赖 P 扇 $N\ge16$ 不收敛的对称 BP；仅保留为负结果留档。JSON `finiten/r2367_*.json`。
+- `r2367/bp_convergence_audit.py` — 触发撤回的 H5 审计：对称 BP 与 `cavity.py` 通用 BP 在 P 扇大 $N$ 的分歧（$\log Z_B$ 差达 $122$、非单调）；JSON `r2367_bp_convergence_audit.json`。
+- `r2368/bp_audit.py` / `two_cycle_nogo.py` / `er_bp_stability` — R2365-A 核心：阻尼 $d\le0.5$ 全不收敛、两极限分支 $A/B$ 被 $F$ 交换的形式化周期-2 no-go、小图与 ER 2-核两 seed 稳定性（$\le4.44\times10^{-15}$，界定有效/作废读数）；JSON `finiten/r2368_*.json`。
+- 口径禁令（R2365-A）：禁止使用 P 扇 $N\ge16$ 的 `sym_bp` 不动点或 `cavity.py` 通用 BP 的 $\log Z_B$ 作率级参照；禁止把该 no-go 外推到有界度图或 ER 2-核。
+- `r2362/doc_update_r2362.py` / `doc_fix_r2362.py` / `doc_finalize_r2362.py` — 一次性文档手术脚本，已执行完毕，按 §6.2 删除（删除清单与回填见 `logs/notes/r2362_doc_scripts_removal.md`）；权威结果与三份快照在 `logs/backups/随机图去环数_r2362_*.md`，禁止重复运行。
+- 口径禁令（§11.6 硬伤①）：以上 $\mathrm{LS}$ 均为 arboreal gas 边集森林 GF 对独立边参照之比，与 §2.1 的 $1$-定向 site–bond 顶点模型／Bethe 自由能相隔根化税；$\beta^\ast$ 空腔读数仅 HEURISTIC 标度，不入证明链；$\mathrm{LS}\le1$ 在该口径下平凡，不得读作 $(U)$ 或 P1a 已闭合。
+- `r2366/bidegree_collapse.py` — R2366-A：顶点/边双分次接口的坍缩定理（$\det(L_u+\mathrm{diag}\,x+uD)$ 的每个单项式 $\deg_u+\deg_x=n$，分量数 $c(F)$ 不可见）、自然双分次载体 $\mathcal T_G(u,y)=\sum_Fu^{\vert F\vert}y^{c(F)}\prod_C\vert C\vert$（$y=1$ 退化为 $\det(I+uL_G)$）、圈族根化税闭式 $\sigma_\infty(w)=\log\frac{1+2w+\sqrt{1+4w}}{2(1+w)}$（$\sup=\log(4/3)$ 于 $w=2$）与两笔税的分离；$9$ 图三恒等式、$4$ 项判别性 control、$\sigma_\infty$ 极值网格；JSON `finiten/r2366_bidegree_collapse.json`。
+- 口径禁令（R2366-A）：禁止再用「$2\times2$／Laplacian 加对角」行列式族承载顶点-边双分次；禁止把 P 扇的「根化税 $o(n)$」外推到圈族或 ER 2-核；税是严格正的显式率，只能以恒等式处理。
+- `r2367/port_algebra.py` — R2367-A：$\mathcal T_G(u,y)=\sum_Fu^{\vert F\vert}y^{c(F)}\prod_C\vert C\vert$ 的秩‑6 非对称端口代数（$y$-延后指数可加；owner 侧标记 $\vert C\vert$、对侧 $\vert C\vert-\#\text{端口}$；单体不可局部化故 $\det$ 口径失配）；$6$ 例 2-和 $+$ 三块链 $+$ $y=1$ 切片对撞 $\det(I+uL)$、$3$ 项判别性 control；JSON `finiten/r2367_port_algebra.json`。
+- `r2368/fan_spectral_tax.py` — R2368-A：P 扇族转移谱 $\chi_M=(2u+y-z)^6$、闭式 $\mathcal T_{\Theta_N}=y(Nu+y)((N+2)u+y)(2u+y)^{N-1}$、口径税每块 $\log\frac{2u+y}{1+2u}\to\log\frac32$（全程不经 BP）；JSON `finiten/r2368_fan_spectral_tax.json`。
+
+### R2369-A 脚本（2026-11-08；T 的行列式坍缩、税账本与两条 no-go）
+
+- `r2369/gates_r2369.py` — R2369-A 主门：$\mathcal T_G(u,y)=\det(yI+uL_G)$ 的 sympy 符号残差 $0$（$7$ 具名图含一条平行边、另 $24$ 张随机图 $n\le8$、$m\le13$）；税账本在 $K_3,P_4,C_4,K_4,\theta_{222},\Theta_4$ 与一多重图上 $\mathrm e^{\text{残差}}-1=0$；判别性 control 拒绝 $\det(uI+yL)$ 与 $\det(yI+uA_G)$；含 $U$-展开纤维矩阵的精确 Fraction PSD 判定与有理见证。JSON `finiten/r2369_tau_identity_tax_psd.json`。
+- `r2369/tau_convention_gate.py` — 口径裁决：$K_3$ 与 $\Theta_N$ 在"含孤立点分量"与"只计被覆盖分量"两口径下的精确值，用以确认 R2368-A(ii) 闭式属前者、R2366-A(iii) 的 $K_3$ 值属后者；不得混用。
+- `r2369/u_gram_psd.py` — $U$-展开纤维矩阵 $\tilde M_{ST}=\frac12[B(v_S,v_T)+B(v_T,v_S)]$ 的构造与精确主子式判定；被 gates 的 G3 复用为 $\vert U\vert=2$ 的负见证来源。
+- `r2369/sandwich_bias_region.py` — $\Delta/Z^2=p_ap_b+p_c-p_e(p_c+p_n)$ 的两侧界（两侧均为恒等式级重排，非新估计）与 $\lbrace p_e\le p_c\rbrace$ 区的显式余量；其中"零集落在偏置区"的候选在无边图等退化实例上失败，仅作诊断留档。JSON `finiten/r2370_sandwich_bias_region.json`。
+
+- `r2369/two_copy_decomp.py` — R2370-A 门：Kahn 间隙分解 $Z_AZ_B-Z_1Z=(Z_AZ_B-C)-R$（$C$ 并集成林、$R$ 环化残余）与 $Z_1Z=C+R$ 的逐系数核对；JSON `finiten/r2370_two_copy_injection.json`。注入引理只覆盖 $t\ge1$，不得外推。
+- `r2369/per_edge_gap.py` — R2371-A 门：$\Phi'(t)=\sum_e\partial_e\Phi(t)$ 的精确核对与逐边非负扫描（$142$ 图/$767$ 边，$t=k/6$ 网格）；JSON `finiten/r2371_per_edge_gap.json`。网格判据不等于符号证明，不得当 `PROVED` 引用。
+- 口径禁令（R2371-A）：逐边判据 $\partial_e\Phi\ge0$ 只在均匀边权定义；终端—终端边须用收缩形 $Z_{u\nsim v}(G)Z_{z\nsim w}(G/uv)\ge Z_1(G)Z(G/uv)$，不得把"收缩后图"的类概率与"原图"的类概率混写。
+
+- `r2369/exchange_map.py` — R2372-A 主门：终端边交换映射 $(F,G)\mapsto(F+h,G-h)$ 的五条约束核验（$466$ 例 $0$ 像违例、$0$ 缺交叉边）与纤维计数（上界 $3$、$291/466$ 例多纤维）；JSON `finiten/r2372_exchange_map.json`。非单射，不得当传输证明引用。
+- `r2369/exchange_rules.py` / `exchange_always.py` / `exchange_always2.py` — R2372-A(iii)(v) 的对照：三档选边规则纤维统计相同（碰撞与规则无关）；"总是交换"变体会破坏像集约束（$84$–$5408$ 例违例，取决于候选集），故 $h$ 必须取在 $u$–$w$ 路径上并避开合并 $u$／$v$ 分量；该变体作废，不得复活。
+
+- `r2369/exchange_leave_z1.py` — R2373-A 门：forced 硬对计数（$3852$，每个合法 $h$ 都使 $F+h\in Z_1$）与"优先离开 $Z_1$"规则的纤维对照（统计不变）；JSON 复用 `finiten/r2372_exchange_map.json`。该脚本同时给出 no-go 见证（$G=\{(0,1),(0,3),(2,3)\}$、$F=\varnothing$），不得删除该实例。
+
+- `r2369/chain_leave_z1b.py` — R2374-A 主门：链搬移传输（自 $w$ 端吞并跨分量边、吞并 $u$／$v$ 分量即停、$e$ 不动）的六条约束逐对核验（$466$ 例零失败零停滞）、像越出 $Z_1$ 的核验与纤维计数（上界 $2$、多纤维 $38/466$）。`chain_leave_z1.py` 为其有缺陷的前版（分量判定写错，$39524$ 次退化回退），已作废，不得引用。
+
+- `r2369/dc_induction.py` — R2376-A 门：四量（$Z_A,A_e,Z_1,Z_e$）删—缩递推一致性、$M_1/M_2/N_1/N_2$ 的逐系数判定与"好边"计数；含最小否例 $G=\{(0,1),(0,2)\}$（$M_1=N_1=-t$、$\mathrm{TE}=t^2$）。该脚本同时给出 $N_2,M_2$ 的 $2159/2129$ 次零失败证据；$N_2$ 未证，不得当定理引用。
+
+- `r2369/absorption.py` — R2378-A 门：删—缩归纳的吸收判据（$\mathrm{TE}(G-f)+tM_1\ge0$ 且 $M_2\ge0$）逐图逐边判定；$484$ 图中 $179$ 图无解，另有分 $n$ 受阻率统计（$21/27\to0/7$）。该判据失败即逐边归纳封口的证据；不得据此宣称 $N_2$ 已证。
+
+### R2391-A 脚本（2026-11-09；跨模型口径转换的折叠恒等式与有限维状态折叠 no-go）
+
+- `r2391/bass_double_graded.py` — 弧 A 主门：$\det(I-uB_G)=(1-u^2)^{m-n}\det(\mathrm{diag}(y_v)+uL_G)$ 与 all-minors 森林和的符号／$2^m$ 枚举／Fraction 有理点四引擎对撞；$16$ 图、$96$ 有理点、$83$ 判别性错解拒绝；$d$-正则图 $u_\ast\rho(B)=1$。JSON `finiten/r2391_bass_double_graded.json`。
+- `r2391/bethe_hessian_bridge.py` — 弧 C：$M_G(u)=u^2H(1/u,G)$ 逐项相等、$\det M_G=u^{2n}\det H(1/u,G)$、双分次环 $\mathbb N[u,y]$ 系数正性；$16$ 图矩阵与行列式残差全 $0$、$96$ 错解拒绝。JSON `finiten/r2391_bethe_hessian_bridge.json`。
+- `r2391/zeta_positive_cert.py` — 弧 D：$\zeta_G=\det(I-uB_G)^{-1}$ 的系数递推 $kc_k=\sum_{j=1}^k\mathrm{tr}(B^j)c_{k-j}$（全 $c_k\ge0$）与三引擎（迹递推／级数求逆／Bass 折叠）；率界 $\frac1n\log\zeta_G\le\frac{2m}{n}\log\frac1{1-u\rho(B)}$。JSON `finiten/r2391_zeta_positive_cert.json`。
+- `r2391/cycle_gauge_nogo.py` — 弧 B：$C_n$ 上 $\tilde Z_{C_n}=\mathrm{tr}(T^n)$ 的三引擎对撞、$D_n(w)=w^n(z_+^n+z_-^n-2)$ 闭式、标量规范 resultant 消元（$\lambda=5,20$ 精确实正根数 $=0$）、障碍多项式 $\lambda^4-5\lambda^3-9\lambda^2-5\lambda-1$。JSON `finiten/r2391_cycle_gauge_nogo.json`。
+- `r2391/fredholm_ls.py` — 弧 E：$-\log\det(I-xC/\lambda_1)=\sum_{k\ge1}x^k\mathrm{LS}_k/k$ 的 $k=1..12$ 逐系数门与 $\det(I-R^n)/\det(I-R)$ 商形态 no-go。JSON `finiten/r2391_fredholm_ls.json`。
+- `r2391/state_folding_nogo.py` — 弧 F（本轮主结论）：有限维状态折叠 $\tilde Z_n=a^n\zeta_{C_n}(u)^{-1}\mathrm{tr}(S^n)$ 的系数质量不变量 $3\ne0$；$27$ 组参数全矛盾、判别性 6/6、退化域 $\mathrm{disc}(q)=\lambda^2(4\lambda^3-20\lambda^2-4\lambda-3)$。JSON `finiten/r2391_state_folding_nogo.json`。
+- 口径禁令（R2391-A，§11.6 硬伤①）：以上六弧全落 arboreal/Ihara 边集口径或 2-正则圈载体，与 §2.1 的 ER-whp 率级 $(U)$（1-定向 site–bond／BP-Bethe）相隔根化税与系综两层口径；$\zeta$ 系数正性组合平凡、双分次正性代入 $y_v(u)$ 后不成立；独立 Review Worker 三值结论为「收窄」，不得读作 $(U)$ 或 P1a 进展。
+
+### R2392-A 脚本（2026-11-09；率级 gauge 桥、相消指数严格化与正确口径广义环塔）
+
+- `r2391/gauge_bridge.py` — 弧 G：$\det(I-uB)=(1-u^2)^{m-n}y^n\det(I+(u/y)L)$（$y=(1-u)(1-(d-1)u)$）的 9 图有限 $n$ 符号门、圈族 $\sigma_\infty=-\log(1-u+u^2)$ 与 R2366-A(iv) 的 6 点高精度对撞、平方形式 $\sup=\log\frac43$。JSON `finiten/r2392_gauge_bridge.json`。
+- `r2391/cancellation_exponent_strict.py` — 弧 H：ER 2-核极限度律 $\mathbb E[D(D-1)]/\mathbb E[D]=c$ 精确恒等式、BLM 全图 $\lambda_1(B)=c+o(1)$ 与 $\gamma_{\rm alg}=\log c+o(1)$ 的 obstruction 严格定标、$n\le32000$ 直接 Hashimoto Perron 根。JSON `finiten/r2392_cancellation_exponent_strict.json`。
+- `r2391/review_response_r2392.py` — 复核响应：$\det(I-uB_G)=\det(I-uB_{C_2(G)})$ 悬挂树不变性（11 图符号门 + 独立 $\mathrm{tr}(B^k)$ 迹引擎），关闭 BLM 到 2-核的移植缺口；退化感知的判别性控制重算。JSON `finiten/r2392_review_response.json`。
+- `r2391/r2393_core.py` / `r2393_ab.py` / `r2393_c.py` — R2392-A(iv)：首次在 §2.1 正确口径（1-定向 site–bond／BP-Bethe）下给 $\tilde Z_{K_4}$、$\tilde Z_{\Theta}$、$Z_B$、$\mathrm{LS}$ 与 $\mathrm{LS}=\sum_\Gamma\langle\prod\epsilon_{ij}\rangle$ 广义环和（$K_4$ 15 环、$\Theta$ 5 环，L1 简单圈层失败、L2 分叉层不可省，$\epsilon$ Gram 秩 2）；3-连通族 $G_k$ 环计数、分叉增殖 $\rho\approx5$、$\tilde Z_{G_k}$ 特征式 $(z-1)^2(z-\lambda-1)^2$ 含 Jordan 块。JSON `finiten/r2393_ab_ztilde_bethe.json`、`r2393_c_loop_tower.json`。`r2393_ab.py` 的 3 项硬编码假控制已按复核意见改为实算，不得回退。
+- 口径禁令（R2392-A，§11.6）：(i)–(iii) 仍为 arboreal/Ihara 口径，禁止把 BLM 谱半径或 $\gamma_{\rm alg}$ 当 $F_F/F_B$ 载体；(iv)(v) 虽入正确口径但仅固定有限图，禁止把 $\mathrm{LS}=\sum_\Gamma W(\Gamma)$ 当率级 $(U)$，禁止把 $\epsilon$ 局部秩 2 当全局 tower 高度，禁止把 Jordan 块读作 R2391-A 质量 no-go 被推翻。三次独立复核三值结论均为「收窄」，P1a 未达成。
+
+### R2394-A 脚本（2026-11-09；单层 Fredholm 载体的 no-go 与分叉层瓶颈定位）
+
+- `r2391/r2394_fredholm_schur.py` — 弧 I：正确 BP-Bethe 口径下构造 BP-gauge 非回溯状态传播算子 $\mathcal W$（有向半边状态空间 $X$，$\mathcal W=\varepsilon_{\rm dir}\beta$），检验 $\mathrm{LS}=\det(I-\mathcal W)$；5 图乘 4 个 $\lambda$ 否证（$K_4$ 差至 $0.4528$、树 $P_4$ 精确相等），$\rho(\mathcal W)<1$ 仍不成立，判别性 control 4/4 拒绝（含首轮实现 bug 修复后重跑）。JSON `finiten/r2394_fredholm_schur.json`。
+- `r2391/r2394_mechanism.py` — 机制定位：$\mathrm{LS}=L_1+L_2$ 逐点精确（20/20 残差 $<10^{-30}$），$\det(I-\mathcal W)\ne L_1$（最大差 $0.176685$），$K_4$ 上 $\det-L_1$ 随 $\lambda$ 由 $0.09772$ 降到 $-0.001168$、$L_2$ 由 $0.02002$ 升到 $0.45164$，大 $\lambda$ 时 $\mathrm{LS}-\det\to L_2$。结论：单层 Fredholm 行列式数的是允许重复边的非回溯闭游走，$L_1$ 数的是边子集简单圈，障碍精确定位为「度 $\ge3$ 分叉层需 exterior／Schur 补对象」。JSON `finiten/r2394_mechanism.json`。
+- 口径禁令（R2394-A，§11.6）：禁止把 $\det(I-\mathcal W)$ 当 $\mathrm{LS}$ 的显号 Fredholm 载体或把「谱隙存在」推断为 $\frac1n\log\mathrm{LS}\le0$；禁止把本 no-go 外推为「所有 $\det(I-\mathcal B)$ 型载体不存在」（2 层 exterior／Grassmann／Schur 补仍开放）；固定有限图结论不构成率级 $(U)$ 进展。本条未启动新上下文 Review Worker，按 §8 标 `COMPUTATIONALLY_VERIFIED`，不升 `PROVED`。
+
+### R2395-A 脚本（2026-11-09；正确口径 LS 的多重线性证书与 exterior 谱 no-go）
+
+- `r2391/r2395_multilinearity_cert.py` — 弧 J 主门：精确有理 gauge（$\beta$ 均匀、$\varepsilon$ 零边际、$\kappa\succeq0$、秩 $\le2$）上 $\mathrm{LS}_G(t)=\sum_\Gamma t^{\vert\Gamma\vert}W(\Gamma)$ 的三引擎对撞、全 $2^m$ 边子集 $720$ 项秩-2 局部矩和、exterior 载体符号残差 0、$\varepsilon_{e_0}\to x\varepsilon_{e_0}$ 的 $\Delta^2_x\mathrm{LS}=0$ 对 $\Delta^2_x\det(I-\mathcal W)\ne0$ 精确证书、森林／含环分类与判别性 control。JSON `finiten/r2395_multilinearity_cert_full.json`，日志 `logs/r2395_full_run.log`。
+- `r2391/r2395_exterior_spectral_nogo.py` — 弧 J 第二引擎：$\Lambda^\bullet(\mathbb C^E)$ 上 $\mathcal U_s(t)$ 单位上三角、$\mathrm{spec}\equiv\{1\}$、带号和即原 $2^m$ 项；符号 $\mathbf c$ 恒等式（$m\le6$）、采样覆盖率与退化配置计数、去幂零／去 Grassmann 符号等判别性 control。JSON `finiten/r2395_exterior_spectral_nogo_full.json`，日志 `logs/r2395_spectral_full_run.log`。
+- 口径禁令（R2395-A，§11.6 复核 `narrow`）：两脚本均为固定有限图（$n\le6$、$m\le9$）的代数证书，状态 `COMPUTATIONALLY_VERIFIED` 加 `GAP`；禁止把「整族 no-go」「queue-(2) 重定位」「rate-level $(U)$ 不能由谱隙给出」当作已证，禁止与 R2351-A 相消指数或 R2392-A(iii) $\gamma_{\rm alg}$ 对接，禁止把 exterior 载体当队首② 的率级 $LS_R$ 对象。
+
+### R2396-A / R2397-A 脚本（2026-11-10；内点平方载体与跨模型口径税）
+
+- `r2396/interior_gram_square.py` — R2396-A：base-factor 模型任意块数内点 Gram 平方恒等式、三引擎对撞、rank-one 构造程序、齐次块率级闭式与判别性 control。复核结论 `narrow`，恒等式逐字为 R2356-A(i)、重排 R2355-A(i)，不推进 P1a。JSON `finiten/r2396_interior_gram_square_full.json`，日志 `logs/r2396_full_run.log`。
+- `r2397/transport_tax.py` — R2397-A：有根生成森林侧 $\mathrm{SF}(A)$ 与 §2.1 site–bond 侧 $M(A)$ 的精确税分解 $\prod_{ex=1}\ell(C)\vert C\vert/2$，全 $2^n$ 子集四引擎、$\lambda$-多项式残差 0、精确紧下界与判别性 control。JSON `finiten/r2397_transport_tax_full.json`，日志 `logs/r2397_full_run.log`。
+- 口径禁令（R2397-A，§11.6）：左侧是 ROOTED 生成森林侧、不是 arboreal gas 边集森林 GF $Z_G(w)$，仍隔根化税 $\sigma_\infty$；右侧是精确 $\tilde Z_G$、Bethe 参照 $Z_B$ 未出现；率级 $\Theta(n)$ 非 $o(n)$ 的推论标 `HEURISTIC` 加 `GAP`，不得读作 $(U)$／$(L)$／P1a 进展；恒等式本身是 Chebotarev–Shamis／all-minors 的已知 specialization（§11.4 E-14）。
+
+### R2398-A 脚本（2026-11-10；根化税有限显号和与双分次接口）
+
+- `r2398/rooting_tax_bigraded.py` — 弧 M 主门：$\mathcal R_G(\alpha)-Z_G=\sum_{k\ge1}\mathcal S_k$（$\mathcal S_k\succeq_{\rm coeff}0$、$\mathcal S_1(1)=wZ'_G$）、顶点／边双分次接口 $\mathcal B_G(\lambda,w)$、独立集多项式编码税、多环残差 $\mathcal C_G\equiv0\iff G$ 伪森林、R2397 税恒等式独立复核、精确率级分解与圈族标度。JSON `finiten/r2398_rooting_tax_bigraded_full.json`，日志 `logs/r2398_full_run.log`。
+- 口径禁令（R2398-A，§11.6）：恒等式属 Chebotarev–Shamis／二项展开的已知 specialization（E-14）；$\mathcal B_G$ 与 $\tilde Z_G$ 不含 Bethe 参照 $Z_B$，Bethe 层 $o(n)$ 相消未被解决；率级 $\sigma_\infty$ 标度仅在圈族 $n\le14$ 展示、标 `HEURISTIC` 加 `GAP`；独立集换算与 $\mathcal C_G$ 分类的全称证明未给，标 `GAP`；不得读作 $(U)$／$(L)$／P1a 进展。
+
+### R2400-A 脚本（2026-11-10；$(U)$ 率级的两条精确局部分解）
+
+- `r2400/local_marginal_chain.py` — 弧 O 主门（参数扫描式合成器已按用户约束废弃）：机制一 $\Xi_{S\cup e}=\Xi_S(1+\mathbb E_{\mu_S}[\varepsilon_e])$ 的 $440$ 个局部步与 telescoping 链；机制二 $(\log\Xi)''=\sum_{e\ne f}Q_{ef}-\sum_e(\mathbb E z_e)^2$ 与积分分解 $\log\mathrm{LS}=\int_0^1(1-u)[\cdots]du$ 的 sympy 符号门、$15$ 个有理点精确对撞、$Q\succeq0$ PSD 门、$192$ 条协方差条目；$145$ 个正局部边际的形式化 no-go 与精确最小见证。JSON `finiten/r2400_local_marginal_chain.json`，日志 `logs/r2400_run.log`。
+- 口径禁令（R2400-A，§11.6）：$q_v=3$ 的精确有理 surrogate gauge 不是真实 BP 不动点、不是 ER 2-核；两条分解不含 Bethe 参照 $Z_B$；$(U)$ 率级归约标 `GAP`，no-go 仅限该 gauge；$637$ 条恒等式仅 $2$ 个独立机制，**未**达到「$100$ 种独立新机制」的字面要求，不得读作该要求已满足或 $(U)$／$(L)$／P1a 有结论。
+
+### R2401-A 脚本（2026-11-10；2-核消去、$\Delta$ 负关联与系数级 no-go）
+
+- `r2401/bridge_factorization.py` — 弧 P：$\Xi_G(u)=\Xi_{C_2(G)}(u)$ 的 2-核精确消去（$10$ 图逐系数零残差、树部分贡献恰 0），桥块与关节点块因子化的两条精确 no-go（barbell $u^9$ 残差、bowtie 四阶矩），判别性 control 全拒。JSON `finiten/r2401_bridge_factorization.json`，日志 `logs/r2401_run.log`。
+- `r2402/delta_negative_correlation.py` — 弧 Q：$\Delta=\sum_e\mathbb E[z_e^2]-\mathrm{Var}(\sum z_e)=-(\log\Xi)''$ 与 $\log\mathrm{LS}=-\int_0^1(1-u)\Delta du$；$11$ 图 $55$ 精确有理点、sympy 符号残差 0、2-核不变性；$40$ 点 $\Delta<0$ 的形式化 no-go。JSON `finiten/r2402_delta_negative_correlation.json`，日志 `logs/r2402_run.log`。
+- `r2403/xi_convexity_cert.py` — 弧 R：$N=\Xi'^2-\Xi\Xi''=\Delta\Xi^2$ 纯多项式载体，与弧 Q 全点逐位对撞；值级 $N<0$ 而系数级含 $29$ 个正项（最小见证 C3 的 $-\frac{14}{125}u+\frac{49}{46875}u^4$），否证系数级显号证书。JSON `finiten/r2403_xi_convexity_cert.json`，日志 `logs/r2403_run.log`。
+- 口径禁令（R2401-A，§11.6）：三弧限固定图与 surrogate gauge，$\Xi_G=\Xi_{C_2}$ 是有限图恒等式、`PROVED` 仅指该恒等式；$(U)$ 率级归约、真实 BP 不动点、ER 2-核 $\Delta$ 符号与 $N$ 一般图系数全部标 `GAP`；系数级 SOS 整族已被本轮 no-go 排除，下一步只能用 $\Xi$ 零点／围道／辐角等值级解析工具，不得把「树部分零贡献」读作 $(U)$ 已证。
+- `r2404/xi_zero_powersum.py` — 弧 S：$\Xi$ 零点倒数幂和 $p_k=\sum_j\zeta_j^{-k}$ 的精确有理 Newton 递推、$\log\mathrm{LS}=-\sum_{k\ge1}p_k/k$、$\Xi'=-\Xi P$ 符号门、$p_k$ 2-核不变与 $p_1=p_2\equiv0$；把 R2351-A 相消指数译为 $\vert p_k\vert$ 衰减率。JSON `finiten/r2404_xi_zero_powersum.json`，日志 `logs/r2404_run.log`。口径禁令：部分和与衰减为 mpmath 展示（`HEURISTIC`），级数收敛、ER 率与一般图零点半径标 `GAP`。
+
+### R2405-A 脚本（2026-11-10；20 实例路线封死与 no-go 稳健性）
+
+- `r2405/gauge_dependence.py` — 弧 T'：$4$ 含环图乘 $5$ 个合法 surrogate BP-gauge 共 $20$ 个精确模型实例；全 $3^n$ 枚举、Fraction 多项式、sympy Sturm；五条定性判据 20/20 稳健（2-核消去、$\Delta(\frac12)<0$、$N$ 含正系数、$(1,2)$ 无实零点、$\mathrm{LS}>1$），$\Delta$／$\mathrm{LS}$ 数值随 surrogate 变。JSON `finiten/r2405_gauge_dependence.json`，日志 `logs/r2405_run.log`。
+- 口径禁令（R2405-A，§11.6）：五条定性判据的模型族稳健性仅 `COMPUTATIONALLY_VERIFIED`（$4$ 图乘 $5$ gauge），不是全称定理；「所有路线封死」仅指当前队列与技术工具箱，不排除 §10.4 内点显号恒等式或真实 BP 不动点唯一性下的率级分析；禁止把单一均匀 gauge 上的「活／死」读数当普适（E-15）；不得由 $\mathrm{LS}$ 数值变化反推定性结论变化；不给 $(U)$／$(L)$／P1a 结论。
+
+### R2406-A 脚本（2026-11-10；P1a 定义域内的双侧显号载体与容斥有限和）
+
+- `r2406/two_signed_carrier.py` — 弧 U：$30$ 个 ER 实例乘 $3$ 个 $\lambda$ 共 $90$ 精确点；$\frac1n\log N_K=\Sigma_n-\mathcal L_n-\mathcal U_n$（两载体显号）的乘积恒等式与分层分解门；共享顶点三角形对的二阶 Bonferroni 独立下界（$31/90$ 点取等即精确有限和）、三阶与 Hunter–Worsley 上界夹逼；判别性 control 与三次方向纠错。JSON `finiten/r2406_two_signed_carrier.json`，日志 `logs/r2406_run.log`。
+- 口径禁令（R2406-A，§11.6）：恒等式属定义级重排，两载体非负属概率事实；$\mathcal L_n$ 独立下界仍缺（GAP-11 未闭合），$n\le16$ 率级读数仅 `HEURISTIC`，$\lambda$ 未覆盖 $e^{\beta^*}$；不得把 $31/90$ 点取等读作 $(L)$ 已证，不得把 Bonferroni 奇数阶或 Hunter–Worsley 当**下界**（E-16）。
+- 口径修正（R2406-A (vii)）：$\mathcal L_n$ 侧亦有独立下界（KK 包络加 $\binom nK$），GAP-11 改判为「两侧下界强度不足以饱和」而非「缺 $\mathcal L_n$ 下界」；组合上界 $\frac1n\log N_K\le\Sigma_n-\mathcal L_n^{\rm lb}-\mathcal U_n^{\rm lb}$ 平均松约 $4.7$ 倍，不得读作 $(L)$ 进展。
+
+### R2407-A 脚本（2026-11-10；层影子测度、双侧载体单标量坍缩与双分次影子接口）
+
+- `r2407/kleitman_shadow_bound.py` — 主门：$\nu_n(j)=\mu_j-\mu_{j+1}\ge0$ 概率向量、$Z=\sum_j\nu_n(j)\sum_{k\le j}\binom nk\lambda^k$、$\mathcal L_n+\mathcal U_n=-\frac1n\log(\nu_n(K)q_{n,K})$、$\mathcal L_n^{\rm Kl}$ 两相位率定理；sympy 符号残差 0、130/130 精确点、26 图双引擎、判别性 control。JSON `finiten/r2407_kleitman_shadow_bound.json`，日志 `logs/r2407_stdout.log`。
+- `r2407/bigraded_shadow_interface.py` — 双分次门：顶点侧 $\Pr_{A\sim\mathrm{Bern}(p)}[G[A]\ \text{pf}]=\sum_j\nu_n(j)B_{n,p}(j)$、边侧 $\mathrm{LS}_G=\sum_j\tilde\eta_jB_{m,q}(j)$；R2369-A(v) 同谱对的 $\nu_n,\tilde\eta$ 精确分离。JSON `finiten/r2407_bigraded_shadow_interface.json`，日志 `logs/r2407_bigraded_stdout.log`。
+- 口径禁令（R2407-A，§11.6）：$\nu_n\ge0$ 是 Kleitman 1966 已知定理的直接应用、恒等式属代数重排；两相位率定理条件于 $K/n\to\kappa$（§2.3 接触仅 `COMPUTATIONALLY_VERIFIED`）；$\theta_{RS},\beta^*,\kappa_q,\lambda=e^{\beta^*}$ 为空腔／标度读数，不入证明链；同谱分离不消 R2366-A 根化税与 R2368-A 口径税，未触及 Bethe 层 $o(n)$ 相消。
+
+### R2408-A 脚本（2026-11-10；众数位置候选率界的形式化否证与退化类）
+
+- `r2407/shadow_mode_bottleneck.py` — 否证门：候选 $\mathcal L_n\ge[H(\kappa)-0.1937-\Delta_{j^*}]^++o(1)$ 的 13 处精确违例、$\Delta_j$ 公式的上相边界（10 个下相负值点）、退化类 $\nu_n=\delta_K$ 的 2 个显式见证；判别性 control 接受 4 条正确结论、拒绝 6 个故意错解。JSON `finiten/r2408_shadow_mode_bottleneck.json`，日志 `logs/r2408_stdout.log`。
+- 口径禁令（R2408-A，§11.6）：否证只在 $n\le16$ 有限 $n$ 精确门上给出，率级版本仍 `OPEN`；有限 $n$ 与率级尺度不相容，不得互相外推；$\Delta_j$ 公式只在 $\lambda\ge\lambda^*$ 有效；退化类 $K=n$ 上 $(L)$ 平凡成立，不得计为 P1a 进展；候选界推导不严格，仅作为被否证对象。
+
+### R2409-A 脚本（2026-11-11；层影子测度的率级变分理论、两相位互补与顶层窗口）
+
+- `r2409/variational_shadow.py` — 主门：$\Pr_p[\text{pf}]=\sum_ke^{-nG_n(k)}$、$\mathcal U_n=\min_kG_n(k)+O(\frac{\log n}{n})$、$\mathcal L_n=G_n(K)-\min_kG_n(k)+O(\frac{\log n}{n})$、两相位精确不等式、$B_{n,p}(j)$ 线性无关秩、KK 上影子传播、边侧变分孪生、顶层窗口 $j_c$ 的 $96/96$ 精确截断恒等式（误差 $\le8.1\times10^{-7}$）；sympy 符号残差 0、Fraction、全 $2^n$／$2^m$ 双引擎、mpmath dps 60、$48$ 个判别性 control。JSON `finiten/r2409_variational_shadow.json`，日志 `logs/r2409_stdout.log`。
+- `r2409/rate_bridge.py` — 率级桥：精确 KL 水平集预测窗口宽度（$n=2\times10^4$ 误差 $\le4.9\times10^{-5}$，线性近似在 $\lambda=20$ 偏差 $0.131$）、同谱对顶点／边侧 $\min F$ 分离、$(m,\vert\mathcal W\vert,K)$ 相同而 $\mathcal U_n$ 跨度 $0.1224$ 的反例族、KK 传播率损失 $0.3485$ 见证、纯归一化密度松弛的极小序列 no-go（$6/6$ 合法见证）。JSON `finiten/r2409_rate_bridge.json`，日志 `logs/r2409_bridge_stdout.log`。
+- 口径禁令（R2409-A，§11.6）：恒等式属代数重排（平凡），增量在变分表示、两相位互补、窗口收窄与三条 no-go；率级陈述条件于 $K/n\to\kappa$（§2.3 接触仅 `COMPUTATIONALLY_VERIFIED`）；线性窗口近似只在 $\lambda\to\infty$ 渐近有效；松弛见证未声称图可实现，不得读作 $(L)$ 为假；物理点定标用 $\kappa_q,\beta^*$ 空腔读数标 `HEURISTIC`，不入证明链；有限图 no-go 的率级版本 `OPEN`；未触及 Bethe 层 $o(n)$ 相消，$(U)$／$(L)$／P1a 未达成。
+
+### R2410-A 脚本（2026-11-11；Möbius–Abel 显号判据与二阶 Janson no-go）
+
+- `r2410/mobius_structure.py` — 主门：$\mu_K=\sum_jc_j\pi_j=\sum_jC_j(\pi_j-\pi_{j+1})$ 的 $36/36$ 精确零残差、$c_0=1$、$C_n=0$、$7/36$ 实例 $C_j\ge0$ 且全部 $\mu_K\ge1-\kappa$、$29/36$ 出现负 $C_j$；判别性 control 接受 1 正确解拒绝 7 故意错解。JSON `finiten/r2410_mobius_structure.json`，日志 `logs/r2410_mobius_stdout.log`。
+- `r2410/janson_top_layer.py` — 二阶图依赖约束门：$23/23$ Janson 指数不等式成立、$5/23$ 正率级、最大 $0.0759$、$0/23$ 达到 $H(\kappa)$、$18/23$ 二阶 Bonferroni 平凡；退化类 $K=n$ 与 $K<\vert S_{\min}\vert$ 显式见证。JSON `finiten/r2410_janson_top_layer.json`，日志 `logs/r2410_stdout.log`。
+- 口径修正（R2410-A，§11.2）：`r2409/rate_bridge.py` 的 `minimal_witnesses` 由 $e(S)=\vert S\vert+1$ 改为「连通、非 pf、删任一顶点后 pf」并用逐分量 $e_C\le\vert C\vert$ 判定，纳入 $K_4$-型环秩 $3$ 见证；R2409-A(xii) 反例族读数 $0.1224\to0.0932$、$1530\to105$ 图，已撤回。
+- 口径禁令（R2410-A，§11.6）：恒等式属代数重排（平凡），增量在相消必要条件与坐标级二难；$(L)\Rightarrow\exists C_j<0$ 是有限图全称定理但与 ER whp 的连接条件于 $K/n\to\kappa$；二难只在 $\mathcal W$-Möbius 坐标内成立，换坐标后未排除显号载体；Janson 对均匀 $K$-子集的全称适用性未证、率级版本 `OPEN`；未触及 Bethe 层 $o(n)$ 相消，$(U)$／$(L)$／P1a 未达成。
+- `r2410/abel_symbolic_cert.py` — R2410-A(ii)(iv)(v) 的纯代数机器可检证书：sympy 对 $m=2..8$ 给 Möbius–Abel 符号残差 0 与 $C_m=0$，三个精确有理见证（定理 A：$c=(1,0,-1)$、$C=(1,1,0)\succeq0$、$\mu_K=1\ge1-\kappa$；定理 B：$c=(1,-2,1)$、$C_1=-1$、$\mu_K=0$；逆命题反例：同 $c$ 配 $\pi=(1,\frac12,\frac12)$ 给 $\mu_K=\frac12\ge1-\kappa$ 而 $C_1<0$），判别性 control 接受 1 正确解拒绝 6 故意错解；不依赖任何图或空腔输入。JSON `finiten/r2410_abel_symbolic_cert.json`，日志 `logs/r2410_abel_stdout.log`。
+
+### R2412-A 脚本（2026-11-13；零温 Möbius 因式分解、跨模型冻结因子消去与零-free 域 no-go）
+
+- `r2412/zero_temp_mobius.py` — 主门：$M_H(w)=(1-w)^{E_0}Q(w)$ 精确因式分解与阶恰性、$N_K=(-1)^{E_0+1}\sum_jC_j\binom{j}{E_0-1}$ 顶层有限和、$\tilde Z_G/I_H=\tilde Q/Q$ 跨模型税消去、$\frac1n\log N_K=-\frac1n\sum_\ell\log\vert z_\ell\vert$ 与 $\min_\ell\vert z_\ell\vert\le\kappa$ 的零-free no-go、Bernstein 平凡性自证；1130 图全 $2^n$ 双引擎、sympy 140 图符号残差 0、Fraction 精确、21 项判据 1130/1130、判别性 control 接受 5 正确解拒绝 10 故意错解。JSON `finiten/r2412_zero_temp_mobius_full.json`，日志 `logs/r2412_zero_temp_mobius_full.log` 与 `logs/r2412_stdout.log`。
+- 口径禁令（R2412-A，§11.6）：因式分解属定义级重排，增量在精确有限和、跨模型税、fidelity 修正与 no-go；(ii)(iv) 率级外延条件于 $K/n\to\kappa$；$\tilde Q/Q$ 不含 $Z_B$，Bethe 层 $o(n)$ 相消未证；(v) 只排除零点模下界型论证；门为 $n\le8$，$n\le66$ 剖面未做；空腔读数与浮点残差不入证明链；未证 $(U)$／$(L)$／P1a。
+
+### R2413-A 脚本（2026-11-13；精确二项矩层级、零温支撑定位与低阶靶心否定）
+
+- `r2413/zero_temp_support.py` — 主门：$\pi_j-\pi_{j+1}=\binom{n-1-j}{E_0-1}/\binom n{E_0}$ 反射权重、双核恒等式与反对称矩约束、$\sum_jC_j\binom jr\equiv0$（$0\le r\le E_0-2$）与首个非零矩、$N_K$ 仅依赖 $j\ge E_0-1$ 的尾段、$E_0$ 偶 $\Rightarrow\exists C_j<0$ 无条件定理、$\gamma_n$ 率级展示；1130 图有效域 452 例、Fraction 精确、独立重累积引擎、sympy Pascal 符号残差 0、11 项判据 452/452、判别性 control 接受 6 正确解拒绝 11 故意错解。JSON `finiten/r2413_zero_temp_support_full.json`（源 `r2412_zero_temp_mobius_full.json`），日志 `logs/r2413_zero_temp_support_full.log` 与 `logs/r2413_stdout.log`。
+- 口径禁令（R2413-A，§11.6）：恒等式属代数重排，增量在首个非零矩识别、策略级 no-go 与奇偶定理；率级分离条件于 $K/n\to\kappa$ 与 $s_{\min}=o(n)$，$n\le8$ 门不验证 $\Theta(n)$ 分离；$\gamma_n$ 仅 `HEURISTIC`，不与 $\log c$ 等同；否定对象是低阶形状的靶心地位而非低阶 $c_i$ 对尾段 $C_j$ 的贡献；未触及 Bethe 层 $o(n)$ 相消，未证 $(U)$／$(L)$／P1a。
+
+### R2414-A 脚本（2026-11-13；精确二项反演、矩层级信息量否定与 $Q^\ast$ 反射对象）
+
+- `r2414/inversion_nogo.py` — 主门：$M_H(x)=\sum_{k\le K}N_kx^k(1-x)^{n-k}$、$c_j$／$C_j$ 显式反演与逆变换、任意整数组上 $(1-x)^{E_0}\mid M_H$ 自动整除与消失矩、$Q^\ast(x)=\sum_kN_k(x-1)^{K-k}$、$F_S=(-1)^{E_0-1}(1-x)^{E_0-1}[Q^\ast-Q]$ 与 $E_0$ 阶零点、$(Q^\ast-Q)'(1)=2N_{K-1}-KN_K$；1130 图／非退化 340 例双引擎、Fraction／整系数、sympy 符号余数 0、11 项判据 340/340、判别性 control 接受 5 正确解拒绝 10 故意错解。JSON `finiten/r2414_inversion_nogo_full.json`，日志 `logs/r2414_inversion_nogo_full.log` 与 `logs/r2414_stdout.log`。
+- 口径禁令（R2414-A，§11.6）：恒等式属代数重排，增量只在 info-no-go 与 fidelity 收窄；任意整数组非图可实现，no-go 仅排除「矩层级加纯约束」方法族；$\bar g_{K-1}$ 与空腔读数比较属标度；门为 $n\le8$ 且任意组仅 3 组，全称性来自符号论证；未触及 Bethe 层 $o(n)$ 相消，未证 $(U)$／$(L)$／P1a。
+
+### R2415-A 脚本（2026-11-14；跨模型载体平凡性审计、谱—森林恒等式、Mahler–Jensen 与零点坐标反例族）
+
+- `r2415/bigraded_crossmodel.py` — 双分次 arboreal 森林计数 $\mathcal N_G(j,s)$ 与 $I_H$ 的判别：2245 图全 $2^m$ 森林双引擎、$(n,\mathcal N_G)$ 分组 170 组 0 组多 $I_H$。JSON `finiten/r2415_bigraded_crossmodel_full.json`，日志 `logs/r2415_stdout.log`。
+- `r2416/cauchy_binet_spectral.py` — $\sum_A\lambda^{\vert A\vert}\det(\epsilon I+L_G[A])=\det(I+\lambda(\epsilon I+L_G))$ 与 all-minors 展开、谱—计数缺口；80 图 sympy 残差 0。JSON `finiten/r2416_cauchy_binet_spectral_forest.json`。
+- `r2417/crossmodel_audit.py` — 平凡性审计：networkx 精确同构 1638 图／145 组 0 组多同构类；缺口渐近 $\lambda^{E_0-1}\prod\mu_j/N_K$；9 例符号验证。JSON `finiten/r2417_crossmodel_audit_full.json`。
+- `r2418/mahler_jensen.py` — $\log N_K=J-S_-$（Jensen 加 Vieta），双引擎（零点模和／无根 FFT 单位圆 Riemann 和，剥离 $(1+z)^t$）30/30 一致。JSON `finiten/r2418_mahler_jensen_full.json`。
+- `r2419/zero_witness_family.py` — 显式族 $(1+z/a)(1+z/b)^{K-1}$：满足全部恒等式加正系数加实根加密度约束，$\frac1n\log N_K$ 在 30 精确有理点可调（$[-3.608,0.177]$）；sympy 残差 0。JSON `finiten/r2419_zero_witness_family.json`。
+- 口径禁令（R2415-A，§11.6）：恒等式属定义级重排；同构完全性仅 $n\le6$ 有限门；显式族非图可实现，属松弛 no-go，不得读作 $(L)$ 反例；浮点读数仅 `HEURISTIC` 定标；未触及 Kahn／$(L)$ 不可约核与 Bethe 层 $o(n)$ 相消；未证 $(U)$／$(L)$／P1a。
+
+### R2420-A 脚本（2026-11-14；零点倒数平方和恒等式、低阶幂和刚性、实根族 no-go）
+
+- `r2416/zero_point_square_sum.py` — 主门：$\sum_\ell(y_\ell+1)^2=-E_0$、边侧孪生 $\sum_\ell(Y_\ell+1)^2=-r(G)$、$p_r(y)=(-1)^rn$ 对 $r\le L$、$p_r(w)=(-1)^{r+1}E_0$、$e_k(w)=\binom{E_0+k-1}k$ 对 $k\le L$、$N_K=\binom{E_0+L}L+\sum_{k>L}e_k(w)$、显式族 $N_2$ 缺口 $D$ 的闭式 $\min D=nE_0/(2K)$ 与等根紧性；sympy 十三项符号残差 0、2309 图全 $2^n$ 双引擎、Fraction 140+96 点、全 $2^m$ 边子集 500 图、判别性 control 11/11。JSON `finiten/r2416_zero_point_square_sum.json`，日志 `logs/r2416_stdout.log` 与 `logs/r2416_zero_point_square_sum.log`。
+- `r2416/imaginary_energy_probe.py` — 补充门：$\sum b_\ell^2\ge nE_0/K$ 的 mpmath dps 60 加 numpy.roots 加 sympy nroots 三引擎筛查，13 具名图 13/13；显式实根族 3 个 $(n,K)$ 点全部被拒绝。JSON `finiten/r2416_imaginary_energy.json`，日志 `logs/r2416_imag_stdout.log` 与 `logs/r2416_imaginary_energy.log`。
+- 口径禁令（R2420-A，§11.6）：恒等式属 Newton–Girard 定义级重排，优先权让出；实根 no-go 只排除全实根族且限有限简单图；率级陈述条件于 $K/n\to\kappa$ 与 $s_{\min}=\Theta(\log_\kappa n)$；$k>L$ 尾部无显号证书，$(L)$ 未证；$r-E_0$ 与跨模型税的对应是构造性对照、不算精确税恒等式；未证 $(U)$／$(L)$／P1a。
+
+### R2421-A 脚本（2026-11-15；共轭复根族 no-go、R2408-A(iii) 否证与整数性隔离）
+
+- `r2421/conjugate_family.py` — 主门：$N_1=n,N_2=\binom n2,N_3=\binom n3$ 三约束消元为三次式、37 点共轭复根族全部满足低阶恒等式加非实根加密度约束而 $\frac1n\log N_K\in[0.167,0.483]$；构造性主动错解 48 次扰动、判别性 control 9/9。JSON `finiten/r2421_conjugate_family.json`，日志 `logs/r2421_stdout.log` 与 `logs/r2421_conjugate_family.log`。
+- `r2421/rate_and_integrality.py` — 率级外推至 $n=2560$ 与 Aitken $\Delta^2$ 给 $\Lambda(0.6/0.7/0.8/0.9)=0.408/0.343/0.254/0.140$、整数性缺口（$N_4\notin\mathbb Z$）、已证恒等式清单 13 项逐条核对。JSON `finiten/r2421_rate_integrality.json`，日志 `logs/r2421c_stdout.log` 与 `logs/r2421_rate_integrality.log`。
+- `r2421/degenerate_counterexample.py` — 真图反例否证 R2408-A(iii)：完全图 $K_t$（$t=4..12$）给 $\nu_n=\delta_3$ 但 $K=3<t$、$N_K=\binom t3$，3252 个 needle 图给 $N_K=1$ 且 $K<n$；正确刻画 $\nu_n=\delta_K\iff\mu_K=1\iff N_K=\binom nK$；全 $2^n$ 普查 33856 图（另存 `finiten/r2421_smin_equivalence.json`）。日志 `logs/r2421b_stdout.log` 与 `logs/r2421_degenerate_counterexample.log`。
+- 口径禁令（R2421-A，§11.6）：共轭族非图可实现，属松弛 no-go，不得读作 $(L)$ 反例；$\Lambda(\kappa)$ 是 `COMPUTATIONALLY_VERIFIED` 外推、非解析定理；$K_t$ 的 $\kappa\to0$ 与 P1a 的 $\kappa\to\kappa_q$ 是不同极限，禁止迁移；整数性隔离是排除法结论、未给充分性证书；未证 $(U)$／$(L)$／P1a。
+
+### R2422-A 脚本（2026-11-15；谱—pf 跨模型税的精确 Bernstein 有限和）
+
+- `r2422/bernstein_tax_identity.py` — 主门：$\frac{\det(I+\lambda L_G)}{I_H(\lambda)}=(1+\lambda)^{E_0}\frac{\hat Q(p)}{Q(p)}$（$p=\frac{\lambda}{1+\lambda}$），$\hat Q$ 系数为 all-minors 主子式 $\tau_k$（全 $2^m$ 边子集引擎加 sympy $\det(I+wL)$ 独立对撞）；14 具名图乘 7 个有理 $\lambda$ 共 98 精确 Fraction 点零残差；渐近 $\lambda\to\infty$ 收敛到 $\prod_{j\ge2}\mu_j/N_K$ 10/10；$n$ 次 Bernstein 升次后 $\hat Q-Q$ 逐系数非负 0/14（系数级证书判死）；圈族 $\frac1L\log(\hat Q/Q)\to\log\frac{3+\sqrt5}{4}=0.269276469559261586$ 与 R2366-A(iv) 逐位命中（$L\le3200$，误差 $1.72\times10^{-40}$）；判别性 control 10/10。JSON `finiten/r2422_bernstein_tax.json`，日志 `logs/r2422_stdout.log` 与 `logs/r2422_bernstein_tax.log`。
+- 口径禁令（R2422-A，§11.6）：主恒等式属变量替换加 Bernstein 变换的定义级重排，增量在渐近 $\to$ 精确、$\tau_k$ 口径识别、系数级 no-go 与闭合式；$\tau_k$ 不是无根森林 $I_k$（R2000-A）；圈族 $E_0=0$、$Q\equiv1$，$\log\frac{3+\sqrt5}{4}$ 不得外推为一般图税；$Z_B$ 未出现，$\sigma_B$ 未闭合；未证 $(U)$／$(L)$／P1a。
+
+
+### R2423-A 脚本（2026-11-15；分层横截复形同调、首个负号的 0 维承载与三条 no-go）
+
+- `r2423/crosscut_homology.py` — 主门：$C_j=-\tilde\chi(\Delta_j)$、$c_j=\sum_{\vert S\vert=j}\mu_L(\hat0,S)$、$\mu_L(\hat0,S)=\tilde\chi(\Gamma_S)$、全局 $\mu_{L^+}(\hat0,\hat1)\equiv0$；sympy 符号残差 0、Fraction、全 $2^m$ 枚举对并半格 Möbius、$\mathbb Q$ 边界矩阵秩。JSON `finiten/r2423_crosscut_homology.json`。
+- `r2423/crosscut_gate.py` — 独立复核与判别性 control：sympy `Matrix.rank` 独立 Betti、相对同调层、11 项 control（含 2 项同源 mutation）、三条 no-go 显式见证。JSON `finiten/r2423_crosscut_gate.json`。
+- 口径禁令（R2423-A，§11.6）：$C_j=-\tilde\chi(\Delta_j)$ 与全局 $\mu\equiv0$ 属定义级重排；Rota／Hall／Greene／Babson–Hersh 为库外先例格式、优先权让出（E-28）；三条 no-go 只排除所列具体路线；率级陈述条件于 $K/n\to\kappa$；未证 $(U)$／$(L)$／P1a。
+
+### R2424-A 脚本（2026-11-15；规范离散 Morse 匹配、临界胞腔有限显号和与率级必要条件）
+
+- `r2424/morse_critical.py` — 主门：按见证掩码全序的初等坍缩匹配、$C_j=N_{\rm even}-N_{\rm odd}$、Morse 界 $\sum_k\tilde\beta_k\le\#\mathrm{Crit}$、Forman 有向图无环检验、率定位引理接 $\max_j\#\mathrm{Crit}\ge e^{n\varphi(j_0/n)-O(\log n)}$；三条 no-go 精确见证与 8 项判别性 control。JSON `finiten/r2424_morse_critical.json`。
+- 口径禁令（R2424-A，§11.6）：有限显号和与 $\vert C_j\vert\le\#\mathrm{Crit}$ 属 Forman 定理加 Euler 交错的定义级重排；$0.7076$ 压缩比是 $n\le7$ 有限门 `HEURISTIC`；率级必要条件条件于 $(L)$ 与接触、不得循环读作 $(L)$ 已证或已否；三条 no-go 只排除具体对合／锥点／规范匹配族；未证 $(U)$／$(L)$／P1a。
+
+
+### R2425-A 脚本（2026-11-15；Abel 全支撑、非负载体率级 no-go 与退化类口径）
+
+- `r2425/rate_nogo.py` — 主门：$w_j=\pi_j-\pi_{j+1}=\binom{n-1-j}{E_0-1}/\binom nK$ 的完整支撑 $j=0..n-1$（$w_K=\binom nK^{-1}>0$）、$\mu_K=\sum_jC_jw_j$、$\sum_jA_jw_j\ge1-\kappa$ 非负载体 no-go、$104$ 例 $\mu_K=1$ 退化类单列、sympy 符号残差 0 与 12 项判别性 control。JSON `finiten/r2425_rate_nogo.json`。
+- 口径禁令（R2425-A，§11.6）：$\mu_K\le\sum_jA_jw_j$ 是三角不等式（平凡）；no-go 只排除非负载体绝对值上界形态；率级陈述条件于 $K/n\to\kappa$；截断 $j<K$ 的 Abel 求和已由 D-375 判死；未证 $(U)$／$(L)$／P1a。
+
+### R2426-A 脚本（2026-11-15；二项核率对偶与相消深度）
+
+- `r2426/rate_duality.py` — 主门：$L(\alpha)+\Phi(\alpha)\equiv0$（导数互为相反数、初值 0）、$\frac1n\log\pi_{\alpha n}=-\varphi(\alpha)$、$\frac1n\log w_{\alpha n}=-\varphi(\alpha)+O(\frac{\log n}{n})$、$\varphi(\kappa)=H(\kappa)$；mpmath dps 50 的 loggamma 在 $n\le10^4$ 的 36 点 Stirling 误差、精确 Fraction 的 $522$ 记录 Abel／$T_n$ 门、10 项判别性 control。JSON `finiten/r2426_rate_duality.json`。
+- 口径禁令（R2426-A，§11.6）：率恒等式属 Stirling 加二元熵的定义级重排；大 $n$ 点是解析 Stirling 而非 ER 抽样；$n\le7$ 相消比仅 `HEURISTIC`；单侧率估计 no-go 只排除只控 $\max\vert C_j\vert$ 或只控 $\max w_j$；未证 $(U)$／$(L)$／P1a。
+
+### R2427-A 脚本（2026-11-15；二项反演逐层零和与主次靶重估）
+
+- `r2427/binomial_layer.py` — 主门：$\Sigma_k=\binom{n-k}{K-k}(1-1)^{K-k}=\delta_{k,K}$、$\mu_K=\frac1{\binom nK}\sum_kN_k\Sigma_k=\frac{N_K}{\binom nK}$、每个 $k<K$ 层贡献精确为 0、跨层双侧配对为坐标伪影的形式化 no-go；sympy 因子残差 0、$54$ 个 $(n,K)$ 精确枚举、$522$ 记录四引擎、显式见证 $[4,-12,12,-4]$。JSON `finiten/r2427_binomial_layer.json`。
+- 口径禁令（R2427-A，§11.6）：$\Sigma_k=\delta_{k,K}$ 是 $(1-1)^m$ 定义级恒等式，$\mu_K=N_K/\binom nK$ 是定义重述；no-go 只排除跨层双侧配对，不排除 $N_k$ 坐标内新证书或跨模型载体；不得由门全绿或定义重述循环读出 $(L)$ 已证；R2423–R2426 只降级为诊断工具、未被推翻；未证 $(U)$／$(L)$／P1a。
+### R2428-A 脚本（2026-11-16；$h$-向量刚性、符号结构与载体角色）
+
+- `r2428/rigid_power_sums.py` — 主门：$h_j=\binom{E_0+j-1}{j}$（$j<s_{\min}$）、$h_{s_{\min}}=\binom{E_0+s_{\min}-1}{s_{\min}}-w_{s_{\min}}$、$N_K$ 内点分解、24 点松弛族形式化 no-go、跨模型税 $[w^1]\hat Q/Q=2m-2n+K$；sympy $s=3..9$ 残差 0、20 非退化图四引擎对撞、9 错解各 14 例拒。JSON `finiten/r2428_rigid_power_sums.json`。
+- `r2428/hvector_sign.py` — 伪森林单纯复形的 $h$-向量符号普查：52 实例 38 例含负分量、变号次数可达 3、ULC 51/52 但含负时平凡。JSON `finiten/r2428_hvector_sign.json`。
+- `r2428/carrier_roles.py` — 双侧载体角色精确判定：54 精确有理点上 $\Sigma_n-\mathcal L_n-\mathcal U_n=\frac1n\log N_K$ 残差 $\le10^{-60}$，$\lambda=10^{19}$ 上 $\mathcal L_n\equiv0$、义务全在 $\mathcal U_n$。JSON `finiten/r2428_carrier_roles.json`。
+- 口径禁令（R2428-A，§11.6）：恒等式属二项反演投影、不提供独立杠杆；$h$-向量非负性与单负块两条路线已否证；GAP-11 义务定位已修正为 $\mathcal U_n$ 饱和；空腔 $\beta^\ast$ 不入链；未证 $(U)$／$(L)$／P1a。
+### R2429-A 脚本（2026-11-16；正温 pf 配分函数次可加证书与插值方向）
+
+- `r2429/subadditive_cert.py` — 主门：逐系数 $d_j\ge0$ 的显号证书（51 划分实例、三引擎对撞、7 错解拒绝）、$\lambda\in\{1,2,10,10^6\}$ 精确 Fraction 值级次可加、固定 $n=6,M=6$ 跨边 $t=0..6$ 的 $\mathbb E\log I_G$ U 型否证。JSON `finiten/r2429_subadditive_cert.json`。
+- 口径禁令（R2429-A，§11.6）：$I_G\le(1+\lambda)^n$ 是 $\Pr[\mathrm{pf}]\le1$ 的平凡事实，逐系数定号与 $d_j$ 组合计数才是增量；U 型读数只在 $n=6$ 成立、不得外推或读作 BGT 整族判死；F11 仅修正判死理由、零温 EXCLUDED 结论不变；P1b 路线是 CONDITIONAL（GAP-99），pf 配分函数无局部因子乘积是移植关键障碍；E-31 标 VERIFIED、E-32 标 UNVERIFIED 且原文排除 ER；未证 $(U)$／$(L)$／P1a。
+### R2430-A 脚本（2026-11-17；极小非 pf 见证完全分类、精确标号普查与 $s_{\min}$ 锐下界）
+
+- `r2430/witness_class.py` — 主门：$\mathcal W=\mathrm{Theta}\cup\mathrm{Dumbbell}\cup\mathrm{Figure8}\cup\{K_4\}$ 的完全分类、$\delta(W)\ge r$、$r\in\{2,3\}$；$n\le6$ 全标号连通图穷举 1082 见证（theta 796／figure8 195／dumbbell 90／$K_4$ 1），并查集分量判定与 2-核剥叶双引擎对撞，4 错解拒绝。JSON `finiten/r2430_witness_class.json`。
+- `r2430/witness_census.py` — 精确标号普查闭式（theta $\ell!/(2\prod\mathrm{mult}!)$、figure8／dumbbell $\ell!/4$ 或 $\ell!/8$、$K_4$ 仅 $\ell=4$）与诱导一阶矩；三引擎（暴力边集 $\ell=4..7$、路装配构造 $\ell=4..6$、闭式 $\ell=4..8$）逐族零失配，$L_2=6,85,990,11340,134400$；mpmath dps 60 阈值定位与 Markov 下界表。JSON `finiten/r2430_witness_census.json`。
+- `r2430/smin_calibration.py` — 口径分离：$\min\{\vert B\vert:e(B)>\vert B\vert\}=s_{\min}$ 在 34336 图零失配，但两族一阶矩比值 $2.5671/6.9567/19.8204/58.6832$（$n=48,c=3,\ell=5..8$，精确 Fraction）；$L_2(\ell)\le\ell!\ell^2$ 与 $\sum_{\ell\le L}\mathbb E[W_\ell]\le cL^3n^{-\varepsilon}$ 在 $c=3,4,6,10$ 乘 $n=10^4..10^{12}$ 乘 $\varepsilon=0.1,0.2,0.3$ 全部成立。JSON `finiten/r2430_smin_calibration.json`。
+- 口径禁令（R2430-A，§11.6）：分类与最小度引理属初等图论，增量须表述为「pf 见证口径下的完全分类加精确普查加锐下界」；$\ell\ge8$ 未跑独立暴力；whp $s_{\min}\ge(1-o(1))\log_c n$ 严格；上界由 R2431-A 的两矩补上（GAP-100 已闭），本条只保留下界与普查；下界方向对 R2428-A(v) 前缀上界无用；R2189-A 的 $s_0$ 只是 $s_{\min}$ 的下界；未证 $(U)$／$(L)$／P1a。
+### R2434-A 脚本（2026-11-21；顶层有根税与可能性空间坍缩）
+
+- `r2434/rooting_tax_top.py` — R2434-A 顶层有根税定标：全 $2^n$ 子集向量化 $e(A)$ 加子集极大 zeta 判 pf，$R_K=\sum_{\mathcal A_K}\prod_C\vert C\vert$；14 实例（$n=16..24$、$c=2,3,4$）给 $\frac1n\log(R_K/N_K)=0.130$–$0.195$ 且不随 $n$ 衰减。JSON `finiten/r2434_rooting_tax_top.json`。
+
+### R2431-A 脚本（2026-11-21；$s_{\min}$ 上界、$(L)$ 瓶颈前移与极小见证引理）
+
+- `r2431/smin_upper.py` — 全局两矩门：$g$-圈计数均值 $(n)_g p^g/(2g)$、条件化完成数 $\mathbb E X_\alpha=g(g-1)(n-g)_{m-1}p^m$、有完成的图比例、抽路径后并集精确 $s_{\min}\le g+m-1$；$n\in\{400,900,2000,4000\}$ 乘 $c\in\{2,3,4\}$ 共 12 点。JSON `finiten/r2431_smin_upper.json`。
+- `r2431/path_lemma.py` — 载荷引理单点门（判别性）：固定植入 $g$-圈与固定端点对，$\mathbb E N$ 解析式比值 $0.92$–$1.19$；过散常数 $\mathbb E N^2/(\mathbb E N)^2$ 收敛到 $(c/(c-1))^2$（实测 $c=3$ 为 $2.09/2.19/2.26$、$c=4$ 为 $1.77/1.89$、$c=2$ 为 $3.79/4.60$），否证"per-pair 集中"。JSON `finiten/r2431_path_lemma.json`。
+- `r2431/smin_exact.py` — 精确 $s_{\min}=\min\{\vert B\vert:e(B)>\vert B\vert\}$（剪枝 $\delta_B\ge2$）与 $\lceil1.5\log_c n\rceil+2\log_c\log n+1$ 的有限 $n$ 对照；$n=12..36$、$c=2,3,4$ 各 8 seed，唯一越界 $n=12,c=3$（机制前提失效，登记非反例）。JSON `finiten/r2431_smin_exact.json`。
+- `r2431/hvector_prefix.py` — $h$-公式门：$j<s_{\min}$ 时 $h_j=\binom{E_0+j-1}j$、$h_{s_{\min}}=\binom{E_0+s_{\min}-1}{s_{\min}}-w_{s_{\min}}$，$n\le12$ 的 30 个非退化实例零违例。JSON `finiten/r2431_hvector_prefix.json`。
+- `r2431/bernstein_identity.py` — R2432-A 落阶恒等式门：$\sum_j(j)_mh_j=\frac{K!}{(K-m)!}(\Delta^m\hat N)_{K-m}$（$m=1..4$，21 实例零违例），$m=1$ 即 $\sum_jjh_j=KN_K-N_{K-1}$。JSON `finiten/r2431_bernstein_identity.json`。
+- 口径禁令（R2431-A，§11.6）：(ii) 是初等图论记账、族分类沿用 R2430-A；(iii) 的两矩是标准方法，新内容在"$\mathbb E Z\to\infty$ 吸收同圈常数过散"（per-pair 与 per-cycle 完成概率只到 $1/C_c$，**不**趋于 1）；(v) 的有限 $n$ 读数不构成渐近证据；(vii) 的 $e^{O((\log n)^2)}$ 界不足以判 $(L)$；未证 $(U)$／$(L)$／P1a。
+
+### R2462-A 脚本（2026-11-25；桶级 tau 的规范后缀单射与库外九篇迁移判决）
+
+- `r2462/suffix_injection.py` — 桶级分裂枚举与类判定（有序分裂按多重度分配去重）、Phi 与 tau=2(A-B) 恒等式、w-侧规范后缀映射；n<=4 全 mult<=2 穷举，landing 与碰撞统计。JSON `r2462/r2462_suffix_injection.json`。
+- `r2462/wside_extended.py` — 主门：n<=6、mult<=2、m<=10、全部 u<w 三元组共 41442 记录、138676 个 B* 对；w-侧有效 133217、blocked 5459、landing 违例 0、碰撞 0；tau>=0 全域零违例。JSON `r2462/r2462_wside_extended.json`。
+- `r2462/two_sided_rule.py` — 对称化 no-go：w-侧加镜像 v-侧后 217 记录出现碰撞（最大纤维 74），另 1319 例 v-侧 badland（合并 U 与 V），证明两侧朴素并置不保单射。JSON `r2462/r2462_two_sided.json`。
+- `r2462/suffix_injection_large.py` — 早期扩展门（n<=6 命名图与随机 mult），与主门同结论。JSON `r2462/r2462_suffix_injection_large.json`。
+- 口径禁令（R2462-A，§11.6）：(x) 的纸面部分只到 PROOF_CANDIDATE（F' 森林、u!~v、v!~w、cl(F')!=n 逐条可查）；(xii) 的零碰撞是有限门事实，单射的纸面重构引理未证；blocked 3.94% 的第二规则未给；n<=6 与 mult<=2 不得外推；库外九篇数学结论全部 UNVERIFIED，只迁移 certificate/verification 格式，不入证明链、不写判死清单；未证 K／(L)／P1a。
+
+### R2463-A 脚本（2026-11-26；终端投影格 no-go 与库外六篇迁移判决）
+
+- `r2463/terminal_projection_no_go.py` — 反例门：五元终端划分格 {n,a,b,c,e} 上 cl(F) vee cl(G)=e 不成立；n<=4、mult<=2 的 4008 个 (alpha,终端) 记录中 576 个 join 违例，最小见证 K_{1,3}（中心 0，终端 1,2,3，F={03}，G={01,02}：cl(F)=n、cl(G)=a、join=a）。原因：终端投影遗忘共享非终端顶点。
+- `r2464/r2464_bucket_gate.py` — 主门：桶级后缀映射单射性（定理 A）、阻塞两型、七族规则碰撞 no-go、纯移动 no-go（定理 B）。n<=5 全域 402618 桶：后缀映射有效 107787、碰撞 0、落点违例 0；阻塞 11328（repW 11028、repN 300）；FG／BG／EX 各 780 碰撞、LERW／firstW／SP-bfslex／SP-dfslex 各 480；游走简单路邻接 210 桶无饱和匹配、420 阻塞源候选全落 Im(sigma)；见证 5 点 6 边、最大匹配 4<6。判别性 control：朴素整后缀 11328/11328 拒绝、错误 A 定义 136236 桶检出、独立位掩码引擎 4008 桶逐分裂相等。JSON `decycling_results/finiten/r2464_bucket_pure_move_nogo.json`。
+- `r2464/r2464_core.py` — 桶级分裂引擎（多图、终端类、B* 真路、后缀数据、移动）。
+- `r2464/r2464_bip.py`、`r2464/r2464_rules_test.py`、`r2464/r2464_rules_test2.py`、`r2464/r2464_rules_test3.py`、`r2464/r2464_rules_test4.py`、`r2464/r2464_matching_test.py` — 主门依赖的规则实现与匹配引擎（简单路候选、FG／BG／firstW、SP 两种并列规则、EX、LERW、Kuhn 最大匹配）。
+- `r2464/r2464_section_test.py` — 诊断：最大移动回退截面在 n=5 抽样 532 图 19968 桶上 5 源无原像、161 源仅并列。JSON `decycling_results/finiten/r2464_section_test.json`。
+- `r2464/doc_update_r2464.py` — 文档写入脚本（备份加单次原子脚本加锚点断言）。
+- 口径：该门只否证"五元终端格上的原子对重写／Möbius 约化"，不否证任何全顶点计数路线；D2（twin-exchange 轨道加权检验）待做；库外六篇全部 UNVERIFIED，只迁移 M1–M6 证书／验证格式，不入证明链、不写判死清单；未证 K／(L)／P1a。

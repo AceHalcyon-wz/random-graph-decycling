@@ -1,0 +1,253 @@
+{
+ "summary": {
+  "cases": 27,
+  "cases_with_polynomial_theta_witness": 0,
+  "all_hits_identity_exact": true,
+  "constant_theta_no_go_cases": 33
+ },
+ "detail": [
+  {
+   "name": "C3",
+   "e": 0,
+   "f": 1,
+   "m": 3,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C3",
+   "e": 0,
+   "f": 1,
+   "m": 3,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C4",
+   "e": 0,
+   "f": 1,
+   "m": 4,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C4",
+   "e": 0,
+   "f": 2,
+   "m": 4,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C5",
+   "e": 0,
+   "f": 1,
+   "m": 5,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C5",
+   "e": 0,
+   "f": 2,
+   "m": 5,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C6",
+   "e": 0,
+   "f": 1,
+   "m": 6,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C6",
+   "e": 0,
+   "f": 3,
+   "m": 6,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C7",
+   "e": 0,
+   "f": 1,
+   "m": 7,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C7",
+   "e": 0,
+   "f": 3,
+   "m": 7,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C8",
+   "e": 0,
+   "f": 1,
+   "m": 8,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "C8",
+   "e": 0,
+   "f": 4,
+   "m": 8,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(1, 1, 1)",
+   "e": 0,
+   "f": 1,
+   "m": 3,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(1, 1, 1)",
+   "e": 0,
+   "f": 2,
+   "m": 3,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(1, 1, 2)",
+   "e": 0,
+   "f": 1,
+   "m": 4,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(1, 1, 2)",
+   "e": 0,
+   "f": 3,
+   "m": 4,
+   "Ne_equals_Nf": false,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(1, 2, 2)",
+   "e": 0,
+   "f": 1,
+   "m": 5,
+   "Ne_equals_Nf": false,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(1, 2, 2)",
+   "e": 0,
+   "f": 4,
+   "m": 5,
+   "Ne_equals_Nf": false,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(2, 2, 2)",
+   "e": 0,
+   "f": 1,
+   "m": 6,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(2, 2, 2)",
+   "e": 0,
+   "f": 5,
+   "m": 6,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(2, 2, 3)",
+   "e": 0,
+   "f": 1,
+   "m": 7,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(2, 2, 3)",
+   "e": 0,
+   "f": 6,
+   "m": 7,
+   "Ne_equals_Nf": false,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(3, 3, 3)",
+   "e": 0,
+   "f": 1,
+   "m": 9,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "theta(3, 3, 3)",
+   "e": 0,
+   "f": 8,
+   "m": 9,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "K2,2",
+   "e": 0,
+   "f": 3,
+   "m": 4,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "K2,3",
+   "e": 0,
+   "f": 5,
+   "m": 6,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  },
+  {
+   "name": "K3,3",
+   "e": 0,
+   "f": 8,
+   "m": 9,
+   "Ne_equals_Nf": true,
+   "found": false,
+   "hits": []
+  }
+ ]
+}

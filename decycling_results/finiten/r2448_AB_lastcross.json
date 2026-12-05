@@ -1,0 +1,12 @@
+{
+ "graphs": 1028,
+ "buckets": 418794,
+ "tau_fail": 0,
+ "psi_cases": 185822,
+ "psi_invalid": 0,
+ "hard_cases": 185822,
+ "inj_hard": 0,
+ "collisions": 0,
+ "image_in_B": 19449,
+ "wit": []
+}

@@ -1,0 +1,5 @@
+[gate 1] DP/DFS 对撞: 6 命名图 + 40 随机多重图，全通过
+[gate 2] numpy 展开 == Python 逐三元组循环
+[gate 3] atlas n<=7 回归: 13597 判决, badS=0, badD=0, maxS=0, minD=0
+[gate 4] n=10 立方图 20 图: 2400 判决, maxS=0, minDelta=0
+ALL SELFTESTS PASSED

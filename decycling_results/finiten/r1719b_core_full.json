@@ -1,0 +1,67 @@
+[
+  {
+    "n": 8,
+    "m": 12,
+    "extra": 0,
+    "ntriples": 7,
+    "GE_fail": 0,
+    "DC_fail": 0,
+    "GE_ex": [],
+    "DC_ex": [],
+    "maxS": -20
+  },
+  {
+    "n": 10,
+    "m": 15,
+    "extra": 0,
+    "ntriples": 29,
+    "GE_fail": 0,
+    "DC_fail": 1,
+    "GE_ex": [],
+    "DC_ex": [
+      [
+        [
+          0,
+          3,
+          7
+        ],
+        -420,
+        -442
+      ]
+    ],
+    "maxS": -116
+  },
+  {
+    "n": 12,
+    "m": 18,
+    "extra": 0,
+    "ntriples": 69,
+    "GE_fail": 0,
+    "DC_fail": 0,
+    "GE_ex": [],
+    "DC_ex": [],
+    "maxS": 0
+  },
+  {
+    "n": 14,
+    "m": 21,
+    "extra": 0,
+    "ntriples": 152,
+    "GE_fail": 0,
+    "DC_fail": 0,
+    "GE_ex": [],
+    "DC_ex": [],
+    "maxS": -3244
+  },
+  {
+    "n": 14,
+    "m": 23,
+    "extra": 2,
+    "ntriples": 132,
+    "GE_fail": 0,
+    "DC_fail": 0,
+    "GE_ex": [],
+    "DC_ex": [],
+    "maxS": 0
+  }
+]

@@ -1,5 +1,0 @@
-n=26 sd=0 k_max=14 |  N_kmax=32 N_{kmax-1}=460  xor-dist hist={2: 68, 4: 120, 6: 124, 8: 96, 10: 60, 12: 24, 14: 4}  flipdeg(mean/max)=4.25/5  [3s]
-n=26 sd=1 k_max=14 |  N_kmax=12 N_{kmax-1}=170  xor-dist hist={2: 20, 4: 26, 6: 16, 8: 4}  flipdeg(mean/max)=3.33/4  [3s]
-n=26 sd=2 k_max=15 |  N_kmax=3 N_{kmax-1}=66  xor-dist hist={2: 2, 4: 1}  flipdeg(mean/max)=1.33/2  [3s]
-n=26 sd=3 k_max=15 |  N_kmax=2 N_{kmax-1}=79  xor-dist hist={2: 1}  flipdeg(mean/max)=1.00/1  [3s]
--> D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\pf_maxset_overlap_n26.json

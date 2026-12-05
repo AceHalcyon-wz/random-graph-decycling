@@ -1,5 +1,0 @@
-c=4.0: tv_tail=0.0043 a=0.2663 q999=0.4950 rho=0.9747 rho|A|=2.2002 ||A||2=4.3385
-c=6.0: tv_tail=0.0040 a=0.3550 q999=0.4500 rho=1.1031 rho|A|=2.6183 ||A||2=8.8522
-c=8.0: tv_tail=0.0037 a=0.4299 q999=0.4250 rho=1.4848 rho|A|=2.9090 ||A||2=12.6045
-c=10.0: tv_tail=0.0035 a=0.4891 q999=0.4100 rho=1.7744 rho|A|=3.1358 ||A||2=15.7344
-saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_damped.json

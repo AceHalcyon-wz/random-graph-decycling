@@ -1,2 +1,0 @@
-{"kind": "reg", "d": 7, "n": 60, "seed": 2, "m": 210, "E0": 29, "E0_n": 0.48333, "phi": 29, "gap": 0, "t_E0": 39.3, "sampler": "swap", "status": "ok"}
-{"kind": "reg", "d": 7, "n": 80, "seed": 2, "m": 280, "E0": 38, "E0_n": 0.475, "phi": null, "gap": null, "t_E0": 109.0, "sampler": "swap", "status": "ok"}

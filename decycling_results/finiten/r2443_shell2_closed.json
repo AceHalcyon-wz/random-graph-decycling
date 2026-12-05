@@ -1,0 +1,8 @@
+{
+ "edges": 714,
+ "closed_form_fail": 0,
+ "t2_neg": 0,
+ "avoid_uw_edges": 163,
+ "avoid_uw_t2_neg": 0,
+ "witness": []
+}

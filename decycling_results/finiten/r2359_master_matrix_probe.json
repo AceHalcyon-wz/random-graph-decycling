@@ -1,0 +1,140 @@
+{
+ "sympy": "1.14.0",
+ "ansatz_probe": [
+  {
+   "graph": "E1",
+   "n_vertices": 2,
+   "n_edges": 1,
+   "n_ansatze_tested": 8,
+   "n_hits": 2,
+   "hits": [
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      0
+     ]
+    },
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      1
+     ]
+    }
+   ],
+   "G_n_terms": 2
+  },
+  {
+   "graph": "P2",
+   "n_vertices": 3,
+   "n_edges": 2,
+   "n_ansatze_tested": 16,
+   "n_hits": 4,
+   "hits": [
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      0,
+      1
+     ]
+    },
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      1,
+      0
+     ]
+    },
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      1,
+      1
+     ]
+    }
+   ],
+   "G_n_terms": 4
+  },
+  {
+   "graph": "K3",
+   "n_vertices": 3,
+   "n_edges": 3,
+   "n_ansatze_tested": 32,
+   "n_hits": 0,
+   "hits": [],
+   "G_n_terms": 7
+  },
+  {
+   "graph": "P3",
+   "n_vertices": 4,
+   "n_edges": 3,
+   "n_ansatze_tested": 32,
+   "n_hits": 8,
+   "hits": [
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "kind": "ones",
+     "use_E": true,
+     "orientation": [
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "G_n_terms": 8
+  }
+ ],
+ "any_master_matrix": true,
+ "pencil": {
+  "T_n_terms": 63,
+  "detA_n_terms": 90,
+  "detB_n_terms": 25,
+  "disc_n_terms": 245,
+  "disc_n_negative": 170,
+  "disc_is_square": false,
+  "disc_factor_degree": "-t**4*(4*a1**4*b2**2*c1**2*c2*t**5 + 4*a1**4*b2**2*c1*c2**2*t**5 + 4*a1**4*b2**2*c1*c2*t**4 + 4*a1**4*b2*c1**2*c2**2*t**5 + 4*a1**4*b2*c1**2*c2*t**4 + 4*a1**4*b2*c1*c2**3*t**5 + 8*a1**4*b2*c1*c2**2*t**4 + 4*a1**4*b2*c1*c2*t**3 - a1**4*c2**4*t**4 - 2*a1**4*c2**3*t**3 - a1**4*c2**2*t**2 - 8*a1**3*a2*b1*b2*c1**2*c2*t**5 - 8*a1**3*a2*b1*b2*c1*c2**2*t**5 - 8*a1**3*a2*b1*b2*c1*c2*t**4 + 4*a1**3*a2*b1*c1*c2**3*t**5 + 4*a1**3*a2*b1*c1*c2**2*t**4 + 4*a1**3*a2*b1*c2**4*t**5 + 8*a1**3*a2*b1*c2**3*t**4 + 4*",
+  "S_n_terms": 41,
+  "S_n_negative": 0,
+  "S_min": 1,
+  "identity_T_minus_2XA": "t**2*(2*a1**2*a2*c1**2*t**3 + 4*a1**2*a2*c1*c2*t**3 + 2*a1**2*a2*c1*t**2 + 2*a1**2*a2*c2**2*t**3 + 2*a1**2*a2*c2*t**2 + 2*a1**2*b2*c1**2*t**3 + 2*a1**2*b2*c1*c2*t**3 + 2*a1**2*b2*c1*t**2 + 2*a1**2*c1**2*c2*t**3 + 2*a1**2*c1**2*t**2 + 2*a1**2*c1*c2**2*t**3 + 4*a1**2*c1*c2*t**2 + 2*a1**2*c1*t + a1**2*"
+ }
+}

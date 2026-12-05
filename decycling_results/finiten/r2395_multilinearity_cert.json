@@ -1,0 +1,305 @@
+{
+ "meta": {
+  "claim": "fixed-finite-graph exact certificates: LS edge multilinearity, rank-2 local-moment sum, exterior carrier identity, and a CONSTRUCT-SPECIFIC LS != det(I-Wmat) no-go",
+  "arithmetic": "exact fractions.Fraction + sympy; no BP float in any gate",
+  "gauge": "surrogate: uniform rational beta, rational zero-marginal eps of beta-rank <= 2 with kappa=1+eps>=0 (P1-P4); NOT a BP fixed point, NOT the ER 2-core",
+  "scope": "fixed finite graphs only; NO rate-level (U), NO (L), NO P1a, NO R2351-A/R2392-A(iii) interface; independent-review verdict NARROWED, status GAP",
+  "review": "Review Worker (new context) returned NARROW; hardpoints H1 (universal quantifier), H2 (rate-level interface), H4 (statement fidelity), H5 (kappa legality), H6 (gate coverage), H7 (triviality), H8 (log/JSON pairing). H1/H2/H4/H5/H6/H8 addressed in this revision."
+ },
+ "graphs": {
+  "C3": {
+   "n": 3,
+   "m": 3,
+   "q": [
+    4,
+    4,
+    4
+   ],
+   "is_forest": false,
+   "has_degree_ge3_vertex": false,
+   "dim_S": 64,
+   "L1_multilinear_residual_all_zero": true,
+   "L1_sympy_residual": "0",
+   "deg_t_LS": 3,
+   "L2_ndeg1_nonzero_W": 0,
+   "L2_simple_layer_L1": "9/400",
+   "L2_branched_layer_L2": "0",
+   "L3_rank2_checked": 8,
+   "L3_rank2_failures": 0,
+   "L4_exterior_symbolic_residuals": [
+    "0",
+    "0",
+    "0"
+   ],
+   "L4_exterior_degrees": [
+    3,
+    3,
+    3
+   ],
+   "L4_exterior_ok": true,
+   "L5_dim_Wmat": 24,
+   "L5_det_x0": "1",
+   "L5_det_x1": "244617201099049/256000000000000",
+   "L5_det_x2": "14594256579049/16000000000000",
+   "L5_Delta2_det": "136851533343/128000000000000",
+   "L5_Delta2_det_nonzero": true,
+   "L5_Delta2_LS": "0",
+   "L5_LS_x1": "409/400",
+   "L5_abs_diff_LS_minus_det": "17142798900951/256000000000000",
+   "controls": {
+    "accept_three_engines": true,
+    "reject_rank1_truncation": true,
+    "reject_kappa_instead_of_eps": true,
+    "reject_drop_beta": true,
+    "reject_det_as_LS": true
+   },
+   "forest_exact_equality": false,
+   "branched_layer_nonzero": false
+  },
+  "P4": {
+   "n": 4,
+   "m": 3,
+   "q": [
+    3,
+    4,
+    4,
+    3
+   ],
+   "is_forest": true,
+   "has_degree_ge3_vertex": false,
+   "dim_S": 144,
+   "L1_multilinear_residual_all_zero": true,
+   "L1_sympy_residual": "0",
+   "deg_t_LS": 0,
+   "L2_ndeg1_nonzero_W": 0,
+   "L2_simple_layer_L1": "0",
+   "L2_branched_layer_L2": "0",
+   "L3_rank2_checked": 8,
+   "L3_rank2_failures": 0,
+   "L4_exterior_symbolic_residuals": [
+    "0",
+    "0",
+    "0"
+   ],
+   "L4_exterior_degrees": [
+    3,
+    3,
+    3
+   ],
+   "L4_exterior_ok": true,
+   "L5_dim_Wmat": 22,
+   "L5_det_x0": "1",
+   "L5_det_x1": "1",
+   "L5_det_x2": "1",
+   "L5_Delta2_det": "0",
+   "L5_Delta2_det_nonzero": false,
+   "L5_Delta2_LS": "0",
+   "L5_LS_x1": "1",
+   "L5_abs_diff_LS_minus_det": "0",
+   "controls": {
+    "accept_three_engines": true,
+    "reject_rank1_truncation": false,
+    "reject_kappa_instead_of_eps": true,
+    "reject_drop_beta": false,
+    "reject_det_as_LS": false
+   },
+   "forest_exact_equality": true,
+   "branched_layer_nonzero": false
+  },
+  "C6": {
+   "n": 6,
+   "m": 6,
+   "q": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "is_forest": false,
+   "has_degree_ge3_vertex": false,
+   "dim_S": 4096,
+   "L1_multilinear_residual_all_zero": true,
+   "L1_sympy_residual": "0",
+   "deg_t_LS": 6,
+   "L2_ndeg1_nonzero_W": 0,
+   "L2_simple_layer_L1": "3807/8000000",
+   "L2_branched_layer_L2": "0",
+   "L3_rank2_checked": 64,
+   "L3_rank2_failures": 0,
+   "L4_exterior_symbolic_residuals": [
+    "0",
+    "0",
+    "0"
+   ],
+   "L4_exterior_degrees": [
+    6,
+    6,
+    6
+   ],
+   "L4_exterior_ok": true,
+   "L5_dim_Wmat": 48,
+   "L5_det_x0": "1",
+   "L5_det_x1": "65473640983305676832734784401/65536000000000000000000000000",
+   "L5_det_x2": "4088206981822822418110784401/4096000000000000000000000000",
+   "L5_Delta2_det": "14871276902512151490807/32768000000000000000000000000",
+   "L5_Delta2_det_nonzero": true,
+   "L5_Delta2_LS": "0",
+   "L5_LS_x1": "8003807/8000000",
+   "L5_abs_diff_LS_minus_det": "93545960694323167265215599/65536000000000000000000000000",
+   "controls": {
+    "accept_three_engines": true,
+    "reject_rank1_truncation": true,
+    "reject_kappa_instead_of_eps": true,
+    "reject_drop_beta": true,
+    "reject_det_as_LS": true
+   },
+   "forest_exact_equality": false,
+   "branched_layer_nonzero": false
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "q": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "is_forest": false,
+   "has_degree_ge3_vertex": true,
+   "dim_S": 625,
+   "L1_multilinear_residual_all_zero": true,
+   "L1_sympy_residual": "0",
+   "deg_t_LS": 6,
+   "L2_ndeg1_nonzero_W": 0,
+   "L2_simple_layer_L1": "30184/390625",
+   "L2_branched_layer_L2": "7812/1953125",
+   "L3_rank2_checked": 64,
+   "L3_rank2_failures": 0,
+   "L4_exterior_symbolic_residuals": [
+    "0",
+    "0",
+    "0"
+   ],
+   "L4_exterior_degrees": [
+    6,
+    6,
+    6
+   ],
+   "L4_exterior_ok": true,
+   "L5_dim_Wmat": 60,
+   "L5_det_x0": "8357448004367791883825925184/9094947017729282379150390625",
+   "L5_det_x1": "3027077998073609525574348358143936/3552713678800500929355621337890625",
+   "L5_det_x2": "2799467317912177652026277694102976/3552713678800500929355621337890625",
+   "L5_Delta2_det": "9939448471127305497083002815104/3552713678800500929355621337890625",
+   "L5_Delta2_det_nonzero": true,
+   "L5_Delta2_LS": "0",
+   "L5_LS_x1": "2111857/1953125",
+   "L5_abs_diff_LS_minus_det": "814367506730532293902732940684189/3552713678800500929355621337890625",
+   "controls": {
+    "accept_three_engines": true,
+    "reject_rank1_truncation": true,
+    "reject_kappa_instead_of_eps": true,
+    "reject_drop_beta": true,
+    "reject_det_as_LS": true
+   },
+   "forest_exact_equality": false,
+   "branched_layer_nonzero": true
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "q": [
+    5,
+    4,
+    4,
+    4,
+    5
+   ],
+   "is_forest": false,
+   "has_degree_ge3_vertex": true,
+   "dim_S": 1600,
+   "L1_multilinear_residual_all_zero": true,
+   "L1_sympy_residual": "0",
+   "deg_t_LS": 6,
+   "L2_ndeg1_nonzero_W": 0,
+   "L2_simple_layer_L1": "441/31250",
+   "L2_branched_layer_L2": "549/3125000",
+   "L3_rank2_checked": 64,
+   "L3_rank2_failures": 0,
+   "L4_exterior_symbolic_residuals": [
+    "0",
+    "0",
+    "0"
+   ],
+   "L4_exterior_degrees": [
+    6,
+    5,
+    6
+   ],
+   "L4_exterior_ok": true,
+   "L5_dim_Wmat": 54,
+   "L5_det_x0": "242070834575100781441/244140625000000000000",
+   "L5_det_x1": "452612403561171429147059717/465661287307739257812500000",
+   "L5_det_x2": "56781039692163867549835316041/59604644775390625000000000000",
+   "L5_Delta2_det": "5794613970347953591084557/29802322387695312500000000000",
+   "L5_Delta2_det_nonzero": true,
+   "L5_Delta2_LS": "0",
+   "L5_LS_x1": "3169649/3125000",
+   "L5_abs_diff_LS_minus_det": "19702103208008868704502783/465661287307739257812500000",
+   "controls": {
+    "accept_three_engines": true,
+    "reject_rank1_truncation": true,
+    "reject_kappa_instead_of_eps": true,
+    "reject_drop_beta": true,
+    "reject_det_as_LS": true
+   },
+   "forest_exact_equality": false,
+   "branched_layer_nonzero": true
+  }
+ },
+ "controls": {
+  "cyclic_graphs": {
+   "accept_three_engines": 4,
+   "reject_rank1_truncation": 4,
+   "reject_kappa_instead_of_eps": 4,
+   "reject_drop_beta": 4,
+   "reject_det_as_LS": 4
+  },
+  "forest_graphs_expected_degeneracy": {
+   "P4": 3
+  }
+ },
+ "summary": {
+  "gates": {
+   "all_L1_multilinear": true,
+   "all_L1_sympy_zero": true,
+   "all_deg_t_le_m": true,
+   "all_ndeg1_zero": true,
+   "all_rank2_sum_exact": true,
+   "all_exterior_exact": true,
+   "all_Delta2_LS_zero": true,
+   "cyclic_all_Delta2_det_nonzero": true,
+   "cyclic_all_det_differs_from_LS": true,
+   "forest_all_exact_equality": true,
+   "branched_layer_iff_degree_ge3": true,
+   "target_re_localization": true,
+   "cyclic_controls_all_pass": true
+  },
+  "all_gates_pass": true,
+  "graphs_tested": 5,
+  "cyclic_graphs": [
+   "C3",
+   "C6",
+   "K4",
+   "Theta222"
+  ],
+  "forest_graphs": [
+   "P4"
+  ],
+  "total_rank2_gamma_checks": 208,
+  "verdict": "NARROWED (status GAP): on 5 fixed finite graphs with an exact-rational gauge, LS is edge-multilinear, the rank-2 local-moment sum and the exterior carrier identity are exact, and the CONSTRUCTED single-layer Wmat satisfies LS != det(I-Wmat) on every cyclic graph while agreeing exactly on the forest; L_2=0 on C3/C6 yet the no-go still holds, so the R2394-A branched-layer localization is imprecise. Universal quantifier, rate-level (U), (L) and P1a are NOT claimed."
+ }
+}

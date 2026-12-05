@@ -1,0 +1,328 @@
+{
+ "rows": [
+  {
+   "n": 12,
+   "c": 2.0,
+   "log_c_n": 3.585,
+   "smin_values": [
+    null,
+    null,
+    4,
+    5,
+    4,
+    6,
+    6,
+    5
+   ],
+   "smin_max": 6,
+   "bound_1.5L+2loglog+1": 9.004,
+   "violations": 0
+  },
+  {
+   "n": 16,
+   "c": 2.0,
+   "log_c_n": 4.0,
+   "smin_values": [
+    4,
+    null,
+    null,
+    6,
+    null,
+    4,
+    5,
+    6
+   ],
+   "smin_max": 6,
+   "bound_1.5L+2loglog+1": 9.942,
+   "violations": 0
+  },
+  {
+   "n": 20,
+   "c": 2.0,
+   "log_c_n": 4.3219,
+   "smin_values": [
+    null,
+    null,
+    null,
+    5,
+    4,
+    4,
+    null,
+    4
+   ],
+   "smin_max": 5,
+   "bound_1.5L+2loglog+1": 10.649,
+   "violations": 0
+  },
+  {
+   "n": 24,
+   "c": 2.0,
+   "log_c_n": 4.585,
+   "smin_values": [
+    null,
+    4,
+    5,
+    6,
+    null,
+    4,
+    5,
+    6
+   ],
+   "smin_max": 6,
+   "bound_1.5L+2loglog+1": 11.214,
+   "violations": 0
+  },
+  {
+   "n": 30,
+   "c": 2.0,
+   "log_c_n": 4.9069,
+   "smin_values": [
+    null,
+    null,
+    7,
+    null,
+    4,
+    6,
+    5,
+    5
+   ],
+   "smin_max": 7,
+   "bound_1.5L+2loglog+1": 11.892,
+   "violations": 0
+  },
+  {
+   "n": 36,
+   "c": 2.0,
+   "log_c_n": 5.1699,
+   "smin_values": [
+    7,
+    null,
+    6,
+    7,
+    7,
+    6,
+    7,
+    7
+   ],
+   "smin_max": 7,
+   "bound_1.5L+2loglog+1": 12.438,
+   "violations": 0
+  },
+  {
+   "n": 12,
+   "c": 3.0,
+   "log_c_n": 2.2619,
+   "smin_values": [
+    5,
+    4,
+    5,
+    4,
+    7,
+    4,
+    4,
+    null
+   ],
+   "smin_max": 7,
+   "bound_1.5L+2loglog+1": 6.05,
+   "violations": 1
+  },
+  {
+   "n": 16,
+   "c": 3.0,
+   "log_c_n": 2.5237,
+   "smin_values": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    6
+   ],
+   "smin_max": 6,
+   "bound_1.5L+2loglog+1": 6.642,
+   "violations": 0
+  },
+  {
+   "n": 20,
+   "c": 3.0,
+   "log_c_n": 2.7268,
+   "smin_values": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    null
+   ],
+   "smin_max": 4,
+   "bound_1.5L+2loglog+1": 7.088,
+   "violations": 0
+  },
+  {
+   "n": 24,
+   "c": 3.0,
+   "log_c_n": 2.8928,
+   "smin_values": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    4
+   ],
+   "smin_max": 5,
+   "bound_1.5L+2loglog+1": 7.444,
+   "violations": 0
+  },
+  {
+   "n": 30,
+   "c": 3.0,
+   "log_c_n": 3.0959,
+   "smin_values": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+   ],
+   "smin_max": 5,
+   "bound_1.5L+2loglog+1": 7.872,
+   "violations": 0
+  },
+  {
+   "n": 36,
+   "c": 3.0,
+   "log_c_n": 3.2619,
+   "smin_values": [
+    5,
+    4,
+    4,
+    5,
+    6,
+    5,
+    4,
+    4
+   ],
+   "smin_max": 6,
+   "bound_1.5L+2loglog+1": 8.216,
+   "violations": 0
+  },
+  {
+   "n": 12,
+   "c": 4.0,
+   "log_c_n": 1.7925,
+   "smin_values": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "smin_max": 4,
+   "bound_1.5L+2loglog+1": 5.002,
+   "violations": 0
+  },
+  {
+   "n": 16,
+   "c": 4.0,
+   "log_c_n": 2.0,
+   "smin_values": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "smin_max": 4,
+   "bound_1.5L+2loglog+1": 5.471,
+   "violations": 0
+  },
+  {
+   "n": 20,
+   "c": 4.0,
+   "log_c_n": 2.161,
+   "smin_values": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4
+   ],
+   "smin_max": 5,
+   "bound_1.5L+2loglog+1": 5.824,
+   "violations": 0
+  },
+  {
+   "n": 24,
+   "c": 4.0,
+   "log_c_n": 2.2925,
+   "smin_values": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "smin_max": 4,
+   "bound_1.5L+2loglog+1": 6.107,
+   "violations": 0
+  },
+  {
+   "n": 30,
+   "c": 4.0,
+   "log_c_n": 2.4534,
+   "smin_values": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4
+   ],
+   "smin_max": 5,
+   "bound_1.5L+2loglog+1": 6.446,
+   "violations": 0
+  },
+  {
+   "n": 36,
+   "c": 4.0,
+   "log_c_n": 2.585,
+   "smin_values": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "smin_max": 4,
+   "bound_1.5L+2loglog+1": 6.719,
+   "violations": 0
+  }
+ ]
+}

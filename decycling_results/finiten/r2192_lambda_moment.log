@@ -1,0 +1,52 @@
+S1 done
+S2 done
+S3 r= 2 done
+S3 r= 3 done
+S3 r= 4 done
+S3 r= 6 done
+S3 r= 8 done
+{
+ "S1_all_zero": true,
+ "S1_rec_bad": 0,
+ "S2_max_error": 2.0127559364685504e-55,
+ "S3_c4_bad": 0,
+ "S3_c5_all": true,
+ "S4": [
+  {
+   "lam": "1",
+   "count": 1200,
+   "mean_logF_over_n": 0.09201561713528233,
+   "mean_Ee_over_n": 0.7266944444444444,
+   "mean_emin_over_n": 0.6872361111111112
+  },
+  {
+   "lam": "1/2",
+   "count": 1200,
+   "mean_logF_over_n": -0.4071961902260594,
+   "mean_Ee_over_n": 0.7136454517704518,
+   "mean_emin_over_n": 0.6872361111111112
+  },
+  {
+   "lam": "1/4",
+   "count": 1200,
+   "mean_logF_over_n": -0.897756553172671,
+   "mean_Ee_over_n": 0.7024494635481477,
+   "mean_emin_over_n": 0.6872361111111112
+  },
+  {
+   "lam": "2",
+   "count": 1200,
+   "mean_logF_over_n": 0.5996538283560038,
+   "mean_Ee_over_n": 0.737451988371106,
+   "mean_emin_over_n": 0.6872361111111112
+  },
+  {
+   "lam": "3",
+   "count": 1200,
+   "mean_logF_over_n": 0.8996447207108812,
+   "mean_Ee_over_n": 0.7420909651534652,
+   "mean_emin_over_n": 0.6872361111111112
+  }
+ ]
+}
+WROTE D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r2192_lambda_moment.json

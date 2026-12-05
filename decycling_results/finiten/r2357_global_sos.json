@@ -1,0 +1,326 @@
+{
+ "sympy": "1.14.0",
+ "rows": [
+  {
+   "graph": "P3",
+   "seed": 0,
+   "n_forests": 8,
+   "n_pairs": 28,
+   "n_negative_D": 7,
+   "worst_D": [
+    -540,
+    1,
+    0,
+    7
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "P3",
+   "seed": 1,
+   "n_forests": 8,
+   "n_pairs": 28,
+   "n_negative_D": 6,
+   "worst_D": [
+    -2304,
+    1,
+    0,
+    5
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "P3",
+   "seed": 2,
+   "n_forests": 8,
+   "n_pairs": 28,
+   "n_negative_D": 8,
+   "worst_D": [
+    -1296,
+    1,
+    0,
+    5
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K3",
+   "seed": 0,
+   "n_forests": 7,
+   "n_pairs": 21,
+   "n_negative_D": 3,
+   "worst_D": [
+    -36,
+    1,
+    0,
+    3
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K3",
+   "seed": 1,
+   "n_forests": 7,
+   "n_pairs": 21,
+   "n_negative_D": 0,
+   "worst_D": null,
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K3",
+   "seed": 2,
+   "n_forests": 7,
+   "n_pairs": 21,
+   "n_negative_D": 0,
+   "worst_D": null,
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "C4",
+   "seed": 0,
+   "n_forests": 15,
+   "n_pairs": 105,
+   "n_negative_D": 30,
+   "worst_D": [
+    -10404,
+    1,
+    0,
+    10
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "C4",
+   "seed": 1,
+   "n_forests": 15,
+   "n_pairs": 105,
+   "n_negative_D": 23,
+   "worst_D": [
+    -576,
+    1,
+    0,
+    6
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "C4",
+   "seed": 2,
+   "n_forests": 15,
+   "n_pairs": 105,
+   "n_negative_D": 27,
+   "worst_D": [
+    -256,
+    1,
+    0,
+    3
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "diamond",
+   "seed": 0,
+   "n_forests": 24,
+   "n_pairs": 276,
+   "n_negative_D": 56,
+   "worst_D": [
+    -900,
+    1,
+    0,
+    15
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "diamond",
+   "seed": 1,
+   "n_forests": 24,
+   "n_pairs": 276,
+   "n_negative_D": 64,
+   "worst_D": [
+    -3136,
+    1,
+    0,
+    11
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "diamond",
+   "seed": 2,
+   "n_forests": 24,
+   "n_pairs": 276,
+   "n_negative_D": 53,
+   "worst_D": [
+    -5184,
+    1,
+    0,
+    3
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K4",
+   "seed": 0,
+   "n_forests": 38,
+   "n_pairs": 703,
+   "n_negative_D": 140,
+   "worst_D": [
+    -4356,
+    1,
+    0,
+    3
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K4",
+   "seed": 1,
+   "n_forests": 38,
+   "n_pairs": 703,
+   "n_negative_D": 120,
+   "worst_D": [
+    -144,
+    1,
+    0,
+    5
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K4",
+   "seed": 2,
+   "n_forests": 38,
+   "n_pairs": 703,
+   "n_negative_D": 143,
+   "worst_D": [
+    -5776,
+    1,
+    0,
+    25
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K23",
+   "seed": 0,
+   "n_forests": 54,
+   "n_pairs": 1431,
+   "n_negative_D": 358,
+   "worst_D": [
+    -225,
+    1,
+    0,
+    13
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K23",
+   "seed": 1,
+   "n_forests": 54,
+   "n_pairs": 1431,
+   "n_negative_D": 464,
+   "worst_D": [
+    -108241,
+    1,
+    0,
+    10
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "K23",
+   "seed": 2,
+   "n_forests": 54,
+   "n_pairs": 1431,
+   "n_negative_D": 461,
+   "worst_D": [
+    -164025,
+    1,
+    0,
+    20
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "C5",
+   "seed": 0,
+   "n_forests": 31,
+   "n_pairs": 465,
+   "n_negative_D": 166,
+   "worst_D": [
+    -230400,
+    1,
+    0,
+    10
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "C5",
+   "seed": 1,
+   "n_forests": 31,
+   "n_pairs": 465,
+   "n_negative_D": 169,
+   "worst_D": [
+    -219024,
+    1,
+    0,
+    5
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  },
+  {
+   "graph": "C5",
+   "seed": 2,
+   "n_forests": 31,
+   "n_pairs": 465,
+   "n_negative_D": 150,
+   "worst_D": [
+    -340,
+    1,
+    0,
+    22
+   ],
+   "remainder_n_negative": 0,
+   "engines_agree": true
+  }
+ ],
+ "first_negative_D": {
+  "graph": "P3",
+  "seed": 0,
+  "pair": [
+   0,
+   3
+  ],
+  "min_coefficient": -324,
+  "D": "-3*t**2*(2*t + 1)**2*(27*t**4 - 346*t**3 - 237*t**2 - 62*t - 6)"
+ },
+ "n_pairs_total": 9087,
+ "n_negative_D_total": 2448,
+ "all_remainder_nonneg": true,
+ "all_engines_agree": true,
+ "global_sos_gate": false,
+ "weaker_remainder_gate": true
+}

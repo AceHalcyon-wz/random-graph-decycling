@@ -1,0 +1,23 @@
+{
+ "sympy": "1.14.0",
+ "P1": {
+  "n_terms": 3,
+  "negative": 0,
+  "all_coeffs_nonnegative": true
+ },
+ "P2": {
+  "n_terms": 9,
+  "negative": 0,
+  "all_coeffs_nonnegative": true
+ },
+ "P3": {
+  "n_terms": 27,
+  "negative": 0,
+  "all_coeffs_nonnegative": true
+ },
+ "P4": {
+  "n_terms": 81,
+  "negative": 0,
+  "all_coeffs_nonnegative": true
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "exh6_multi": {
+  "n": 6,
+  "kind": "multi",
+  "cores": 126,
+  "counterexamples": [],
+  "n_counter": 0
+ }
+}

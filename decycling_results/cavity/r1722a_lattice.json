@@ -1,0 +1,72 @@
+[
+  [
+    "K4",
+    "n=4 m=6",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ],
+  [
+    "K33",
+    "n=6 m=9",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ],
+  [
+    "W4",
+    "n=5 m=8",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ],
+  [
+    "Q3",
+    "n=8 m=12",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ],
+  [
+    "rand",
+    "n=4 m=8",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ],
+  [
+    "rand",
+    "n=5 m=6",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ],
+  [
+    "rand",
+    "n=6 m=5",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: skip"
+  ],
+  [
+    "rand",
+    "n=6 m=9",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ],
+  [
+    "rand",
+    "n=6 m=5",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: skip"
+  ],
+  [
+    "rand",
+    "n=5 m=9",
+    "k=2: 0 viol / 8 edge-sets",
+    "k=3: 0 viol / 8 edge-sets",
+    "k=4: 0 viol / 8 edge-sets"
+  ]
+]

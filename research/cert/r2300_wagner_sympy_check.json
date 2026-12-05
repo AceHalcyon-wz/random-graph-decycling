@@ -1,0 +1,59 @@
+{
+ "all_identical": true,
+ "detail": [
+  {
+   "name": "K4",
+   "nspins_used": 8,
+   "nspins_available": 8,
+   "sympy_terms": 9,
+   "delta_terms": 9,
+   "identical": true,
+   "max_abs_difference": 0
+  },
+  {
+   "name": "K5",
+   "nspins_used": 72,
+   "nspins_available": 72,
+   "sympy_terms": 229,
+   "delta_terms": 229,
+   "identical": true,
+   "max_abs_difference": 0
+  },
+  {
+   "name": "K33",
+   "nspins_used": 104,
+   "nspins_available": 104,
+   "sympy_terms": 411,
+   "delta_terms": 411,
+   "identical": true,
+   "max_abs_difference": 0
+  },
+  {
+   "name": "W5",
+   "nspins_used": 120,
+   "nspins_available": 120,
+   "sympy_terms": 522,
+   "delta_terms": 522,
+   "identical": true,
+   "max_abs_difference": 0
+  },
+  {
+   "name": "prism",
+   "nspins_used": 88,
+   "nspins_available": 88,
+   "sympy_terms": 376,
+   "delta_terms": 376,
+   "identical": true,
+   "max_abs_difference": 0
+  },
+  {
+   "name": "W4",
+   "nspins_used": 32,
+   "nspins_available": 32,
+   "sympy_terms": 68,
+   "delta_terms": 68,
+   "identical": true,
+   "max_abs_difference": 0
+  }
+ ]
+}

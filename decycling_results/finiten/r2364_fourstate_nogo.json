@@ -1,0 +1,89 @@
+{
+ "C4": {
+  "n": 4,
+  "m": 4,
+  "n_orientations": 16,
+  "n_distinct_Z4": 4,
+  "any_orientation_matches_Ztilde": true,
+  "trT_matches_Ztilde": true,
+  "Ztilde": "2*lam**4 + 12*lam**3 + 10*lam**2 + 4*lam + 1",
+  "sample_Z4": "13*lam**4 + 14*lam**2 + 12*lam + 4"
+ },
+ "C5": {
+  "n": 5,
+  "m": 5,
+  "n_orientations": 32,
+  "n_distinct_Z4": 4,
+  "any_orientation_matches_Ztilde": true,
+  "trT_matches_Ztilde": true,
+  "Ztilde": "2*lam**5 + 20*lam**4 + 25*lam**3 + 15*lam**2 + 5*lam + 1",
+  "sample_Z4": "11*lam**5 + 19*lam**4 + 19*lam**3 + 24*lam**2 + 14*lam + 4"
+ },
+ "K13_star": {
+  "n": 4,
+  "m": 3,
+  "n_orientations": 8,
+  "n_distinct_Z4": 4,
+  "any_orientation_matches_Ztilde": false,
+  "trT_matches_Ztilde": false,
+  "Ztilde": "(lam + 1)**2*(4*lam**2 + 2*lam + 1)",
+  "sample_Z4": "(3*lam + 2)*(5*lam**2 + 4*lam + 2)"
+ },
+ "P5": {
+  "n": 5,
+  "m": 4,
+  "n_orientations": 16,
+  "n_distinct_Z4": 10,
+  "any_orientation_matches_Ztilde": false,
+  "trT_matches_Ztilde": false,
+  "Ztilde": "5*lam**5 + 18*lam**4 + 22*lam**3 + 14*lam**2 + 5*lam + 1",
+  "sample_Z4": "15*lam**4 + 45*lam**3 + 41*lam**2 + 18*lam + 4"
+ },
+ "diamond": {
+  "n": 5,
+  "m": 5,
+  "n_orientations": 32,
+  "n_distinct_Z4": 10,
+  "any_orientation_matches_Ztilde": false,
+  "trT_matches_Ztilde": false,
+  "Ztilde": "(lam + 1)*(10*lam**3 + 11*lam**2 + 4*lam + 1)",
+  "sample_Z4": "4*(3*lam**5 + 3*lam**4 + 3*lam**3 + 7*lam**2 + 3*lam + 1)"
+ },
+ "K4": {
+  "n": 4,
+  "m": 6,
+  "n_orientations": 64,
+  "n_distinct_Z4": 4,
+  "any_orientation_matches_Ztilde": false,
+  "trT_matches_Ztilde": false,
+  "Ztilde": "8*lam**3 + 12*lam**2 + 4*lam + 1",
+  "sample_Z4": "2*lam**6 + 3*lam**4 + 2*lam**3 + 4*lam**2 + 2*lam + 1"
+ },
+ "K5": {
+  "n": 5,
+  "m": 10,
+  "n_orientations": 1024,
+  "n_distinct_Z4": 12,
+  "any_orientation_matches_Ztilde": false,
+  "trT_matches_Ztilde": false,
+  "Ztilde": "20*lam**3 + 20*lam**2 + 5*lam + 1",
+  "sample_Z4": "11*lam**10 + 9*lam**6 + lam**4 + 8*lam**3 + lam**2 + 6*lam + 4"
+ },
+ "K36": {
+  "n": 6,
+  "m": 9,
+  "n_orientations": 512,
+  "n_distinct_Z4": 18,
+  "any_orientation_matches_Ztilde": false,
+  "trT_matches_Ztilde": false,
+  "Ztilde": "42*lam**4 + 56*lam**3 + 24*lam**2 + 6*lam + 1",
+  "sample_Z4": "13*lam**9 + 17*lam**6 + 3*lam**5 + 10*lam**4 + 11*lam**3 + 14*lam**2 + 10*lam + 4"
+ },
+ "control": {
+  "accept_trT_on_C4": true,
+  "transpose_is_invariant_not_counterexample": true,
+  "reject_modified_T": true,
+  "reject_symmetrized_T": true,
+  "reject_dropped_activity_K": true
+ }
+}

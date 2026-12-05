@@ -1,0 +1,54 @@
+{
+ "sympy": "1.14.0",
+ "cases": [
+  {
+   "n": 2,
+   "partitions": 2,
+   "pairs": 3,
+   "negative": 0,
+   "examples": []
+  },
+  {
+   "n": 3,
+   "partitions": 5,
+   "pairs": 16,
+   "negative": 5,
+   "examples": [
+    {
+     "p1": "(frozenset({0, 1}), frozenset({2}))",
+     "p2": "(frozenset({0, 2}), frozenset({1}))",
+     "min": -2,
+     "n_neg": 8
+    },
+    {
+     "p1": "(frozenset({0, 2}), frozenset({1}))",
+     "p2": "(frozenset({0, 1}), frozenset({2}))",
+     "min": -2,
+     "n_neg": 8
+    },
+    {
+     "p1": "(frozenset({0}), frozenset({1, 2}))",
+     "p2": "(frozenset({0, 1}), frozenset({2}))",
+     "min": -2,
+     "n_neg": 8
+    },
+    {
+     "p1": "(frozenset({0}), frozenset({1, 2}))",
+     "p2": "(frozenset({0, 2}), frozenset({1}))",
+     "min": -2,
+     "n_neg": 8
+    },
+    {
+     "p1": "(frozenset({0}), frozenset({1}), frozenset({2}))",
+     "p2": "(frozenset({0, 1, 2}),)",
+     "min": -1,
+     "n_neg": 24
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "all_pairs_nonnegative": false,
+  "total_pairs": 19
+ }
+}

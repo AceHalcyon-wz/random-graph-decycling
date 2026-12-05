@@ -1,0 +1,69 @@
+{
+ "round": "R2465-A",
+ "title": "桶级 tau_alpha 的串约化 Tutte 型展开、串约化核归纳归约、骨架表证书与 theta 族闭式",
+ "identity_series_expansion": {
+  "statement": "tau_alpha = sum_{S subseteq E(bar_alpha)} tau_{bar_alpha-S} * prod_{i in S} (2^{L_i}-2)",
+  "random_cluster_reading": "tau_alpha = sum_{A subseteq E(bar_alpha)} tau_A * prod_{e notin A} phi(L_e), phi(L)=2^L-2",
+  "definition": "特殊顶点 = 终端或度 != 2 的顶点；段 = 极大内点全为非特殊顶点的路径（可为闭链）；骨架 bar_alpha 每段一条边，段长 L_i",
+  "gate_instances": 238,
+  "gate_failures": 0,
+  "gate_max_residual": 0,
+  "engines": ["A: 并查集判森林 + 并查集连通型", "B: BFS 判森林(边数=点数-分量数) + BFS 连通型"],
+  "script": "research/r2465/series_expansion.py"
+ },
+ "inductive_reduction": {
+  "statement": "tau_alpha >= 0 对一切 alpha 成立 <=> 对一切串约化 beta（无非终端度 2 顶点）成立",
+  "mechanism": "若 alpha 非串约化则某段 L_i>=2，故每项 |E(bar_alpha-S)| < |E(alpha)|，按边数归纳闭合",
+  "core_scan_instances": 1888,
+  "core_scan_negatives": 0,
+  "core_scan_min_tau": 0
+ },
+ "skeleton_table_certificate": {
+  "statement": "固定骨架 bar_alpha（k 边）的 2^k 项表 {tau_{bar_alpha-S}} 全非负 => 该骨架上任意段长的无限族 tau_alpha >= 0",
+  "random_skeletons_tested": 120,
+  "random_skeletons_all_nonneg": 120
+ },
+ "theta_family": {
+  "theta_444_ordered_triples": 990,
+  "skeleton_classes": 54,
+  "skeleton_classes_all_nonneg": 54,
+  "negative_coefficient_classes": 0,
+  "main_class_skeleton": "K_{2,3}",
+  "main_class_table_nonzero_entries": 16,
+  "main_class_table_negative_entries": 0,
+  "main_class_closed_form": "tau = 4[1 + x2(1+x1)(1+x5) + x3(1+x0)(1+x4) + x2 x3 (3+x0+x1+x4+x5)] + 2 x2 x3 (x0 x4 + x1 x5)",
+  "closed_form_variables": "x0=2^{d(s,u)}-2, x1=2^{d(u,t)}-2, x2=2^{d(s,v)}-2, x3=2^{d(v,t)}-2, x4=2^{d(s,w)}-2, x5=2^{d(w,t)}-2",
+  "closed_form_verification_instances": 318,
+  "closed_form_verification_failures": 0,
+  "script": "research/r2465/theta_family.py"
+ },
+ "new_coordinate_disjoint_two_count": {
+  "statement": "tau_alpha = 2[ #{(F,G): cl F in {b,c}, v !~_G w} - #{(F,G): cl F = n, v ~_G w} ]",
+  "note": "两侧分裂集不相交；与 R2448-A 的 A-B 形式（B 包含于 A）不同",
+  "gate_buckets": 400,
+  "gate_max_residual": 0,
+  "variants_verified": ["PQ_new", "PQ_transpose", "PQ_uw"],
+  "script": "research/r2465/tau_engine.py"
+ },
+ "archive_corrections": [
+  {"target": "R2449-A(i) cl=e 分支", "old": "tau = 2^{q+1}-4", "new": "tau = 2^{N-p-q-r}(2^{q+1}-4)", "gate_instances": 800, "old_failures": 171, "new_failures": 0},
+  {"target": "R2450-A(ii) 单加倍边", "old": "tau_{2h} = Phi_{cl h, cl h} = 2*1[h=uw]", "new": "tau_{2h} = 2 Phi_{cl h, cl h} = 4*1[h=uw]", "gate_instances": 2562, "old_failures": 210, "new_failures": 0},
+  {"target": "R2456-A(i) 四比特显示式", "old": "Phi = 2(pq'+p'q) - 2(pp'r+qq's); tau = 2 sum_S(...)", "new": "Phi = (pq'+p'q) - (pp'r+qq's); tau = sum_S(...)", "gate_instances": 300, "old_failures": 18, "new_failures": 0},
+  {"target": "R2455-A(i) Petersen 非零三元组计数", "old": "120 个三元组中 44 个非零", "new": "120 个无序三元组中 90 个非零；720 个有序中 300 个非零，取值 680 计 180、1204 计 120", "cross_checks": "4 个随机重标号 + 引擎 B 全部一致；五棱柱与 Mobius10 亦各 90 个非零但取值不同"},
+  {"target": "R2456-A(iv) C6 耳 (0,2,2) 最大值", "old": "给至 48", "new": "给至 88，取值 {4,16,20,24,28,48,64,68,72,88}", "note": "非零计数 72/210 不变；两引擎 + 3 个重标号一致"},
+  {"target": "R2455-A(ii) theta(2,2,2) 加中位点弦", "old": "20 个中 4 个给 64 或 72", "new": "5 点 7 边图上全部 10 个无序三元组非零，取值 {60,64,72}；60 个有序中 20 个非零", "note": "按 R2452-A/R2455-A 标号（分支点 0,5、中位点 1,2,3）构造"}
+ ],
+ "engine_validation_against_archive": {
+  "R2464-A_witness": {"tau": 0, "S": 32, "A": 6, "B": 6, "Bstar": 6, "AminusB": 6, "pure_move_max_matching": 4, "theoremB_pair1_image": "{(0,2),(0,4),(1,2)}", "theoremB_pair2_image": "{(0,1),(0,2),(2,4)}"},
+  "R2452-A_theta222": {"nonzero_ordered_triples": 6, "value": 4},
+  "R2456-A_ear_data": {"C4_ear_022": "6/60 非零全为 4", "C4_ear_012": "{4:2, 8:4}", "C5_ear_022": "28/120，取值 {4,12,16,20,24}", "C6_ear_022": "72/210", "C4_chord_L1": "0/24"},
+  "R2455-A_prism": "0 非零",
+  "R2450-A_cycle": {"instances": 6006, "failures": 0},
+  "R2451-A_block": {"instances": 300, "failures": 0},
+  "R2453-A_trivial_zero_and_K4": {"instances": 284, "failures": 0},
+  "R2449-A_forest_cl_c_branch": "修正式 800 例零失配",
+  "discriminative_control_rejected_wrong_solutions": 200
+ },
+ "status": "PROVED;COMPUTATIONALLY_VERIFIED;GAP",
+ "open": "串约化核上的 tau_beta >= 0 未证；核含全部 3-正则图（3n/2 <= |E| <= 2n-2），Petersen 型正例已由 R2455-A 给出；骨架表证书与「骨架各子多重图 tau>=0」等价，是有限门到无限族的放大器而非独立捷径；K、U、L、P1a 均未证"
+}

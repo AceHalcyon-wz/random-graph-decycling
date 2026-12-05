@@ -1,0 +1,8 @@
+{
+ "tests": 384,
+ "dec_fail": 0,
+ "strong_fail": 0,
+ "strong_margin_min": -16,
+ "NSI_le_K": 371,
+ "NSI_gt_K": 13
+}

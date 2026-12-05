@@ -1,0 +1,14 @@
+{
+ "summary": {
+  "records": 41442,
+  "tau_neg": 0,
+  "Bstar": 138676,
+  "valid": 133217,
+  "blocked": 5459,
+  "badland": 0,
+  "collision_recs": 0,
+  "max_collision": 0,
+  "images": 133217
+ },
+ "collision_samples": []
+}

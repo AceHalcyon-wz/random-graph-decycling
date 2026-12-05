@@ -1,9 +1,0 @@
-c=2.0: M(-c)=0.041922 m0=0.10846 kappa=0.38652 F-=0.774375 negres_share=0.0 n_neg_mu=0 min_mu=0.158181
-c=3.0: M(-c)=0.074185 m0=0.218365 kappa=0.33973 F-=0.501732 negres_share=0.00151 n_neg_mu=0 min_mu=0.051837
-c=4.0: M(-c)=0.088154 m0=0.282242 kappa=0.31233 F-=0.430642 negres_share=0.0 n_neg_mu=0 min_mu=0.028508
-c=5.0: M(-c)=0.093148 m0=0.31464 kappa=0.29605 F-=0.420841 negres_share=0.00026 n_neg_mu=0 min_mu=0.009893
-c=5.4: M(-c)=0.093728 m0=0.322349 kappa=0.29077 F-=0.423666 negres_share=0.00117 n_neg_mu=0 min_mu=0.003687
-c=5.5: M(-c)=0.093928 m0=0.324436 kappa=0.28951 F-=0.424226 negres_share=0.00062 n_neg_mu=0 min_mu=0.002621
-c=5.6: M(-c)=0.093909 m0=0.325424 kappa=0.28857 F-=0.427259 negres_share=0.00153 n_neg_mu=0 min_mu=0.0014
-c=6.0: M(-c)=0.093776 m0=0.330259 kappa=0.28395 F-=0.43037 negres_share=0.00082 n_neg_mu=1 min_mu=-0.002817
-saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_residues.json

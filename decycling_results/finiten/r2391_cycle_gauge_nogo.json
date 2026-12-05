@@ -1,0 +1,223 @@
+{
+ "meta": {
+  "claim": "finite-n cross-model scalar gauge Zt_n = a^n D_n(w) is impossible on C_n; obstruction = exponential-sum coefficient signs {1,1,1} vs {1,1,-2}; missing ingredient = 4-state -> 3-state folding",
+  "engines": [
+   "sympy_trace_T^n",
+   "Newton_recursion_q",
+   "full_2^n_subset_enumeration",
+   "sympy_det_I+wL",
+   "Lucas_closed_form"
+  ],
+  "no_cavity_inputs": true
+ },
+ "three_engine_collision": [
+  {
+   "n": 3,
+   "all_three_equal": true,
+   "degree": 3,
+   "Zt_at_lam5": 416
+  },
+  {
+   "n": 4,
+   "all_three_equal": true,
+   "degree": 4,
+   "Zt_at_lam5": 3021
+  },
+  {
+   "n": 5,
+   "all_three_equal": true,
+   "degree": 5,
+   "Zt_at_lam5": 22276
+  },
+  {
+   "n": 6,
+   "all_three_equal": true,
+   "degree": 6,
+   "Zt_at_lam5": 164806
+  },
+  {
+   "n": 7,
+   "all_three_equal": true,
+   "degree": 7,
+   "Zt_at_lam5": 1220111
+  },
+  {
+   "n": 8,
+   "all_three_equal": true,
+   "degree": 8,
+   "Zt_at_lam5": 9033941
+  },
+  {
+   "n": 9,
+   "all_three_equal": true,
+   "degree": 9,
+   "Zt_at_lam5": 66890171
+  },
+  {
+   "n": 10,
+   "all_three_equal": true,
+   "degree": 10,
+   "Zt_at_lam5": 495276426
+  }
+ ],
+ "closed_form_checks": [
+  {
+   "n": 3,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  },
+  {
+   "n": 4,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  },
+  {
+   "n": 5,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  },
+  {
+   "n": 6,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  },
+  {
+   "n": 7,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  },
+  {
+   "n": 8,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  },
+  {
+   "n": 9,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  },
+  {
+   "n": 10,
+   "residual": "0",
+   "reject_minus_one": 1,
+   "reject_no_w": 1,
+   "reject_antihermitian": 1,
+   "reject_const_plus": 1
+  }
+ ],
+ "controls": {
+  "correct_closed_form_accepted": true,
+  "wrong_closed_forms_rejected": 32,
+  "wrong_closed_forms_total": 32,
+  "three_engine_all_equal": true
+ },
+ "resultant_evidence": {
+  "5": {
+   "F1_degree": 6,
+   "F1_real_root_count_exact": 4,
+   "F1_positive_root_count_exact": 0,
+   "real_roots_all": [
+    {
+     "w_root": -0.645501159,
+     "F2": 11376321.30828128
+    },
+    {
+     "w_root": -0.385279081,
+     "F2": 502919.1713863495
+    },
+    {
+     "w_root": -0.259383525,
+     "F2": 3160.8445795632106
+    },
+    {
+     "w_root": -0.127641429,
+     "F2": 115754.52385825524
+    }
+   ],
+   "all_F2_nonzero_on_real_roots": true,
+   "gauge_no_solution": true
+  },
+  "20": {
+   "F1_degree": 6,
+   "F1_real_root_count_exact": 4,
+   "F1_positive_root_count_exact": 0,
+   "real_roots_all": [
+    {
+     "w_root": -0.645279587,
+     "F2": 2193842932822.8909
+    },
+    {
+     "w_root": -0.385423598,
+     "F2": 99408916736.35541
+    },
+    {
+     "w_root": -0.259353841,
+     "F2": 602999969.701679
+    },
+    {
+     "w_root": -0.141818254,
+     "F2": 52288812386.3133
+    }
+   ],
+   "all_F2_nonzero_on_real_roots": true,
+   "gauge_no_solution": true
+  }
+ },
+ "obstruction_polynomial": "lambda**2*(lambda**4 - 5*lambda**3 - 9*lambda**2 - 5*lambda - 1)",
+ "obstruction_positive_root": 6.505276162639387,
+ "coefficient_sign_obstruction": {
+  "Zt_coefficients": [
+   1,
+   1,
+   1
+  ],
+  "D_coefficients": [
+   "w",
+   "w",
+   "-2w"
+  ],
+  "sign_mismatch": true,
+  "note": "even with matched bases {mu_j} = a{z_+,z_-,1}, the third coefficient would require -2w = 1 and w = 1 simultaneously -> contradiction"
+ },
+ "summary": {
+  "three_engine_n_range": [
+   3,
+   10
+  ],
+  "closed_form_n_range": [
+   3,
+   10
+  ],
+  "correct_closed_form_accepted": true,
+  "wrong_closed_forms_rejected": 32,
+  "wrong_closed_forms_total": 32,
+  "three_engine_all_equal": true,
+  "scalar_gauge_rejected_at": [
+   "5",
+   "20"
+  ],
+  "scalar_gauge_all_rejected": true,
+  "obstruction_polynomial": "lambda**2*(lambda**4 - 5*lambda**3 - 9*lambda**2 - 5*lambda - 1)"
+ }
+}

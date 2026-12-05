@@ -1,0 +1,55 @@
+{
+ "symbolic": {
+  "factor_residual": "0",
+  "signed_sum": "0"
+ },
+ "symbolic_ok": true,
+ "integer_enumeration": {
+  "cases": 54,
+  "passed": 54,
+  "witness": {
+   "n": 6,
+   "K": 4,
+   "Sigma": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "ok": true
+  }
+ },
+ "finite": {
+  "records": 522,
+  "mu": 522,
+  "zero_layers": 522,
+  "inversion": 522,
+  "triangle": 522,
+  "explicit_witness": {
+   "name": "er_n6_c3_s11_1",
+   "n": 6,
+   "K": 5,
+   "k": 2,
+   "terms": [
+    4,
+    -12,
+    12,
+    -4
+   ],
+   "total": 0
+  }
+ },
+ "controls": {
+  "correct_delta_kK": true,
+  "correct_mu_from_N_layers": true,
+  "wrong_k_lt_K_nonzero": true,
+  "correct_binomial_inversion": true,
+  "wrong_cross_layer_pairing_needed": true,
+  "wrong_mu_equals_sum_k_lt_K": true,
+  "wrong_factorisation": true,
+  "mutation_one_Nk_perturbed_rejected": true,
+  "mutation_cj_sign_flipped_rejected": true
+ },
+ "controls_all_discriminative": true
+}

@@ -1,0 +1,9 @@
+{
+ "cases": 15378,
+ "edges_tested": 107494,
+ "neg1_count": 0,
+ "neg1": [],
+ "odd1": 60721,
+ "neg2_count": 0,
+ "neg2": []
+}

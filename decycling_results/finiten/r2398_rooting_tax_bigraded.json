@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "claim": "exact finite signed-sum rooting tax; vertex/edge bigraded interface B_G(l,w) closing both cross-model taxes; higher layers carry the entire exponential rate",
+  "identity": "R_G(a;w) - Z_G(w) = sum_{k>=1} S_k(a;w), S_k = sum_F w^|F| e_k(s_i^a - 1) >=_coeff 0; S_1(1;w) = w Z_G'(w)",
+  "scope": "fixed finite graphs, exact 2^m forest enumeration; NO (U)/(L)/P1a/Kahn/ER-2-core/BP-fixed-point claim; rate display is HEURISTIC",
+  "prior_art": "Chebotarev-Shamis / all-minors (E-14); the identity itself is the binomial expansion of prod(1+u_i), i.e. definitional",
+  "arithmetic": "Fraction + sympy exact; mpmath only for the rate DISPLAY, never in a gate"
+ },
+ "graphs": {
+  "C3": {
+   "n": 3,
+   "m": 3,
+   "n_forests": 7,
+   "identity_residual_zero": true,
+   "S1_equals_wZprime": true,
+   "S1_Sge2_coeffwise_nonnegative": true,
+   "E2_det_equals_R1": true,
+   "E3_indep_set_tax_identity": true,
+   "forest_grading_needs_tax": true,
+   "R2397_tax_identity_recheck": true,
+   "bigraded_multicyclic_residual": [],
+   "residual_coeffwise_nonnegative": true,
+   "residual_zero": true,
+   "G_is_pseudoforest": true,
+   "B_1w_equals_R1": true,
+   "B_bigraded_all_coeffs_nonnegative": true,
+   "Z_coeffs": [
+    "1",
+    "3",
+    "3"
+   ],
+   "R1_coeffs": [
+    "1",
+    "6",
+    "9"
+   ],
+   "S1_coeffs": [
+    "0",
+    "3",
+    "6"
+   ],
+   "Sge2_coeffs": [],
+   "exact_rate_decomposition_w1": {
+    "Z": "7",
+    "det_I_plus_L": "16",
+    "wZprime": "9",
+    "S_ge_2": "0",
+    "identity_check": "0"
+   },
+   "bigraded_support_size": 3
+  },
+  "P4": {
+   "n": 4,
+   "m": 3,
+   "n_forests": 8,
+   "identity_residual_zero": true,
+   "S1_equals_wZprime": true,
+   "S1_Sge2_coeffwise_nonnegative": true,
+   "E2_det_equals_R1": true,
+   "E3_indep_set_tax_identity": true,
+   "forest_grading_needs_tax": true,
+   "R2397_tax_identity_recheck": true,
+   "bigraded_multicyclic_residual": [],
+   "residual_coeffwise_nonnegative": true,
+   "residual_zero": true,
+   "G_is_pseudoforest": true,
+   "B_1w_equals_R1": true,
+   "B_bigraded_all_coeffs_nonnegative": true,
+   "Z_coeffs": [
+    "1",
+    "3",
+    "3",
+    "1"
+   ],
+   "R1_coeffs": [
+    "1",
+    "6",
+    "10",
+    "4"
+   ],
+   "S1_coeffs": [
+    "0",
+    "3",
+    "6",
+    "3"
+   ],
+   "Sge2_coeffs": [
+    "0",
+    "0",
+    "1"
+   ],
+   "exact_rate_decomposition_w1": {
+    "Z": "8",
+    "det_I_plus_L": "21",
+    "wZprime": "12",
+    "S_ge_2": "1",
+    "identity_check": "0"
+   },
+   "bigraded_support_size": 5
+  },
+  "C4": {
+   "n": 4,
+   "m": 4,
+   "n_forests": 15,
+   "identity_residual_zero": true,
+   "S1_equals_wZprime": true,
+   "S1_Sge2_coeffwise_nonnegative": true,
+   "E2_det_equals_R1": true,
+   "E3_indep_set_tax_identity": true,
+   "forest_grading_needs_tax": true,
+   "R2397_tax_identity_recheck": true,
+   "bigraded_multicyclic_residual": [],
+   "residual_coeffwise_nonnegative": true,
+   "residual_zero": true,
+   "G_is_pseudoforest": true,
+   "B_1w_equals_R1": true,
+   "B_bigraded_all_coeffs_nonnegative": true,
+   "Z_coeffs": [
+    "1",
+    "4",
+    "6",
+    "4"
+   ],
+   "R1_coeffs": [
+    "1",
+    "8",
+    "20",
+    "16"
+   ],
+   "S1_coeffs": [
+    "0",
+    "4",
+    "12",
+    "12"
+   ],
+   "Sge2_coeffs": [
+    "0",
+    "0",
+    "2"
+   ],
+   "exact_rate_decomposition_w1": {
+    "Z": "15",
+    "det_I_plus_L": "45",
+    "wZprime": "28",
+    "S_ge_2": "2",
+    "identity_check": "0"
+   },
+   "bigraded_support_size": 5
+  },
+  "C6": {
+   "n": 6,
+   "m": 6,
+   "n_forests": 63,
+   "identity_residual_zero": true,
+   "S1_equals_wZprime": true,
+   "S1_Sge2_coeffwise_nonnegative": true,
+   "E2_det_equals_R1": true,
+   "E3_indep_set_tax_identity": true,
+   "forest_grading_needs_tax": true,
+   "R2397_tax_identity_recheck": true,
+   "bigraded_multicyclic_residual": [],
+   "residual_coeffwise_nonnegative": true,
+   "residual_zero": true,
+   "G_is_pseudoforest": true,
+   "B_1w_equals_R1": true,
+   "B_bigraded_all_coeffs_nonnegative": true,
+   "Z_coeffs": [
+    "1",
+    "6",
+    "15",
+    "20",
+    "15",
+    "6"
+   ],
+   "R1_coeffs": [
+    "1",
+    "12",
+    "54",
+    "112",
+    "105",
+    "36"
+   ],
+   "S1_coeffs": [
+    "0",
+    "6",
+    "30",
+    "60",
+    "60",
+    "30"
+   ],
+   "Sge2_coeffs": [
+    "0",
+    "0",
+    "9",
+    "32",
+    "30"
+   ],
+   "exact_rate_decomposition_w1": {
+    "Z": "63",
+    "det_I_plus_L": "320",
+    "wZprime": "186",
+    "S_ge_2": "71",
+    "identity_check": "0"
+   },
+   "bigraded_support_size": 10
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "n_forests": 38,
+   "identity_residual_zero": true,
+   "S1_equals_wZprime": true,
+   "S1_Sge2_coeffwise_nonnegative": true,
+   "E2_det_equals_R1": true,
+   "E3_indep_set_tax_identity": true,
+   "forest_grading_needs_tax": true,
+   "R2397_tax_identity_recheck": true,
+   "bigraded_multicyclic_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "64"
+   ],
+   "residual_coeffwise_nonnegative": true,
+   "residual_zero": false,
+   "G_is_pseudoforest": false,
+   "B_1w_equals_R1": true,
+   "B_bigraded_all_coeffs_nonnegative": true,
+   "Z_coeffs": [
+    "1",
+    "6",
+    "15",
+    "16"
+   ],
+   "R1_coeffs": [
+    "1",
+    "12",
+    "48",
+    "64"
+   ],
+   "S1_coeffs": [
+    "0",
+    "6",
+    "30",
+    "48"
+   ],
+   "Sge2_coeffs": [
+    "0",
+    "0",
+    "3"
+   ],
+   "exact_rate_decomposition_w1": {
+    "Z": "38",
+    "det_I_plus_L": "125",
+    "wZprime": "84",
+    "S_ge_2": "3",
+    "identity_check": "0"
+   },
+   "bigraded_support_size": 5
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "n_forests": 54,
+   "identity_residual_zero": true,
+   "S1_equals_wZprime": true,
+   "S1_Sge2_coeffwise_nonnegative": true,
+   "E2_det_equals_R1": true,
+   "E3_indep_set_tax_identity": true,
+   "forest_grading_needs_tax": true,
+   "R2397_tax_identity_recheck": true,
+   "bigraded_multicyclic_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "60"
+   ],
+   "residual_coeffwise_nonnegative": true,
+   "residual_zero": false,
+   "G_is_pseudoforest": false,
+   "B_1w_equals_R1": true,
+   "B_bigraded_all_coeffs_nonnegative": true,
+   "Z_coeffs": [
+    "1",
+    "6",
+    "15",
+    "20",
+    "12"
+   ],
+   "R1_coeffs": [
+    "1",
+    "12",
+    "51",
+    "92",
+    "60"
+   ],
+   "S1_coeffs": [
+    "0",
+    "6",
+    "30",
+    "60",
+    "48"
+   ],
+   "Sge2_coeffs": [
+    "0",
+    "0",
+    "6",
+    "12"
+   ],
+   "exact_rate_decomposition_w1": {
+    "Z": "54",
+    "det_I_plus_L": "216",
+    "wZprime": "144",
+    "S_ge_2": "18",
+    "identity_check": "0"
+   },
+   "bigraded_support_size": 7
+  },
+  "K33": {
+   "n": 6,
+   "m": 9,
+   "n_forests": 328,
+   "identity_residual_zero": true,
+   "S1_equals_wZprime": true,
+   "S1_Sge2_coeffwise_nonnegative": true,
+   "E2_det_equals_R1": true,
+   "E3_indep_set_tax_identity": true,
+   "forest_grading_needs_tax": true,
+   "R2397_tax_identity_recheck": true,
+   "bigraded_multicyclic_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "360",
+    "486"
+   ],
+   "residual_coeffwise_nonnegative": true,
+   "residual_zero": false,
+   "G_is_pseudoforest": false,
+   "B_1w_equals_R1": true,
+   "B_bigraded_all_coeffs_nonnegative": true,
+   "Z_coeffs": [
+    "1",
+    "9",
+    "36",
+    "84",
+    "117",
+    "81"
+   ],
+   "R1_coeffs": [
+    "1",
+    "18",
+    "126",
+    "432",
+    "729",
+    "486"
+   ],
+   "S1_coeffs": [
+    "0",
+    "9",
+    "72",
+    "252",
+    "468",
+    "405"
+   ],
+   "Sge2_coeffs": [
+    "0",
+    "0",
+    "18",
+    "96",
+    "144"
+   ],
+   "exact_rate_decomposition_w1": {
+    "Z": "328",
+    "det_I_plus_L": "1792",
+    "wZprime": "1206",
+    "S_ge_2": "258",
+    "identity_check": "0"
+   },
+   "bigraded_support_size": 10
+  }
+ },
+ "controls": {
+  "accept_full_sum": true,
+  "reject_linear_only": true,
+  "reject_e1_of_s": true,
+  "reject_alternating": true,
+  "reject_empty_sum": true
+ },
+ "rate_cycles": {
+  "sigma_inf_at_w1": "0.2692764695592615855782857",
+  "rows": [
+   {
+    "n": 4,
+    "sigma_n_exact": "0.27465307216702742285",
+    "first_order_over_n": "0.26328747864783808937",
+    "higher_layers_over_n": "-0.50372575513556618914",
+    "S_ge_2_exact": "2",
+    "identity_residual": "0"
+   },
+   {
+    "n": 6,
+    "sigma_n_exact": "0.27086437823370659053",
+    "first_order_over_n": "0.2290530283455291545",
+    "higher_layers_over_n": "0.019924191774963788906",
+    "S_ge_2_exact": "71",
+    "identity_residual": "0"
+   },
+   {
+    "n": 8,
+    "sigma_n_exact": "0.26965240534031502767",
+    "first_order_over_n": "0.20078696575387848794",
+    "higher_layers_over_n": "0.16227661163380205934",
+    "S_ge_2_exact": "934",
+    "identity_residual": "0"
+   },
+   {
+    "n": 10,
+    "sigma_n_exact": "0.26936095169474157305",
+    "first_order_over_n": "0.17909445396743572466",
+    "higher_layers_over_n": "0.21735958061818458308",
+    "S_ge_2_exact": "8992",
+    "identity_residual": "0"
+   },
+   {
+    "n": 12,
+    "sigma_n_exact": "0.26929520960824431808",
+    "first_order_over_n": "0.16214173438757902183",
+    "higher_layers_over_n": "0.24233344641988279093",
+    "S_ge_2_exact": "75021",
+    "identity_residual": "0"
+   },
+   {
+    "n": 14,
+    "sigma_n_exact": "0.26928062832213275094",
+    "first_order_over_n": "0.14852772365942690187",
+    "higher_layers_over_n": "0.25471952103288029793",
+    "S_ge_2_exact": "579588",
+    "identity_residual": "0"
+   }
+  ],
+  "note": "HEURISTIC display only; the identity S_ge_2 = det - Z - wZ' is exact and is the gate, not the convergence"
+ },
+ "summary": {
+  "gates": {
+   "all_identities": true,
+   "all_S1_equals_wZprime": true,
+   "all_signed_layers_nonnegative": true,
+   "E2_all": true,
+   "E3_all": true,
+   "all_forest_gradings_need_tax": true,
+   "all_R2397_tax_recheck": true,
+   "all_residuals_nonnegative": true,
+   "residual_zero_iff_G_pseudoforest": true,
+   "all_B_1w_equals_R1": true,
+   "all_B_bigraded_nonnegative": true,
+   "all_exact_rate_residuals_zero": true,
+   "controls_all_pass": true
+  },
+  "all_gates_pass": true,
+  "graphs_tested": 7,
+  "total_forests": 513,
+  "verdict": "EXACT finite signed-sum rooting tax + bigraded closure of both cross-model taxes on fixed finite graphs, with three exact engines and exact rate decomposition. NO (U)/(L)/P1a claim; rate convergence is HEURISTIC.",
+  "status": "COMPUTATIONALLY_VERIFIED (fixed graphs) + GAP (ER 2-core rate, Bethe layer, P1a domain)"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "10": {
+  "graphs": 20,
+  "triples": 2400,
+  "maxS": 0,
+  "minDelta": 0,
+  "witness": null,
+  "secs": 3.5
+ },
+ "12": {
+  "graphs": 20,
+  "triples": 4400,
+  "maxS": 0,
+  "minDelta": 0,
+  "witness": null,
+  "secs": 50.7
+ }
+}

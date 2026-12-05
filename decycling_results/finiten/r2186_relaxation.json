@@ -1,0 +1,235 @@
+{
+ "title": "R2186 relaxation loss and the direct concentration target",
+ "exact_VC_identity": "Var(g)=(n-k)^2 Var(pi_add), gbar_k=(n-k)pi_k, so (VC) LHS = (n-k)Var(pi_add)/pi_k (no relaxation)",
+ "sufficient_chain": "Var(pi_ref(f)) <= (mu^2/e^2) Var(f)  ->  n Var(f) <= C*",
+ "loss_definition": "loss_k = [(1-kappa) mu^2 (n Var(f))/(e^2 pi_k)] / [Var(g)/gbar_k]",
+ "summary": {
+  "layer_pairs": 296,
+  "loss_min": 0.5667276224565635,
+  "loss_median": 2.0927995393706547,
+  "loss_max": 40.16014470009544,
+  "loss_gt_10": 10,
+  "loss_gt_100": 0,
+  "er_layers": 296,
+  "er_VC_holders": 287,
+  "er_all_Cstar_holders": 6,
+  "er_graphs": 42
+ },
+ "fss_direct": [
+  {
+   "n": 8,
+   "layers": 30,
+   "mean_n_var_piadd": 0.18222885832919414,
+   "max_n_var_piadd": 0.7853061224489797,
+   "mean_loss": Infinity,
+   "max_loss": Infinity
+  },
+  {
+   "n": 9,
+   "layers": 32,
+   "mean_n_var_piadd": 0.25998027883542185,
+   "max_n_var_piadd": 0.8102629656683712,
+   "mean_loss": Infinity,
+   "max_loss": Infinity
+  },
+  {
+   "n": 10,
+   "layers": 39,
+   "mean_n_var_piadd": 0.2733506023814029,
+   "max_n_var_piadd": 0.9370183203417448,
+   "mean_loss": Infinity,
+   "max_loss": Infinity
+  },
+  {
+   "n": 11,
+   "layers": 41,
+   "mean_n_var_piadd": 0.2665860026408226,
+   "max_n_var_piadd": 0.8703167070109723,
+   "mean_loss": Infinity,
+   "max_loss": Infinity
+  },
+  {
+   "n": 12,
+   "layers": 45,
+   "mean_n_var_piadd": 0.3309517421845059,
+   "max_n_var_piadd": 1.006543202796274,
+   "mean_loss": Infinity,
+   "max_loss": Infinity
+  },
+  {
+   "n": 13,
+   "layers": 54,
+   "mean_n_var_piadd": 0.29755809604188727,
+   "max_n_var_piadd": 0.9401606706321161,
+   "mean_loss": Infinity,
+   "max_loss": Infinity
+  },
+  {
+   "n": 14,
+   "layers": 55,
+   "mean_n_var_piadd": 0.3574610652953597,
+   "max_n_var_piadd": 1.0107119439518182,
+   "mean_loss": Infinity,
+   "max_loss": Infinity
+  }
+ ],
+ "interpretation": "the R2185 sufficient chain loses a large factor (Lipschitz relaxation), so Var(f)=O(1/n) is the WRONG concentration target; the correct target is Var_{mu_k}(pi_add)=O(1/n), which is exactly (VC) and needs no Lipschitz step",
+ "direct_rows_sample": [
+  {
+   "tag": "ER_n8_c3_s0",
+   "n": 8,
+   "c": 3,
+   "k": 1,
+   "kappa": 0.125,
+   "n_var_piadd": 0.0,
+   "VC_lhs": 0.0,
+   "VC_rhs": 4.5,
+   "VC_holds": true,
+   "lip_bound": 0.0,
+   "loss_factor": Infinity
+  },
+  {
+   "tag": "ER_n8_c3_s0",
+   "n": 8,
+   "c": 3,
+   "k": 2,
+   "kappa": 0.25,
+   "n_var_piadd": 0.0,
+   "VC_lhs": 0.0,
+   "VC_rhs": 3.0,
+   "VC_holds": true,
+   "lip_bound": 0.0,
+   "loss_factor": Infinity
+  },
+  {
+   "tag": "ER_n8_c3_s0",
+   "n": 8,
+   "c": 3,
+   "k": 3,
+   "kappa": 0.375,
+   "n_var_piadd": 0.08816326530612245,
+   "VC_lhs": 0.05756929637526653,
+   "VC_rhs": 2.196428571428571,
+   "VC_holds": true,
+   "lip_bound": 0.05934670394462668,
+   "loss_factor": 1.0308742277788856
+  },
+  {
+   "tag": "ER_n8_c3_s0",
+   "n": 8,
+   "c": 3,
+   "k": 4,
+   "kappa": 0.5,
+   "n_var_piadd": 0.21452439296057027,
+   "VC_lhs": 0.122324547475389,
+   "VC_rhs": 1.7014925373134329,
+   "VC_holds": true,
+   "lip_bound": 0.2016749285856236,
+   "loss_factor": 1.648687305597427
+  },
+  {
+   "tag": "ER_n8_c3_s0",
+   "n": 8,
+   "c": 3,
+   "k": 5,
+   "kappa": 0.625,
+   "n_var_piadd": 0.45229113223680906,
+   "VC_lhs": 0.249113475177305,
+   "VC_rhs": 1.3404255319148937,
+   "VC_holds": true,
+   "lip_bound": 0.48522794359749377,
+   "loss_factor": 1.947818933729441
+  },
+  {
+   "tag": "ER_n8_c3_s0",
+   "n": 8,
+   "c": 3,
+   "k": 6,
+   "kappa": 0.75,
+   "n_var_piadd": 0.4921875,
+   "VC_lhs": 0.5625,
+   "VC_rhs": 1.0625,
+   "VC_holds": true,
+   "lip_bound": 1.152086911704535,
+   "loss_factor": 2.048154509696951
+  },
+  {
+   "tag": "ER_n8_c3_s1",
+   "n": 8,
+   "c": 3,
+   "k": 1,
+   "kappa": 0.125,
+   "n_var_piadd": 0.0,
+   "VC_lhs": 0.0,
+   "VC_rhs": 4.5,
+   "VC_holds": true,
+   "lip_bound": 0.0,
+   "loss_factor": Infinity
+  },
+  {
+   "tag": "ER_n8_c3_s1",
+   "n": 8,
+   "c": 3,
+   "k": 2,
+   "kappa": 0.25,
+   "n_var_piadd": 0.0,
+   "VC_lhs": 0.0,
+   "VC_rhs": 3.0,
+   "VC_holds": true,
+   "lip_bound": 0.0,
+   "loss_factor": Infinity
+  },
+  {
+   "tag": "ER_n8_c3_s1",
+   "n": 8,
+   "c": 3,
+   "k": 3,
+   "kappa": 0.375,
+   "n_var_piadd": 0.0,
+   "VC_lhs": 0.0,
+   "VC_rhs": 2.25,
+   "VC_holds": true,
+   "lip_bound": 0.0,
+   "loss_factor": Infinity
+  },
+  {
+   "tag": "ER_n8_c3_s1",
+   "n": 8,
+   "c": 3,
+   "k": 4,
+   "kappa": 0.5,
+   "n_var_piadd": 0.0,
+   "VC_lhs": 0.0,
+   "VC_rhs": 1.8,
+   "VC_holds": true,
+   "lip_bound": 0.03380620136359468,
+   "loss_factor": Infinity
+  },
+  {
+   "tag": "ER_n8_c3_s1",
+   "n": 8,
+   "c": 3,
+   "k": 5,
+   "kappa": 0.625,
+   "n_var_piadd": 0.08503401360544219,
+   "VC_lhs": 0.033068783068783074,
+   "VC_rhs": 1.4821428571428572,
+   "VC_holds": true,
+   "lip_bound": 0.1570667161335632,
+   "loss_factor": 4.749697495878951
+  },
+  {
+   "tag": "ER_n8_c3_s1",
+   "n": 8,
+   "c": 3,
+   "k": 6,
+   "kappa": 0.75,
+   "n_var_piadd": 0.4938271604938272,
+   "VC_lhs": 0.15873015873015875,
+   "VC_rhs": 1.2222222222222223,
+   "VC_holds": true,
+   "lip_bound": 0.3151110215836608,
+   "loss_factor": 1.9851994359770626
+  }
+ ]
+}

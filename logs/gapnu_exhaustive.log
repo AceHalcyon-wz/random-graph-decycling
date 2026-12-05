@@ -1,7 +1,0 @@
-n=3 全图 1 例（核≥3）检查完
-n=4 全图 26 例（核≥3）检查完
-n=5 全图 733 例（核≥3）检查完
-n=6 随机 200 例检查完
-n=7 随机 80 例检查完
-
-总违例数 = 0；落盘 D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\gapnu_exhaustive.json

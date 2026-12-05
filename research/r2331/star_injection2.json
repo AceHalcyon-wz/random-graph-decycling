@@ -1,0 +1,364 @@
+{
+ "cases": [
+  {
+   "case": 1,
+   "m": 5,
+   "bad": 273,
+   "cov_width1": 273,
+   "cov_width2": 273,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 3,
+   "m": 6,
+   "bad": 672,
+   "cov_width1": 672,
+   "cov_width2": 672,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 5,
+   "m": 8,
+   "bad": 2688,
+   "cov_width1": 2688,
+   "cov_width2": 2688,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 7,
+   "m": 8,
+   "bad": 2652,
+   "cov_width1": 2644,
+   "cov_width2": 2652,
+   "defect_width1": 8,
+   "defect_width2": 0
+  },
+  {
+   "case": 8,
+   "m": 5,
+   "bad": 260,
+   "cov_width1": 260,
+   "cov_width2": 260,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 9,
+   "m": 7,
+   "bad": 1081,
+   "cov_width1": 1081,
+   "cov_width2": 1081,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 11,
+   "m": 9,
+   "bad": 4320,
+   "cov_width1": 4304,
+   "cov_width2": 4320,
+   "defect_width1": 16,
+   "defect_width2": 0
+  },
+  {
+   "case": 12,
+   "m": 7,
+   "bad": 1380,
+   "cov_width1": 1380,
+   "cov_width2": 1380,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 16,
+   "m": 6,
+   "bad": 612,
+   "cov_width1": 612,
+   "cov_width2": 612,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 19,
+   "m": 9,
+   "bad": 4356,
+   "cov_width1": 4356,
+   "cov_width2": 4356,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 21,
+   "m": 8,
+   "bad": 14080,
+   "cov_width1": 14080,
+   "cov_width2": 14080,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 23,
+   "m": 9,
+   "bad": 3780,
+   "cov_width1": 3780,
+   "cov_width2": 3780,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 26,
+   "m": 9,
+   "bad": 3060,
+   "cov_width1": 3060,
+   "cov_width2": 3060,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 28,
+   "m": 10,
+   "bad": 27648,
+   "cov_width1": 27648,
+   "cov_width2": 27648,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 29,
+   "m": 5,
+   "bad": 280,
+   "cov_width1": 280,
+   "cov_width2": 280,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 32,
+   "m": 6,
+   "bad": 576,
+   "cov_width1": 576,
+   "cov_width2": 576,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 34,
+   "m": 9,
+   "bad": 5280,
+   "cov_width1": 5268,
+   "cov_width2": 5280,
+   "defect_width1": 12,
+   "defect_width2": 0
+  },
+  {
+   "case": 35,
+   "m": 7,
+   "bad": 1449,
+   "cov_width1": 1449,
+   "cov_width2": 1449,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 37,
+   "m": 7,
+   "bad": 1288,
+   "cov_width1": 1288,
+   "cov_width2": 1288,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 41,
+   "m": 8,
+   "bad": 5120,
+   "cov_width1": 5120,
+   "cov_width2": 5120,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 43,
+   "m": 6,
+   "bad": 1680,
+   "cov_width1": 1680,
+   "cov_width2": 1680,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 51,
+   "m": 6,
+   "bad": 1248,
+   "cov_width1": 1248,
+   "cov_width2": 1248,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 52,
+   "m": 8,
+   "bad": 5280,
+   "cov_width1": 5280,
+   "cov_width2": 5280,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 59,
+   "m": 7,
+   "bad": 1288,
+   "cov_width1": 1288,
+   "cov_width2": 1288,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 62,
+   "m": 5,
+   "bad": 273,
+   "cov_width1": 273,
+   "cov_width2": 273,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 67,
+   "m": 7,
+   "bad": 1140,
+   "cov_width1": 1140,
+   "cov_width2": 1140,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 69,
+   "m": 9,
+   "bad": 4653,
+   "cov_width1": 4653,
+   "cov_width2": 4653,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 70,
+   "m": 5,
+   "bad": 273,
+   "cov_width1": 273,
+   "cov_width2": 273,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 71,
+   "m": 9,
+   "bad": 4488,
+   "cov_width1": 4488,
+   "cov_width2": 4488,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 73,
+   "m": 10,
+   "bad": 7920,
+   "cov_width1": 7920,
+   "cov_width2": 7920,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 75,
+   "m": 9,
+   "bad": 17280,
+   "cov_width1": 17280,
+   "cov_width2": 17280,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 76,
+   "m": 6,
+   "bad": 480,
+   "cov_width1": 480,
+   "cov_width2": 480,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 77,
+   "m": 9,
+   "bad": 16704,
+   "cov_width1": 16704,
+   "cov_width2": 16704,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 78,
+   "m": 10,
+   "bad": 25600,
+   "cov_width1": 25600,
+   "cov_width2": 25600,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 81,
+   "m": 10,
+   "bad": 30972,
+   "cov_width1": 30972,
+   "cov_width2": 30972,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 84,
+   "m": 4,
+   "bad": 96,
+   "cov_width1": 96,
+   "cov_width2": 96,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 85,
+   "m": 9,
+   "bad": 24576,
+   "cov_width1": 24576,
+   "cov_width2": 24576,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 86,
+   "m": 7,
+   "bad": 1320,
+   "cov_width1": 1320,
+   "cov_width2": 1320,
+   "defect_width1": 0,
+   "defect_width2": 0
+  },
+  {
+   "case": 87,
+   "m": 9,
+   "bad": 17220,
+   "cov_width1": 17220,
+   "cov_width2": 17220,
+   "defect_width1": 0,
+   "defect_width2": 0
+  }
+ ],
+ "summary": {
+  "cases": 39,
+  "total_bad": 243346,
+  "width1_covered": 243310,
+  "width2_covered": 243346,
+  "width1_defect": 36,
+  "width2_defect": 0,
+  "width2_all_cases_closed": true
+ }
+}

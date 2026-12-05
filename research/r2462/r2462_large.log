@@ -1,0 +1,21 @@
+F1 n5 simple: graphs=717 recs=21510 time=4.5s
+F2 n5 mult: graphs=225 recs=28260 time=1.4s
+F3 K33: graphs=1 recs=28320 time=0.1s
+F3 theta223: graphs=1 recs=28380 time=0.0s
+F3 K4+2: graphs=1 recs=28392 time=0.0s
+F3 C6+2ch: graphs=1 recs=28452 time=0.1s
+F3 dumbbell: graphs=1 recs=28482 time=0.0s
+F3 K5: graphs=1 recs=28512 time=0.1s
+F4 n6 mult: graphs=66 recs=32472 time=3.1s
+{
+  "records": 32472,
+  "bad_identity": 0,
+  "with_Bstar": 17023,
+  "Bstar_total": 72860,
+  "valid": 70717,
+  "blocked": 2143,
+  "bad_landing": 0,
+  "collision_recs": 0,
+  "blocked_recs": 1002,
+  "max_collision": 0
+}

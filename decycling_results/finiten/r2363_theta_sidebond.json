@@ -1,0 +1,242 @@
+{
+ "G1_cycle_collision": {
+  "3": {
+   "resid": true,
+   "Ztilde": "2*lam**3 + 6*lam**2 + 3*lam + 1"
+  },
+  "4": {
+   "resid": true,
+   "Ztilde": "2*lam**4 + 12*lam**3 + 10*lam**2 + 4*lam + 1"
+  },
+  "5": {
+   "resid": true,
+   "Ztilde": "2*lam**5 + 20*lam**4 + 25*lam**3 + 15*lam**2 + 5*lam + 1"
+  },
+  "6": {
+   "resid": true,
+   "Ztilde": "2*lam**6 + 30*lam**5 + 54*lam**4 + 44*lam**3 + 21*lam**2 + 6*lam + 1"
+  },
+  "7": {
+   "resid": true,
+   "Ztilde": "2*lam**7 + 42*lam**6 + 105*lam**5 + 112*lam**4 + 70*lam**3 + 28*lam**2 + 7*lam + 1"
+  },
+  "8": {
+   "resid": true,
+   "Ztilde": "2*lam**8 + 56*lam**7 + 188*lam**6 + 256*lam**5 + 202*lam**4 + 104*lam**3 + 36*lam**2 + 8*lam + 1"
+  },
+  "9": {
+   "resid": true,
+   "Ztilde": "2*lam**9 + 72*lam**8 + 315*lam**7 + 537*lam**6 + 522*lam**5 + 333*lam**4 + 147*lam**3 + 45*lam**2 + 9*lam + 1"
+  },
+  "10": {
+   "resid": true,
+   "Ztilde": "2*lam**10 + 90*lam**9 + 500*lam**8 + 1050*lam**7 + 1235*lam**6 + 952*lam**5 + 515*lam**4 + 200*lam**3 + 55*lam**2 + 10*lam + 1"
+  }
+ },
+ "G2_control_set": {
+  "accept_correct": true,
+  "reject_no_reweight": true,
+  "reject_tree_squared": true,
+  "reject_cycle_as_size": true,
+  "reject_drop_factor2": true
+ },
+ "G3_theta_arboreal": {
+  "2,2,2": {
+   "n": 5,
+   "m": 6,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "12*w**4 + 20*w**3 + 15*w**2 + 6*w + 1"
+  },
+  "2,2,3": {
+   "n": 6,
+   "m": 7,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "16*w**5 + 34*w**4 + 35*w**3 + 21*w**2 + 7*w + 1"
+  },
+  "2,3,3": {
+   "n": 7,
+   "m": 8,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "21*w**6 + 54*w**5 + 70*w**4 + 56*w**3 + 28*w**2 + 8*w + 1"
+  },
+  "3,3,3": {
+   "n": 8,
+   "m": 9,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "27*w**7 + 81*w**6 + 126*w**5 + 126*w**4 + 84*w**3 + 36*w**2 + 9*w + 1"
+  },
+  "1,2,2": {
+   "n": 4,
+   "m": 5,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "8*w**3 + 10*w**2 + 5*w + 1"
+  },
+  "1,1,2": {
+   "n": 3,
+   "m": 4,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "5*w**2 + 4*w + 1"
+  },
+  "2,3,4": {
+   "n": 8,
+   "m": 9,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "26*w**7 + 79*w**6 + 125*w**5 + 126*w**4 + 84*w**3 + 36*w**2 + 9*w + 1"
+  },
+  "3,4,5": {
+   "n": 11,
+   "m": 12,
+   "Zedge_matches_R2304": true,
+   "Port_matches_R2362": true,
+   "Zedge": "47*w**10 + 205*w**9 + 489*w**8 + 791*w**7 + 924*w**6 + 792*w**5 + 495*w**4 + 220*w**3 + 66*w**2 + 12*w + 1"
+  }
+ },
+ "G4_theta_sitebond": {
+  "1,1,1": {
+   "n": 2,
+   "m": 3,
+   "Ztilde": "2*lam + 1",
+   "coeffs": [
+    1,
+    2,
+    0
+   ]
+  },
+  "1,1,2": {
+   "n": 3,
+   "m": 4,
+   "Ztilde": "6*lam**2 + 3*lam + 1",
+   "coeffs": [
+    1,
+    3,
+    6,
+    0
+   ]
+  },
+  "1,2,2": {
+   "n": 4,
+   "m": 5,
+   "Ztilde": "10*lam**3 + 11*lam**2 + 4*lam + 1",
+   "coeffs": [
+    1,
+    4,
+    11,
+    10,
+    0
+   ]
+  },
+  "2,2,2": {
+   "n": 5,
+   "m": 6,
+   "Ztilde": "14*lam**4 + 28*lam**3 + 16*lam**2 + 5*lam + 1",
+   "coeffs": [
+    1,
+    5,
+    16,
+    28,
+    14,
+    0
+   ]
+  },
+  "2,2,3": {
+   "n": 6,
+   "m": 7,
+   "Ztilde": "18*lam**5 + 54*lam**4 + 48*lam**3 + 22*lam**2 + 6*lam + 1",
+   "coeffs": [
+    1,
+    6,
+    22,
+    48,
+    54,
+    18,
+    0
+   ]
+  },
+  "2,3,3": {
+   "n": 7,
+   "m": 8,
+   "Ztilde": "22*lam**6 + 94*lam**5 + 118*lam**4 + 75*lam**3 + 29*lam**2 + 7*lam + 1",
+   "coeffs": [
+    1,
+    7,
+    29,
+    75,
+    118,
+    94,
+    22,
+    0
+   ]
+  },
+  "3,3,3": {
+   "n": 8,
+   "m": 9,
+   "Ztilde": "26*lam**7 + 152*lam**6 + 254*lam**5 + 214*lam**4 + 110*lam**3 + 37*lam**2 + 8*lam + 1",
+   "coeffs": [
+    1,
+    8,
+    37,
+    110,
+    214,
+    254,
+    152,
+    26,
+    0
+   ]
+  },
+  "1,2,3": {
+   "n": 5,
+   "m": 6,
+   "Ztilde": "14*lam**4 + 26*lam**3 + 16*lam**2 + 5*lam + 1",
+   "coeffs": [
+    1,
+    5,
+    16,
+    26,
+    14,
+    0
+   ]
+  },
+  "2,3,4": {
+   "n": 8,
+   "m": 9,
+   "Ztilde": "26*lam**7 + 152*lam**6 + 254*lam**5 + 214*lam**4 + 110*lam**3 + 37*lam**2 + 8*lam + 1",
+   "coeffs": [
+    1,
+    8,
+    37,
+    110,
+    214,
+    254,
+    152,
+    26,
+    0
+   ]
+  },
+  "3,4,5": {
+   "n": 11,
+   "m": 12,
+   "Ztilde": "38*lam**10 + 474*lam**9 + 1594*lam**8 + 2579*lam**7 + 2531*lam**6 + 1680*lam**5 + 795*lam**4 + 273*lam**3 + 67*lam**2 + 11*lam + 1",
+   "coeffs": [
+    1,
+    11,
+    67,
+    273,
+    795,
+    1680,
+    2531,
+    2579,
+    1594,
+    474,
+    38,
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "sympy": "1.14.0",
+ "A_old": "-D1*g2 - D2*g1 + al1*be2 + al1*ga2 + al2*be1 + al2*ga1 + be1*ga2 + be2*ga1 - ep1*g2 - ep2*g1 + g1*ga2 + g2*ga1 + 2*ga1*ga2",
+ "diff_n_terms": 8,
+ "diff_min": -2,
+ "diff_max": 2,
+ "diff_n_neg": 1,
+ "diff_factored": "2*(alf*bef*g1*g2 + alf*g1*g2*gaf + bef*g1*g2*gaf - epf*g1*g2*gf + g1*g2*gaf**2 + g1*g2*gaf*gf + g1*ga2*gaf*gf + g2*ga1*gaf*gf)"
+}

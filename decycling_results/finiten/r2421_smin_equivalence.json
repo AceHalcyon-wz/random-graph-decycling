@@ -1,0 +1,7 @@
+{
+ "total": 33856,
+ "nu_delta_count": 10368,
+ "equivalence_verified": 10368,
+ "bad": [],
+ "claim": "nu_n=delta_K <=> N_K=binom(n,K) <=> s_min=K+1 (K<n) or K=n"
+}

@@ -1,0 +1,24 @@
+{
+ "three_cut": {
+  "cnt": 40,
+  "negcoef": 0,
+  "negval": 0
+ },
+ "core": {
+  "K5": {
+   "pairs": 45,
+   "negcoef": 0,
+   "negval": 0
+  },
+  "K33": {
+   "pairs": 36,
+   "negcoef": 0,
+   "negval": 0
+  },
+  "Petersen": {
+   "pairs": 105,
+   "negcoef": 0,
+   "negval": 0
+  }
+ }
+}

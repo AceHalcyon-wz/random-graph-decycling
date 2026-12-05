@@ -1,0 +1,8 @@
+{
+ "bad": [],
+ "stats": {
+  "pairs": 20688,
+  "coeffwise_ok": 20688,
+  "value_neg": 0
+ }
+}

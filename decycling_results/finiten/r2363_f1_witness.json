@@ -1,0 +1,388 @@
+{
+ "witnesses": [
+  {
+   "nets": [
+    "edge",
+    "path2"
+   ],
+   "tau1": "(1, 0, 0, 0, -1)",
+   "tau2": "(0, 1, 0, -1, 0)",
+   "outputs": [
+    "(1, 1, 1, 0, 0)",
+    "(1, 1, 1, 1, 1)"
+   ],
+   "witness": {
+    "(1, 1, 1, 0, 0)": {
+     "A1": [
+      0
+     ],
+     "A2": [
+      1
+     ],
+     "comp1": {
+      "0": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "comp2": {
+      "1": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "ports1": [
+      "0",
+      "None"
+     ],
+     "ports2": [
+      "None",
+      "1"
+     ],
+     "compG": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "portsG": [
+      "1",
+      "1"
+     ]
+    },
+    "(1, 1, 1, 1, 1)": {
+     "A1": [
+      0
+     ],
+     "A2": [
+      1,
+      2
+     ],
+     "comp1": {
+      "0": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "comp2": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "ports1": [
+      "0",
+      "None"
+     ],
+     "ports2": [
+      "None",
+      "1"
+     ],
+     "compG": {
+      "2": {
+       "size": 3,
+       "edges": 3,
+       "rank": 1
+      }
+     },
+     "portsG": [
+      "2",
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "nets": [
+    "edge",
+    "path2"
+   ],
+   "tau1": "(0, 1, 0, -1, 0)",
+   "tau2": "(1, 0, 0, 0, -1)",
+   "outputs": [
+    "(1, 1, 1, 0, 0)",
+    "(1, 1, 1, 1, 1)"
+   ],
+   "witness": {
+    "(1, 1, 1, 0, 0)": {
+     "A1": [
+      1
+     ],
+     "A2": [
+      0
+     ],
+     "comp1": {
+      "1": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "comp2": {
+      "0": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "ports1": [
+      "None",
+      "1"
+     ],
+     "ports2": [
+      "0",
+      "None"
+     ],
+     "compG": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "portsG": [
+      "1",
+      "1"
+     ]
+    },
+    "(1, 1, 1, 1, 1)": {
+     "A1": [
+      1
+     ],
+     "A2": [
+      0,
+      2
+     ],
+     "comp1": {
+      "1": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "comp2": {
+      "2": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "ports1": [
+      "None",
+      "1"
+     ],
+     "ports2": [
+      "2",
+      "None"
+     ],
+     "compG": {
+      "2": {
+       "size": 3,
+       "edges": 3,
+       "rank": 1
+      }
+     },
+     "portsG": [
+      "2",
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "nets": [
+    "edge",
+    "path2"
+   ],
+   "tau1": "(1, 1, 1, 0, 0)",
+   "tau2": "(0, 0, 0, -1, -1)",
+   "outputs": [
+    "(1, 1, 1, 0, 0)",
+    "(1, 1, 1, 1, 1)"
+   ],
+   "witness": {
+    "(1, 1, 1, 0, 0)": {
+     "A1": [
+      0,
+      1
+     ],
+     "A2": [],
+     "comp1": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "comp2": {},
+     "ports1": [
+      "1",
+      "1"
+     ],
+     "ports2": [
+      "None",
+      "None"
+     ],
+     "compG": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "portsG": [
+      "1",
+      "1"
+     ]
+    },
+    "(1, 1, 1, 1, 1)": {
+     "A1": [
+      0,
+      1
+     ],
+     "A2": [
+      2
+     ],
+     "comp1": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "comp2": {
+      "2": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "ports1": [
+      "1",
+      "1"
+     ],
+     "ports2": [
+      "None",
+      "None"
+     ],
+     "compG": {
+      "2": {
+       "size": 3,
+       "edges": 3,
+       "rank": 1
+      }
+     },
+     "portsG": [
+      "2",
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "nets": [
+    "edge",
+    "path2"
+   ],
+   "tau1": "(1, 1, 1, 0, 0)",
+   "tau2": "(1, 0, 0, 0, -1)",
+   "outputs": [
+    "(1, 1, 1, 0, 0)",
+    "(1, 1, 1, 1, 1)"
+   ],
+   "witness": {
+    "(1, 1, 1, 0, 0)": {
+     "A1": [
+      0,
+      1
+     ],
+     "A2": [
+      0
+     ],
+     "comp1": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "comp2": {
+      "0": {
+       "size": 1,
+       "edges": 0,
+       "rank": 0
+      }
+     },
+     "ports1": [
+      "1",
+      "1"
+     ],
+     "ports2": [
+      "0",
+      "None"
+     ],
+     "compG": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "portsG": [
+      "1",
+      "1"
+     ]
+    },
+    "(1, 1, 1, 1, 1)": {
+     "A1": [
+      0,
+      1
+     ],
+     "A2": [
+      0,
+      2
+     ],
+     "comp1": {
+      "1": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "comp2": {
+      "2": {
+       "size": 2,
+       "edges": 1,
+       "rank": 0
+      }
+     },
+     "ports1": [
+      "1",
+      "1"
+     ],
+     "ports2": [
+      "2",
+      "None"
+     ],
+     "compG": {
+      "2": {
+       "size": 3,
+       "edges": 3,
+       "rank": 1
+      }
+     },
+     "portsG": [
+      "2",
+      "2"
+     ]
+    }
+   }
+  }
+ ],
+ "interpretation": "same (tau1,tau2) but different composite pseudoforest status/output state; the 5-tuple port state is NOT sufficient for vertex-graded parallel composition"
+}

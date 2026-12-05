@@ -1,9 +1,0 @@
-== bucket vs full-split comparison ==
-  configs = 4490  buckets = 221145
-  S(nu) < Sfull : 73218  (min diff -24 )
-  S(nu) = Sfull : 142192
-  S(nu) > Sfull : 5735  (max diff 16 )
-  negative buckets = 0
-== single-edge monotonicity (bucket sums) ==
-  0->1 : up 25248  down 12100
-  2->1 : up 35871  down 0

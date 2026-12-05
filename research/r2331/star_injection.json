@@ -1,0 +1,387 @@
+{
+ "cases": [
+  {
+   "case": 0,
+   "m": 3,
+   "bad": 48,
+   "covered": 48,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 2,
+   "m": 10,
+   "bad": 7524,
+   "covered": 7492,
+   "fail": 16,
+   "worst_defect": 2
+  },
+  {
+   "case": 4,
+   "m": 6,
+   "bad": 504,
+   "covered": 504,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 5,
+   "m": 9,
+   "bad": 15088,
+   "covered": 15088,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 10,
+   "m": 8,
+   "bad": 3192,
+   "covered": 3186,
+   "fail": 3,
+   "worst_defect": 2
+  },
+  {
+   "case": 11,
+   "m": 9,
+   "bad": 4896,
+   "covered": 4896,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 12,
+   "m": 4,
+   "bad": 160,
+   "covered": 160,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 13,
+   "m": 10,
+   "bad": 8720,
+   "covered": 8704,
+   "fail": 8,
+   "worst_defect": 2
+  },
+  {
+   "case": 14,
+   "m": 10,
+   "bad": 15120,
+   "covered": 15120,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 17,
+   "m": 10,
+   "bad": 33712,
+   "covered": 33644,
+   "fail": 32,
+   "worst_defect": 4
+  },
+  {
+   "case": 18,
+   "m": 6,
+   "bad": 576,
+   "covered": 576,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 19,
+   "m": 9,
+   "bad": 17168,
+   "covered": 17168,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 22,
+   "m": 9,
+   "bad": 4653,
+   "covered": 4653,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 25,
+   "m": 10,
+   "bad": 18612,
+   "covered": 18612,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 26,
+   "m": 7,
+   "bad": 1104,
+   "covered": 1104,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 27,
+   "m": 4,
+   "bad": 140,
+   "covered": 140,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 28,
+   "m": 6,
+   "bad": 672,
+   "covered": 672,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 31,
+   "m": 7,
+   "bad": 1496,
+   "covered": 1492,
+   "fail": 2,
+   "worst_defect": 2
+  },
+  {
+   "case": 33,
+   "m": 8,
+   "bad": 20592,
+   "covered": 20592,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 36,
+   "m": 8,
+   "bad": 2856,
+   "covered": 2856,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 37,
+   "m": 6,
+   "bad": 504,
+   "covered": 504,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 38,
+   "m": 10,
+   "bad": 21576,
+   "covered": 21576,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 40,
+   "m": 7,
+   "bad": 3360,
+   "covered": 3360,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 42,
+   "m": 7,
+   "bad": 1232,
+   "covered": 1232,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 45,
+   "m": 4,
+   "bad": 120,
+   "covered": 120,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 46,
+   "m": 8,
+   "bad": 1980,
+   "covered": 1980,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 47,
+   "m": 9,
+   "bad": 5280,
+   "covered": 5268,
+   "fail": 6,
+   "worst_defect": 2
+  },
+  {
+   "case": 50,
+   "m": 10,
+   "bad": 31464,
+   "covered": 31464,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 51,
+   "m": 5,
+   "bad": 260,
+   "covered": 260,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 55,
+   "m": 9,
+   "bad": 4653,
+   "covered": 4653,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 56,
+   "m": 8,
+   "bad": 1848,
+   "covered": 1848,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 58,
+   "m": 6,
+   "bad": 640,
+   "covered": 640,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 62,
+   "m": 7,
+   "bad": 1320,
+   "covered": 1320,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 63,
+   "m": 9,
+   "bad": 10608,
+   "covered": 10608,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 64,
+   "m": 4,
+   "bad": 96,
+   "covered": 96,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 66,
+   "m": 5,
+   "bad": 260,
+   "covered": 260,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 68,
+   "m": 5,
+   "bad": 196,
+   "covered": 196,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 69,
+   "m": 8,
+   "bad": 2352,
+   "covered": 2352,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 71,
+   "m": 7,
+   "bad": 3024,
+   "covered": 3024,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 72,
+   "m": 5,
+   "bad": 240,
+   "covered": 240,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 74,
+   "m": 2,
+   "bad": 16,
+   "covered": 16,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 75,
+   "m": 6,
+   "bad": 540,
+   "covered": 540,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 76,
+   "m": 9,
+   "bad": 19152,
+   "covered": 19144,
+   "fail": 4,
+   "worst_defect": 2
+  },
+  {
+   "case": 80,
+   "m": 9,
+   "bad": 11340,
+   "covered": 11340,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 84,
+   "m": 8,
+   "bad": 8160,
+   "covered": 8160,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 85,
+   "m": 7,
+   "bad": 1564,
+   "covered": 1564,
+   "fail": 0,
+   "worst_defect": 0
+  },
+  {
+   "case": 88,
+   "m": 7,
+   "bad": 2816,
+   "covered": 2816,
+   "fail": 0,
+   "worst_defect": 0
+  }
+ ],
+ "summary": {
+  "cases": 47,
+  "all_width1_matching": 40,
+  "total_bad": 291434,
+  "total_covered": 291288,
+  "failing_cases": 7
+ }
+}

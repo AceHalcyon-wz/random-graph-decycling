@@ -1,0 +1,104 @@
+{
+ "G1_identity": {
+  "K3": {
+   "n": 3,
+   "m": 3,
+   "residual": "0",
+   "y1_slice_residual": "0"
+  },
+  "P4": {
+   "n": 4,
+   "m": 3,
+   "residual": "0",
+   "y1_slice_residual": "0"
+  },
+  "C4": {
+   "n": 4,
+   "m": 4,
+   "residual": "0",
+   "y1_slice_residual": "0"
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "residual": "0",
+   "y1_slice_residual": "0"
+  },
+  "theta222": {
+   "n": 5,
+   "m": 6,
+   "residual": "0",
+   "y1_slice_residual": "0"
+  },
+  "K33": {
+   "n": 6,
+   "m": 9,
+   "residual": "0",
+   "y1_slice_residual": "0"
+  },
+  "multiedge": {
+   "n": 3,
+   "m": 4,
+   "residual": "0",
+   "y1_slice_residual": "0"
+  }
+ },
+ "G2_tax": {
+  "K3": {
+   "gauge_residual_exp_minus_1": "0",
+   "nu": "['0', '3', '3']"
+  },
+  "P4": {
+   "gauge_residual_exp_minus_1": "0",
+   "nu": "['0', '2 - sqrt(2)', '2', 'sqrt(2) + 2']"
+  },
+  "C4": {
+   "gauge_residual_exp_minus_1": "0",
+   "nu": "['0', '2', '2', '4']"
+  },
+  "K4": {
+   "gauge_residual_exp_minus_1": "0",
+   "nu": "['0', '4', '4', '4']"
+  },
+  "theta222": {
+   "gauge_residual_exp_minus_1": "0",
+   "nu": "['0', '2', '2', '3', '5']"
+  },
+  "multiedge": {
+   "gauge_residual_exp_minus_1": "0",
+   "nu": "['0', '3', '5']"
+  }
+ },
+ "G3_psd": {
+  "B_path2": {
+   "k": 4,
+   "leading_dets": [
+    "2268",
+    "20412",
+    "-93312",
+    "46656"
+   ],
+   "witness": {
+    "size": 3,
+    "det": "-93312",
+    "eig": -2.18143720746363,
+    "vector": [
+     "6/1379",
+     "-687/1004",
+     "272/373"
+    ],
+    "value": "-10388872022342127/4762396984805054"
+   },
+   "PSD": false
+  },
+  "A_single": {
+   "k": 2,
+   "leading_dets": [
+    "2268",
+    "20412"
+   ],
+   "witness": null,
+   "PSD": true
+  }
+ }
+}

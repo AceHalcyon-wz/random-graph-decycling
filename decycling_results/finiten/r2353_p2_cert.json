@@ -1,0 +1,178 @@
+{
+ "sympy": "1.14.0",
+ "formula_gate": [
+  {
+   "blocks": [
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "residuals": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "match": true
+  },
+  {
+   "blocks": [
+    [
+     2,
+     1,
+     3
+    ]
+   ],
+   "residuals": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "match": true
+  },
+  {
+   "blocks": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "residuals": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "match": true
+  },
+  {
+   "blocks": [
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "residuals": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "match": true
+  }
+ ],
+ "formula_gate_pass": true,
+ "n_forests": 4,
+ "z_coefficients": [
+  {
+   "z_monomial": [
+    0,
+    0
+   ],
+   "n_terms": 1500,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    0,
+    1
+   ],
+   "n_terms": 1037,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    0,
+    2
+   ],
+   "n_terms": 432,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    1,
+    0
+   ],
+   "n_terms": 1037,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    1,
+    1
+   ],
+   "n_terms": 681,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    1,
+    2
+   ],
+   "n_terms": 254,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    2,
+    0
+   ],
+   "n_terms": 432,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    2,
+    1
+   ],
+   "n_terms": 254,
+   "n_negative": 0,
+   "nonneg": true
+  },
+  {
+   "z_monomial": [
+    2,
+    2
+   ],
+   "n_terms": 83,
+   "n_negative": 0,
+   "nonneg": true
+  }
+ ],
+ "all_z_coefficients_nonneg": true,
+ "total_terms": 5710,
+ "total_negative": 0,
+ "gram_identity_holds": true,
+ "mutation": {
+  "n": 30,
+  "all_nonneg": true,
+  "n_fail": 0
+ }
+}

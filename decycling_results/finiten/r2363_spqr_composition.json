@@ -1,0 +1,236 @@
+{
+ "script": "research/r2362/spqr_composition_law.py",
+ "E1_composition": {
+  "theorem": "series: Z=Z1Z2, LS=LS1LS2, x=x1x2/(1+x1+x2); parallel: Zc=sum Zc_i prod Zd_j, LS=prod LS_i (1+sum x)/prod(1+x), x=sum x_i",
+  "cases": [
+   {
+    "parts": [
+     "edge",
+     "edge"
+    ],
+    "mode": "series",
+    "m": 2,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "edge",
+     "edge"
+    ],
+    "mode": "parallel",
+    "m": 2,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "edge",
+     "path2"
+    ],
+    "mode": "series",
+    "m": 3,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "edge",
+     "path2"
+    ],
+    "mode": "parallel",
+    "m": 3,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "path2",
+     "triangle"
+    ],
+    "mode": "series",
+    "m": 5,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "path2",
+     "triangle"
+    ],
+    "mode": "parallel",
+    "m": 5,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "path3",
+     "path2"
+    ],
+    "mode": "series",
+    "m": 5,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "path3",
+     "path2"
+    ],
+    "mode": "parallel",
+    "m": 5,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "triangle",
+     "theta2"
+    ],
+    "mode": "series",
+    "m": 7,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   },
+   {
+    "parts": [
+     "triangle",
+     "theta2"
+    ],
+    "mode": "parallel",
+    "m": 7,
+    "Z_or_Zc": true,
+    "LS": true,
+    "x": true,
+    "Zc_or_Zd": true
+   }
+  ],
+  "independent_engine": "all 2^m subsets on the COMPOSITE graph",
+  "domain": "symbolic positive weights, m<=11, arbitrary (non-path) networks included"
+ },
+ "E2_multinode": {
+  "cases": [
+   {
+    "N": 3,
+    "mode": "parallel",
+    "m": 6,
+    "LS_residual_zero": true,
+    "x_equals_sum": true
+   },
+   {
+    "N": 4,
+    "mode": "parallel",
+    "m": 8,
+    "LS_residual_zero": true,
+    "x_equals_sum": true
+   },
+   {
+    "N": 4,
+    "mode": "series_of_two_P_nodes",
+    "m": 7,
+    "LS_multiplicative": true,
+    "x_series_law": true
+   }
+  ],
+  "statement": "the composition law closes on multi-node SPQR fragments"
+ },
+ "E3_defect": {
+  "identity": "Delta_P = log(1+sum x) - sum log(1+x) <= 0",
+  "cases": [
+   {
+    "N": 2,
+    "monomials": 1,
+    "negative_coeffs": 0,
+    "min_coeff": 1
+   },
+   {
+    "N": 3,
+    "monomials": 4,
+    "negative_coeffs": 0,
+    "min_coeff": 1
+   },
+   {
+    "N": 4,
+    "monomials": 11,
+    "negative_coeffs": 0,
+    "min_coeff": 1
+   },
+   {
+    "N": 5,
+    "monomials": 26,
+    "negative_coeffs": 0,
+    "min_coeff": 1
+   },
+   {
+    "N": 6,
+    "monomials": 57,
+    "negative_coeffs": 0,
+    "min_coeff": 1
+   },
+   {
+    "N": 7,
+    "monomials": 120,
+    "negative_coeffs": 0,
+    "min_coeff": 1
+   }
+  ],
+  "equality_condition": {
+   "all_zero": true,
+   "one_positive": true,
+   "two_positive_strict": "True"
+  },
+  "corollary": "on the SP stratum with single-edge leaves LS_G = exp(sum_P Delta_P) <= 1"
+ },
+ "E4_rate": {
+  "P_node": "two parallel paths of length 2, uniform weight 3",
+  "LS_P": "175/256",
+  "edges_per_P_node": 4,
+  "exact_rate_log_LS_P_over_m": -0.09509786763901211,
+  "rate_samples": [
+   -0.09509786763901211,
+   -0.09509786763901211,
+   -0.09509786763901211,
+   -0.09509786763901211,
+   -0.09509786763901211,
+   -0.09509786763901211,
+   -0.09509786763901211
+  ],
+  "N_samples": [
+   1,
+   2,
+   5,
+   10,
+   50,
+   100,
+   1000
+  ],
+  "rate_is_constant_in_N": true,
+  "conclusion": "(1/n) log LS_G = log LS_P/m < 0 exactly for every N; the signed loop-correction family on the S/P stratum has an algebraic, N-independent rate. Residual obstruction: 3-connected R-nodes."
+ },
+ "gates": {
+  "E1": true,
+  "E2": true,
+  "E3": true,
+  "E4": true
+ },
+ "all_pass": true
+}

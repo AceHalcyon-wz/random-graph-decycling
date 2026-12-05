@@ -1,0 +1,50 @@
+[
+ {
+  "name": "cubic10",
+  "n": 10,
+  "m": 15,
+  "pairs": 40,
+  "negc": 0,
+  "negv": 0
+ },
+ {
+  "name": "cubic12",
+  "n": 12,
+  "m": 18,
+  "pairs": 15,
+  "negc": 0,
+  "negv": 0
+ },
+ {
+  "name": "reg4_n9",
+  "n": 9,
+  "m": 18,
+  "pairs": 12,
+  "negc": 0,
+  "negv": 0
+ },
+ {
+  "name": "W5",
+  "n": 6,
+  "m": 10,
+  "pairs": 40,
+  "negc": 0,
+  "negv": 0
+ },
+ {
+  "name": "W6",
+  "n": 7,
+  "m": 12,
+  "pairs": 40,
+  "negc": 0,
+  "negv": 0
+ },
+ {
+  "name": "K44",
+  "n": 8,
+  "m": 16,
+  "pairs": 40,
+  "negc": 0,
+  "negv": 0
+ }
+]

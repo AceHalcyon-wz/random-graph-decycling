@@ -1,0 +1,36 @@
+{
+ "cases": 50370,
+ "t2_neg": 0,
+ "per_type": {
+  "n5_e(0, 3)": {
+   "count": 512,
+   "min_t2": 0,
+   "min_slack6": 0
+  },
+  "n5_e(1, 3)": {
+   "count": 512,
+   "min_t2": 0,
+   "min_slack6": 0
+  },
+  "n5_e(2, 3)": {
+   "count": 512,
+   "min_t2": 0,
+   "min_slack6": 0
+  },
+  "n6_e(0, 3)": {
+   "count": 16278,
+   "min_t2": 0,
+   "min_slack6": 0
+  },
+  "n6_e(1, 3)": {
+   "count": 16278,
+   "min_t2": 0,
+   "min_slack6": 0
+  },
+  "n6_e(2, 3)": {
+   "count": 16278,
+   "min_t2": 0,
+   "min_slack6": 0
+  }
+ }
+}

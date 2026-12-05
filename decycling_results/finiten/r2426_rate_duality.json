@@ -1,0 +1,92 @@
+{
+ "symbolic": {
+  "dL": "log((a - k)/(a - 1))",
+  "dPhi": "log(1 - a) - log(-a + k)",
+  "derivative_sum": "log((((a - k)/(a - 1))**((-1 + (a - k)/(a - 1))/(a - 1))*((k - 1)/(a - 1))**((k - 1)/(1 - a)**2))**(1 - a)*((a - k)/(a - 1))**((a - k)/(a - 1))*((k - 1)/(a - 1))**((k - 1)/(a - 1))*(a - 1)/(a - k))",
+  "L0": "0",
+  "Phi0": "0",
+  "phi_kappa_minus_H": "0",
+  "dL_closed_residual": "0",
+  "dPhi_closed_residual": "zero on real domain; 40-digit max residual 2.58763e-172"
+ },
+ "symbolic_derivative_opposite": true,
+ "symbolic_initial_zero": true,
+ "symbolic_phi_kappa": true,
+ "large_n": {
+  "points": 36,
+  "max_err": 0.0011079753,
+  "max_err_wrong_linear": 0.41869741,
+  "min_err_flipped": 0.010809371,
+  "sample": [
+   {
+    "kappa": "0.6",
+    "n": 200,
+    "alpha": "0.05",
+    "err": "8.9089201e-5",
+    "err_wrong_linear": "0.051865845",
+    "err_flipped": "0.052738218"
+   },
+   {
+    "kappa": "0.6",
+    "n": 200,
+    "alpha": "0.15",
+    "err": "0.00031211811",
+    "err_wrong_linear": "0.16161973",
+    "err_flipped": "0.17030388"
+   },
+   {
+    "kappa": "0.6",
+    "n": 200,
+    "alpha": "0.35",
+    "err": "0.0011079753",
+    "err_wrong_linear": "0.41761167",
+    "err_flipped": "0.47875338"
+   },
+   {
+    "kappa": "0.6",
+    "n": 1000,
+    "alpha": "0.05",
+    "err": "1.7850801e-5",
+    "err_wrong_linear": "0.051937084",
+    "err_flipped": "0.052809456"
+   },
+   {
+    "kappa": "0.6",
+    "n": 1000,
+    "alpha": "0.15",
+    "err": "6.2549981e-5",
+    "err_wrong_linear": "0.16186929",
+    "err_flipped": "0.17055345"
+   },
+   {
+    "kappa": "0.6",
+    "n": 1000,
+    "alpha": "0.35",
+    "err": "0.00022219334",
+    "err_wrong_linear": "0.41849745",
+    "err_flipped": "0.47963917"
+   }
+  ]
+ },
+ "finite": {
+  "records": 522,
+  "abel": 522,
+  "floor": 522,
+  "cancel": 522,
+  "min_ratio": 0.02702702702702703,
+  "max_ratio": 1.0
+ },
+ "controls": {
+  "correct_rate_duality": true,
+  "correct_abel_full_support": true,
+  "wrong_phi_kappa_zero": true,
+  "wrong_pi_rate_linear": true,
+  "same_source_sign_flip_rejected": true,
+  "wrong_muK_greater_T": true,
+  "wrong_cancellation_index_zero": true,
+  "mutation_derivative_same_sign_rejected": true,
+  "mutation_L0_one_rejected": true,
+  "wrong_T_below_w0": true
+ },
+ "controls_all_discriminative": true
+}

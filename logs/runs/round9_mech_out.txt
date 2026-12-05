@@ -1,6 +1,0 @@
-[mech] c=8.0 β=3.0: e=0.45714±0.00855 Φ=-0.71209 s=0.65933 τ_e=1.0 split(e)=4.37e-05 split(Φ)=7.43e-04 (167s)
-[mech] c=10.0 β=2.5: e=0.49862±0.01001 Φ=-0.59354 s=0.65301 τ_e=1.0 split(e)=9.04e-05 split(Φ)=1.10e-04 (208s)
-[N-scale] N=2^15: e=0.49863 sd(e)=3.4658e-01 τ=1.0 (57s)
-[N-scale] N=2^17: e=0.49866 sd(e)=3.4666e-01 τ=1.0 (173s)
-[N-scale] N=2^19: e=0.49866 sd(e)=3.4666e-01 τ=1.0 (652s)
-saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\round9_mech.json

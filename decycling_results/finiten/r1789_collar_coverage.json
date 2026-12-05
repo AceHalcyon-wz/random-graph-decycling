@@ -1,0 +1,124 @@
+{
+ "coverage": {
+  "n": 20000,
+  "c": 3.0,
+  "core_nodes": 15357,
+  "core_edges": 26484,
+  "trials": 40000,
+  "weak": 21,
+  "collar": 0
+ },
+ "lp_bound": "-zA*(zB + zBp + 2*zD)",
+ "top_shell": [
+  {
+   "deg": 7,
+   "lead": 72,
+   "two_square": true
+  },
+  {
+   "deg": 7,
+   "lead": 4,
+   "two_square": false
+  },
+  {
+   "deg": 7,
+   "lead": 4,
+   "two_square": false
+  },
+  {
+   "deg": 5,
+   "lead": 24,
+   "two_square": false
+  },
+  {
+   "deg": 7,
+   "lead": 30,
+   "two_square": false
+  },
+  {
+   "deg": 7,
+   "lead": 8,
+   "two_square": true
+  },
+  {
+   "deg": 6,
+   "lead": 1,
+   "two_square": false
+  },
+  {
+   "deg": 7,
+   "lead": 108,
+   "two_square": false
+  },
+  {
+   "deg": 7,
+   "lead": 36,
+   "two_square": false
+  },
+  {
+   "deg": 6,
+   "lead": 1,
+   "two_square": false
+  },
+  {
+   "deg": 6,
+   "lead": 2,
+   "two_square": true
+  },
+  {
+   "deg": 2,
+   "lead": 1,
+   "two_square": false
+  },
+  {
+   "deg": 4,
+   "lead": 8,
+   "two_square": true
+  },
+  {
+   "deg": 7,
+   "lead": 176,
+   "two_square": false
+  },
+  {
+   "deg": 7,
+   "lead": 6,
+   "two_square": false
+  },
+  {
+   "deg": 6,
+   "lead": 25,
+   "two_square": false
+  },
+  {
+   "deg": 6,
+   "lead": 4,
+   "two_square": false
+  },
+  {
+   "deg": 7,
+   "lead": 16,
+   "two_square": false
+  },
+  {
+   "deg": 6,
+   "lead": 1,
+   "two_square": false
+  },
+  {
+   "deg": 6,
+   "lead": 25,
+   "two_square": false
+  },
+  {
+   "deg": 5,
+   "lead": 6,
+   "two_square": false
+  },
+  {
+   "deg": 4,
+   "lead": 1,
+   "two_square": false
+  }
+ ]
+}

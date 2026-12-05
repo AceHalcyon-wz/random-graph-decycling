@@ -1,0 +1,115 @@
+{
+ "symbolic_Z_rate": {
+  "leading": "mu*(mu + 1)**N*(mu + 2)",
+  "rate_Z_limit": "log(mu + 1)"
+ },
+ "alpha_identity": {
+  "0.2": {
+   "pred_log1p1mu": "1.7917594692281",
+   "alpha_N4096": "1.7861897188881",
+   "richardson": "1.7914091940953",
+   "abs_resid": "0.00035027513",
+   "pass": true
+  },
+  "0.5": {
+   "pred_log1p1mu": "1.0986122886681",
+   "alpha_N4096": "1.0946356978716",
+   "richardson": "1.0982687389738",
+   "abs_resid": "0.00034354969",
+   "pass": true
+  },
+  "1": {
+   "pred_log1p1mu": "0.69314718055995",
+   "alpha_N4096": "0.68965436810482",
+   "richardson": "0.69280328139026",
+   "abs_resid": "0.00034389917",
+   "pass": true
+  },
+  "2": {
+   "pred_log1p1mu": "0.40546510810816",
+   "alpha_N4096": "0.40199975046935",
+   "richardson": "0.40511452088497",
+   "abs_resid": "0.00035058722",
+   "pass": true
+  },
+  "5": {
+   "pred_log1p1mu": "0.18232155679395",
+   "alpha_N4096": "0.17796514786138",
+   "richardson": "0.18190423227507",
+   "abs_resid": "0.00041732452",
+   "pass": true
+  },
+  "20": {
+   "pred_log1p1mu": "0.048790164169432",
+   "alpha_N4096": "0.039240684533273",
+   "richardson": "0.046224075192588",
+   "abs_resid": "0.002566089",
+   "pass": false
+  }
+ },
+ "cancellation_exponent_comparison": {
+  "3": {
+   "beta_star": "44",
+   "alpha_correct_gauge": "44.0",
+   "gamma_single_ring": "5.578936186e-10",
+   "log_c": "1.098612289",
+   "alpha_over_logc": "40.05052597",
+   "gamma_over_logc": "5.078166559e-10",
+   "alpha_ge_logc": true,
+   "gamma_ge_logc": false
+  },
+  "4": {
+   "beta_star": "23.14",
+   "alpha_correct_gauge": "23.1400000001",
+   "gamma_single_ring": "1.889047333e-5",
+   "log_c": "1.386294361",
+   "alpha_over_logc": "16.69198162",
+   "gamma_over_logc": "1.36265961e-5",
+   "alpha_ge_logc": true,
+   "gamma_ge_logc": false
+  },
+  "6": {
+   "beta_star": "15.97",
+   "alpha_correct_gauge": "15.970000116",
+   "gamma_single_ring": "0.0006810649925",
+   "log_c": "1.791759469",
+   "alpha_over_logc": "8.913026771",
+   "gamma_over_logc": "0.0003801096097",
+   "alpha_ge_logc": true,
+   "gamma_ge_logc": false
+  },
+  "8": {
+   "beta_star": "16.53",
+   "alpha_correct_gauge": "16.5300000662",
+   "gamma_single_ring": "0.0005147378482",
+   "log_c": "2.079441542",
+   "alpha_over_logc": "7.949249707",
+   "gamma_over_logc": "0.0002475365803",
+   "alpha_ge_logc": true,
+   "gamma_ge_logc": false
+  },
+  "10": {
+   "beta_star": "12.97",
+   "alpha_correct_gauge": "12.9700023292",
+   "gamma_single_ring": "0.003052321533",
+   "log_c": "2.302585093",
+   "alpha_over_logc": "5.632800442",
+   "gamma_over_logc": "0.001325606399",
+   "alpha_ge_logc": true,
+   "gamma_ge_logc": false
+  }
+ },
+ "control": {
+  "logN_over_N_tail": "0.0020307046",
+  "alpha_identity_with_logN_tail": true,
+  "accept_alpha_ge_logc_all_c": true,
+  "accept_gamma_lt_logc_all_c": true,
+  "reject_gamma_as_cancellation_exponent": true,
+  "reject_forest_delta_as_alpha": true,
+  "note": "alpha(beta)=log(1+e^beta) 是正确 BP-Bethe 口径的率级赤字常数; R2362-A(v) 的 -log delta 是 forest GF 独立边参照口径, 两者变量与参照均不同, 不得互换",
+  "heuristic_warning": "beta* 为 §1 空腔读数, 仅 HEURISTIC 标度; alpha(beta)=log(1+e^beta) 本身对一切 beta 精确",
+  "reject_Pfan_alpha_as_ER_exponent": true,
+  "Pfan_not_tight": "P 扇 Delta_P^sb<0 严格 (R2363-A(v)), 对 (U) 不紧; alpha>>log c 只是 hub 扇的余量读数, 不是 ER 尺度不等式",
+  "ER_core_r_magnitude": "1e-3, 符号混合 (R2364-A(ii), 135 例, n_c<=18)"
+ }
+}

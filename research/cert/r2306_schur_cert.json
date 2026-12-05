@@ -1,0 +1,51 @@
+{
+ "name": "K5",
+ "e": 0,
+ "f": 7,
+ "Delta_degree": 5,
+ "Delta_negative_coefficients": 0,
+ "Delta_coeffs": [
+  100,
+  84,
+  24,
+  2,
+  0,
+  0
+ ],
+ "cmax_4": {
+  "lp_success": true,
+  "den": 1,
+  "certificate": [],
+  "n_used": 0,
+  "remainder_min": "0",
+  "candidates": 30,
+  "remainder_all_nonnegative": true
+ },
+ "cmax_5": {
+  "lp_success": true,
+  "den": 1,
+  "certificate": [],
+  "n_used": 0,
+  "remainder_min": "0",
+  "candidates": 50,
+  "remainder_all_nonnegative": true
+ },
+ "cmax_6": {
+  "lp_success": true,
+  "den": 1,
+  "certificate": [],
+  "n_used": 0,
+  "remainder_min": "0",
+  "candidates": 77,
+  "remainder_all_nonnegative": true
+ },
+ "cmax_7": {
+  "lp_success": true,
+  "den": 1,
+  "certificate": [],
+  "n_used": 0,
+  "remainder_min": "0",
+  "candidates": 112,
+  "remainder_all_nonnegative": true
+ }
+}

@@ -1,0 +1,806 @@
+[
+ {
+  "n": 22,
+  "c": 3,
+  "seed": 1,
+  "m": 27,
+  "n_core": 19,
+  "n_fringe": 3,
+  "eta": 2,
+  "nu": 0,
+  "i_F": 1,
+  "i_G": 1,
+  "att_core_vertices": 1,
+  "core": {
+   "K": 17,
+   "N": 14,
+   "tmax": 1,
+   "tmin": 0,
+   "thist": {
+    "0": 9,
+    "1": 5
+   },
+   "ehist": {
+    "16": 5,
+    "17": 9
+   },
+   "kappa_B_hist": {
+    "0": 13,
+    "2": 1
+   }
+  },
+  "pred_t_hist": {
+   "1": 8,
+   "2": 5,
+   "3": 1
+  },
+  "graph": {
+   "K": 20,
+   "N": 14,
+   "tmax": 3,
+   "tmin": 1,
+   "thist": {
+    "1": 8,
+    "2": 5,
+    "3": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 22,
+  "c": 3,
+  "seed": 2,
+  "m": 34,
+  "n_core": 16,
+  "n_fringe": 6,
+  "eta": 3,
+  "nu": 1,
+  "i_F": 2,
+  "i_G": 2,
+  "att_core_vertices": 3,
+  "core": {
+   "K": 12,
+   "N": 6,
+   "tmax": 1,
+   "tmin": 0,
+   "thist": {
+    "0": 5,
+    "1": 1
+   },
+   "ehist": {
+    "11": 1,
+    "12": 5
+   },
+   "kappa_B_hist": {
+    "0": 3,
+    "1": 3
+   }
+  },
+  "pred_t_hist": {
+   "2": 3,
+   "3": 2,
+   "4": 1
+  },
+  "graph": {
+   "K": 18,
+   "N": 6,
+   "tmax": 4,
+   "tmin": 2,
+   "thist": {
+    "2": 3,
+    "3": 2,
+    "4": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 26,
+  "c": 3,
+  "seed": 1,
+  "m": 32,
+  "n_core": 15,
+  "n_fringe": 11,
+  "eta": 5,
+  "nu": 2,
+  "i_F": 4,
+  "i_G": 4,
+  "att_core_vertices": 5,
+  "core": {
+   "K": 12,
+   "N": 16,
+   "tmax": 2,
+   "tmin": 0,
+   "thist": {
+    "0": 7,
+    "1": 6,
+    "2": 3
+   },
+   "ehist": {
+    "10": 3,
+    "11": 6,
+    "12": 7
+   },
+   "kappa_B_hist": {
+    "1": 5,
+    "2": 9,
+    "3": 2
+   }
+  },
+  "pred_t_hist": {
+   "5": 3,
+   "6": 4,
+   "7": 7,
+   "8": 1,
+   "9": 1
+  },
+  "graph": {
+   "K": 23,
+   "N": 16,
+   "tmax": 9,
+   "tmin": 5,
+   "thist": {
+    "5": 3,
+    "6": 4,
+    "7": 7,
+    "8": 1,
+    "9": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 26,
+  "c": 3,
+  "seed": 2,
+  "m": 40,
+  "n_core": 21,
+  "n_fringe": 5,
+  "eta": 3,
+  "nu": 1,
+  "i_F": 1,
+  "i_G": 1,
+  "att_core_vertices": 3,
+  "core": {
+   "K": 17,
+   "N": 11,
+   "tmax": 2,
+   "tmin": 0,
+   "thist": {
+    "0": 6,
+    "1": 2,
+    "2": 3
+   },
+   "ehist": {
+    "15": 3,
+    "16": 2,
+    "17": 6
+   },
+   "kappa_B_hist": {
+    "0": 4,
+    "1": 7
+   }
+  },
+  "pred_t_hist": {
+   "1": 2,
+   "2": 4,
+   "3": 4,
+   "4": 1
+  },
+  "graph": {
+   "K": 22,
+   "N": 11,
+   "tmax": 4,
+   "tmin": 1,
+   "thist": {
+    "1": 2,
+    "2": 4,
+    "3": 4,
+    "4": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 30,
+  "c": 3,
+  "seed": 1,
+  "m": 37,
+  "n_core": 19,
+  "n_fringe": 11,
+  "eta": 4,
+  "nu": 3,
+  "i_F": 4,
+  "i_G": 4,
+  "att_core_vertices": 4,
+  "core": {
+   "K": 16,
+   "N": 1,
+   "tmax": 0,
+   "tmin": 0,
+   "thist": {
+    "0": 1
+   },
+   "ehist": {
+    "16": 1
+   },
+   "kappa_B_hist": {
+    "1": 1
+   }
+  },
+  "pred_t_hist": {
+   "5": 1
+  },
+  "graph": {
+   "K": 27,
+   "N": 1,
+   "tmax": 5,
+   "tmin": 5,
+   "thist": {
+    "5": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 30,
+  "c": 3,
+  "seed": 2,
+  "m": 46,
+  "n_core": 24,
+  "n_fringe": 6,
+  "eta": 6,
+  "nu": 0,
+  "i_F": 0,
+  "i_G": 0,
+  "att_core_vertices": 6,
+  "core": {
+   "K": 19,
+   "N": 72,
+   "tmax": 3,
+   "tmin": 0,
+   "thist": {
+    "0": 30,
+    "1": 31,
+    "2": 10,
+    "3": 1
+   },
+   "ehist": {
+    "16": 1,
+    "17": 10,
+    "18": 31,
+    "19": 30
+   },
+   "kappa_B_hist": {
+    "0": 44,
+    "1": 25,
+    "2": 3
+   }
+  },
+  "pred_t_hist": {
+   "0": 13,
+   "1": 36,
+   "2": 20,
+   "3": 3
+  },
+  "graph": {
+   "K": 25,
+   "N": 72,
+   "tmax": 3,
+   "tmin": 0,
+   "thist": {
+    "0": 13,
+    "1": 36,
+    "2": 20,
+    "3": 3
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 34,
+  "c": 3,
+  "seed": 1,
+  "m": 42,
+  "n_core": 27,
+  "n_fringe": 7,
+  "eta": 3,
+  "nu": 0,
+  "i_F": 4,
+  "i_G": 4,
+  "att_core_vertices": 3,
+  "core": {
+   "K": 23,
+   "N": 35,
+   "tmax": 3,
+   "tmin": 0,
+   "thist": {
+    "0": 18,
+    "1": 11,
+    "2": 5,
+    "3": 1
+   },
+   "ehist": {
+    "20": 1,
+    "21": 5,
+    "22": 11,
+    "23": 18
+   },
+   "kappa_B_hist": {
+    "0": 15,
+    "1": 18,
+    "2": 2
+   }
+  },
+  "pred_t_hist": {
+   "4": 4,
+   "5": 18,
+   "6": 12,
+   "8": 1
+  },
+  "graph": {
+   "K": 30,
+   "N": 35,
+   "tmax": 8,
+   "tmin": 4,
+   "thist": {
+    "4": 4,
+    "5": 18,
+    "6": 12,
+    "8": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 34,
+  "c": 3,
+  "seed": 2,
+  "m": 52,
+  "n_core": 25,
+  "n_fringe": 9,
+  "eta": 4,
+  "nu": 2,
+  "i_F": 3,
+  "i_G": 3,
+  "att_core_vertices": 4,
+  "core": {
+   "K": 20,
+   "N": 3,
+   "tmax": 1,
+   "tmin": 0,
+   "thist": {
+    "0": 2,
+    "1": 1
+   },
+   "ehist": {
+    "19": 1,
+    "20": 2
+   },
+   "kappa_B_hist": {
+    "0": 3
+   }
+  },
+  "pred_t_hist": {
+   "3": 2,
+   "4": 1
+  },
+  "graph": {
+   "K": 29,
+   "N": 3,
+   "tmax": 4,
+   "tmin": 3,
+   "thist": {
+    "3": 2,
+    "4": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 22,
+  "c": 4,
+  "seed": 1,
+  "m": 36,
+  "n_core": 20,
+  "n_fringe": 2,
+  "eta": 2,
+  "nu": 0,
+  "i_F": 0,
+  "i_G": 0,
+  "att_core_vertices": 2,
+  "core": {
+   "K": 17,
+   "N": 1,
+   "tmax": 0,
+   "tmin": 0,
+   "thist": {
+    "0": 1
+   },
+   "ehist": {
+    "17": 1
+   },
+   "kappa_B_hist": {
+    "1": 1
+   }
+  },
+  "pred_t_hist": {
+   "1": 1
+  },
+  "graph": {
+   "K": 19,
+   "N": 1,
+   "tmax": 1,
+   "tmin": 1,
+   "thist": {
+    "1": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 22,
+  "c": 4,
+  "seed": 2,
+  "m": 45,
+  "n_core": 21,
+  "n_fringe": 1,
+  "eta": 0,
+  "nu": 0,
+  "i_F": 1,
+  "i_G": 1,
+  "att_core_vertices": 0,
+  "core": {
+   "K": 15,
+   "N": 1,
+   "tmax": 0,
+   "tmin": 0,
+   "thist": {
+    "0": 1
+   },
+   "ehist": {
+    "15": 1
+   },
+   "kappa_B_hist": {
+    "0": 1
+   }
+  },
+  "pred_t_hist": {
+   "1": 1
+  },
+  "graph": {
+   "K": 16,
+   "N": 1,
+   "tmax": 1,
+   "tmin": 1,
+   "thist": {
+    "1": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 26,
+  "c": 4,
+  "seed": 1,
+  "m": 43,
+  "n_core": 24,
+  "n_fringe": 2,
+  "eta": 1,
+  "nu": 0,
+  "i_F": 1,
+  "i_G": 1,
+  "att_core_vertices": 1,
+  "core": {
+   "K": 19,
+   "N": 16,
+   "tmax": 2,
+   "tmin": 0,
+   "thist": {
+    "0": 13,
+    "1": 2,
+    "2": 1
+   },
+   "ehist": {
+    "17": 1,
+    "18": 2,
+    "19": 13
+   },
+   "kappa_B_hist": {
+    "0": 15,
+    "1": 1
+   }
+  },
+  "pred_t_hist": {
+   "1": 12,
+   "2": 3,
+   "3": 1
+  },
+  "graph": {
+   "K": 21,
+   "N": 16,
+   "tmax": 3,
+   "tmin": 1,
+   "thist": {
+    "1": 12,
+    "2": 3,
+    "3": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 26,
+  "c": 4,
+  "seed": 2,
+  "m": 53,
+  "n_core": 25,
+  "n_fringe": 1,
+  "eta": 1,
+  "nu": 0,
+  "i_F": 0,
+  "i_G": 0,
+  "att_core_vertices": 1,
+  "core": {
+   "K": 18,
+   "N": 36,
+   "tmax": 2,
+   "tmin": 0,
+   "thist": {
+    "0": 20,
+    "1": 10,
+    "2": 6
+   },
+   "ehist": {
+    "16": 6,
+    "17": 10,
+    "18": 20
+   },
+   "kappa_B_hist": {
+    "0": 4,
+    "1": 32
+   }
+  },
+  "pred_t_hist": {
+   "0": 2,
+   "1": 19,
+   "2": 10,
+   "3": 5
+  },
+  "graph": {
+   "K": 19,
+   "N": 36,
+   "tmax": 3,
+   "tmin": 0,
+   "thist": {
+    "0": 2,
+    "1": 19,
+    "2": 10,
+    "3": 5
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 30,
+  "c": 4,
+  "seed": 1,
+  "m": 51,
+  "n_core": 24,
+  "n_fringe": 6,
+  "eta": 3,
+  "nu": 1,
+  "i_F": 2,
+  "i_G": 2,
+  "att_core_vertices": 3,
+  "core": {
+   "K": 18,
+   "N": 127,
+   "tmax": 3,
+   "tmin": 0,
+   "thist": {
+    "0": 61,
+    "1": 43,
+    "2": 17,
+    "3": 6
+   },
+   "ehist": {
+    "15": 6,
+    "16": 17,
+    "17": 43,
+    "18": 61
+   },
+   "kappa_B_hist": {
+    "0": 19,
+    "1": 86,
+    "2": 22
+   }
+  },
+  "pred_t_hist": {
+   "2": 13,
+   "3": 41,
+   "4": 42,
+   "5": 25,
+   "6": 5,
+   "7": 1
+  },
+  "graph": {
+   "K": 24,
+   "N": 127,
+   "tmax": 7,
+   "tmin": 2,
+   "thist": {
+    "2": 13,
+    "3": 41,
+    "4": 42,
+    "5": 25,
+    "6": 5,
+    "7": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 30,
+  "c": 4,
+  "seed": 2,
+  "m": 61,
+  "n_core": 26,
+  "n_fringe": 4,
+  "eta": 3,
+  "nu": 0,
+  "i_F": 1,
+  "i_G": 1,
+  "att_core_vertices": 3,
+  "core": {
+   "K": 19,
+   "N": 23,
+   "tmax": 2,
+   "tmin": 0,
+   "thist": {
+    "0": 12,
+    "1": 7,
+    "2": 4
+   },
+   "ehist": {
+    "17": 4,
+    "18": 7,
+    "19": 12
+   },
+   "kappa_B_hist": {
+    "1": 12,
+    "2": 11
+   }
+  },
+  "pred_t_hist": {
+   "2": 6,
+   "3": 10,
+   "4": 5,
+   "5": 2
+  },
+  "graph": {
+   "K": 23,
+   "N": 23,
+   "tmax": 5,
+   "tmin": 2,
+   "thist": {
+    "2": 6,
+    "3": 10,
+    "4": 5,
+    "5": 2
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ },
+ {
+  "n": 34,
+  "c": 4,
+  "seed": 1,
+  "m": 58,
+  "n_core": 31,
+  "n_fringe": 3,
+  "eta": 3,
+  "nu": 0,
+  "i_F": 0,
+  "i_G": 0,
+  "att_core_vertices": 3,
+  "core": {
+   "K": 25,
+   "N": 90,
+   "tmax": 5,
+   "tmin": 0,
+   "thist": {
+    "0": 6,
+    "1": 22,
+    "2": 42,
+    "3": 10,
+    "4": 9,
+    "5": 1
+   },
+   "ehist": {
+    "20": 1,
+    "21": 9,
+    "22": 10,
+    "23": 42,
+    "24": 22,
+    "25": 6
+   },
+   "kappa_B_hist": {
+    "0": 52,
+    "1": 37,
+    "2": 1
+   }
+  },
+  "pred_t_hist": {
+   "0": 6,
+   "1": 17,
+   "2": 24,
+   "3": 29,
+   "4": 7,
+   "5": 6,
+   "6": 1
+  },
+  "graph": {
+   "K": 28,
+   "N": 90,
+   "tmax": 6,
+   "tmin": 0,
+   "thist": {
+    "0": 6,
+    "1": 17,
+    "2": 24,
+    "3": 29,
+    "4": 7,
+    "5": 6,
+    "6": 1
+   }
+  },
+  "chk_N": true,
+  "chk_K": true,
+  "chk_t_hist": true,
+  "chk_tmax": true
+ }
+]

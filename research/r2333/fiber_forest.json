@@ -1,0 +1,138 @@
+{
+ "restricted": [
+  {
+   "name": "triangle",
+   "mismatch": 0,
+   "pieces": 7
+  },
+  {
+   "name": "path3",
+   "mismatch": 0,
+   "pieces": 8
+  },
+  {
+   "name": "star3",
+   "mismatch": 0,
+   "pieces": 8
+  }
+ ],
+ "naive": [
+  {
+   "name": "triangle",
+   "mismatch": 8,
+   "pieces": 8
+  },
+  {
+   "name": "path3",
+   "mismatch": 0,
+   "pieces": 8
+  },
+  {
+   "name": "star3",
+   "mismatch": 0,
+   "pieces": 8
+  }
+ ],
+ "rand": [
+  {
+   "restricted": 0,
+   "naive": 924
+  },
+  {
+   "restricted": 0,
+   "naive": 366
+  },
+  {
+   "restricted": 0,
+   "naive": 380
+  },
+  {
+   "restricted": 0,
+   "naive": 168
+  },
+  {
+   "restricted": 0,
+   "naive": 36
+  },
+  {
+   "restricted": 0,
+   "naive": 666
+  },
+  {
+   "restricted": 0,
+   "naive": 462
+  },
+  {
+   "restricted": 0,
+   "naive": 48
+  },
+  {
+   "restricted": 0,
+   "naive": 1446
+  },
+  {
+   "restricted": 0,
+   "naive": 644
+  },
+  {
+   "restricted": 0,
+   "naive": 190
+  },
+  {
+   "restricted": 0,
+   "naive": 88
+  },
+  {
+   "restricted": 0,
+   "naive": 280
+  },
+  {
+   "restricted": 0,
+   "naive": 24
+  },
+  {
+   "restricted": 0,
+   "naive": 72
+  },
+  {
+   "restricted": 0,
+   "naive": 388
+  },
+  {
+   "restricted": 0,
+   "naive": 712
+  },
+  {
+   "restricted": 0,
+   "naive": 666
+  },
+  {
+   "restricted": 0,
+   "naive": 84
+  },
+  {
+   "restricted": 0,
+   "naive": 112
+  },
+  {
+   "restricted": 0,
+   "naive": 116
+  },
+  {
+   "restricted": 0,
+   "naive": 165
+  },
+  {
+   "restricted": 0,
+   "naive": 340
+  },
+  {
+   "restricted": 0,
+   "naive": 161
+  },
+  {
+   "restricted": 0,
+   "naive": 1182
+  }
+ ]
+}

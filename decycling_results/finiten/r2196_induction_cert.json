@@ -1,0 +1,253 @@
+{
+ "title": "R2196 one finite rational certificate proves T_c>=0 for all L",
+ "family": "K4 with edge (2,3) subdivided into a path of length L>=1",
+ "certificate_package": {
+  "C1": "three fixed polynomials Q(v), B(v,Y), Q(Y) with explicit rational Gram matrices and integer-congruence diagonal-dominance witnesses",
+  "C2": "s_{L+1}=(1+t)s_L+t^L, s_1=1: coefficientwise nonnegativity by Pascal induction",
+  "C3": "products and sums of coefficientwise-nonnegative polynomials stay coefficientwise nonnegative",
+  "conclusion": "T_c(H_L) >=_coeff 0 for EVERY L>=1"
+ },
+ "engine_gate": {
+  "K4_Tc": [
+   0,
+   1,
+   8,
+   19,
+   16
+  ],
+  "K4_expected": [
+   0,
+   1,
+   8,
+   19,
+   16
+  ],
+  "K4_ok": true
+ },
+ "fixed_polynomials": {
+  "Q_v": {
+   "expr": "t*(t + 1)*(2*t + 1)**2",
+   "coeffs": [
+    0,
+    1,
+    5,
+    8,
+    4
+   ],
+   "degree": 4,
+   "coeffwise_nonneg": true,
+   "gram": null
+  },
+  "B": {
+   "expr": "t*(8*t**2 + 9*t + 3)",
+   "coeffs": [
+    0,
+    3,
+    9,
+    8
+   ],
+   "degree": 3,
+   "coeffwise_nonneg": true,
+   "gram": null
+  },
+  "Q_Y": {
+   "expr": "2*t*(2*t + 1)",
+   "coeffs": [
+    0,
+    2,
+    4
+   ],
+   "degree": 2,
+   "coeffwise_nonneg": true,
+   "gram": null
+  }
+ },
+ "class_law_Y": {
+  "n": [
+   1
+  ],
+  "a": [
+   0,
+   1
+  ],
+  "b": [
+   0,
+   2
+  ],
+  "c": [
+   0,
+   2
+  ],
+  "e": [
+   0,
+   0,
+   8
+  ]
+ },
+ "checks": [
+  {
+   "L": 1,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    8,
+    19,
+    16
+   ],
+   "coeffwise_nonneg": true
+  },
+  {
+   "L": 2,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    9,
+    35,
+    71,
+    76,
+    36
+   ],
+   "coeffwise_nonneg": true
+  },
+  {
+   "L": 3,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    11,
+    53,
+    148,
+    261,
+    293,
+    197,
+    64
+   ],
+   "coeffwise_nonneg": true
+  },
+  {
+   "L": 4,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    13,
+    76,
+    264,
+    607,
+    969,
+    1086,
+    834,
+    406,
+    100
+   ],
+   "coeffwise_nonneg": true
+  },
+  {
+   "L": 5,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    15,
+    103,
+    429,
+    1210,
+    2443,
+    3634,
+    4023,
+    3285,
+    1910,
+    727,
+    144
+   ],
+   "coeffwise_nonneg": true
+  },
+  {
+   "L": 6,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    17,
+    134,
+    650,
+    2171,
+    5291,
+    9725,
+    13733,
+    15016,
+    12676,
+    8121,
+    3793,
+    1184,
+    196
+   ],
+   "coeffwise_nonneg": true
+  },
+  {
+   "L": 7,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    19,
+    169,
+    935,
+    3605,
+    10283,
+    22477,
+    38468,
+    52201,
+    56491,
+    48713,
+    33173,
+    17465,
+    6811,
+    1801,
+    256
+   ],
+   "coeffwise_nonneg": true
+  },
+  {
+   "L": 8,
+   "class_law": true,
+   "quadratic_identity": true,
+   "Tc_coeffs": [
+    0,
+    1,
+    21,
+    208,
+    1292,
+    5644,
+    18428,
+    46648,
+    93704,
+    151607,
+    199349,
+    213940,
+    187364,
+    133210,
+    75950,
+    33916,
+    11348,
+    2602,
+    324
+   ],
+   "coeffwise_nonneg": true
+  }
+ ],
+ "pascal_induction_exact": true,
+ "all_class_laws": true,
+ "all_quadratic_identities": true,
+ "all_coeffwise_nonneg": true
+}

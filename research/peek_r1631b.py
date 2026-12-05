@@ -1,0 +1,7 @@
+import sys; sys.stdout.reconfigure(encoding='utf-8')
+L=open('随机图去环数.md','rb').read().split(b'\n')
+b=L[1127].decode('utf-8')
+print('BODY len',len(b)); print(b[:1500]); print('...'); print(b[-900:])
+print('\nLEDGER:',L[1509].decode('utf-8'))
+print('\nAPPENDIX:',L[2028].decode('utf-8'))
+print('\nAPPEND tail:',L[1062].decode('utf-8')[-330:])

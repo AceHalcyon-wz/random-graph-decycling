@@ -1,0 +1,278 @@
+{
+ "script": "research/r2363/two_graded_sufficient.py",
+ "G1_rank_insufficient": {
+  "witnesses": [
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "tau1": "(1, 0, 0, 0, -1)",
+    "tau2": "(0, 1, 0, -1, 0)",
+    "distinct_outputs": [
+     "(1, 1, 1, 0, 0)",
+     "(1, 1, 1, 1, 1)"
+    ]
+   },
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "tau1": "(0, 1, 0, -1, 0)",
+    "tau2": "(1, 0, 0, 0, -1)",
+    "distinct_outputs": [
+     "(1, 1, 1, 0, 0)",
+     "(1, 1, 1, 1, 1)"
+    ]
+   },
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "tau1": "(1, 1, 1, 0, 0)",
+    "tau2": "(0, 0, 0, -1, -1)",
+    "distinct_outputs": [
+     "(1, 1, 1, 0, 0)",
+     "(1, 1, 1, 1, 1)"
+    ]
+   },
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "tau1": "(1, 1, 1, 0, 0)",
+    "tau2": "(1, 0, 0, 0, -1)",
+    "distinct_outputs": [
+     "(1, 1, 1, 0, 0)",
+     "(1, 1, 1, 1, 1)"
+    ]
+   }
+  ],
+  "mechanism": "rank = e-v+1 is not additive under parallel 2-sum; e and v must be carried separately"
+ },
+ "G2_sufficient": {
+  "cases": [
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "n": 3,
+    "states1": 4,
+    "states2": 7,
+    "pairs": 28,
+    "ambiguous": 3,
+    "tested": 32
+   },
+   {
+    "nets": [
+     "path2",
+     "triangle"
+    ],
+    "n": 4,
+    "states1": 7,
+    "states2": 7,
+    "pairs": 49,
+    "ambiguous": 12,
+    "tested": 64
+   },
+   {
+    "nets": [
+     "theta2",
+     "edge"
+    ],
+    "n": 4,
+    "states1": 10,
+    "states2": 4,
+    "pairs": 40,
+    "ambiguous": 3,
+    "tested": 64
+   },
+   {
+    "nets": [
+     "path3",
+     "path2"
+    ],
+    "n": 5,
+    "states1": 11,
+    "states2": 7,
+    "pairs": 77,
+    "ambiguous": 24,
+    "tested": 128
+   },
+   {
+    "nets": [
+     "triangle",
+     "triangle"
+    ],
+    "n": 4,
+    "states1": 7,
+    "states2": 7,
+    "pairs": 49,
+    "ambiguous": 12,
+    "tested": 64
+   },
+   {
+    "nets": [
+     "theta13",
+     "theta2"
+    ],
+    "n": 6,
+    "states1": 10,
+    "states2": 10,
+    "pairs": 100,
+    "ambiguous": 30,
+    "tested": 256
+   }
+  ],
+  "verdict": "tau* is sufficient iff ambiguous == 0 for every case"
+ },
+ "G3_reconstruction": {
+  "identity": "Phi_G^{tau*} = sum_{tau* out} Phi_1 Phi_2 y^{-ov}",
+  "cases": [
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "n": 3,
+    "reconstruction_residual_zero": false,
+    "K": 3,
+    "N_K": 1,
+    "N_Km1": 3,
+    "top_ratio": "3"
+   },
+   {
+    "nets": [
+     "path2",
+     "triangle"
+    ],
+    "n": 4,
+    "reconstruction_residual_zero": false,
+    "K": 4,
+    "N_K": 1,
+    "N_Km1": 4,
+    "top_ratio": "4"
+   },
+   {
+    "nets": [
+     "theta2",
+     "edge"
+    ],
+    "n": 4,
+    "reconstruction_residual_zero": false,
+    "K": 4,
+    "N_K": 1,
+    "N_Km1": 4,
+    "top_ratio": "4"
+   },
+   {
+    "nets": [
+     "path3",
+     "path2"
+    ],
+    "n": 5,
+    "reconstruction_residual_zero": false,
+    "K": 5,
+    "N_K": 1,
+    "N_Km1": 5,
+    "top_ratio": "5"
+   },
+   {
+    "nets": [
+     "triangle",
+     "triangle"
+    ],
+    "n": 4,
+    "reconstruction_residual_zero": false,
+    "K": 3,
+    "N_K": 4,
+    "N_Km1": 6,
+    "top_ratio": "3/2"
+   },
+   {
+    "nets": [
+     "theta13",
+     "theta2"
+    ],
+    "n": 6,
+    "reconstruction_residual_zero": false,
+    "K": 5,
+    "N_K": 6,
+    "N_Km1": 15,
+    "top_ratio": "5/2"
+   }
+  ]
+ },
+ "G4_two_grading": {
+  "witness": [
+   {
+    "A": [
+     1
+    ],
+    "tau_star": "(0, 1, 0, 0, 0, 1, 0)",
+    "rank_only": "(0, 1, 0, -1, -1)",
+    "v_e_t": [
+     1,
+     0
+    ]
+   },
+   {
+    "A": [
+     1,
+     2
+    ],
+    "tau_star": "(0, 1, 0, 0, 0, 2, 1)",
+    "rank_only": "(0, 1, 0, -1, -1)",
+    "v_e_t": [
+     2,
+     1
+    ]
+   }
+  ],
+  "verdict": "(v,e) differ while rank-only state agrees; hence any finite rank-only port state loses the information needed for the vertex-graded composition"
+ },
+ "G5_top_ratio": {
+  "cases": [
+   {
+    "nets": [
+     "edge",
+     "path2"
+    ],
+    "K": 3,
+    "ratio": "3",
+    "direct_enumeration_match": true
+   },
+   {
+    "nets": [
+     "path2",
+     "triangle"
+    ],
+    "K": 4,
+    "ratio": "4",
+    "direct_enumeration_match": true
+   },
+   {
+    "nets": [
+     "theta13",
+     "theta2"
+    ],
+    "K": 5,
+    "ratio": "5/2",
+    "direct_enumeration_match": true
+   }
+  ],
+  "verdict": "top-layer ratio is vertex-graded, not a function of Port_G"
+ },
+ "gates": {
+  "G1": true,
+  "G2": false,
+  "G3": false,
+  "G4": true,
+  "G5": true
+ },
+ "all_pass": false
+}

@@ -1,0 +1,430 @@
+{
+ "sympy": "1.14.0",
+ "cases": [
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 1,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 1,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 1,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 3,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 1,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 1,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 2,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 1,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 1,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  },
+  {
+   "extra_monomials": 0,
+   "shape": true,
+   "A_neg": 0,
+   "B_minus_L_neg": 0,
+   "L_neg": 0
+  }
+ ],
+ "summary": {
+  "checked": 60,
+  "eight_term_shape": 60,
+  "all_three_certificates_nonnegative": 44
+ }
+}

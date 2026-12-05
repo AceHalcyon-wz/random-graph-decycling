@@ -1,6 +1,0 @@
-c=3 n=26 sd=0  k_max=23 (0.8846) N_kmax=5 log=1.609  gate=True [2s]
-c=3 n=26 sd=1  k_max=23 (0.8846) N_kmax=6 log=1.792  gate=True [2s]
-
---- needle law aggregation (c=3) ---
-  n=26 S= 2  N_kmax mean=5.5 max=6  log mean=1.701  1-log/N=0.0654
--> D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\pf_lean_aggregate.json

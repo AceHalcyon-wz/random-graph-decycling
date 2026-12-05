@@ -1,0 +1,145 @@
+{
+ "A_bigraded_skeleton": {
+  "cases": 8,
+  "mismatch": 0,
+  "detail": [
+   [
+    2,
+    4,
+    true
+   ],
+   [
+    3,
+    5,
+    true
+   ],
+   [
+    4,
+    6,
+    true
+   ],
+   [
+    5,
+    7,
+    true
+   ],
+   [
+    6,
+    8,
+    true
+   ],
+   [
+    7,
+    9,
+    true
+   ],
+   [
+    8,
+    10,
+    true
+   ],
+   [
+    9,
+    11,
+    true
+   ]
+  ]
+ },
+ "B_rooting_tax": {
+  "cases": 8,
+  "mismatch": 0,
+  "detail": [
+   [
+    2,
+    true,
+    "(2*w + 1)*(4*w + 1)/(2*w**2 + 2*w + 1)"
+   ],
+   [
+    3,
+    true,
+    "(3*w + 1)*(5*w + 1)/(3*w**2 + 2*w + 1)"
+   ],
+   [
+    4,
+    true,
+    "(4*w + 1)*(6*w + 1)/(4*w**2 + 2*w + 1)"
+   ],
+   [
+    5,
+    true,
+    "(5*w + 1)*(7*w + 1)/(5*w**2 + 2*w + 1)"
+   ],
+   [
+    6,
+    true,
+    "(6*w + 1)*(8*w + 1)/(6*w**2 + 2*w + 1)"
+   ],
+   [
+    7,
+    true,
+    "(7*w + 1)*(9*w + 1)/(7*w**2 + 2*w + 1)"
+   ],
+   [
+    8,
+    true,
+    "(8*w + 1)*(10*w + 1)/(8*w**2 + 2*w + 1)"
+   ],
+   [
+    9,
+    true,
+    "(9*w + 1)*(11*w + 1)/(9*w**2 + 2*w + 1)"
+   ]
+  ]
+ },
+ "C_elimination": {
+  "charpoly": "-lam**2 + lam*z*(lam + 1) + z**3 - z**2*(2*lam + 1)",
+  "resultant_z": "R**3*lam**4 - R**2*lam**6 + 4*R**2*lam**4 + 4*R**2*lam**3 + R**2*lam**2 + 2*R*lam**6 + 10*R*lam**5 + 21*R*lam**4 + 24*R*lam**3 + 16*R*lam**2 + 6*R*lam + R - lam**6 - 6*lam**5 - 15*lam**4 - 20*lam**3 - 15*lam**2 - 6*lam - 1",
+  "F_lam_W_degree": [
+   12,
+   6,
+   6
+  ],
+  "F_factored": "W**6*lam**6 + 6*W**6*lam**5 + 15*W**6*lam**4 + 20*W**6*lam**3 + 15*W**6*lam**2 + 6*W**6*lam + W**6 + 2*W**5*lam**6 + 16*W**5*lam**5 + 48*W**5*lam**4 + 72*W**5*lam**3 + 58*W**5*lam**2 + 24*W**5*lam + 4*W**5 + W**4*lam**6 + 20*W**4*lam**4 + 68*W**4*lam**3 + 77*W**4*lam**2 + 36*W**4*lam + 6*W**4 - 40*W**3*lam**5 - 92*W**3*lam**4 - 32*W**3*lam**3 + 32*W**3*lam**2 + 24*W**3*lam + 4*W**3 - 50*W**2*lam**5 - 133*W**2*lam**4 - 88*W**2*lam**3 - 12*W**2*lam**2 + 6*W**2*lam + W**2 - 24*W*lam**5 - 66*W*lam**4 - 48*W*lam**3 - 12*W*lam**2 - 4*lam**5 - 11*lam**4 - 8*lam**3 - 2*lam**2",
+  "checks": [
+   [
+    2,
+    "1.3391906694506",
+    "6.5442946e-56",
+    true
+   ],
+   [
+    3,
+    "1.4195505632768",
+    "0.0",
+    true
+   ],
+   [
+    5,
+    "1.4152378903206",
+    "8.5308715e-56",
+    true
+   ],
+   [
+    10,
+    "1.2781189908034",
+    "5.3295914e-56",
+    true
+   ],
+   [
+    20,
+    "1.0785425920398",
+    "1.0948831e-55",
+    true
+   ]
+  ]
+ },
+ "control": {
+  "accept_bigraded_det": true,
+  "reject_det_as_unrooted_forest": true,
+  "accept_rooting_ratio": true,
+  "rooting_ratio_is_polynomial_deg": 0,
+  "reject_sigma_theta_n": true,
+  "reject_w_equals_lam": true,
+  "reject_w_equals_lam_over_1plam": true
+ }
+}

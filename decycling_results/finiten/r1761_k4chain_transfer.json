@@ -1,0 +1,91 @@
+{
+ "nstates": 7,
+ "rows": [
+  {
+   "k": 1,
+   "kmax": 3,
+   "N_exact": 4,
+   "N_dp": 4,
+   "ok": true
+  },
+  {
+   "k": 2,
+   "kmax": 4,
+   "N_exact": 9,
+   "N_dp": 9,
+   "ok": true
+  },
+  {
+   "k": 3,
+   "kmax": 5,
+   "N_exact": 24,
+   "N_dp": 24,
+   "ok": true
+  },
+  {
+   "k": 4,
+   "kmax": 6,
+   "N_exact": 65,
+   "N_dp": 65,
+   "ok": true
+  },
+  {
+   "k": 5,
+   "kmax": 7,
+   "N_exact": 172,
+   "N_dp": 172,
+   "ok": true
+  },
+  {
+   "k": 6,
+   "kmax": 8,
+   "N_exact": 457,
+   "N_dp": 457,
+   "ok": true
+  },
+  {
+   "k": 7,
+   "kmax": 9,
+   "N_exact": 1216,
+   "N_dp": 1216,
+   "ok": true
+  },
+  {
+   "k": 8,
+   "kmax": 10,
+   "N_exact": 3233,
+   "N_dp": 3233,
+   "ok": true
+  },
+  {
+   "k": 9,
+   "kmax": 11,
+   "N_exact": 8596,
+   "N_dp": 8596,
+   "ok": true
+  },
+  {
+   "k": 10,
+   "kmax": 12,
+   "N_exact": 22857,
+   "N_dp": 22857,
+   "ok": true
+  },
+  {
+   "k": 11,
+   "kmax": 13,
+   "N_exact": 60776,
+   "N_dp": 60776,
+   "ok": true
+  },
+  {
+   "k": 12,
+   "kmax": 14,
+   "N_exact": 161601,
+   "N_dp": 161601,
+   "ok": true
+  }
+ ],
+ "ok": true,
+ "recurrence_ok": true
+}

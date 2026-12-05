@@ -1,0 +1,256 @@
+{
+ "script": "research/r2362/ls_cert_extended.py",
+ "B1_farkas": {
+  "exposed_weight": [
+   1,
+   1,
+   -1
+  ],
+  "weight_table": {
+   "(0, 0, 0)": 0,
+   "(1, 1, 0)": 2,
+   "(1, 0, 1)": 0,
+   "(0, 1, 1)": 0,
+   "(1, 1, 1)": 1
+  },
+  "unique_argmax": true,
+  "restricted_polynomial": "-(s - 1)**2",
+  "highest_w_weight_coefficient": "-1",
+  "conclusion": "in_w(F) = -s^2 < 0 uniquely at exponent (1,1,0), which is a vertex of New(F); hence no SOS / SONC / AM-GM-circuit certificate with coefficient-nonnegative multipliers exists in Z[x,y,z]",
+  "value_level_contrast": "F >= 0 on [0,1]^3 by the A3 sign certificate (section 0.4(c))"
+ },
+ "B2_Nfold": {
+  "identity": "LS_N = prod_i delta_i + sum_i rho_i prod_{j!=i} delta_j, delta=sigma-rho",
+  "cases": [
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "m": 3,
+    "N": 1,
+    "closed_vs_independent_brute_zero": true,
+    "number_of_positive_summands": 2,
+    "delta_positive_rho_nonnegative_on_5_rational_points": true
+   },
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      2
+     ]
+    ],
+    "m": 4,
+    "N": 1,
+    "closed_vs_independent_brute_zero": true,
+    "number_of_positive_summands": 2,
+    "delta_positive_rho_nonnegative_on_5_rational_points": true
+   },
+   {
+    "blocks": [
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "m": 8,
+    "N": 2,
+    "closed_vs_independent_brute_zero": true,
+    "number_of_positive_summands": 3,
+    "delta_positive_rho_nonnegative_on_5_rational_points": true
+   },
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1
+     ]
+    ],
+    "m": 11,
+    "N": 3,
+    "closed_vs_independent_brute_zero": true,
+    "number_of_positive_summands": 4,
+    "delta_positive_rho_nonnegative_on_5_rational_points": true
+   },
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      2
+     ]
+    ],
+    "m": 13,
+    "N": 4,
+    "closed_vs_independent_brute_zero": true,
+    "number_of_positive_summands": 5,
+    "delta_positive_rho_nonnegative_on_5_rational_points": true
+   },
+   {
+    "blocks": [
+     [
+      2,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      1,
+      1,
+      2
+     ]
+    ],
+    "m": 12,
+    "N": 3,
+    "closed_vs_independent_brute_zero": true,
+    "number_of_positive_summands": 4,
+    "delta_positive_rho_nonnegative_on_5_rational_points": true
+   }
+  ],
+  "domain": "parallel 2-sum of theta blocks along one separator {s,t}, m<=14, all 2^m subsets",
+  "independent_engine": "full 2^m edge-subset enumeration with rollback DSU"
+ },
+ "B3_rate": {
+  "block": [
+   1,
+   1,
+   2
+  ],
+  "t": "5",
+  "sigma": "73/648",
+  "rho": "5/48",
+  "delta": "11/1296",
+  "exact_limiting_rate_log_delta_over_m": -1.1922856510284623,
+  "rate_samples": [
+   -1.071833657782135,
+   -1.1745022405918082,
+   -1.1899318469627662,
+   -1.191992707827819,
+   -1.1922506002639985
+  ],
+  "N_samples": [
+   10,
+   100,
+   1000,
+   10000,
+   100000
+  ],
+  "exact_error_identity": "rate - limit = log(1 + N*rho/delta)/(N*m)",
+  "max_exact_error_identity_residual": 1.8906453009073787e-16,
+  "error_strictly_decreasing": true,
+  "fit_coefficients": [
+   0.2492215535849647,
+   0.6306659338061916
+  ],
+  "max_asymptotic_fit_residual": 1.5766294771957234e-06,
+  "conclusion": "limsup (1/n) log LS_N = log(delta)/m < 0 unconditionally; the exponential family of signed cycle corrections collapses to N+1 explicit positive summands, so no spectral gap or gamma>log kappa estimate is needed on this fan"
+ },
+ "B4_polarisation": {
+  "polarisation_residual_zero": true,
+  "statement": "det(A+zB) = det A + z tr(adj A . B) + z^2 det B; LS_N's prod/sum form is the z=1 instance on the two-port chain",
+  "same_object_as": [
+   "R2353-A(iii) deletion-contraction polarisation",
+   "R2145-A(i) leaf-extension 2x2 duality",
+   "R2352-A(iii) det M = det sym M + (G-W)^2/4"
+  ]
+ },
+ "B5_exponent": {
+  "rows": [
+   {
+    "c": 3,
+    "beta_star_HEURISTIC": "44.0",
+    "delta_s_t_disconnected_probability": "9.06969240814e-52",
+    "algebraic_cancellation_exponent_minus_log_delta": "117.529486485",
+    "log_c_necessary_threshold": "1.09861228867",
+    "gamma_over_log_c": "106.979948884",
+    "LS_value": "3.0273009477e-38"
+   },
+   {
+    "c": 4,
+    "beta_star_HEURISTIC": "23.14",
+    "delta_s_t_disconnected_probability": "1.42006120113e-30",
+    "algebraic_cancellation_exponent_minus_log_delta": "68.7268528198",
+    "log_c_necessary_threshold": "1.38629436112",
+    "gamma_over_log_c": "49.5759448695",
+    "LS_value": "3.97943469203e-20"
+   },
+   {
+    "c": 6,
+    "beta_star_HEURISTIC": "15.97",
+    "delta_s_t_disconnected_probability": "3.11875451299e-21",
+    "algebraic_cancellation_exponent_minus_log_delta": "47.2168532253",
+    "log_c_necessary_threshold": "1.79175946923",
+    "gamma_over_log_c": "26.3522275374",
+    "LS_value": "6.72363441076e-14"
+   },
+   {
+    "c": 8,
+    "beta_star_HEURISTIC": "16.53",
+    "delta_s_t_disconnected_probability": "5.81254780034e-22",
+    "algebraic_cancellation_exponent_minus_log_delta": "48.8968530513",
+    "log_c_necessary_threshold": "2.07944154168",
+    "gamma_over_log_c": "23.5144158041",
+    "LS_value": "2.19378640373e-14"
+   },
+   {
+    "c": 10,
+    "beta_star_HEURISTIC": "12.97",
+    "delta_s_t_disconnected_probability": "2.52713338105e-17",
+    "algebraic_cancellation_exponent_minus_log_delta": "38.2168609715",
+    "log_c_necessary_threshold": "2.30258509299",
+    "gamma_over_log_c": "16.5973718356",
+    "LS_value": "2.71248850765e-11"
+   }
+  ],
+  "interpretation": "the cancellation exponent is -log(delta_i) per block, read off the two-port Schur complement, not estimated from a cycle family; it exceeds log(c) by a large factor at every locked working point",
+  "numeric_discipline": "beta* are non-rigorous cavity readings: this table is HEURISTIC scaling only and is excluded from the exact proof chain; B1-B4 use no cavity input"
+ },
+ "gates": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true
+ },
+ "all_pass": true
+}

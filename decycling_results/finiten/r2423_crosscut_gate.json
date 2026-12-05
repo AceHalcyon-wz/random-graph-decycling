@@ -1,0 +1,74 @@
+{
+ "n_records": 522,
+ "checks": {
+  "S1": 522,
+  "S2": 522,
+  "S3": 506,
+  "S4": 522,
+  "S5": 522,
+  "S6": 506,
+  "S7": 197,
+  "S7b": 181,
+  "S8": 522,
+  "records_with_betti": 506,
+  "S7_conditional_total": 197,
+  "symbolic_full_simplex_euler": "0",
+  "symbolic_cn_zero": "0"
+ },
+ "controls": {
+  "correct_Cj_minus_chitilde": true,
+  "wrong_Cj_plus_chitilde": true,
+  "wrong_global_mu_equals_1": true,
+  "wrong_Cn_nonzero": true,
+  "wrong_cj_is_Cj": true,
+  "wrong_first_negative_at_smin_minus_1": true,
+  "wrong_budget_zero": true,
+  "wrong_greene_bound": true,
+  "wrong_beta0_only": true,
+  "same_source_mutation_cj_rejected": true,
+  "same_source_mutation_Cj_rejected": true
+ },
+ "witnesses": {
+  "beta1": {
+   "name": "er_n6_c3_s11_9",
+   "n": 6,
+   "m": 6,
+   "j": 5,
+   "beta": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "Cj": 2
+  },
+  "mu_big": {
+   "name": "n5_g127",
+   "n": 5,
+   "m": 3,
+   "S": "0b11111",
+   "mu": 2,
+   "W": [
+    "0b1111",
+    "0b10111",
+    "0b11011"
+   ]
+  },
+  "oscillation": {
+   "name": "er_n6_c3_s11_9",
+   "n": 6,
+   "m": 6,
+   "CA": [
+    1,
+    1,
+    1,
+    1,
+    -5,
+    2,
+    0
+   ],
+   "mu_global": 0
+  }
+ },
+ "controls_all_discriminative": true
+}

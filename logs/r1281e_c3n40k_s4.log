@@ -1,3 +1,0 @@
-[build] n=40000 seed=4 tlim=900.0
-[ok] n=40000 seed=4 1-LP*/n=0.132719 drift=+0.000319 t=200s
-saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1281e_c3n40k_s4.json

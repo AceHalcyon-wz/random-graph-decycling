@@ -1,2 +1,6 @@
 # 全仓库按字节保真：禁用行尾转换（项目要求 行尾守恒）
 * -text
+
+# 派生结果与外部参考按二进制处理：不进文本 diff（行尾仍由 * -text 保真）
+decycling_results/** -diff
+reference/** -diff

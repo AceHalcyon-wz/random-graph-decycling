@@ -1,0 +1,645 @@
+{
+ "meta": {
+  "claim": "exact Newton power-sum carrier of the zeros of Xi: log LS = -sum_{k>=1} p_k/k with p_k rational",
+  "P1a_effect": "(U) becomes signed cancellation of the zero power sums p_k; R2351-A cancellation exponent = decay rate of |p_k|",
+  "scope": "fixed finite graphs, exact-rational surrogate gauge; the exact gates concern the finite Newton recursion and Xi' = -Xi P up to degree m. NOT a rate proof, NOT (U)/(L)/P1a. Partial-sum display is HEURISTIC only.",
+  "arithmetic": "exact Fraction for all gates; mpmath 60 dps display only"
+ },
+ "graphs": {
+  "P4": {
+   "n": 4,
+   "m": 3,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "1",
+   "logLS_display": "0.0",
+   "partial_sums_display": [
+    {
+     "k": 3,
+     "partial_sum": "0.0"
+    },
+    {
+     "k": 6,
+     "partial_sum": "0.0"
+    }
+   ],
+   "powersum_decay_display": [],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": true,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "C3": {
+   "n": 3,
+   "m": 3,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "-7/125",
+    "0",
+    "0",
+    "49/46875",
+    "0",
+    "0"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "382/375",
+   "logLS_display": "0.01849458263616436707",
+   "partial_sums_display": [
+    {
+     "k": 3,
+     "partial_sum": "0.018666666666666666667"
+    },
+    {
+     "k": 6,
+     "partial_sum": "0.018492444444444444444"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 3,
+     "abs_p_k_pow_1_over_k": "0.382586236554478"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "C4": {
+   "n": 4,
+   "m": 4,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "31/5625"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "0",
+    "-124/5625",
+    "0",
+    "0",
+    "0",
+    "3844/31640625",
+    "0",
+    "0"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "5656/5625",
+   "logLS_display": "0.0054959805037878030477",
+   "partial_sums_display": [
+    {
+     "k": 4,
+     "partial_sum": "0.0055111111111111111111"
+    },
+    {
+     "k": 8,
+     "partial_sum": "0.0054959249382716049383"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 8,
+     "abs_p_k_pow_1_over_k": "0.324016622495653"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "C6": {
+   "n": 6,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "19/1265625"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-38/421875",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "722/533935546875",
+    "0",
+    "0"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "1265644/1265625",
+   "logLS_display": "0.000015012232994878719966",
+   "partial_sums_display": [
+    {
+     "k": 6,
+     "partial_sum": "0.000015012345679012345679"
+    },
+    {
+     "k": 12,
+     "partial_sum": "0.000015012232993750952599"
+    }
+   ],
+   "powersum_decay_display": [],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "-68/375",
+    "-508/16875",
+    "-406/50625",
+    "172/15625",
+    "60452/18984375",
+    "57076/56953125",
+    "-52982/94921875",
+    "-3366272/12814453125",
+    "-32759936/320361328125",
+    "101756108/4805419921875",
+    "88884926/4805419921875",
+    "9797152204/1081219482421875"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "270734/253125",
+   "logLS_display": "0.067253351167925305207",
+   "partial_sums_display": [
+    {
+     "k": 6,
+     "partial_sum": "0.067739654320987654321"
+    },
+    {
+     "k": 12,
+     "partial_sum": "0.067255303512732273197"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 3,
+     "abs_p_k_pow_1_over_k": "0.566012316585036"
+    },
+    {
+     "k": 5,
+     "abs_p_k_pow_1_over_k": "0.380918617527599"
+    },
+    {
+     "k": 8,
+     "abs_p_k_pow_1_over_k": "0.42181012123894"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "128/16875",
+    "0",
+    "16/253125"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "0",
+    "-512/16875",
+    "0",
+    "-32/84375",
+    "0",
+    "65536/284765625",
+    "0",
+    "4096/854296875",
+    "0",
+    "-8273408/4805419921875",
+    "0",
+    "-3670016/72081298828125"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "255061/253125",
+   "logLS_display": "0.0076192943763869421364",
+   "partial_sums_display": [
+    {
+     "k": 6,
+     "partial_sum": "0.0076483950617283950617"
+    },
+    {
+     "k": 12,
+     "partial_sum": "0.0076192915595148436045"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 8,
+     "abs_p_k_pow_1_over_k": "0.350953070120665"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "K33": {
+   "n": 6,
+   "m": 9,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "83/1875",
+    "0",
+    "3059/1265625",
+    "2021/3796875",
+    "494/18984375",
+    "332/1423828125"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "0",
+    "-332/1875",
+    "0",
+    "-6118/421875",
+    "-14147/3796875",
+    "724252/94921875",
+    "-332/158203125",
+    "507794/474609375",
+    "1845173/7119140625",
+    "-159163666/533935546875",
+    "405069587/24027099609375",
+    "-22865175599/360406494140625",
+    "-1853585377/120135498046875",
+    "281472362876/27030487060546875",
+    "-262730037122/135152435302734375",
+    "2272650426158/675762176513671875",
+    "24142685396132/30409297943115234375",
+    "-140897869677106/456139469146728515625"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "1491092882/1423828125",
+   "logLS_display": "0.046160221977148668126",
+   "partial_sums_display": [
+    {
+     "k": 9,
+     "partial_sum": "0.046262419840877914952"
+    },
+    {
+     "k": 18,
+     "partial_sum": "0.046160246960379844292"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 8,
+     "abs_p_k_pow_1_over_k": "0.54364503286925"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "two_C3_bridge": {
+   "n": 7,
+   "m": 7,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "14/375",
+    "0",
+    "0",
+    "49/140625",
+    "0"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "-14/125",
+    "0",
+    "0",
+    "98/46875",
+    "0",
+    "0",
+    "-686/17578125",
+    "0",
+    "0",
+    "4802/6591796875",
+    "0",
+    "0",
+    "-33614/2471923828125",
+    "0"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "145924/140625",
+   "logLS_display": "0.036989165272328734139",
+   "partial_sums_display": [
+    {
+     "k": 7,
+     "partial_sum": "0.036984888888888888889"
+    },
+    {
+     "k": 14,
+     "partial_sum": "0.036989164379654320988"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 3,
+     "abs_p_k_pow_1_over_k": "0.482028452835046"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "C3_tail": {
+   "n": 5,
+   "m": 5,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375",
+    "0",
+    "0"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "-7/125",
+    "0",
+    "0",
+    "49/46875",
+    "0",
+    "0",
+    "-343/17578125",
+    "0",
+    "0",
+    "2401/6591796875"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "382/375",
+   "logLS_display": "0.01849458263616436707",
+   "partial_sums_display": [
+    {
+     "k": 5,
+     "partial_sum": "0.018666666666666666667"
+    },
+    {
+     "k": 10,
+     "partial_sum": "0.018494612543209876543"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 3,
+     "abs_p_k_pow_1_over_k": "0.382586236554478"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "bowtie": {
+   "n": 5,
+   "m": 6,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "23/1125",
+    "0",
+    "0",
+    "104/1265625"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "-23/375",
+    "0",
+    "0",
+    "107/140625",
+    "0",
+    "0",
+    "-4991/474609375",
+    "0",
+    "0",
+    "81409/533935546875",
+    "0",
+    "0"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "1291604/1265625",
+   "logLS_display": "0.020318785518456003624",
+   "partial_sums_display": [
+    {
+     "k": 6,
+     "partial_sum": "0.02031762962962962963"
+    },
+    {
+     "k": 12,
+     "partial_sum": "0.020318785370093583295"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 3,
+     "abs_p_k_pow_1_over_k": "0.394365446646714"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  },
+  "barbell_C4": {
+   "n": 8,
+   "m": 9,
+   "Xi_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "58/5625",
+    "0",
+    "0",
+    "0",
+    "31/1171875",
+    "-763/474609375"
+   ],
+   "p_k": [
+    "0",
+    "0",
+    "0",
+    "-232/5625",
+    "0",
+    "0",
+    "0",
+    "1352/6328125",
+    "763/52734375",
+    "0",
+    "0",
+    "-197896/177978515625",
+    "-575302/2669677734375",
+    "0",
+    "0",
+    "5819848/1001129150390625",
+    "32777717/15016937255859375",
+    "582169/25028228759765625",
+    "0",
+    "-171912232/5631351470947265625"
+   ],
+   "newton_polynomial_identity_exact": true,
+   "powersum_2core_invariant": true,
+   "LS_exact": "479514917/474609375",
+   "logLS_display": "0.010282906045476162799",
+   "partial_sums_display": [
+    {
+     "k": 9,
+     "partial_sum": "0.010282797300411522634"
+    },
+    {
+     "k": 18,
+     "partial_sum": "0.010282906043050453851"
+    }
+   ],
+   "powersum_decay_display": [
+    {
+     "k": 8,
+     "abs_p_k_pow_1_over_k": "0.347706416629676"
+    }
+   ],
+   "controls": {
+    "accept_newton_recursion": true,
+    "degenerate": false,
+    "reject_p_equals_a": true,
+    "reject_sign_flip": true,
+    "reject_missing_1_over_k": true,
+    "reject_wrong_gauge": true
+   }
+  }
+ },
+ "controls": {},
+ "summary": {
+  "gates": {
+   "all_newton_identities_exact": true,
+   "all_2core_invariance": true,
+   "all_controls_reject": true,
+   "all_p1_p2_zero_by_zero_marginals": true,
+   "first_nonzero_powersum_degree_at_least_3": true,
+   "C3_tail_powersums_equal_C3_on_common_prefix": true,
+   "graphs_at_least_10": true
+  },
+  "all_gates_pass": true,
+  "graphs_tested": 11,
+  "verdict": "EXACT zero-power-sum carrier: p_k = sum_j zeta_j^{-k} computed by the Newton recursion from the coefficients of Xi, with Xi' = -Xi P verified coefficientwise and p_k 2-core invariant on 11 graphs; log LS = -sum_{k>=1} p_k/k. (U) becomes signed cancellation of p_k and the R2351-A exponent becomes the decay rate of |p_k|. REDUCTION / COORDINATE only, NOT a rate proof and NOT (U)/(L)/P1a.",
+  "status": "PROVED (finite Newton identity) + GAP (series convergence on general graphs, ER rate, P1a)"
+ }
+}

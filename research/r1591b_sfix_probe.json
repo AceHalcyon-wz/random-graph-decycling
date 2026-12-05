@@ -1,0 +1,55 @@
+{
+ "xcheck_vs_r1490e2": {
+  "tests": 120,
+  "fail": 0
+ },
+ "hist": {
+  "Delta": {
+   "neg": 0,
+   "zero": 287,
+   "pos": 13
+  },
+  "S": {
+   "neg": 53,
+   "zero": 247,
+   "pos": 0
+  }
+ },
+ "worst_pos": {
+  "Delta": 0,
+  "S": 0
+ },
+ "Smax": 0,
+ "Smin": -144,
+ "climb": {
+  "graphs": 300,
+  "nogood": 0,
+  "allgood": 232,
+  "rules": {
+   "R_minterm": {
+    "g": 300,
+    "f": 0
+   },
+   "R_NN": {
+    "g": 279,
+    "f": 15
+   },
+   "R_TN": {
+    "g": 300,
+    "f": 0
+   },
+   "R_maxdegsum": {
+    "g": 300,
+    "f": 13
+   },
+   "R_common": {
+    "g": 289,
+    "f": 12
+   },
+   "R_nocommon": {
+    "g": 297,
+    "f": 0
+   }
+  }
+ }
+}

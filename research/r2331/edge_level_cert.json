@@ -1,0 +1,31 @@
+{
+ "sympy": "1.14.0",
+ "A": {
+  "n_terms": 63,
+  "min": 1,
+  "n_neg": 0
+ },
+ "B": {
+  "n_terms": 107,
+  "min": 2,
+  "n_neg": 0
+ },
+ "Lambda": {
+  "n_terms": 64,
+  "min": 2,
+  "n_neg": 0
+ },
+ "B_minus_Lambda": {
+  "n_terms": 61,
+  "min": 2,
+  "n_neg": 0
+ },
+ "shape": {
+  "Gw_equals_Gs": true,
+  "Gw_equals_minus_Lambda": true,
+  "ac_equals_Lambda": true,
+  "bc_equals_Lambda": true,
+  "c2_equals_Lambda": true
+ },
+ "Lambda_factored": "2*(m0*u0 + m1*u1 + m2*u2 + 1)*(n0*v0 + n1*v1 + n2*v2 + 1)*(m0*u0 + m1*u1 + m2*u2 + n0*v0 + n1*v1 + n2*v2 + 1)"
+}

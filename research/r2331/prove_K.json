@@ -1,0 +1,24 @@
+{
+ "sympy": "1.14.0",
+ "P1": {
+  "K_terms": 3,
+  "R_terms": 3,
+  "R_negative": 3,
+  "R_zero": false,
+  "R_all_nonnegative": false
+ },
+ "P2": {
+  "K_terms": 9,
+  "R_terms": 9,
+  "R_negative": 9,
+  "R_zero": false,
+  "R_all_nonnegative": false
+ },
+ "P3": {
+  "K_terms": 27,
+  "R_terms": 27,
+  "R_negative": 27,
+  "R_zero": false,
+  "R_all_nonnegative": false
+ }
+}

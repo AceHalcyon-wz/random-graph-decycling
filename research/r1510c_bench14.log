@@ -1,0 +1,3 @@
+bench n=14 m=21 seed=0 edges=21
+  DP: 1.06s  pi=402180 parts=147164 peak-states=402180
+  eval n^3=2744: 26.68s  maxS=0 minDelta=0  total=27.74s

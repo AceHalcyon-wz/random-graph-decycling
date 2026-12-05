@@ -1,0 +1,32 @@
+{
+ "detail": [
+  {
+   "name": "Q3",
+   "m": 12,
+   "pairs_tested": 4,
+   "ok": 0,
+   "fail": [
+    {
+     "e": 0,
+     "f": 2,
+     "objective": 5680
+    },
+    {
+     "e": 0,
+     "f": 4,
+     "objective": 3504
+    },
+    {
+     "e": 0,
+     "f": 1,
+     "objective": 5056
+    },
+    {
+     "e": 0,
+     "f": 3,
+     "objective": 9744
+    }
+   ]
+  }
+ ]
+}

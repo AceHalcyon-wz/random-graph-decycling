@@ -1,0 +1,36 @@
+{
+ "sympy": "1.14.0",
+ "eight_term_shape": {
+  "Gw_equals_Gs": true,
+  "Gw_equals_minus_L": true,
+  "ac_equals_L": true,
+  "bc_equals_L": true,
+  "c2_equals_L": true
+ },
+ "certificates": {
+  "A": {
+   "n_terms": 679,
+   "min": 1,
+   "max": 30,
+   "n_neg": 0
+  },
+  "B_minus_L": {
+   "n_terms": 578,
+   "min": 2,
+   "max": 28,
+   "n_neg": 0
+  },
+  "L": {
+   "n_terms": 388,
+   "min": 2,
+   "max": 16,
+   "n_neg": 0
+  }
+ },
+ "gates": {
+  "checked": 240,
+  "identity_pass": 240,
+  "lower_bound_pass": 240,
+  "failures": []
+ }
+}

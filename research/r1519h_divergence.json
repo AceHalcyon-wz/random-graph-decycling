@@ -1,0 +1,507 @@
+[
+ {
+  "n": 5,
+  "m": 5,
+  "ncomp": 0,
+  "recs": []
+ },
+ {
+  "n": 5,
+  "m": 5,
+  "ncomp": 4,
+  "recs": [
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -2,
+    "classes": {
+     "P,P": 2
+    }
+   },
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -2,
+    "classes": {
+     "P,P": 2
+    }
+   },
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -2,
+    "classes": {
+     "P,P": 2
+    }
+   },
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -2,
+    "classes": {
+     "P,P": 2
+    }
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "m": 6,
+  "ncomp": 1,
+  "recs": [
+   {
+    "size": 48,
+    "nvert": 48,
+    "nedge": 120,
+    "rank_free": 47,
+    "incons_free": false,
+    "rank_absorb": 47,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "T2,I": 8,
+     "T2,T1": 8,
+     "I,S": 8,
+     "I,T2": 8,
+     "T1,T2": 8,
+     "S,I": 8
+    }
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "m": 6,
+  "ncomp": 0,
+  "recs": []
+ },
+ {
+  "n": 5,
+  "m": 6,
+  "ncomp": 8,
+  "recs": [
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   },
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   },
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   },
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   },
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   },
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   },
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   },
+   {
+    "size": 1,
+    "nvert": 1,
+    "nedge": 0,
+    "rank_free": 0,
+    "incons_free": true,
+    "rank_absorb": 0,
+    "incons_absorb": false,
+    "eta_sum": -1,
+    "classes": {
+     "P,P": 1
+    }
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "m": 8,
+  "ncomp": 1,
+  "recs": [
+   {
+    "size": 96,
+    "nvert": 96,
+    "nedge": 216,
+    "rank_free": 95,
+    "incons_free": false,
+    "rank_absorb": 95,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "P,I": 16,
+     "I,T1": 16,
+     "T2,I": 16,
+     "I,P": 16,
+     "T1,I": 16,
+     "I,T2": 16
+    }
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "m": 6,
+  "ncomp": 2,
+  "recs": [
+   {
+    "size": 16,
+    "nvert": 16,
+    "nedge": 32,
+    "rank_free": 15,
+    "incons_free": false,
+    "rank_absorb": 15,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "P,I": 8,
+     "I,P": 8
+    }
+   },
+   {
+    "size": 16,
+    "nvert": 16,
+    "nedge": 32,
+    "rank_free": 15,
+    "incons_free": false,
+    "rank_absorb": 15,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "P,I": 8,
+     "I,P": 8
+    }
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "m": 6,
+  "ncomp": 2,
+  "recs": [
+   {
+    "size": 12,
+    "nvert": 12,
+    "nedge": 18,
+    "rank_free": 11,
+    "incons_free": false,
+    "rank_absorb": 11,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "T1,I": 2,
+     "I,P": 2,
+     "T2,I": 2,
+     "I,T1": 2,
+     "P,I": 2,
+     "I,T2": 2
+    }
+   },
+   {
+    "size": 12,
+    "nvert": 12,
+    "nedge": 18,
+    "rank_free": 11,
+    "incons_free": false,
+    "rank_absorb": 11,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "T1,I": 2,
+     "I,P": 2,
+     "T2,I": 2,
+     "I,T1": 2,
+     "P,I": 2,
+     "I,T2": 2
+    }
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "m": 9,
+  "ncomp": 2,
+  "recs": [
+   {
+    "size": 80,
+    "nvert": 80,
+    "nedge": 208,
+    "rank_free": 79,
+    "incons_free": false,
+    "rank_absorb": 79,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "P,I": 8,
+     "I,T2": 8,
+     "T1,T2": 8,
+     "I,S": 8,
+     "T2,T1": 8,
+     "I,T1": 8,
+     "I,P": 8,
+     "T1,I": 8,
+     "T2,I": 8,
+     "S,I": 8
+    }
+   },
+   {
+    "size": 80,
+    "nvert": 80,
+    "nedge": 208,
+    "rank_free": 79,
+    "incons_free": false,
+    "rank_absorb": 79,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "P,I": 8,
+     "I,T2": 8,
+     "T1,T2": 8,
+     "I,S": 8,
+     "T2,T1": 8,
+     "I,T1": 8,
+     "I,P": 8,
+     "T1,I": 8,
+     "T2,I": 8,
+     "S,I": 8
+    }
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "m": 6,
+  "ncomp": 2,
+  "recs": [
+   {
+    "size": 16,
+    "nvert": 16,
+    "nedge": 32,
+    "rank_free": 15,
+    "incons_free": false,
+    "rank_absorb": 15,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "S,I": 4,
+     "T1,P": 4,
+     "P,T1": 4,
+     "I,S": 4
+    }
+   },
+   {
+    "size": 16,
+    "nvert": 16,
+    "nedge": 32,
+    "rank_free": 15,
+    "incons_free": false,
+    "rank_absorb": 15,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "S,I": 4,
+     "T1,P": 4,
+     "P,T1": 4,
+     "I,S": 4
+    }
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "m": 5,
+  "ncomp": 4,
+  "recs": [
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": false,
+    "rank_absorb": 1,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "T2,I": 1,
+     "I,T2": 1
+    }
+   },
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": false,
+    "rank_absorb": 1,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "T2,I": 1,
+     "I,T2": 1
+    }
+   },
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": false,
+    "rank_absorb": 1,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "T2,I": 1,
+     "I,T2": 1
+    }
+   },
+   {
+    "size": 2,
+    "nvert": 2,
+    "nedge": 1,
+    "rank_free": 1,
+    "incons_free": false,
+    "rank_absorb": 1,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "T2,I": 1,
+     "I,T2": 1
+    }
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "m": 8,
+  "ncomp": 0,
+  "recs": []
+ },
+ {
+  "n": 7,
+  "m": 7,
+  "ncomp": 1,
+  "recs": [
+   {
+    "size": 88,
+    "nvert": 88,
+    "nedge": 236,
+    "rank_free": 87,
+    "incons_free": false,
+    "rank_absorb": 87,
+    "incons_absorb": false,
+    "eta_sum": 0,
+    "classes": {
+     "P,I": 8,
+     "P,T2": 8,
+     "I,T2": 8,
+     "I,S": 8,
+     "I,T1": 8,
+     "T2,P": 8,
+     "I,P": 8,
+     "T2,I": 8,
+     "I,I": 8,
+     "T1,I": 8,
+     "S,I": 8
+    }
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "m": 7,
+  "ncomp": 0,
+  "recs": []
+ }
+]

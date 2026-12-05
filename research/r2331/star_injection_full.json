@@ -1,0 +1,353 @@
+{
+ "cases": [
+  {
+   "case": 0,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 504,
+   "covered": 504,
+   "defect": 0
+  },
+  {
+   "case": 1,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 1344,
+   "covered": 1336,
+   "defect": 8
+  },
+  {
+   "case": 2,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 1632,
+   "covered": 1632,
+   "defect": 0
+  },
+  {
+   "case": 4,
+   "m": 7,
+   "n": 3,
+   "ne": 1,
+   "bad": 1716,
+   "covered": 1716,
+   "defect": 0
+  },
+  {
+   "case": 5,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 1344,
+   "covered": 1338,
+   "defect": 6
+  },
+  {
+   "case": 6,
+   "m": 7,
+   "n": 3,
+   "ne": 1,
+   "bad": 1260,
+   "covered": 1260,
+   "defect": 0
+  },
+  {
+   "case": 8,
+   "m": 11,
+   "n": 4,
+   "ne": 1,
+   "bad": 62208,
+   "covered": 62208,
+   "defect": 0
+  },
+  {
+   "case": 10,
+   "m": 6,
+   "n": 2,
+   "ne": 1,
+   "bad": 216,
+   "covered": 216,
+   "defect": 0
+  },
+  {
+   "case": 11,
+   "m": 5,
+   "n": 2,
+   "ne": 1,
+   "bad": 112,
+   "covered": 112,
+   "defect": 0
+  },
+  {
+   "case": 14,
+   "m": 10,
+   "n": 4,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 15,
+   "m": 10,
+   "n": 3,
+   "ne": 2,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 16,
+   "m": 6,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 18,
+   "m": 11,
+   "n": 3,
+   "ne": 1,
+   "bad": 20352,
+   "covered": 20352,
+   "defect": 0
+  },
+  {
+   "case": 20,
+   "m": 6,
+   "n": 2,
+   "ne": 1,
+   "bad": 216,
+   "covered": 216,
+   "defect": 0
+  },
+  {
+   "case": 21,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 1248,
+   "covered": 1248,
+   "defect": 0
+  },
+  {
+   "case": 22,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 952,
+   "covered": 952,
+   "defect": 0
+  },
+  {
+   "case": 23,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 440,
+   "covered": 440,
+   "defect": 0
+  },
+  {
+   "case": 24,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 1120,
+   "covered": 1120,
+   "defect": 0
+  },
+  {
+   "case": 25,
+   "m": 9,
+   "n": 3,
+   "ne": 3,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 26,
+   "m": 9,
+   "n": 3,
+   "ne": 3,
+   "bad": 5984,
+   "covered": 5984,
+   "defect": 0
+  },
+  {
+   "case": 27,
+   "m": 8,
+   "n": 3,
+   "ne": 2,
+   "bad": 1056,
+   "covered": 1056,
+   "defect": 0
+  },
+  {
+   "case": 32,
+   "m": 10,
+   "n": 3,
+   "ne": 1,
+   "bad": 7056,
+   "covered": 7056,
+   "defect": 0
+  },
+  {
+   "case": 33,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 460,
+   "covered": 460,
+   "defect": 0
+  },
+  {
+   "case": 36,
+   "m": 6,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 41,
+   "m": 8,
+   "n": 3,
+   "ne": 2,
+   "bad": 1239,
+   "covered": 1239,
+   "defect": 0
+  },
+  {
+   "case": 42,
+   "m": 5,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 43,
+   "m": 11,
+   "n": 4,
+   "ne": 1,
+   "bad": 53865,
+   "covered": 53865,
+   "defect": 0
+  },
+  {
+   "case": 44,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 936,
+   "covered": 936,
+   "defect": 0
+  },
+  {
+   "case": 47,
+   "m": 9,
+   "n": 4,
+   "ne": 2,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 48,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 368,
+   "covered": 368,
+   "defect": 0
+  },
+  {
+   "case": 50,
+   "m": 11,
+   "n": 3,
+   "ne": 3,
+   "bad": 19599,
+   "covered": 19599,
+   "defect": 0
+  },
+  {
+   "case": 51,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 1848,
+   "covered": 1848,
+   "defect": 0
+  },
+  {
+   "case": 52,
+   "m": 10,
+   "n": 3,
+   "ne": 1,
+   "bad": 9752,
+   "covered": 9752,
+   "defect": 0
+  },
+  {
+   "case": 54,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 616,
+   "covered": 616,
+   "defect": 0
+  },
+  {
+   "case": 56,
+   "m": 6,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "defect": 0
+  },
+  {
+   "case": 57,
+   "m": 10,
+   "n": 3,
+   "ne": 1,
+   "bad": 11960,
+   "covered": 11960,
+   "defect": 0
+  },
+  {
+   "case": 58,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 728,
+   "covered": 728,
+   "defect": 0
+  },
+  {
+   "case": 59,
+   "m": 8,
+   "n": 2,
+   "ne": 1,
+   "bad": 1512,
+   "covered": 1504,
+   "defect": 8
+  }
+ ],
+ "summary": {
+  "cases": 38,
+  "total_bad": 211643,
+  "total_covered": 211621,
+  "total_defect": 22,
+  "all_cases_closed": false
+ }
+}

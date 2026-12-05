@@ -1,0 +1,37 @@
+{
+ "sympy": "1.14.0",
+ "by_topology": {
+  "parallel": {
+   "checked": 45,
+   "C_h_neg": 0,
+   "D_neg": 0,
+   "E_neg": 0,
+   "h_lost": 45,
+   "examples": []
+  },
+  "path3": {
+   "checked": 44,
+   "C_h_neg": 0,
+   "D_neg": 0,
+   "E_neg": 0,
+   "h_lost": 0,
+   "examples": []
+  },
+  "triangle3": {
+   "checked": 44,
+   "C_h_neg": 0,
+   "D_neg": 0,
+   "E_neg": 0,
+   "h_lost": 0,
+   "examples": []
+  },
+  "star3": {
+   "checked": 45,
+   "C_h_neg": 0,
+   "D_neg": 0,
+   "E_neg": 0,
+   "h_lost": 0,
+   "examples": []
+  }
+ }
+}

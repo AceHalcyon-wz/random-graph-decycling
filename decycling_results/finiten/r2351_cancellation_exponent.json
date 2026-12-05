@@ -1,0 +1,60 @@
+{
+ "strict_input": "E[#L-cycles] <= kappa^L/(2L), kappa=c (section 0.1)",
+ "criterion": "absolute-value bound converges iff gamma > log kappa",
+ "rows": [
+  {
+   "c": 3,
+   "kappa": 3,
+   "log_kappa": "1.0986122886681096914",
+   "gamma": "5.57893618574e-10",
+   "ratio_logk_over_gamma": "1969214653.28",
+   "kappa_exp_minus_gamma": "2.9999999983263191447",
+   "triangle_bound_converges": false,
+   "required_cancellation_exponent": "1.0986122881102160728"
+  },
+  {
+   "c": 4,
+   "kappa": 4,
+   "log_kappa": "1.3862943611198906188",
+   "gamma": "0.0000188904733343",
+   "ratio_logk_over_gamma": "73385.8986266",
+   "kappa_exp_minus_gamma": "3.9999244388203582716",
+   "triangle_bound_converges": false,
+   "required_cancellation_exponent": "1.3862754706465563188"
+  },
+  {
+   "c": 6,
+   "kappa": 6,
+   "log_kappa": "1.7917594692280550008",
+   "gamma": "0.000681065058363",
+   "ratio_logk_over_gamma": "2630.81984199",
+   "kappa_exp_minus_gamma": "5.9959150008828051865",
+   "triangle_bound_converges": false,
+   "required_cancellation_exponent": "1.7910784041696920008"
+  },
+  {
+   "c": 8,
+   "kappa": 8,
+   "log_kappa": "2.0794415416798359283",
+   "gamma": "0.000514737876656",
+   "ratio_logk_over_gamma": "4039.80673656",
+   "kappa_exp_minus_gamma": "7.9958831566252588338",
+   "triangle_bound_converges": false,
+   "required_cancellation_exponent": "2.0789268038031799283"
+  },
+  {
+   "c": 10,
+   "kappa": 10,
+   "log_kappa": "2.302585092994045684",
+   "gamma": "0.0030523274578",
+   "ratio_logk_over_gamma": "754.370271482",
+   "kappa_exp_minus_gamma": "9.9695232615766463499",
+   "triangle_bound_converges": false,
+   "required_cancellation_exponent": "2.299532765536245684"
+  }
+ ],
+ "all_diverge": true,
+ "min_ratio": 754.370271482,
+ "consequence": "a proof of the rate-level (U) inequality must exhibit signed cancellation with exponent >= log c; this is the quantitative ER-scale form of high-order exact cancellation",
+ "status": "strict inequality given the locked beta* as input; beta* itself is a cavity (non-rigorous) reading"
+}

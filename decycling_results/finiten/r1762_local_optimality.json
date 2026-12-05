@@ -1,0 +1,249 @@
+{
+ "lemma": {
+  "checks": 357,
+  "bad": 0,
+  "rows": [
+   {
+    "tag": "K4",
+    "n": 4,
+    "kmax": 3,
+    "N": 4,
+    "checks": 4,
+    "bad": 0
+   },
+   {
+    "tag": "K5",
+    "n": 5,
+    "kmax": 3,
+    "N": 10,
+    "checks": 20,
+    "bad": 0
+   },
+   {
+    "tag": "K33",
+    "n": 6,
+    "kmax": 4,
+    "N": 15,
+    "checks": 30,
+    "bad": 0
+   },
+   {
+    "tag": "K4chain3",
+    "n": 8,
+    "kmax": 7,
+    "N": 2,
+    "checks": 2,
+    "bad": 0
+   },
+   {
+    "tag": "diamond3",
+    "n": 8,
+    "kmax": 7,
+    "N": 2,
+    "checks": 2,
+    "bad": 0
+   },
+   {
+    "tag": "theta235",
+    "n": 9,
+    "kmax": 8,
+    "N": 9,
+    "checks": 9,
+    "bad": 0
+   },
+   {
+    "tag": "Petersen",
+    "n": 10,
+    "kmax": 7,
+    "N": 90,
+    "checks": 270,
+    "bad": 0
+   },
+   {
+    "tag": "rand9",
+    "n": 9,
+    "kmax": 8,
+    "N": 1,
+    "checks": 1,
+    "bad": 0
+   },
+   {
+    "tag": "rand10",
+    "n": 10,
+    "kmax": 9,
+    "N": 1,
+    "checks": 1,
+    "bad": 0
+   },
+   {
+    "tag": "rand11",
+    "n": 11,
+    "kmax": 9,
+    "N": 9,
+    "checks": 18,
+    "bad": 0
+   }
+  ]
+ },
+ "qmax": {
+  "cases": [
+   {
+    "n_core": 27,
+    "nK": 17,
+    "mK": 25,
+    "nch": 8,
+    "kM": 12,
+    "NkM": 56,
+    "narg": 61,
+    "qmax": 1,
+    "excs": [
+     0,
+     1
+    ],
+    "narg_pos": 5
+   },
+   {
+    "n_core": 22,
+    "nK": 17,
+    "mK": 31,
+    "nch": 5,
+    "kM": 12,
+    "NkM": 14,
+    "narg": 15,
+    "qmax": 1,
+    "excs": [
+     0,
+     1
+    ],
+    "narg_pos": 1
+   },
+   {
+    "n_core": 25,
+    "nK": 21,
+    "mK": 35,
+    "nch": 4,
+    "kM": 16,
+    "NkM": 10,
+    "narg": 10,
+    "qmax": 0,
+    "excs": [
+     0
+    ],
+    "narg_pos": 0
+   },
+   {
+    "n_core": 26,
+    "nK": 15,
+    "mK": 21,
+    "nch": 10,
+    "kM": 11,
+    "NkM": 4,
+    "narg": 4,
+    "qmax": 0,
+    "excs": [
+     0
+    ],
+    "narg_pos": 0
+   },
+   {
+    "n_core": 25,
+    "nK": 18,
+    "mK": 33,
+    "nch": 5,
+    "kM": 12,
+    "NkM": 186,
+    "narg": 205,
+    "qmax": 1,
+    "excs": [
+     0,
+     1
+    ],
+    "narg_pos": 19
+   },
+   {
+    "n_core": 23,
+    "nK": 17,
+    "mK": 29,
+    "nch": 6,
+    "kM": 12,
+    "NkM": 26,
+    "narg": 28,
+    "qmax": 1,
+    "excs": [
+     0,
+     1
+    ],
+    "narg_pos": 2
+   },
+   {
+    "n_core": 25,
+    "nK": 17,
+    "mK": 30,
+    "nch": 5,
+    "kM": 12,
+    "NkM": 16,
+    "narg": 17,
+    "qmax": 1,
+    "excs": [
+     0,
+     1
+    ],
+    "narg_pos": 1
+   },
+   {
+    "n_core": 29,
+    "nK": 20,
+    "mK": 29,
+    "nch": 8,
+    "kM": 15,
+    "NkM": 16,
+    "narg": 16,
+    "qmax": 0,
+    "excs": [
+     0
+    ],
+    "narg_pos": 0
+   },
+   {
+    "n_core": 23,
+    "nK": 20,
+    "mK": 35,
+    "nch": 3,
+    "kM": 15,
+    "NkM": 8,
+    "narg": 8,
+    "qmax": 0,
+    "excs": [
+     0
+    ],
+    "narg_pos": 0
+   },
+   {
+    "n_core": 24,
+    "nK": 17,
+    "mK": 29,
+    "nch": 5,
+    "kM": 12,
+    "NkM": 26,
+    "narg": 26,
+    "qmax": 0,
+    "excs": [
+     0
+    ],
+    "narg_pos": 0
+   }
+  ],
+  "qmax_values": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ]
+ }
+}

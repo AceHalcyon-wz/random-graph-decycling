@@ -1,0 +1,11 @@
+{
+ "steps_up": 112,
+ "steps_zero": 4,
+ "steps_down": 0,
+ "steps_mixed": 0,
+ "tree_ok": 97,
+ "tree_bad": 0,
+ "tree_skip": 23,
+ "bad_steps": [],
+ "bad_trees": []
+}

@@ -1,0 +1,582 @@
+[
+ {
+  "n": 22,
+  "c": 3,
+  "seed": 1,
+  "n_core": 19,
+  "K": 17,
+  "N": 14,
+  "D": 6,
+  "Delta": 1,
+  "pair": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 1,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 22,
+  "c": 3,
+  "seed": 2,
+  "n_core": 16,
+  "K": 12,
+  "N": 6,
+  "D": 5,
+  "Delta": 3,
+  "pair": [
+   0,
+   3,
+   0,
+   0
+  ],
+  "connected": false,
+  "diam1": null,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 22,
+  "c": 3,
+  "seed": 3,
+  "n_core": 15,
+  "K": 12,
+  "N": 5,
+  "D": 5,
+  "Delta": 2,
+  "pair": [
+   0,
+   2,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 2,
+  "tmax": 0,
+  "tmin": 0
+ },
+ {
+  "n": 24,
+  "c": 3,
+  "seed": 1,
+  "n_core": 14,
+  "K": 12,
+  "N": 4,
+  "D": 6,
+  "Delta": 1,
+  "pair": [
+   0,
+   1,
+   2,
+   0
+  ],
+  "connected": true,
+  "diam1": 1,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 24,
+  "c": 3,
+  "seed": 2,
+  "n_core": 19,
+  "K": 15,
+  "N": 7,
+  "D": 5,
+  "Delta": 3,
+  "pair": [
+   0,
+   3,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 3,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 24,
+  "c": 3,
+  "seed": 3,
+  "n_core": 22,
+  "K": 19,
+  "N": 2,
+  "D": 6,
+  "Delta": 1,
+  "pair": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "connected": true,
+  "diam1": 1,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 26,
+  "c": 3,
+  "seed": 1,
+  "n_core": 15,
+  "K": 12,
+  "N": 16,
+  "D": 7,
+  "Delta": 2,
+  "pair": [
+   0,
+   2,
+   2,
+   0
+  ],
+  "connected": true,
+  "diam1": 2,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 26,
+  "c": 3,
+  "seed": 2,
+  "n_core": 21,
+  "K": 17,
+  "N": 11,
+  "D": 7,
+  "Delta": 3,
+  "pair": [
+   0,
+   5,
+   2,
+   0
+  ],
+  "connected": true,
+  "diam1": 4,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 26,
+  "c": 3,
+  "seed": 3,
+  "n_core": 22,
+  "K": 19,
+  "N": 2,
+  "D": 6,
+  "Delta": 1,
+  "pair": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "connected": true,
+  "diam1": 1,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 28,
+  "c": 3,
+  "seed": 1,
+  "n_core": 20,
+  "K": 17,
+  "N": 35,
+  "D": 4,
+  "Delta": 3,
+  "pair": [
+   0,
+   5,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 4,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 28,
+  "c": 3,
+  "seed": 2,
+  "n_core": 22,
+  "K": 17,
+  "N": 30,
+  "D": 6,
+  "Delta": 5,
+  "pair": [
+   1,
+   15,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 7,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 28,
+  "c": 3,
+  "seed": 3,
+  "n_core": 25,
+  "K": 22,
+  "N": 3,
+  "D": 7,
+  "Delta": 1,
+  "pair": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "connected": true,
+  "diam1": 1,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 30,
+  "c": 3,
+  "seed": 1,
+  "n_core": 19,
+  "K": 16,
+  "N": 1,
+  "D": 5,
+  "Delta": 0,
+  "pair": null,
+  "connected": true,
+  "diam1": 0,
+  "tmax": 0,
+  "tmin": 0
+ },
+ {
+  "n": 30,
+  "c": 3,
+  "seed": 2,
+  "n_core": 24,
+  "K": 19,
+  "N": 72,
+  "D": 6,
+  "Delta": 5,
+  "pair": [
+   21,
+   49,
+   1,
+   0
+  ],
+  "connected": true,
+  "diam1": 5,
+  "tmax": 3,
+  "tmin": 0
+ },
+ {
+  "n": 30,
+  "c": 3,
+  "seed": 3,
+  "n_core": 23,
+  "K": 19,
+  "N": 10,
+  "D": 6,
+  "Delta": 3,
+  "pair": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 3,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 22,
+  "c": 4,
+  "seed": 1,
+  "n_core": 20,
+  "K": 17,
+  "N": 1,
+  "D": 9,
+  "Delta": 0,
+  "pair": null,
+  "connected": true,
+  "diam1": 0,
+  "tmax": 0,
+  "tmin": 0
+ },
+ {
+  "n": 22,
+  "c": 4,
+  "seed": 2,
+  "n_core": 21,
+  "K": 15,
+  "N": 1,
+  "D": 6,
+  "Delta": 0,
+  "pair": null,
+  "connected": true,
+  "diam1": 0,
+  "tmax": 0,
+  "tmin": 0
+ },
+ {
+  "n": 22,
+  "c": 4,
+  "seed": 3,
+  "n_core": 19,
+  "K": 14,
+  "N": 2,
+  "D": 6,
+  "Delta": 3,
+  "pair": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "connected": false,
+  "diam1": null,
+  "tmax": 0,
+  "tmin": 0
+ },
+ {
+  "n": 24,
+  "c": 4,
+  "seed": 1,
+  "n_core": 20,
+  "K": 15,
+  "N": 41,
+  "D": 6,
+  "Delta": 5,
+  "pair": [
+   2,
+   37,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 5,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 24,
+  "c": 4,
+  "seed": 2,
+  "n_core": 24,
+  "K": 18,
+  "N": 41,
+  "D": 8,
+  "Delta": 5,
+  "pair": [
+   11,
+   17,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 5,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 24,
+  "c": 4,
+  "seed": 3,
+  "n_core": 23,
+  "K": 17,
+  "N": 32,
+  "D": 6,
+  "Delta": 6,
+  "pair": [
+   21,
+   29,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 6,
+  "tmax": 3,
+  "tmin": 0
+ },
+ {
+  "n": 26,
+  "c": 4,
+  "seed": 1,
+  "n_core": 24,
+  "K": 19,
+  "N": 16,
+  "D": 6,
+  "Delta": 4,
+  "pair": [
+   3,
+   6,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 4,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 26,
+  "c": 4,
+  "seed": 2,
+  "n_core": 25,
+  "K": 18,
+  "N": 36,
+  "D": 6,
+  "Delta": 6,
+  "pair": [
+   0,
+   26,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 6,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 26,
+  "c": 4,
+  "seed": 3,
+  "n_core": 24,
+  "K": 18,
+  "N": 2,
+  "D": 6,
+  "Delta": 1,
+  "pair": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 1,
+  "tmax": 0,
+  "tmin": 0
+ },
+ {
+  "n": 28,
+  "c": 4,
+  "seed": 1,
+  "n_core": 23,
+  "K": 17,
+  "N": 27,
+  "D": 6,
+  "Delta": 4,
+  "pair": [
+   1,
+   16,
+   1,
+   0
+  ],
+  "connected": true,
+  "diam1": 4,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 28,
+  "c": 4,
+  "seed": 2,
+  "n_core": 28,
+  "K": 21,
+  "N": 11,
+  "D": 8,
+  "Delta": 3,
+  "pair": [
+   0,
+   3,
+   0,
+   1
+  ],
+  "connected": true,
+  "diam1": 3,
+  "tmax": 1,
+  "tmin": 0
+ },
+ {
+  "n": 28,
+  "c": 4,
+  "seed": 3,
+  "n_core": 25,
+  "K": 19,
+  "N": 1,
+  "D": 8,
+  "Delta": 0,
+  "pair": null,
+  "connected": true,
+  "diam1": 0,
+  "tmax": 0,
+  "tmin": 0
+ },
+ {
+  "n": 30,
+  "c": 4,
+  "seed": 1,
+  "n_core": 24,
+  "K": 18,
+  "N": 127,
+  "D": 7,
+  "Delta": 5,
+  "pair": [
+   2,
+   97,
+   1,
+   1
+  ],
+  "connected": true,
+  "diam1": 5,
+  "tmax": 3,
+  "tmin": 0
+ },
+ {
+  "n": 30,
+  "c": 4,
+  "seed": 2,
+  "n_core": 26,
+  "K": 19,
+  "N": 23,
+  "D": 9,
+  "Delta": 3,
+  "pair": [
+   0,
+   18,
+   0,
+   1
+  ],
+  "connected": true,
+  "diam1": 3,
+  "tmax": 2,
+  "tmin": 0
+ },
+ {
+  "n": 30,
+  "c": 4,
+  "seed": 3,
+  "n_core": 27,
+  "K": 20,
+  "N": 80,
+  "D": 8,
+  "Delta": 6,
+  "pair": [
+   0,
+   30,
+   0,
+   0
+  ],
+  "connected": true,
+  "diam1": 6,
+  "tmax": 2,
+  "tmin": 0
+ }
+]

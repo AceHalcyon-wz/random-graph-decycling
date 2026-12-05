@@ -1,0 +1,237 @@
+{
+ "sympy": "1.14.0",
+ "dps": 50,
+ "A1": {
+  "psi_eq_Lam_minus_sq": true,
+  "psi_prime_eq_sq_over_mu": true,
+  "psi_eq_square_integral": true,
+  "Lam_eq_psi_plus_mu_psi_prime": true,
+  "Lam_eq_KL_Poi1_Poimu": "mu - log(mu) - 1",
+  "KL_numeric": {
+   "1.3": {
+    "kl": "0.037635735532508947964504013119045602795833543868566",
+    "Lam": "0.037635735532508947964504013119045602795833543868566",
+    "abs_res": "0.0"
+   },
+   "2.5956": {
+    "kl": "0.64178229623512365857305604347943173469307873219642",
+    "Lam": "0.64178229623512365857305604347943173469307873219642",
+    "abs_res": "0.0"
+   },
+   "5.0": {
+    "kl": "2.3905620875658996253992406667738123604743986457315",
+    "Lam": "2.3905620875658996253992406667738123604743986457315",
+    "abs_res": "5.3455294201843912922810729343029637576303937602101e-51"
+   }
+  }
+ },
+ "A2": {
+  "A_equals_alt": true,
+  "numeric_residuals": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "integral_Lam_equals_h_minus_A": {
+   "integral": "0.130947457819180657013708336003",
+   "h_minus_A": "0.130947457819180657013708336003",
+   "abs_res": "0"
+  }
+ },
+ "A3": {
+  "coeffs_0_to_4": [
+   "0",
+   "0",
+   "0",
+   "-c**2/6",
+   "c**3/12"
+  ],
+  "zero_0_1_2": true,
+  "third_eq_minus_c2_over_6": true,
+  "second_order_square_piece": "c/2",
+  "second_order_KL_piece": "c/2",
+  "second_order_exact_cancellation": true
+ },
+ "B1": {
+  "symbolic_telescope_K_1_14": true,
+  "concrete_graph": {
+   "n": 6,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "p": "1/2",
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    4,
+    0
+   ],
+   "E_N": [
+    "1",
+    "6",
+    "15",
+    "20",
+    "855/64",
+    "57/16",
+    "2131/8192"
+   ],
+   "K": 5,
+   "max_telescope_residual": "3.6750514763767690134432376423332875833708957101444e-51",
+   "per_k_residual": [
+    "0.0",
+    "0.0",
+    "0.0",
+    "3.6750514763767690134432376423332875833708957101444e-51",
+    "1.0022867662845733673027011751818057045556988300394e-51"
+   ],
+   "all_pass": true
+  }
+ },
+ "C": {
+  "gates": [
+   {
+    "graph": 0,
+    "n": 4,
+    "m": 5,
+    "n_forests": 24,
+    "all_minors_det_match": true,
+    "R1_eq_det_I_plus_L": true,
+    "ratio_equals_E0_M": true,
+    "E1_inv_equals_R0_over_R1": true,
+    "tax_integral_res": "2.672764710092195646140536467151481878815196880105e-51",
+    "Hermite_Hadamard_lower": true,
+    "Hermite_Hadamard_upper": true,
+    "d2_logR_minus_VarS": "0.000000001496752684347519300108635646886934577677119946601",
+    "VarS_positive": true,
+    "endpoint_gap_E1S_minus_E0S": "0.065881722291819048190078070939058413344146813753941",
+    "int_VarS": "0.065881722291819048190078070939058413344146813753944",
+    "endpoint_gap_equals_int_VarS": true,
+    "endpoint_gap_per_vertex": "0.016470430572954762047519517734764603336036703438485"
+   },
+   {
+    "graph": 1,
+    "n": 5,
+    "m": 6,
+    "n_forests": 52,
+    "all_minors_det_match": true,
+    "R1_eq_det_I_plus_L": true,
+    "ratio_equals_E0_M": true,
+    "E1_inv_equals_R0_over_R1": true,
+    "tax_integral_res": "0.0",
+    "Hermite_Hadamard_lower": true,
+    "Hermite_Hadamard_upper": true,
+    "d2_logR_minus_VarS": "0.0000000015777428764142261794897555330597090936200191133242",
+    "VarS_positive": true,
+    "endpoint_gap_E1S_minus_E0S": "0.076610198608387335442134057385620375678101579555087",
+    "int_VarS": "0.076610198608387335442134057385620375678101579555081",
+    "endpoint_gap_equals_int_VarS": true,
+    "endpoint_gap_per_vertex": "0.015322039721677467088426811477124075135620315911017"
+   },
+   {
+    "graph": 2,
+    "n": 5,
+    "m": 7,
+    "n_forests": 82,
+    "all_minors_det_match": true,
+    "R1_eq_det_I_plus_L": true,
+    "ratio_equals_E0_M": true,
+    "E1_inv_equals_R0_over_R1": true,
+    "tax_integral_res": "5.3455294201843912922810729343029637576303937602101e-51",
+    "Hermite_Hadamard_lower": true,
+    "Hermite_Hadamard_upper": true,
+    "d2_logR_minus_VarS": "0.0000000011885102397474888958450445477105535401818686333703",
+    "VarS_positive": true,
+    "endpoint_gap_E1S_minus_E0S": "0.063857202125559522041872449929786691490516987633836",
+    "int_VarS": "0.063857202125559522041872449929786691490516987633841",
+    "endpoint_gap_equals_int_VarS": true,
+    "endpoint_gap_per_vertex": "0.012771440425111904408374489985957338298103397526767"
+   },
+   {
+    "graph": 3,
+    "n": 6,
+    "m": 8,
+    "n_forests": 194,
+    "all_minors_det_match": true,
+    "R1_eq_det_I_plus_L": true,
+    "ratio_equals_E0_M": true,
+    "E1_inv_equals_R0_over_R1": true,
+    "tax_integral_res": "1.3363823550460978230702682335757409394075984400525e-50",
+    "Hermite_Hadamard_lower": true,
+    "Hermite_Hadamard_upper": true,
+    "d2_logR_minus_VarS": "0.0000000010979554485875193225077427519713112756543862432988",
+    "VarS_positive": true,
+    "endpoint_gap_E1S_minus_E0S": "0.078294181409050188095668763127539203739765719653126",
+    "int_VarS": "0.078294181409050188095668763127539203739765719653133",
+    "endpoint_gap_equals_int_VarS": true,
+    "endpoint_gap_per_vertex": "0.013049030234841698015944793854589867289960953275521"
+   }
+  ],
+  "all_pass": true
+ },
+ "F": {
+  "no_go": "E_{mu_1}[S]-E_{mu_0}[S] = int_0^1 Var_{mu_alpha}(S) d alpha = Theta(n) on typical sparse graphs, so no single-alpha cavity estimate can close the rooting tax at the Theta(n) scale of (U)",
+  "all_endpoint_gaps_positive": true,
+  "all_gaps_equal_int_Var": true,
+  "per_vertex_gaps": [
+   "0.016470430572954762047519517734764603336036703438485",
+   "0.015322039721677467088426811477124075135620315911017",
+   "0.012771440425111904408374489985957338298103397526767",
+   "0.013049030234841698015944793854589867289960953275521"
+  ]
+ },
+ "D": {
+  "taylor_integral_remainder": true,
+  "D_at_bs": true,
+  "Dprime_at_bs": true,
+  "statement": "D=F_B-F; D(beta*)=0, D'(beta*)<=0, D''>=0 => D>=0 on [1,beta*]"
+ },
+ "E": {
+  "gram_trace_residual_at_4_points": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "gram_trace_identity": true,
+  "f2_nonpositive": true,
+  "taylor_square_integral_residual": "1.1620197286892071892981993504969065703784772013810e-41",
+  "integral_is_negative": true,
+  "statement": "log det increment <= first variation; remainder is an explicit Gram-trace square integral"
+ },
+ "all_ok": true
+}

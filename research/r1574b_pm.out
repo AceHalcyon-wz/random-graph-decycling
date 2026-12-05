@@ -1,0 +1,71 @@
+   L->R rule min edge: images=25/40 distinct, collisions=7, missing L=4
+   L->R rule max edge: images=30/40 distinct, collisions=6, missing L=4
+   R->L rule min edge: images=25/40 distinct, collisions=11, missing R=0
+   R->L rule max edge: images=29/40 distinct, collisions=10, missing R=0
+n=7 m=10 |L|=40 |R|=40  PM(L->R)=30/40 PM(R->L)=30/40  outdeg={0: 4, 1: 23, 2: 6, 3: 5, 4: 2} indeg={1: 31, 3: 9}
+   L->R rule min edge: images=8/8 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=8/8 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=8/8 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=8/8 distinct, collisions=0, missing R=0
+n=6 m=8 |L|=8 |R|=8  PM(L->R)=8/8 PM(R->L)=8/8  outdeg={1: 8} indeg={1: 8}
+   L->R rule min edge: images=8/8 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=8/8 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=8/8 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=8/8 distinct, collisions=0, missing R=0
+n=6 m=8 |L|=8 |R|=8  PM(L->R)=8/8 PM(R->L)=8/8  outdeg={1: 8} indeg={1: 8}
+   L->R rule min edge: images=4/6 distinct, collisions=0, missing L=2
+   L->R rule max edge: images=4/6 distinct, collisions=0, missing L=2
+   R->L rule min edge: images=4/6 distinct, collisions=2, missing R=0
+   R->L rule max edge: images=4/6 distinct, collisions=2, missing R=0
+n=5 m=6 |L|=6 |R|=6  PM(L->R)=4/6 PM(R->L)=4/6  outdeg={0: 2, 1: 2, 2: 2} indeg={1: 6}
+   L->R rule min edge: images=16/16 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=16/16 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=16/16 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=16/16 distinct, collisions=0, missing R=0
+n=7 m=10 |L|=16 |R|=16  PM(L->R)=16/16 PM(R->L)=16/16  outdeg={1: 16} indeg={1: 16}
+n=6 m=8  L=R=0 (trivial)
+n=5 m=6  L=R=0 (trivial)
+   L->R rule min edge: images=16/16 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=16/16 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=16/16 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=16/16 distinct, collisions=0, missing R=0
+n=7 m=10 |L|=16 |R|=16  PM(L->R)=16/16 PM(R->L)=16/16  outdeg={1: 16} indeg={1: 16}
+n=5 m=6  L=R=0 (trivial)
+   L->R rule min edge: images=4/4 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=4/4 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=4/4 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=4/4 distinct, collisions=0, missing R=0
+n=5 m=6 |L|=4 |R|=4  PM(L->R)=4/4 PM(R->L)=4/4  outdeg={1: 4} indeg={1: 4}
+   L->R rule min edge: images=18/28 distinct, collisions=6, missing L=0
+   L->R rule max edge: images=24/28 distinct, collisions=4, missing L=0
+   R->L rule min edge: images=18/28 distinct, collisions=6, missing R=0
+   R->L rule max edge: images=24/28 distinct, collisions=4, missing R=0
+n=7 m=10 |L|=28 |R|=28  PM(L->R)=24/28 PM(R->L)=24/28  outdeg={1: 20, 3: 8} indeg={1: 20, 3: 8}
+   L->R rule min edge: images=4/4 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=4/4 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=4/4 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=4/4 distinct, collisions=0, missing R=0
+n=5 m=6 |L|=4 |R|=4  PM(L->R)=4/4 PM(R->L)=4/4  outdeg={1: 4} indeg={1: 4}
+   L->R rule min edge: images=12/12 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=12/12 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=12/12 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=12/12 distinct, collisions=0, missing R=0
+n=6 m=8 |L|=12 |R|=12  PM(L->R)=12/12 PM(R->L)=12/12  outdeg={1: 12} indeg={1: 12}
+   L->R rule min edge: images=6/12 distinct, collisions=4, missing L=0
+   L->R rule max edge: images=8/12 distinct, collisions=4, missing L=0
+   R->L rule min edge: images=6/12 distinct, collisions=4, missing R=0
+   R->L rule max edge: images=8/12 distinct, collisions=4, missing R=0
+n=6 m=8 |L|=12 |R|=12  PM(L->R)=8/12 PM(R->L)=8/12  outdeg={1: 8, 3: 4} indeg={1: 8, 3: 4}
+   L->R rule min edge: images=24/24 distinct, collisions=0, missing L=0
+   L->R rule max edge: images=24/24 distinct, collisions=0, missing L=0
+   R->L rule min edge: images=24/24 distinct, collisions=0, missing R=0
+   R->L rule max edge: images=24/24 distinct, collisions=0, missing R=0
+n=7 m=10 |L|=24 |R|=24  PM(L->R)=24/24 PM(R->L)=24/24  outdeg={1: 24} indeg={1: 24}
+n=6 m=8  L=R=0 (trivial)
+n=6 m=8  L=R=0 (trivial)
+n=7 m=10  L=R=0 (trivial)
+   L->R rule min edge: images=4/6 distinct, collisions=0, missing L=2
+   L->R rule max edge: images=4/6 distinct, collisions=0, missing L=2
+   R->L rule min edge: images=4/6 distinct, collisions=2, missing R=0
+   R->L rule max edge: images=4/6 distinct, collisions=2, missing R=0
+n=5 m=6 |L|=6 |R|=6  PM(L->R)=4/6 PM(R->L)=4/6  outdeg={0: 2, 1: 2, 2: 2} indeg={1: 6}

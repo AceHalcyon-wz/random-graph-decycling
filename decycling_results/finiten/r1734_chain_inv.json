@@ -1,0 +1,42 @@
+{
+ "bad_i": 0,
+ "bad_ii": 128,
+ "cnt": 132,
+ "kernels": {
+  "K4": {
+   "n": 4,
+   "kmax": 3,
+   "Nkmax": 4
+  },
+  "K33": {
+   "n": 6,
+   "kmax": 4,
+   "Nkmax": 15
+  },
+  "K5e": {
+   "n": 5,
+   "kmax": 3,
+   "Nkmax": 10
+  },
+  "diamond": {
+   "n": 4,
+   "kmax": 3,
+   "Nkmax": 4
+  },
+  "theta222": {
+   "n": 5,
+   "kmax": 4,
+   "Nkmax": 5
+  },
+  "K23": {
+   "n": 5,
+   "kmax": 4,
+   "Nkmax": 5
+  },
+  "C5sq": {
+   "n": 5,
+   "kmax": 3,
+   "Nkmax": 10
+  }
+ }
+}

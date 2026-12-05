@@ -1,0 +1,69 @@
+{
+ "dps": 50,
+ "cubic": "-lam**2 + lam*z*(lam + 1) + z**3 - z**2*(2*lam + 1)",
+ "discriminant": "lam**2*(4*lam**3 - 20*lam**2 - 4*lam - 3)",
+ "crisis_table": [
+  {
+   "c": 3,
+   "beta_star": "44",
+   "lambda": "1.28516001144e+19",
+   "rho2": "0.99999999944210638158",
+   "gamma_minus_log_rho2": "5.57893618574e-10",
+   "asymptotic_2_over_sqrt_lambda": "5.57893618574e-10",
+   "D_n10_abs_bound": "0.0999999994421",
+   "D_n20_abs_bound": "0.0499999994421"
+  },
+  {
+   "c": 4,
+   "beta_star": "23.14",
+   "lambda": "11209192079.2",
+   "rho2": "0.99998110970508959934",
+   "gamma_minus_log_rho2": "1.88904733343e-5",
+   "asymptotic_2_over_sqrt_lambda": "1.88904733329e-5",
+   "D_n10_abs_bound": "0.0999811113108",
+   "D_n20_abs_bound": "0.0499811130947"
+  },
+  {
+   "c": 6,
+   "beta_star": "15.97",
+   "lambda": "8623486.26525",
+   "rho2": "0.99931916681380059102",
+   "gamma_minus_log_rho2": "0.000681065058363",
+   "asymptotic_2_over_sqrt_lambda": "0.000681064992548",
+   "D_n10_abs_bound": "0.0993212489335",
+   "D_n20_abs_bound": "0.0493235524485"
+  },
+  {
+   "c": 8,
+   "beta_star": "16.53",
+   "lambda": "15096900.2612",
+   "rho2": "0.99948539457815766353",
+   "gamma_minus_log_rho2": "0.000514737876656",
+   "asymptotic_2_over_sqrt_lambda": "0.000514737848243",
+   "D_n10_abs_bound": "0.0994865846286",
+   "D_n20_abs_bound": "0.0494879026054"
+  },
+  {
+   "c": 10,
+   "beta_star": "12.97",
+   "lambda": "429338.100257",
+   "rho2": "0.99695232615766522173",
+   "gamma_minus_log_rho2": "0.0030523274578",
+   "asymptotic_2_over_sqrt_lambda": "0.00305232153329",
+   "D_n10_abs_bound": "0.096993785691",
+   "D_n20_abs_bound": "0.0470389723134"
+  }
+ ],
+ "primitive_certificate": {
+  "T_entries_in_0_1_lam": true,
+  "T_nonnegative": true,
+  "T00_positive": true,
+  "Perron_Frobenius": "T primitive => unique dominant positive eigenvalue => rho_2 < 1 for every lambda>0",
+  "rate_level_theorem": "lim_n (1/n) log(1+sum_{j>=2} r_j^n) = 0"
+ },
+ "no_go": {
+  "statement": "at lambda = e^{beta*} the subdominant ratio satisfies rho_2 = 1 - 2/sqrt(lambda) + O(1/lambda), so -log rho_2 -> 0 while the number of signed loop families grows with the graph; any absolute-value bound on the loop-series remainder diverges. Signed cancellation is the only possible route to the rate-level (U) inequality.",
+  "reference": "same shape as O2 (§10.4) and R576-A (symbol cancellation in the census operator), now on the (U) side",
+  "status": "HEURISTIC for ER graphs; PROVED on the single-cycle carrier"
+ }
+}

@@ -1,0 +1,492 @@
+{
+ "K4": {
+  "m": 6,
+  "pair": [
+   0,
+   5
+  ],
+  "N": {
+   "terms": 9,
+   "min": -2,
+   "nneg": 1,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ]
+   ]
+  },
+  "shifted": {
+   "feasible": true,
+   "nneg": 1,
+   "ncands": 2,
+   "nconst": 9,
+   "den": 1,
+   "nsquares": 1,
+   "remainder_terms": 6,
+   "certificate": [
+    {
+     "lambda": "1",
+     "p": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "q": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "delta": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "alpha": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "K5": {
+  "m": 10,
+  "pair": [
+   0,
+   7
+  ],
+  "N": {
+   "terms": 229,
+   "min": -4,
+   "nneg": 43,
+   "neg_sample": [
+    [
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     -2
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     -2
+    ]
+   ]
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "nneg": 43,
+   "ncands": 150,
+   "nconst": 229
+  }
+ },
+ "K33": {
+  "m": 9,
+  "pair": [
+   0,
+   4
+  ],
+  "N": {
+   "terms": 411,
+   "min": -2,
+   "nneg": 20,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     -2
+    ]
+   ]
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "nneg": 20,
+   "ncands": 64,
+   "nconst": 411
+  }
+ },
+ "W5": {
+  "m": 10,
+  "pair": [
+   0,
+   6
+  ],
+  "N": {
+   "terms": 522,
+   "min": -2,
+   "nneg": 26,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ]
+   ]
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "nneg": 26,
+   "ncands": 108,
+   "nconst": 522
+  }
+ },
+ "W6": {
+  "m": 12,
+  "pair": [
+   0,
+   7
+  ],
+  "N": {
+   "terms": 3904,
+   "min": -2,
+   "nneg": 100,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ]
+   ]
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "nneg": 100,
+   "ncands": 570,
+   "nconst": 3904
+  }
+ },
+ "Q3": {
+  "m": 12,
+  "pair": [
+   0,
+   2
+  ],
+  "N": {
+   "terms": 16575,
+   "min": 1,
+   "nneg": 0,
+   "neg_sample": []
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "no candidates",
+   "nneg": 0
+  }
+ },
+ "prism": {
+  "m": 9,
+  "pair": [
+   0,
+   3
+  ],
+  "N": {
+   "terms": 376,
+   "min": 1,
+   "nneg": 0,
+   "neg_sample": []
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "no candidates",
+   "nneg": 0
+  }
+ },
+ "octa": {
+  "m": 12,
+  "pair": [
+   0,
+   7
+  ],
+  "N": {
+   "terms": 2100,
+   "min": -12,
+   "nneg": 340,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     -4
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     -4
+    ]
+   ]
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "nneg": 340,
+   "ncands": 2386,
+   "nconst": 2100
+  }
+ },
+ "K34": {
+  "m": 12,
+  "pair": [
+   0,
+   5
+  ],
+  "N": {
+   "terms": 6260,
+   "min": -8,
+   "nneg": 529,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     -4
+    ],
+    [
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     -6
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     -2
+    ]
+   ]
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "nneg": 529,
+   "ncands": 4286,
+   "nconst": 6260
+  }
+ },
+ "diamond2": {
+  "m": 8,
+  "pair": [
+   0,
+   4
+  ],
+  "N": {
+   "terms": 92,
+   "min": 1,
+   "nneg": 0,
+   "neg_sample": []
+  },
+  "shifted": {
+   "feasible": false,
+   "reason": "no candidates",
+   "nneg": 0
+  }
+ }
+}

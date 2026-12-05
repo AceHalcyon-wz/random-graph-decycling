@@ -1,0 +1,8926 @@
+{
+ "rows": [
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 16,
+    "saturates_SI": false,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      3,
+      7
+     ]
+    ],
+    "g": 4,
+    "a": 0,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      5,
+      2
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "g": 7,
+    "a": 4,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 48,
+    "nNEG": 48
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": false,
+    "n_edges": 80
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      6,
+      7
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "g": 3,
+    "a": 5,
+    "b": 1
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 16,
+    "saturates_SI": false,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      7,
+      4
+     ]
+    ],
+    "g": 4,
+    "a": 7,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      7,
+      3
+     ]
+    ],
+    "g": 7,
+    "a": 5,
+    "b": 1
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 56,
+    "nNEG": 56
+   },
+   "matching": {
+    "size": 44,
+    "saturates_SI": false,
+    "n_edges": 80
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 8,
+    "collisions": 12,
+    "injective": false,
+    "n_img": 44
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 36,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 12,
+    "collisions": 12,
+    "injective": false,
+    "n_img": 44
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 24,
+    "collisions": 12,
+    "injective": false,
+    "n_img": 44
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 36,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 8,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 48
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      6,
+      7
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      1
+     ]
+    ],
+    "g": 2,
+    "a": 3,
+    "b": 0
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      5,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "g": 7,
+    "a": 5,
+    "b": 4
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 12,
+    "nSI": 56,
+    "nNEG": 56
+   },
+   "matching": {
+    "size": 56,
+    "saturates_SI": true,
+    "n_edges": 56
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 52,
+    "collisions": 12,
+    "injective": false,
+    "n_img": 44
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 12,
+    "injective": false,
+    "n_img": 44
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 12,
+    "injective": false,
+    "n_img": 44
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "graph": {
+    "n": 8,
+    "m": 12,
+    "edges": [
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "g": 7,
+    "a": 6,
+    "b": 0
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 48,
+    "nNEG": 120
+   },
+   "matching": {
+    "size": 48,
+    "saturates_SI": true,
+    "n_edges": 96
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 12,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      6,
+      7
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "g": 0,
+    "a": 7,
+    "b": 3
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "g": 3,
+    "a": 4,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 48,
+    "nNEG": 48
+   },
+   "matching": {
+    "size": 40,
+    "saturates_SI": false,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 8,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 24,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 24,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 24,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 24,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 8,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      3,
+      7
+     ]
+    ],
+    "g": 5,
+    "a": 6,
+    "b": 0
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 16,
+    "nNEG": 112
+   },
+   "matching": {
+    "size": 16,
+    "saturates_SI": true,
+    "n_edges": 16
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "g": 1,
+    "a": 3,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 56,
+    "nNEG": 56
+   },
+   "matching": {
+    "size": 36,
+    "saturates_SI": false,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 20,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 36,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 20,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 20,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 36,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 56
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 20,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 48
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      1,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      5,
+      7
+     ]
+    ],
+    "g": 7,
+    "a": 5,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "g": 2,
+    "a": 3,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "g": 6,
+    "a": 7,
+    "b": 0
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 11,
+    "nSI": 48,
+    "nNEG": 48
+   },
+   "matching": {
+    "size": 48,
+    "saturates_SI": true,
+    "n_edges": 48
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "graph": {
+    "n": 8,
+    "m": 11,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "g": 7,
+    "a": 4,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 40,
+    "nNEG": 120
+   },
+   "matching": {
+    "size": 40,
+    "saturates_SI": true,
+    "n_edges": 40
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 40
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 40
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 40
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 40
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 40
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      1,
+      6
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "g": 6,
+    "a": 4,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 16,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 16,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "g": 4,
+    "a": 5,
+    "b": 1
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 64,
+    "nNEG": 80
+   },
+   "matching": {
+    "size": 48,
+    "saturates_SI": false,
+    "n_edges": 48
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 44,
+    "collisions": 14,
+    "injective": false,
+    "n_img": 50
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 56
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 24,
+    "injective": false,
+    "n_img": 40
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 56
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 16,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 48
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      7,
+      0
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "g": 6,
+    "a": 1,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": true,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 32,
+    "nNEG": 32
+   },
+   "matching": {
+    "size": 16,
+    "saturates_SI": false,
+    "n_edges": 16
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 24
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 24
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 32
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 16,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 16
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      1,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "g": 1,
+    "a": 5,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 48,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 40,
+    "saturates_SI": false,
+    "n_edges": 96
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 8,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 40
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 8,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 40
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 48
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 32
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      5
+     ]
+    ],
+    "g": 7,
+    "a": 4,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 16,
+    "nNEG": 16
+   },
+   "matching": {
+    "size": 0,
+    "saturates_SI": false,
+    "n_edges": 0
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 4,
+    "injective": false,
+    "n_img": 12
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 16,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 0
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "g": 4,
+    "a": 0,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 8,
+    "m": 10,
+    "nSI": 16,
+    "nNEG": 112
+   },
+   "matching": {
+    "size": 16,
+    "saturates_SI": true,
+    "n_edges": 16
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 16
+   },
+   "graph": {
+    "n": 8,
+    "m": 10,
+    "edges": [
+     [
+      3,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      7,
+      0
+     ]
+    ],
+    "g": 0,
+    "a": 6,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "g": 5,
+    "a": 0,
+    "b": 8
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "g": 4,
+    "a": 8,
+    "b": 3
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      6,
+      2
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      5,
+      2
+     ]
+    ],
+    "g": 8,
+    "a": 4,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "g": 2,
+    "a": 7,
+    "b": 8
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      4,
+      0
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "g": 2,
+    "a": 3,
+    "b": 8
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      8,
+      1
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "g": 1,
+    "a": 3,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      2,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      8,
+      6
+     ]
+    ],
+    "g": 1,
+    "a": 7,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 14,
+    "nSI": 136,
+    "nNEG": 136
+   },
+   "matching": {
+    "size": 136,
+    "saturates_SI": true,
+    "n_edges": 136
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 136
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 136
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 136,
+    "collisions": 36,
+    "injective": false,
+    "n_img": 100
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 136,
+    "collisions": 24,
+    "injective": false,
+    "n_img": 112
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 136
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 136,
+    "collisions": 24,
+    "injective": false,
+    "n_img": 112
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 136
+   },
+   "graph": {
+    "n": 9,
+    "m": 14,
+    "edges": [
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "g": 7,
+    "a": 0,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 136,
+    "nNEG": 160
+   },
+   "matching": {
+    "size": 76,
+    "saturates_SI": false,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 80,
+    "collisions": 44,
+    "injective": false,
+    "n_img": 92
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 84,
+    "collisions": 24,
+    "injective": false,
+    "n_img": 112
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 44,
+    "injective": false,
+    "n_img": 92
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 136,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 136
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 84,
+    "collisions": 24,
+    "injective": false,
+    "n_img": 112
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 136,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 136
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 64,
+    "bad": 0,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "g": 1,
+    "a": 7,
+    "b": 8
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": false,
+    "n_edges": 160
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      2,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ]
+    ],
+    "g": 8,
+    "a": 0,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 64,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      2,
+      8
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      8,
+      6
+     ]
+    ],
+    "g": 3,
+    "a": 4,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 144,
+    "nNEG": 144
+   },
+   "matching": {
+    "size": 144,
+    "saturates_SI": true,
+    "n_edges": 144
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 144
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 144
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 144
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 144,
+    "collisions": 48,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 144,
+    "collisions": 48,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 144,
+    "collisions": 48,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 144
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      4,
+      8
+     ]
+    ],
+    "g": 0,
+    "a": 1,
+    "b": 8
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 96,
+    "saturates_SI": true,
+    "n_edges": 96
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      0,
+      7
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      3
+     ]
+    ],
+    "g": 6,
+    "a": 2,
+    "b": 1
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      5,
+      4
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      7,
+      0
+     ]
+    ],
+    "g": 1,
+    "a": 6,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 74,
+    "saturates_SI": false,
+    "n_edges": 140
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 28,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 30,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 66,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 66,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 30,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      1,
+      6
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "g": 0,
+    "a": 6,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 13,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 32,
+    "saturates_SI": false,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 13,
+    "edges": [
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "g": 8,
+    "a": 0,
+    "b": 1
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 112,
+    "nNEG": 192
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": false,
+    "n_edges": 80
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 104,
+    "collisions": 40,
+    "injective": false,
+    "n_img": 72
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 112,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 40,
+    "injective": false,
+    "n_img": 72
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 112,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 64,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 48
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "g": 8,
+    "a": 0,
+    "b": 3
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 48,
+    "saturates_SI": false,
+    "n_edges": 48
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 48,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 48
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    "g": 3,
+    "a": 5,
+    "b": 0
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 64,
+    "nNEG": 304
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 112
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 56
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 8,
+    "injective": false,
+    "n_img": 56
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "g": 7,
+    "a": 3,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 128,
+    "nNEG": 208
+   },
+   "matching": {
+    "size": 80,
+    "saturates_SI": false,
+    "n_edges": 152
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 72,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 80,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 24,
+    "injective": false,
+    "n_img": 104
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 40,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 72
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      6,
+      0
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "g": 6,
+    "a": 7,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      8,
+      2
+     ]
+    ],
+    "g": 6,
+    "a": 5,
+    "b": 4
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 64,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 16,
+    "saturates_SI": false,
+    "n_edges": 32
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 48
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 64,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 0
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      3,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      6,
+      3
+     ]
+    ],
+    "g": 4,
+    "a": 3,
+    "b": 8
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 56,
+    "saturates_SI": false,
+    "n_edges": 80
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 72,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 72,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 40,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      2,
+      1
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "g": 3,
+    "a": 6,
+    "b": 0
+   }
+  },
+  {
+   "counts": {
+    "n": 9,
+    "m": 12,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": false,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 56,
+    "collisions": 24,
+    "injective": false,
+    "n_img": 72
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 32,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 9,
+    "m": 12,
+    "edges": [
+     [
+      2,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "g": 1,
+    "a": 5,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 128,
+    "saturates_SI": true,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "g": 2,
+    "a": 8,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 128,
+    "saturates_SI": true,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      4,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      4,
+      7
+     ]
+    ],
+    "g": 3,
+    "a": 1,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 128,
+    "saturates_SI": true,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      9,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "g": 7,
+    "a": 1,
+    "b": 3
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 336,
+    "nNEG": 432
+   },
+   "matching": {
+    "size": 304,
+    "saturates_SI": false,
+    "n_edges": 720
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 88,
+    "injective": false,
+    "n_img": 248
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 104,
+    "injective": false,
+    "n_img": 232
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 56,
+    "injective": false,
+    "n_img": 280
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 336,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 336
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 88,
+    "collisions": 56,
+    "injective": false,
+    "n_img": 280
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 336,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 336
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 88,
+    "injective": false,
+    "n_img": 248
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      3,
+      6
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      9,
+      3
+     ]
+    ],
+    "g": 5,
+    "a": 3,
+    "b": 4
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 192,
+    "nNEG": 192
+   },
+   "matching": {
+    "size": 192,
+    "saturates_SI": true,
+    "n_edges": 192
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      8,
+      1
+     ]
+    ],
+    "g": 5,
+    "a": 0,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 192,
+    "nNEG": 192
+   },
+   "matching": {
+    "size": 128,
+    "saturates_SI": false,
+    "n_edges": 320
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 64,
+    "injective": false,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 64,
+    "injective": false,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 64,
+    "injective": false,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 64,
+    "injective": false,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      6,
+      8
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      9
+     ]
+    ],
+    "g": 0,
+    "a": 2,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 192,
+    "nNEG": 192
+   },
+   "matching": {
+    "size": 192,
+    "saturates_SI": true,
+    "n_edges": 192
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      9,
+      4
+     ]
+    ],
+    "g": 4,
+    "a": 0,
+    "b": 9
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 16,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 128,
+    "saturates_SI": true,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 16,
+    "edges": [
+     [
+      8,
+      7
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      3,
+      7
+     ]
+    ],
+    "g": 5,
+    "a": 0,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": false,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "g": 6,
+    "a": 1,
+    "b": 2
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 128,
+    "saturates_SI": true,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      2,
+      9
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      6,
+      7
+     ]
+    ],
+    "g": 1,
+    "a": 6,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": false,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 96
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 64,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "g": 2,
+    "a": 6,
+    "b": 8
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 128,
+    "nNEG": 128
+   },
+   "matching": {
+    "size": 96,
+    "saturates_SI": false,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      2,
+      7
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "g": 2,
+    "a": 8,
+    "b": 6
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 0,
+    "saturates_SI": false,
+    "n_edges": 0
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 80
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 80
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 96,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 0
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      8,
+      3
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "g": 4,
+    "a": 0,
+    "b": 3
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 192,
+    "nNEG": 192
+   },
+   "matching": {
+    "size": 192,
+    "saturates_SI": true,
+    "n_edges": 192
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      9
+     ]
+    ],
+    "g": 1,
+    "a": 0,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 192,
+    "nNEG": 192
+   },
+   "matching": {
+    "size": 160,
+    "saturates_SI": false,
+    "n_edges": 256
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 64,
+    "injective": false,
+    "n_img": 128
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 64,
+    "injective": false,
+    "n_img": 128
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 64,
+    "injective": false,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      7,
+      6
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "g": 6,
+    "a": 8,
+    "b": 4
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 15,
+    "nSI": 392,
+    "nNEG": 932
+   },
+   "matching": {
+    "size": 268,
+    "saturates_SI": false,
+    "n_edges": 610
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 180,
+    "collisions": 118,
+    "injective": false,
+    "n_img": 274
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 162,
+    "collisions": 130,
+    "injective": false,
+    "n_img": 262
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 212,
+    "collisions": 110,
+    "injective": false,
+    "n_img": 282
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 392,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 392
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 168,
+    "collisions": 122,
+    "injective": false,
+    "n_img": 270
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 392,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 392
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 100,
+    "bad": 0,
+    "collisions": 70,
+    "injective": false,
+    "n_img": 222
+   },
+   "graph": {
+    "n": 10,
+    "m": 15,
+    "edges": [
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      9,
+      5
+     ]
+    ],
+    "g": 6,
+    "a": 2,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 192
+   },
+   "matching": {
+    "size": 64,
+    "saturates_SI": true,
+    "n_edges": 64
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      2,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      7,
+      2
+     ]
+    ],
+    "g": 1,
+    "a": 6,
+    "b": 4
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 256,
+    "nNEG": 320
+   },
+   "matching": {
+    "size": 240,
+    "saturates_SI": false,
+    "n_edges": 448
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 224
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 128,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 224
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 16,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 240
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 208,
+    "collisions": 48,
+    "injective": false,
+    "n_img": 208
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 112,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 240
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 256,
+    "collisions": 48,
+    "injective": false,
+    "n_img": 208
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 32,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 224
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      1,
+      0
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "g": 6,
+    "a": 1,
+    "b": 3
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 64,
+    "nNEG": 64
+   },
+   "matching": {
+    "size": 0,
+    "saturates_SI": false,
+    "n_edges": 0
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 64,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 64,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 0
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      7,
+      9
+     ]
+    ],
+    "g": 3,
+    "a": 9,
+    "b": 1
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 96,
+    "nNEG": 96
+   },
+   "matching": {
+    "size": 96,
+    "saturates_SI": true,
+    "n_edges": 96
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 96,
+    "collisions": 32,
+    "injective": false,
+    "n_img": 64
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 96
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      2,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      8,
+      5
+     ]
+    ],
+    "g": 3,
+    "a": 6,
+    "b": 5
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 320,
+    "nNEG": 560
+   },
+   "matching": {
+    "size": 320,
+    "saturates_SI": true,
+    "n_edges": 376
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 320
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 320
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 224,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 304
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 320,
+    "collisions": 96,
+    "injective": false,
+    "n_img": 224
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 48,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 320
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 320,
+    "collisions": 96,
+    "injective": false,
+    "n_img": 224
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 320
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      7,
+      3
+     ]
+    ],
+    "g": 8,
+    "a": 2,
+    "b": 7
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 352,
+    "nNEG": 352
+   },
+   "matching": {
+    "size": 192,
+    "saturates_SI": false,
+    "n_edges": 256
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 176,
+    "collisions": 96,
+    "injective": false,
+    "n_img": 256
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 352,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 352
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 176,
+    "collisions": 96,
+    "injective": false,
+    "n_img": 256
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 240,
+    "collisions": 72,
+    "injective": false,
+    "n_img": 280
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 352,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 352
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 352,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 352
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 144,
+    "bad": 0,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 192
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      0,
+      9
+     ]
+    ],
+    "g": 6,
+    "a": 5,
+    "b": 9
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 192,
+    "nNEG": 384
+   },
+   "matching": {
+    "size": 192,
+    "saturates_SI": true,
+    "n_edges": 384
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 192,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 0,
+    "bad": 0,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 192
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      7,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      8,
+      7
+     ]
+    ],
+    "g": 2,
+    "a": 8,
+    "b": 4
+   }
+  },
+  {
+   "counts": {
+    "n": 10,
+    "m": 14,
+    "nSI": 224,
+    "nNEG": 224
+   },
+   "matching": {
+    "size": 128,
+    "saturates_SI": false,
+    "n_edges": 128
+   },
+   "rule_ab_first": {
+    "noedge": 0,
+    "bad": 112,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 208
+   },
+   "rule_ab_last": {
+    "noedge": 0,
+    "bad": 224,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 224
+   },
+   "rule_ag_first": {
+    "noedge": 0,
+    "bad": 112,
+    "collisions": 16,
+    "injective": false,
+    "n_img": 208
+   },
+   "rule_ag_last": {
+    "noedge": 0,
+    "bad": 144,
+    "collisions": 48,
+    "injective": false,
+    "n_img": 176
+   },
+   "rule_bg_first": {
+    "noedge": 0,
+    "bad": 224,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 224
+   },
+   "rule_bg_last": {
+    "noedge": 0,
+    "bad": 224,
+    "collisions": 0,
+    "injective": true,
+    "n_img": 224
+   },
+   "rule_correct_ab_first_ga_fallback": {
+    "noedge": 96,
+    "bad": 0,
+    "collisions": 0,
+    "injective": false,
+    "n_img": 128
+   },
+   "graph": {
+    "n": 10,
+    "m": 14,
+    "edges": [
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      3,
+      9
+     ]
+    ],
+    "g": 0,
+    "a": 5,
+    "b": 6
+   }
+  }
+ ],
+ "agg": {
+  "matching": {
+   "fail": 32,
+   "tot": 72,
+   "coll": 0,
+   "noedge": 0,
+   "bad": 0,
+   "edge": 8310
+  },
+  "rule_ab_first": {
+   "fail": 14,
+   "tot": 72,
+   "coll": 598,
+   "noedge": 0,
+   "bad": 1428,
+   "edge": 0
+  },
+  "rule_ab_last": {
+   "fail": 19,
+   "tot": 72,
+   "coll": 684,
+   "noedge": 0,
+   "bad": 2948,
+   "edge": 0
+  },
+  "rule_ag_first": {
+   "fail": 15,
+   "tot": 72,
+   "coll": 522,
+   "noedge": 0,
+   "bad": 2914,
+   "edge": 0
+  },
+  "rule_ag_last": {
+   "fail": 16,
+   "tot": 72,
+   "coll": 464,
+   "noedge": 0,
+   "bad": 6190,
+   "edge": 0
+  },
+  "rule_bg_first": {
+   "fail": 20,
+   "tot": 72,
+   "coll": 678,
+   "noedge": 0,
+   "bad": 4514,
+   "edge": 0
+  },
+  "rule_bg_last": {
+   "fail": 13,
+   "tot": 72,
+   "coll": 356,
+   "noedge": 0,
+   "bad": 7336,
+   "edge": 0
+  },
+  "rule_correct_ab_first_ga_fallback": {
+   "fail": 26,
+   "tot": 72,
+   "coll": 486,
+   "noedge": 924,
+   "bad": 316,
+   "edge": 0
+  }
+ }
+}

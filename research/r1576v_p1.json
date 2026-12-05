@@ -1,0 +1,768 @@
+{
+ "seed": 20261023,
+ "identity": "R1575-A double partition",
+ "cases": [
+  {
+   "name": "rand_n5_0",
+   "n": 5,
+   "m": 4,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 5,
+   "lhs_total_degree_support": [
+    6
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 16,
+     "rhs": 16,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 3750,
+     "rhs": 3750,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n5_1",
+   "n": 5,
+   "m": 5,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 8,
+   "lhs_total_degree_support": [
+    5,
+    6
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 32,
+     "rhs": 32,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 3690,
+     "rhs": 3690,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n5_2",
+   "n": 5,
+   "m": 6,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 9,
+   "lhs_total_degree_support": [
+    4,
+    5,
+    6
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 64,
+     "rhs": 64,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 4248,
+     "rhs": 4248,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n5_3",
+   "n": 5,
+   "m": 7,
+   "edges": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 11,
+   "lhs_total_degree_support": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 128,
+     "rhs": 128,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 6000,
+     "rhs": 6000,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n5_4",
+   "n": 5,
+   "m": 8,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 12,
+   "lhs_total_degree_support": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 256,
+     "rhs": 256,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 7992,
+     "rhs": 7992,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n5_5",
+   "n": 5,
+   "m": 9,
+   "edges": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 10,
+   "lhs_total_degree_support": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 512,
+     "rhs": 512,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 11064,
+     "rhs": 11064,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n6_0",
+   "n": 6,
+   "m": 6,
+   "edges": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 9,
+   "lhs_total_degree_support": [
+    6,
+    7,
+    8
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 64,
+     "rhs": 64,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 25488,
+     "rhs": 25488,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n6_1",
+   "n": 6,
+   "m": 9,
+   "edges": [
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 16,
+   "lhs_total_degree_support": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 512,
+     "rhs": 512,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 35508,
+     "rhs": 35508,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "rand_n6_2",
+   "n": 6,
+   "m": 12,
+   "edges": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "is_multigraph": false,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 14,
+   "lhs_total_degree_support": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 4096,
+     "rhs": 4096,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 91896,
+     "rhs": 91896,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "multi_n4",
+   "n": 4,
+   "m": 6,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "is_multigraph": true,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 8,
+   "lhs_total_degree_support": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 64,
+     "rhs": 64,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 1488,
+     "rhs": 1488,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "multi_n5",
+   "n": 5,
+   "m": 8,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "is_multigraph": true,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 12,
+   "lhs_total_degree_support": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 256,
+     "rhs": 256,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 8940,
+     "rhs": 8940,
+     "equal": true
+    }
+   }
+  },
+  {
+   "name": "multi_n3_triple",
+   "n": 3,
+   "m": 5,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "is_multigraph": true,
+   "sympy_expand_diff_zero": true,
+   "coefficient_dicts_equal": true,
+   "lhs_num_monomials": 5,
+   "lhs_total_degree_support": [
+    2,
+    3,
+    4
+   ],
+   "numeric": {
+    "1,1": {
+     "lhs": 32,
+     "rhs": 32,
+     "equal": true
+    },
+    "0,2": {
+     "lhs": 0,
+     "rhs": 0,
+     "equal": true
+    },
+    "2,3": {
+     "lhs": 420,
+     "rhs": 420,
+     "equal": true
+    }
+   }
+  }
+ ],
+ "n_cases": 12,
+ "n_failing": 0,
+ "numeric_pairs": [
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   2,
+   3
+  ]
+ ]
+}

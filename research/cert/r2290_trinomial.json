@@ -1,0 +1,229 @@
+{
+ "K4": {
+  "N": {
+   "terms": 9,
+   "min": -2,
+   "nneg": 1,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ]
+   ]
+  },
+  "trinomial": {
+   "feasible": true,
+   "ncands": 1,
+   "den": 1,
+   "nsquares": 1,
+   "certificate": [
+    {
+     "lambda": "1",
+     "delta": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "monomials": [
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ]
+     ],
+     "signs": [
+      1,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "K5": {
+  "N": {
+   "terms": 229,
+   "min": -4,
+   "nneg": 43,
+   "neg_sample": [
+    [
+     [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     -2
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     -2
+    ]
+   ]
+  },
+  "trinomial": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "ncands": 931,
+   "farkas": {
+    "found": true,
+    "bty": "-2",
+    "min_aty": "0",
+    "nsupport": 1
+   }
+  }
+ },
+ "K33": {
+  "N": {
+   "terms": 411,
+   "min": -2,
+   "nneg": 20,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     -2
+    ]
+   ]
+  },
+  "trinomial": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "ncands": 329,
+   "farkas": {
+    "found": true,
+    "bty": "-2",
+    "min_aty": "0",
+    "nsupport": 1
+   }
+  }
+ },
+ "W5": {
+  "N": {
+   "terms": 522,
+   "min": -2,
+   "nneg": 26,
+   "neg_sample": [
+    [
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     -2
+    ]
+   ]
+  },
+  "trinomial": {
+   "feasible": false,
+   "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "ncands": 532,
+   "farkas": {
+    "found": true,
+    "bty": "-2",
+    "min_aty": "0",
+    "nsupport": 1
+   }
+  }
+ }
+}

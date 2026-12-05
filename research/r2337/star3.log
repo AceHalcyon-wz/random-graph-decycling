@@ -1,0 +1,41 @@
+{
+ "n_nonzero_monomials": 10,
+ "extra_monomials": [
+  [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ ],
+ "Gw_equals_Gs": true,
+ "Gw_equals_minus_L": true,
+ "ac_equals_L": true,
+ "bc_equals_L": true,
+ "c2_equals_L": true
+}
+(2, 0, 0, 0, 0, 0) = -D1*g2 - D2*g1 + al1*be2 + al1*ga2 + al2*be1 + al2*ga1 + be1*ga2 + be2*ga1 - ep1*g2 - ep2*g1 + g1*ga2 + g2*ga1 + 2*ga1*ga2
+(1, 1, 0, 0, 0, 0) = -A1*g2 - A2*g1 + be1*g2 + be2*g1 + g1*ga2 + g2*ga1
+(1, 0, 1, 0, 0, 0) = -B1*g2 - B2*g1 + al1*g2 + al2*g1 + g1*ga2 + g2*ga1
+(1, 0, 0, 1, 0, 0) = -C1*g2 - C2*g1 + al1*g2 + al2*g1 + be1*g2 + be2*g1 + 2*g1*g2 + 2*g1*ga2 + 2*g2*ga1
+(1, 0, 0, 0, 1, 0) = -2*g1*g2
+(1, 0, 0, 0, 0, 1) = -2*g1*g2
+(0, 1, 1, 0, 0, 0) = 2*g1*g2
+(0, 1, 0, 1, 0, 0) = 2*g1*g2
+(0, 0, 1, 1, 0, 0) = 2*g1*g2
+(0, 0, 0, 2, 0, 0) = 2*g1*g2
+A = -D1*g2 - D2*g1 + al1*be2 + al1*ga2 + al2*be1 + al2*ga1 + be1*ga2 + be2*ga1 - ep1*g2 - ep2*g1 + g1*ga2 + g2*ga1 + 2*ga1*ga2
+B = -C1*g2 - C2*g1 + al1*g2 + al2*g1 + be1*g2 + be2*g1 + 2*g1*g2 + 2*g1*ga2 + 2*g2*ga1
+L = 2*g1*g2
+B-L = -C1*g2 - C2*g1 + al1*g2 + al2*g1 + be1*g2 + be2*g1 + 2*g1*ga2 + 2*g2*ga1
+star3_alpha111 {"n_vertices": 4, "U": [[0, 1], [0, 2], [0, 3]], "alpha": [1, 1, 1], "seconds": 25.616652250289917, "n_terms": 5991, "min": 4, "n_neg": 0}

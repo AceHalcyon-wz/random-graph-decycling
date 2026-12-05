@@ -1,0 +1,2810 @@
+{
+ "title": "R2201 Zero-Counting Squeeze: Z_G zeros, Jensen contour, L2 Parseval",
+ "theorem_A": "N_K = prod_j (-zeta_j)^{-1}; (L) iff geometric mean of zero moduli tends to 1",
+ "theorem_B": "log N_K = I(R) - K log R + O(R), I(R)=contour mean of log|Z|",
+ "theorem_C": "log N_K <= 1/2 log(sum_k N_k^2 R^{2k}) - K log R + O(R) (Parseval / equal-size two-replica L2)",
+ "why_new": "the RHS is an EQUAL-SIZE two-replica quantity, not the classical second moment of N_k; the equal-size constraint is exactly what removes the overlap-spectrum wings that killed the naive annealed second moment",
+ "summary": {
+  "graphs": 33,
+  "max_theorem_A_error": 8.384486560941835e-15,
+  "max_jensen_residual": Infinity,
+  "all_zcs_hold": true,
+  "all_classical_hold": true,
+  "mean_zcs_minus_classical": -0.28041610597678096
+ },
+ "graphs": [
+  {
+   "tag": "n4_mask0",
+   "n": 4,
+   "m": 0,
+   "c": null,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999781,
+    1.0,
+    1.0,
+    1.000219
+   ],
+   "cauchy_R": 7.0,
+   "theorem_A_error": 3.622767569968523e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -Infinity,
+     "jensen_residual": Infinity,
+     "O_R": 0.0002191421361745382,
+     "zcs_bound": 2.124466763160854,
+     "classical_bound": 2.772588722239781,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6481219590789271
+    },
+    {
+     "R": 2.0,
+     "I_R": 2.772588722239781,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.0077118591444973,
+     "classical_bound": 1.621860432432658,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6141485732881606
+    },
+    {
+     "R": 7.0,
+     "I_R": 7.783640596221253,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.14695402640178123,
+     "classical_bound": 0.5341255704980901,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.38717154409630883
+    },
+    {
+     "R": 28.0,
+     "I_R": 13.328818040700815,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.010130068084377442,
+     "classical_bound": 0.14036527924508135,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.1302352111607039
+    }
+   ],
+   "all_B_residuals": [
+    Infinity,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n4_mask1",
+   "n": 4,
+   "m": 1,
+   "c": null,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999781,
+    1.0,
+    1.0,
+    1.000219
+   ],
+   "cauchy_R": 7.0,
+   "theorem_A_error": 3.622767569968523e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -Infinity,
+     "jensen_residual": Infinity,
+     "O_R": 0.0002191421361745382,
+     "zcs_bound": 2.124466763160854,
+     "classical_bound": 2.772588722239781,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6481219590789271
+    },
+    {
+     "R": 2.0,
+     "I_R": 2.772588722239781,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.0077118591444973,
+     "classical_bound": 1.621860432432658,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6141485732881606
+    },
+    {
+     "R": 7.0,
+     "I_R": 7.783640596221253,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.14695402640178123,
+     "classical_bound": 0.5341255704980901,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.38717154409630883
+    },
+    {
+     "R": 28.0,
+     "I_R": 13.328818040700815,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.010130068084377442,
+     "classical_bound": 0.14036527924508135,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.1302352111607039
+    }
+   ],
+   "all_B_residuals": [
+    Infinity,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n4_mask3",
+   "n": 4,
+   "m": 2,
+   "c": null,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999781,
+    1.0,
+    1.0,
+    1.000219
+   ],
+   "cauchy_R": 7.0,
+   "theorem_A_error": 3.622767569968523e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -Infinity,
+     "jensen_residual": Infinity,
+     "O_R": 0.0002191421361745382,
+     "zcs_bound": 2.124466763160854,
+     "classical_bound": 2.772588722239781,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6481219590789271
+    },
+    {
+     "R": 2.0,
+     "I_R": 2.772588722239781,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.0077118591444973,
+     "classical_bound": 1.621860432432658,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6141485732881606
+    },
+    {
+     "R": 7.0,
+     "I_R": 7.783640596221253,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.14695402640178123,
+     "classical_bound": 0.5341255704980901,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.38717154409630883
+    },
+    {
+     "R": 28.0,
+     "I_R": 13.328818040700815,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.010130068084377442,
+     "classical_bound": 0.14036527924508135,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.1302352111607039
+    }
+   ],
+   "all_B_residuals": [
+    Infinity,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n4_mask7",
+   "n": 4,
+   "m": 3,
+   "c": null,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999781,
+    1.0,
+    1.0,
+    1.000219
+   ],
+   "cauchy_R": 7.0,
+   "theorem_A_error": 3.622767569968523e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -Infinity,
+     "jensen_residual": Infinity,
+     "O_R": 0.0002191421361745382,
+     "zcs_bound": 2.124466763160854,
+     "classical_bound": 2.772588722239781,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6481219590789271
+    },
+    {
+     "R": 2.0,
+     "I_R": 2.772588722239781,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.0077118591444973,
+     "classical_bound": 1.621860432432658,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6141485732881606
+    },
+    {
+     "R": 7.0,
+     "I_R": 7.783640596221253,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.14695402640178123,
+     "classical_bound": 0.5341255704980901,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.38717154409630883
+    },
+    {
+     "R": 28.0,
+     "I_R": 13.328818040700815,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.010130068084377442,
+     "classical_bound": 0.14036527924508135,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.1302352111607039
+    }
+   ],
+   "all_B_residuals": [
+    Infinity,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n4_mask15",
+   "n": 4,
+   "m": 4,
+   "c": null,
+   "N": [
+    1,
+    4,
+    6,
+    4,
+    1
+   ],
+   "K": 4,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999781,
+    1.0,
+    1.0,
+    1.000219
+   ],
+   "cauchy_R": 7.0,
+   "theorem_A_error": 3.622767569968523e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -Infinity,
+     "jensen_residual": Infinity,
+     "O_R": 0.0002191421361745382,
+     "zcs_bound": 2.124466763160854,
+     "classical_bound": 2.772588722239781,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6481219590789271
+    },
+    {
+     "R": 2.0,
+     "I_R": 2.772588722239781,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.0077118591444973,
+     "classical_bound": 1.621860432432658,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6141485732881606
+    },
+    {
+     "R": 7.0,
+     "I_R": 7.783640596221253,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.14695402640178123,
+     "classical_bound": 0.5341255704980901,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.38717154409630883
+    },
+    {
+     "R": 28.0,
+     "I_R": 13.328818040700815,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.010130068084377442,
+     "classical_bound": 0.14036527924508135,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.1302352111607039
+    }
+   ],
+   "all_B_residuals": [
+    Infinity,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n4_mask31",
+   "n": 4,
+   "m": 5,
+   "c": null,
+   "N": [
+    1,
+    4,
+    6,
+    4
+   ],
+   "K": 3,
+   "N_K": 4,
+   "zero_moduli": [
+    0.5,
+    0.707107,
+    0.707107
+   ],
+   "cauchy_R": 2.5,
+   "theorem_A_error": 1.776356839400251e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 1.3862943611198906,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.11705325229863,
+     "classical_bound": 2.70805020110221,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.5909969488035802
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 4.440892098500626e-16,
+     "O_R": 0.0,
+     "zcs_bound": 1.6293486595274365,
+     "classical_bound": 2.094945728215801,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.4655970686883646
+    },
+    {
+     "R": 2.5,
+     "I_R": 4.135166556742356,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.5494533607530112,
+     "classical_bound": 1.9606580056898686,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.4112046449368574
+    },
+    {
+     "R": 10.0,
+     "I_R": 8.294049640102028,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.397468593511129,
+     "classical_bound": 1.5349298602590382,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.13746126674790915
+    }
+   ],
+   "all_B_residuals": [
+    0.0,
+    4.440892098500626e-16,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n4_mask63",
+   "n": 4,
+   "m": 6,
+   "c": null,
+   "N": [
+    1,
+    4,
+    6,
+    4
+   ],
+   "K": 3,
+   "N_K": 4,
+   "zero_moduli": [
+    0.5,
+    0.707107,
+    0.707107
+   ],
+   "cauchy_R": 2.5,
+   "theorem_A_error": 1.776356839400251e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 1.3862943611198906,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.11705325229863,
+     "classical_bound": 2.70805020110221,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.5909969488035802
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 4.440892098500626e-16,
+     "O_R": 0.0,
+     "zcs_bound": 1.6293486595274365,
+     "classical_bound": 2.094945728215801,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.4655970686883646
+    },
+    {
+     "R": 2.5,
+     "I_R": 4.135166556742356,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.5494533607530112,
+     "classical_bound": 1.9606580056898686,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.4112046449368574
+    },
+    {
+     "R": 10.0,
+     "I_R": 8.294049640102028,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.397468593511129,
+     "classical_bound": 1.5349298602590382,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.13746126674790915
+    }
+   ],
+   "all_B_residuals": [
+    0.0,
+    4.440892098500626e-16,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n5_mask0",
+   "n": 5,
+   "m": 0,
+   "c": null,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999047,
+    0.999706,
+    0.999706,
+    1.000771,
+    1.000771
+   ],
+   "cauchy_R": 11.0,
+   "theorem_A_error": 4.9682825559172006e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.19427074298896904,
+     "jensen_residual": 0.19273033126827485,
+     "O_R": 0.0015404117206941888,
+     "zcs_bound": 2.766254955476406,
+     "classical_bound": 3.4657359027997265,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6994809473233206
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.3593675506011134,
+     "classical_bound": 2.0273255405408217,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6679579899397083
+    },
+    {
+     "R": 11.0,
+     "I_R": 11.989476363991853,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.096753659807856,
+     "classical_bound": 0.435056884948148,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.338303225140292
+    },
+    {
+     "R": 44.0,
+     "I_R": 18.920948169591306,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.006428455848769943,
+     "classical_bound": 0.11236427926029435,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.10593582341152441
+    }
+   ],
+   "all_B_residuals": [
+    0.19273033126827485,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n5_mask1",
+   "n": 5,
+   "m": 1,
+   "c": null,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999047,
+    0.999706,
+    0.999706,
+    1.000771,
+    1.000771
+   ],
+   "cauchy_R": 11.0,
+   "theorem_A_error": 4.9682825559172006e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.19427074298896904,
+     "jensen_residual": 0.19273033126827485,
+     "O_R": 0.0015404117206941888,
+     "zcs_bound": 2.766254955476406,
+     "classical_bound": 3.4657359027997265,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6994809473233206
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.3593675506011134,
+     "classical_bound": 2.0273255405408217,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6679579899397083
+    },
+    {
+     "R": 11.0,
+     "I_R": 11.989476363991853,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.096753659807856,
+     "classical_bound": 0.435056884948148,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.338303225140292
+    },
+    {
+     "R": 44.0,
+     "I_R": 18.920948169591306,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.006428455848769943,
+     "classical_bound": 0.11236427926029435,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.10593582341152441
+    }
+   ],
+   "all_B_residuals": [
+    0.19273033126827485,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n5_mask3",
+   "n": 5,
+   "m": 2,
+   "c": null,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999047,
+    0.999706,
+    0.999706,
+    1.000771,
+    1.000771
+   ],
+   "cauchy_R": 11.0,
+   "theorem_A_error": 4.9682825559172006e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.19427074298896904,
+     "jensen_residual": 0.19273033126827485,
+     "O_R": 0.0015404117206941888,
+     "zcs_bound": 2.766254955476406,
+     "classical_bound": 3.4657359027997265,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6994809473233206
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.3593675506011134,
+     "classical_bound": 2.0273255405408217,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6679579899397083
+    },
+    {
+     "R": 11.0,
+     "I_R": 11.989476363991853,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.096753659807856,
+     "classical_bound": 0.435056884948148,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.338303225140292
+    },
+    {
+     "R": 44.0,
+     "I_R": 18.920948169591306,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.006428455848769943,
+     "classical_bound": 0.11236427926029435,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.10593582341152441
+    }
+   ],
+   "all_B_residuals": [
+    0.19273033126827485,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n5_mask7",
+   "n": 5,
+   "m": 3,
+   "c": null,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999047,
+    0.999706,
+    0.999706,
+    1.000771,
+    1.000771
+   ],
+   "cauchy_R": 11.0,
+   "theorem_A_error": 4.9682825559172006e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.19427074298896904,
+     "jensen_residual": 0.19273033126827485,
+     "O_R": 0.0015404117206941888,
+     "zcs_bound": 2.766254955476406,
+     "classical_bound": 3.4657359027997265,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6994809473233206
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.3593675506011134,
+     "classical_bound": 2.0273255405408217,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6679579899397083
+    },
+    {
+     "R": 11.0,
+     "I_R": 11.989476363991853,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.096753659807856,
+     "classical_bound": 0.435056884948148,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.338303225140292
+    },
+    {
+     "R": 44.0,
+     "I_R": 18.920948169591306,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.006428455848769943,
+     "classical_bound": 0.11236427926029435,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.10593582341152441
+    }
+   ],
+   "all_B_residuals": [
+    0.19273033126827485,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n5_mask15",
+   "n": 5,
+   "m": 4,
+   "c": null,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999047,
+    0.999706,
+    0.999706,
+    1.000771,
+    1.000771
+   ],
+   "cauchy_R": 11.0,
+   "theorem_A_error": 4.9682825559172006e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.19427074298896904,
+     "jensen_residual": 0.19273033126827485,
+     "O_R": 0.0015404117206941888,
+     "zcs_bound": 2.766254955476406,
+     "classical_bound": 3.4657359027997265,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6994809473233206
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.3593675506011134,
+     "classical_bound": 2.0273255405408217,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6679579899397083
+    },
+    {
+     "R": 11.0,
+     "I_R": 11.989476363991853,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.096753659807856,
+     "classical_bound": 0.435056884948148,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.338303225140292
+    },
+    {
+     "R": 44.0,
+     "I_R": 18.920948169591306,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.006428455848769943,
+     "classical_bound": 0.11236427926029435,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.10593582341152441
+    }
+   ],
+   "all_B_residuals": [
+    0.19273033126827485,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n5_mask31",
+   "n": 5,
+   "m": 5,
+   "c": null,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    5,
+    1
+   ],
+   "K": 5,
+   "N_K": 1,
+   "zero_moduli": [
+    0.999047,
+    0.999706,
+    0.999706,
+    1.000771,
+    1.000771
+   ],
+   "cauchy_R": 11.0,
+   "theorem_A_error": 4.9682825559172006e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.19427074298896904,
+     "jensen_residual": 0.19273033126827485,
+     "O_R": 0.0015404117206941888,
+     "zcs_bound": 2.766254955476406,
+     "classical_bound": 3.4657359027997265,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6994809473233206
+    },
+    {
+     "R": 2.0,
+     "I_R": 3.4657359027997265,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.3593675506011134,
+     "classical_bound": 2.0273255405408217,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.6679579899397083
+    },
+    {
+     "R": 11.0,
+     "I_R": 11.989476363991853,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.096753659807856,
+     "classical_bound": 0.435056884948148,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.338303225140292
+    },
+    {
+     "R": 44.0,
+     "I_R": 18.920948169591306,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.006428455848769943,
+     "classical_bound": 0.11236427926029435,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.10593582341152441
+    }
+   ],
+   "all_B_residuals": [
+    0.19273033126827485,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n5_mask1023",
+   "n": 5,
+   "m": 10,
+   "c": null,
+   "N": [
+    1,
+    5,
+    10,
+    10
+   ],
+   "K": 3,
+   "N_K": 10,
+   "zero_moduli": [
+    0.377269,
+    0.514843,
+    0.514843
+   ],
+   "cauchy_R": 2.0,
+   "theorem_A_error": 2.295630629305178e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 2.302585092994046,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.710267499636143,
+     "classical_bound": 3.258096538021482,
+     "log_NK": 2.302585092994046,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.547829038385339
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.382026634673881,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.4204298532354103,
+     "classical_bound": 2.7957557815213154,
+     "log_NK": 2.302585092994046,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.37532592828590516
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.382026634673881,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.4204298532354103,
+     "classical_bound": 2.7957557815213154,
+     "log_NK": 2.302585092994046,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.37532592828590516
+    },
+    {
+     "R": 8.0,
+     "I_R": 8.540909718033554,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.3103672522150216,
+     "classical_bound": 2.427460970426557,
+     "log_NK": 2.302585092994046,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.11709371821153525
+    }
+   ],
+   "all_B_residuals": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n6_mask0",
+   "n": 6,
+   "m": 0,
+   "c": null,
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6,
+    1
+   ],
+   "K": 6,
+   "N_K": 1,
+   "zero_moduli": [
+    0.997061,
+    0.997061,
+    0.99999,
+    0.99999,
+    1.002957,
+    1.002957
+   ],
+   "cauchy_R": 21.0,
+   "theorem_A_error": 4.167704157211826e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.18682482601029776,
+     "jensen_residual": 0.18091944433513887,
+     "O_R": 0.005905381675158879,
+     "zcs_bound": 3.420261417496001,
+     "classical_bound": 4.1588830833596715,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7386216658636706
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.1588830833596715,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.7206384565624582,
+     "classical_bound": 2.4327906486489868,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7121521920865286
+    },
+    {
+     "R": 21.0,
+     "I_R": 18.26713462634054,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.03977248339373318,
+     "classical_bound": 0.27912009380935743,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.23934761041562425
+    },
+    {
+     "R": 84.0,
+     "I_R": 26.58490079305988,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.0025467834648367216,
+     "classical_bound": 0.07100674588201983,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0684599624171831
+    }
+   ],
+   "all_B_residuals": [
+    0.18091944433513887,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n6_mask1",
+   "n": 6,
+   "m": 1,
+   "c": null,
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6,
+    1
+   ],
+   "K": 6,
+   "N_K": 1,
+   "zero_moduli": [
+    0.997061,
+    0.997061,
+    0.99999,
+    0.99999,
+    1.002957,
+    1.002957
+   ],
+   "cauchy_R": 21.0,
+   "theorem_A_error": 4.167704157211826e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.18682482601029776,
+     "jensen_residual": 0.18091944433513887,
+     "O_R": 0.005905381675158879,
+     "zcs_bound": 3.420261417496001,
+     "classical_bound": 4.1588830833596715,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7386216658636706
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.1588830833596715,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.7206384565624582,
+     "classical_bound": 2.4327906486489868,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7121521920865286
+    },
+    {
+     "R": 21.0,
+     "I_R": 18.26713462634054,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.03977248339373318,
+     "classical_bound": 0.27912009380935743,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.23934761041562425
+    },
+    {
+     "R": 84.0,
+     "I_R": 26.58490079305988,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.0025467834648367216,
+     "classical_bound": 0.07100674588201983,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0684599624171831
+    }
+   ],
+   "all_B_residuals": [
+    0.18091944433513887,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n6_mask3",
+   "n": 6,
+   "m": 2,
+   "c": null,
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6,
+    1
+   ],
+   "K": 6,
+   "N_K": 1,
+   "zero_moduli": [
+    0.997061,
+    0.997061,
+    0.99999,
+    0.99999,
+    1.002957,
+    1.002957
+   ],
+   "cauchy_R": 21.0,
+   "theorem_A_error": 4.167704157211826e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.18682482601029776,
+     "jensen_residual": 0.18091944433513887,
+     "O_R": 0.005905381675158879,
+     "zcs_bound": 3.420261417496001,
+     "classical_bound": 4.1588830833596715,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7386216658636706
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.1588830833596715,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.7206384565624582,
+     "classical_bound": 2.4327906486489868,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7121521920865286
+    },
+    {
+     "R": 21.0,
+     "I_R": 18.26713462634054,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.03977248339373318,
+     "classical_bound": 0.27912009380935743,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.23934761041562425
+    },
+    {
+     "R": 84.0,
+     "I_R": 26.58490079305988,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.0025467834648367216,
+     "classical_bound": 0.07100674588201983,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0684599624171831
+    }
+   ],
+   "all_B_residuals": [
+    0.18091944433513887,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n6_mask7",
+   "n": 6,
+   "m": 3,
+   "c": null,
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6,
+    1
+   ],
+   "K": 6,
+   "N_K": 1,
+   "zero_moduli": [
+    0.997061,
+    0.997061,
+    0.99999,
+    0.99999,
+    1.002957,
+    1.002957
+   ],
+   "cauchy_R": 21.0,
+   "theorem_A_error": 4.167704157211826e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.18682482601029776,
+     "jensen_residual": 0.18091944433513887,
+     "O_R": 0.005905381675158879,
+     "zcs_bound": 3.420261417496001,
+     "classical_bound": 4.1588830833596715,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7386216658636706
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.1588830833596715,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.7206384565624582,
+     "classical_bound": 2.4327906486489868,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7121521920865286
+    },
+    {
+     "R": 21.0,
+     "I_R": 18.26713462634054,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.03977248339373318,
+     "classical_bound": 0.27912009380935743,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.23934761041562425
+    },
+    {
+     "R": 84.0,
+     "I_R": 26.58490079305988,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.0025467834648367216,
+     "classical_bound": 0.07100674588201983,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0684599624171831
+    }
+   ],
+   "all_B_residuals": [
+    0.18091944433513887,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n6_mask15",
+   "n": 6,
+   "m": 4,
+   "c": null,
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6,
+    1
+   ],
+   "K": 6,
+   "N_K": 1,
+   "zero_moduli": [
+    0.997061,
+    0.997061,
+    0.99999,
+    0.99999,
+    1.002957,
+    1.002957
+   ],
+   "cauchy_R": 21.0,
+   "theorem_A_error": 4.167704157211826e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.18682482601029776,
+     "jensen_residual": 0.18091944433513887,
+     "O_R": 0.005905381675158879,
+     "zcs_bound": 3.420261417496001,
+     "classical_bound": 4.1588830833596715,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7386216658636706
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.1588830833596715,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.7206384565624582,
+     "classical_bound": 2.4327906486489868,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7121521920865286
+    },
+    {
+     "R": 21.0,
+     "I_R": 18.26713462634054,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.03977248339373318,
+     "classical_bound": 0.27912009380935743,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.23934761041562425
+    },
+    {
+     "R": 84.0,
+     "I_R": 26.58490079305988,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.0025467834648367216,
+     "classical_bound": 0.07100674588201983,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0684599624171831
+    }
+   ],
+   "all_B_residuals": [
+    0.18091944433513887,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n6_mask31",
+   "n": 6,
+   "m": 5,
+   "c": null,
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6,
+    1
+   ],
+   "K": 6,
+   "N_K": 1,
+   "zero_moduli": [
+    0.997061,
+    0.997061,
+    0.99999,
+    0.99999,
+    1.002957,
+    1.002957
+   ],
+   "cauchy_R": 21.0,
+   "theorem_A_error": 4.167704157211826e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.18682482601029776,
+     "jensen_residual": 0.18091944433513887,
+     "O_R": 0.005905381675158879,
+     "zcs_bound": 3.420261417496001,
+     "classical_bound": 4.1588830833596715,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7386216658636706
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.1588830833596715,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.7206384565624582,
+     "classical_bound": 2.4327906486489868,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7121521920865286
+    },
+    {
+     "R": 21.0,
+     "I_R": 18.26713462634054,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.03977248339373318,
+     "classical_bound": 0.27912009380935743,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.23934761041562425
+    },
+    {
+     "R": 84.0,
+     "I_R": 26.58490079305988,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.0025467834648367216,
+     "classical_bound": 0.07100674588201983,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0684599624171831
+    }
+   ],
+   "all_B_residuals": [
+    0.18091944433513887,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "n6_mask32767",
+   "n": 6,
+   "m": 15,
+   "c": null,
+   "N": [
+    1,
+    6,
+    15,
+    20
+   ],
+   "K": 3,
+   "N_K": 20,
+   "zero_moduli": [
+    0.304145,
+    0.405457,
+    0.405457
+   ],
+   "cauchy_R": 1.75,
+   "theorem_A_error": 2.52059279795763e-16,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 2.995732273553991,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 3.247632777968504,
+     "classical_bound": 3.7376696182833684,
+     "log_NK": 2.995732273553991,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.4900368403148643
+    },
+    {
+     "R": 2.0,
+     "I_R": 5.075173815233827,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 3.063997184816382,
+     "classical_bound": 3.3715969118858644,
+     "log_NK": 2.995732273553991,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.3075997270694826
+    },
+    {
+     "R": 1.75,
+     "I_R": 4.674579637360259,
+     "jensen_residual": 8.881784197001252e-16,
+     "O_R": 0.0,
+     "zcs_bound": 3.084117240065571,
+     "classical_bound": 3.4248227962571773,
+     "log_NK": 2.995732273553991,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.34070555619160636
+    },
+    {
+     "R": 7.0,
+     "I_R": 8.83346272071993,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 3.0014579138366164,
+     "classical_bound": 3.103160620619522,
+     "log_NK": 2.995732273553991,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.1017027067829055
+    }
+   ],
+   "all_B_residuals": [
+    0.0,
+    0.0,
+    8.881784197001252e-16,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n7_s0_c2",
+   "n": 7,
+   "m": 2,
+   "c": 2,
+   "N": [
+    1,
+    7,
+    21,
+    35,
+    35,
+    21,
+    7,
+    1
+   ],
+   "K": 7,
+   "N_K": 1,
+   "zero_moduli": [
+    0.992043,
+    0.994989,
+    0.994989,
+    1.001747,
+    1.001747,
+    1.007299,
+    1.007299
+   ],
+   "cauchy_R": 36.0,
+   "theorem_A_error": 2.7085659648903914e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.1791609954072962,
+     "jensen_residual": 0.1611251337029897,
+     "O_R": 0.018035861704306495,
+     "zcs_bound": 4.0884850920082325,
+     "classical_bound": 4.852030263919617,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7635451719113844
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.852030263919617,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.088583771739035,
+     "classical_bound": 2.8382557567571514,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7496719850181162
+    },
+    {
+     "R": 36.0,
+     "I_R": 25.08463256919277,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.018682460146351332,
+     "classical_bound": 0.19179281931680237,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.17311035917045103
+    },
+    {
+     "R": 144.0,
+     "I_R": 34.788693097032,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.001180637939235396,
+     "classical_bound": 0.04844309991202067,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.047262461972785275
+    }
+   ],
+   "all_B_residuals": [
+    0.1611251337029897,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n7_s1_c2",
+   "n": 7,
+   "m": 5,
+   "c": 2,
+   "N": [
+    1,
+    7,
+    21,
+    35,
+    35,
+    21,
+    7,
+    1
+   ],
+   "K": 7,
+   "N_K": 1,
+   "zero_moduli": [
+    0.992043,
+    0.994989,
+    0.994989,
+    1.001747,
+    1.001747,
+    1.007299,
+    1.007299
+   ],
+   "cauchy_R": 36.0,
+   "theorem_A_error": 2.7085659648903914e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.1791609954072962,
+     "jensen_residual": 0.1611251337029897,
+     "O_R": 0.018035861704306495,
+     "zcs_bound": 4.0884850920082325,
+     "classical_bound": 4.852030263919617,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7635451719113844
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.852030263919617,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.088583771739035,
+     "classical_bound": 2.8382557567571514,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7496719850181162
+    },
+    {
+     "R": 36.0,
+     "I_R": 25.08463256919277,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.018682460146351332,
+     "classical_bound": 0.19179281931680237,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.17311035917045103
+    },
+    {
+     "R": 144.0,
+     "I_R": 34.788693097032,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.001180637939235396,
+     "classical_bound": 0.04844309991202067,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.047262461972785275
+    }
+   ],
+   "all_B_residuals": [
+    0.1611251337029897,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n7_s2_c2",
+   "n": 7,
+   "m": 6,
+   "c": 2,
+   "N": [
+    1,
+    7,
+    21,
+    35,
+    35,
+    21,
+    7,
+    1
+   ],
+   "K": 7,
+   "N_K": 1,
+   "zero_moduli": [
+    0.992043,
+    0.994989,
+    0.994989,
+    1.001747,
+    1.001747,
+    1.007299,
+    1.007299
+   ],
+   "cauchy_R": 36.0,
+   "theorem_A_error": 2.7085659648903914e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.1791609954072962,
+     "jensen_residual": 0.1611251337029897,
+     "O_R": 0.018035861704306495,
+     "zcs_bound": 4.0884850920082325,
+     "classical_bound": 4.852030263919617,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7635451719113844
+    },
+    {
+     "R": 2.0,
+     "I_R": 4.852030263919617,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.088583771739035,
+     "classical_bound": 2.8382557567571514,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7496719850181162
+    },
+    {
+     "R": 36.0,
+     "I_R": 25.08463256919277,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.018682460146351332,
+     "classical_bound": 0.19179281931680237,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.17311035917045103
+    },
+    {
+     "R": 144.0,
+     "I_R": 34.788693097032,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.001180637939235396,
+     "classical_bound": 0.04844309991202067,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.047262461972785275
+    }
+   ],
+   "all_B_residuals": [
+    0.1611251337029897,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n8_s0_c2",
+   "n": 8,
+   "m": 10,
+   "c": 2,
+   "N": [
+    1,
+    8,
+    28,
+    56,
+    70,
+    56,
+    26,
+    4
+   ],
+   "K": 7,
+   "N_K": 4,
+   "zero_moduli": [
+    0.5,
+    0.539378,
+    0.539378,
+    0.575588,
+    0.885569,
+    0.885569,
+    3.807387
+   ],
+   "cauchy_R": 18.5,
+   "theorem_A_error": 1.7068278156967031e-16,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 2.7232375945267853,
+     "jensen_residual": 2.67388646681379,
+     "O_R": 1.3369432334068951,
+     "zcs_bound": 6.062133418881957,
+     "classical_bound": 5.517452896464707,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 0.5446805224172495
+    },
+    {
+     "R": 2.0,
+     "I_R": 6.882120677886457,
+     "jensen_residual": 1.287592105693899,
+     "O_R": 0.6437960528469499,
+     "zcs_bound": 3.7207937153395862,
+     "classical_bound": 3.7900319095424893,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.069238194202903
+    },
+    {
+     "R": 18.5,
+     "I_R": 21.810689485709844,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.4452430790651398,
+     "classical_bound": 1.7192918721939883,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.27404879312884844
+    },
+    {
+     "R": 74.0,
+     "I_R": 31.51475001354908,
+     "jensen_residual": 3.552713678800501e-15,
+     "O_R": 0.0,
+     "zcs_bound": 1.390140541948238,
+     "classical_bound": 1.4728739073752486,
+     "log_NK": 1.3862943611198906,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0827333654270106
+    }
+   ],
+   "all_B_residuals": [
+    2.67388646681379,
+    1.287592105693899,
+    0.0,
+    3.552713678800501e-15
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n8_s1_c3",
+   "n": 8,
+   "m": 11,
+   "c": 3,
+   "N": [
+    1,
+    8,
+    28,
+    56,
+    67,
+    46,
+    15,
+    2
+   ],
+   "K": 7,
+   "N_K": 2,
+   "zero_moduli": [
+    0.395298,
+    0.597124,
+    0.597124,
+    0.633753,
+    0.633753,
+    2.971931,
+    2.971931
+   ],
+   "cauchy_R": 34.5,
+   "theorem_A_error": 4.991298829744838e-16,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 2.871570855573645,
+     "jensen_residual": 4.356847350027399,
+     "O_R": 2.1784236750136996,
+     "zcs_bound": 6.822953238357487,
+     "classical_bound": 5.407171771460119,
+     "log_NK": 0.6931471805599453,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 1.4157814668973678
+    },
+    {
+     "R": 2.0,
+     "I_R": 6.337306758373372,
+     "jensen_residual": 1.5842586277876185,
+     "O_R": 0.7921293138938091,
+     "zcs_bound": 3.601735074480539,
+     "classical_bound": 3.52290787991575,
+     "log_NK": 0.6931471805599453,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 0.07882719456478915
+    },
+    {
+     "R": 34.5,
+     "I_R": 25.479862448821144,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.7164138710096282,
+     "classical_bound": 0.9062814748960513,
+     "log_NK": 0.6931471805599453,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.1898676038864231
+    },
+    {
+     "R": 138.0,
+     "I_R": 35.18392297666038,
+     "jensen_residual": 7.105427357601002e-15,
+     "O_R": 0.0,
+     "zcs_bound": 0.6946225741178012,
+     "classical_bound": 0.7472265512559986,
+     "log_NK": 0.6931471805599453,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.05260397713819742
+    }
+   ],
+   "all_B_residuals": [
+    4.356847350027399,
+    1.5842586277876185,
+    0.0,
+    7.105427357601002e-15
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n8_s2_c2",
+   "n": 8,
+   "m": 8,
+   "c": 2,
+   "N": [
+    1,
+    8,
+    28,
+    56,
+    70,
+    56,
+    28,
+    8,
+    1
+   ],
+   "K": 8,
+   "N_K": 1,
+   "zero_moduli": [
+    0.978375,
+    0.984699,
+    0.984699,
+    1.000056,
+    1.000056,
+    1.015539,
+    1.015539,
+    1.021989
+   ],
+   "cauchy_R": 71.0,
+   "theorem_A_error": 5.582757511916913e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.17328679513998632,
+     "jensen_residual": 0.12058622428986765,
+     "O_R": 0.052700570850118665,
+     "zcs_bound": 4.784027721145205,
+     "classical_bound": 5.545177444479562,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7611497233343574
+    },
+    {
+     "R": 2.0,
+     "I_R": 5.545177444479562,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.4614425594358904,
+     "classical_bound": 3.243720864865316,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7822783054294256
+    },
+    {
+     "R": 71.0,
+     "I_R": 34.101439016330524,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.006323232701824111,
+     "classical_bound": 0.11188993579791884,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.10556670309609473
+    },
+    {
+     "R": 284.0,
+     "I_R": 45.19179390528965,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.00039664956546658914,
+     "classical_bound": 0.02811953685955615,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.02772288729408956
+    }
+   ],
+   "all_B_residuals": [
+    0.12058622428986765,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n9_s0_c2",
+   "n": 9,
+   "m": 6,
+   "c": 2,
+   "N": [
+    1,
+    9,
+    36,
+    84,
+    126,
+    126,
+    84,
+    36,
+    9,
+    1
+   ],
+   "K": 9,
+   "N_K": 1,
+   "zero_moduli": [
+    0.969171,
+    0.969171,
+    0.983447,
+    0.983447,
+    1.005779,
+    1.005779,
+    1.025882,
+    1.025882,
+    1.033942
+   ],
+   "cauchy_R": 127.0,
+   "theorem_A_error": 6.477818724714472e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.16612181768519374,
+     "jensen_residual": 0.07011121333725927,
+     "O_R": 0.09601060434793447,
+     "zcs_bound": 5.491905728282991,
+     "classical_bound": 6.238324625039508,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7464188967565164
+    },
+    {
+     "R": 2.0,
+     "I_R": 6.238324625039508,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.8380729197740733,
+     "classical_bound": 3.6491859729734797,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.8111130531994064
+    },
+    {
+     "R": 127.0,
+     "I_R": 43.59768377812732,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.002507200211901761,
+     "classical_bound": 0.07058859714923216,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0680813969373304
+    },
+    {
+     "R": 508.0,
+     "I_R": 56.07433302820634,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.00015692291686519866,
+     "classical_bound": 0.017699120748368102,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.017542197831502904
+    }
+   ],
+   "all_B_residuals": [
+    0.07011121333725927,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n9_s1_c2",
+   "n": 9,
+   "m": 4,
+   "c": 2,
+   "N": [
+    1,
+    9,
+    36,
+    84,
+    126,
+    126,
+    84,
+    36,
+    9,
+    1
+   ],
+   "K": 9,
+   "N_K": 1,
+   "zero_moduli": [
+    0.969171,
+    0.969171,
+    0.983447,
+    0.983447,
+    1.005779,
+    1.005779,
+    1.025882,
+    1.025882,
+    1.033942
+   ],
+   "cauchy_R": 127.0,
+   "theorem_A_error": 6.477818724714472e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": -0.16612181768519374,
+     "jensen_residual": 0.07011121333725927,
+     "O_R": 0.09601060434793447,
+     "zcs_bound": 5.491905728282991,
+     "classical_bound": 6.238324625039508,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.7464188967565164
+    },
+    {
+     "R": 2.0,
+     "I_R": 6.238324625039508,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.8380729197740733,
+     "classical_bound": 3.6491859729734797,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.8111130531994064
+    },
+    {
+     "R": 127.0,
+     "I_R": 43.59768377812732,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.002507200211901761,
+     "classical_bound": 0.07058859714923216,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.0680813969373304
+    },
+    {
+     "R": 508.0,
+     "I_R": 56.07433302820634,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.00015692291686519866,
+     "classical_bound": 0.017699120748368102,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.017542197831502904
+    }
+   ],
+   "all_B_residuals": [
+    0.07011121333725927,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n9_s2_c4",
+   "n": 9,
+   "m": 17,
+   "c": 4,
+   "N": [
+    1,
+    9,
+    36,
+    84,
+    117,
+    89,
+    27,
+    1
+   ],
+   "K": 7,
+   "N_K": 1,
+   "zero_moduli": [
+    0.34081,
+    0.466863,
+    0.466863,
+    0.583957,
+    0.583957,
+    1.686742,
+    23.404467
+   ],
+   "cauchy_R": 118.0,
+   "theorem_A_error": 2.5842044740187375e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 3.6757259270744242,
+     "jensen_residual": 7.35145185414885,
+     "O_R": 3.675725927074426,
+     "zcs_bound": 8.842938655383087,
+     "classical_bound": 5.8971538676367405,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 2.945784787746346
+    },
+    {
+     "R": 2.0,
+     "I_R": 7.3118100021410894,
+     "jensen_residual": 4.919559476442944,
+     "O_R": 2.4597797382214717,
+     "zcs_bound": 5.872537489795917,
+     "classical_bound": 4.058690398031742,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 1.813847091764175
+    },
+    {
+     "R": 118.0,
+     "I_R": 33.394792371259655,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.025534974901788132,
+     "classical_bound": 0.21129527318009167,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.18576029827830354
+    },
+    {
+     "R": 472.0,
+     "I_R": 43.09885289909889,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.0016335223971140067,
+     "classical_bound": 0.056005966835506626,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.05437244443839262
+    }
+   ],
+   "all_B_residuals": [
+    7.35145185414885,
+    4.919559476442944,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n10_s0_c3",
+   "n": 10,
+   "m": 15,
+   "c": 3,
+   "N": [
+    1,
+    10,
+    45,
+    120,
+    210,
+    246,
+    182,
+    71,
+    9
+   ],
+   "K": 8,
+   "N_K": 9,
+   "zero_moduli": [
+    0.430317,
+    0.430317,
+    0.573369,
+    0.573369,
+    0.634006,
+    0.634006,
+    1.0,
+    4.540724
+   ],
+   "cauchy_R": 28.333333333333332,
+   "theorem_A_error": 8.384486560941835e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 3.602559298617259,
+     "jensen_residual": 2.918421152171777,
+     "O_R": 1.5130864308907375,
+     "zcs_bound": 7.502634810988607,
+     "classical_bound": 6.795705775173514,
+     "log_NK": 2.1972245773362196,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 0.7069290358150937
+    },
+    {
+     "R": 2.0,
+     "I_R": 8.562341272146565,
+     "jensen_residual": 1.639878500661566,
+     "O_R": 0.8199392503307825,
+     "zcs_bound": 5.0307087506936625,
+     "classical_bound": 4.930221423800394,
+     "log_NK": 2.1972245773362196,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 0.10048732689326823
+    },
+    {
+     "R": 28.333333333333332,
+     "I_R": 28.94953631991387,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.2348525318310486,
+     "classical_bound": 2.4633205933306286,
+     "log_NK": 2.1972245773362196,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.22846806149958
+    },
+    {
+     "R": 113.33333333333333,
+     "I_R": 40.039891208873,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 2.1996425865794507,
+     "classical_bound": 2.2660051723259826,
+     "log_NK": 2.1972245773362196,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.06636258574653198
+    }
+   ],
+   "all_B_residuals": [
+    2.918421152171777,
+    1.639878500661566,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n10_s1_c3",
+   "n": 10,
+   "m": 13,
+   "c": 3,
+   "N": [
+    1,
+    10,
+    45,
+    120,
+    210,
+    251,
+    203,
+    103,
+    23,
+    1
+   ],
+   "K": 9,
+   "N_K": 1,
+   "zero_moduli": [
+    0.422285,
+    0.459944,
+    0.459944,
+    0.60176,
+    0.60176,
+    0.835479,
+    0.835479,
+    2.485765,
+    17.815817
+   ],
+   "cauchy_R": 252.0,
+   "theorem_A_error": 2.0553989606338245e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 3.79066715587744,
+     "jensen_residual": 7.581334311754882,
+     "O_R": 3.7906671558774425,
+     "zcs_bound": 9.829715765115608,
+     "classical_bound": 6.874198495453294,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 2.955517269662314
+    },
+    {
+     "R": 2.0,
+     "I_R": 8.642697419797058,
+     "jensen_residual": 4.808745589515102,
+     "O_R": 2.404372794757552,
+     "zcs_bound": 6.133179729969315,
+     "classical_bound": 4.478955709326425,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": 1.6542240206428902
+    },
+    {
+     "R": 252.0,
+     "I_R": 49.76486178760281,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.004149144279423922,
+     "classical_bound": 0.08883886220204573,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.08468971792262181
+    },
+    {
+     "R": 1008.0,
+     "I_R": 62.241511037681825,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 0.000260255641038043,
+     "classical_bound": 0.022660334602278454,
+     "log_NK": 0.0,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.02240007896124041
+    }
+   ],
+   "all_B_residuals": [
+    7.581334311754882,
+    4.808745589515102,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  },
+  {
+   "tag": "ER_n10_s2_c3",
+   "n": 10,
+   "m": 10,
+   "c": 3,
+   "N": [
+    1,
+    10,
+    45,
+    120,
+    210,
+    252,
+    210,
+    119,
+    42,
+    7
+   ],
+   "K": 9,
+   "N_K": 7,
+   "zero_moduli": [
+    0.512858,
+    0.512858,
+    0.639524,
+    0.639524,
+    0.999974,
+    0.999974,
+    1.000052,
+    1.152382,
+    1.152382
+   ],
+   "cauchy_R": 37.0,
+   "theorem_A_error": 1.6578712661968399e-15,
+   "rows": [
+    {
+     "R": 1.0,
+     "I_R": 2.024191006698707,
+     "jensen_residual": 0.36199623573166173,
+     "O_R": 0.2837153780882681,
+     "zcs_bound": 6.345614937135351,
+     "classical_bound": 6.923628628138427,
+     "log_NK": 1.9459101490553132,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.5780136910030764
+    },
+    {
+     "R": 2.0,
+     "I_R": 8.18423477409482,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 3.8829742113407297,
+     "classical_bound": 4.687487947992611,
+     "log_NK": 1.9459101490553132,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.8045137366518809
+    },
+    {
+     "R": 37.0,
+     "I_R": 34.44417136285333,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.9589638183217701,
+     "classical_bound": 2.107341601087164,
+     "log_NK": 1.9459101490553132,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.14837778276539382
+    },
+    {
+     "R": 148.0,
+     "I_R": 46.920820612932346,
+     "jensen_residual": 0.0,
+     "O_R": 0.0,
+     "zcs_bound": 1.9467315429307277,
+     "classical_bound": 1.9864050348086408,
+     "log_NK": 1.9459101490553132,
+     "zcs_holds": true,
+     "classical_holds": true,
+     "zcs_minus_classical": -0.039673491877913136
+    }
+   ],
+   "all_B_residuals": [
+    0.36199623573166173,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all_zcs_hold": true,
+   "all_classical_hold": true
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "meta": {
+  "claim": "test LS = det(I - Wmat) with Wmat the BP-gauge non-backtracking state-propagation operator",
+  "no_cavity_inputs": true,
+  "scope": "fixed finite graphs only; no (U)/P1a claim"
+ },
+ "graphs": {
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "rows": [
+    {
+     "lambda": 1,
+     "LS": "0.9887801199728582675076303",
+     "det_I_minus_W": "1.066474305089461077434453",
+     "ratio_LS_over_det": "0.9271485634995346259890961",
+     "abs_diff": "0.0776941851166",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.419350905,
+     "one_over_V_logLS": "-0.00282082442156644"
+    },
+    {
+     "lambda": 2,
+     "LS": "1.052554710742330962856775",
+     "det_I_minus_W": "1.038128037165487711976684",
+     "ratio_LS_over_det": "1.013896815287094975852644",
+     "abs_diff": "0.0144266735768",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.416149036,
+     "one_over_V_logLS": "0.0128050667315812"
+    },
+    {
+     "lambda": 5,
+     "LS": "1.191999400854761131028586",
+     "det_I_minus_W": "1.011116627491860128868392",
+     "ratio_LS_over_det": "1.17889407457534583652512",
+     "abs_diff": "0.180882773363",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.379008545,
+     "one_over_V_logLS": "0.0439080165011021"
+    },
+    {
+     "lambda": 20,
+     "LS": "1.452150454748255458096868",
+     "det_I_minus_W": "0.9993420758221381335781595",
+     "ratio_LS_over_det": "1.453106488640139765591227",
+     "abs_diff": "0.452808378926",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.299488121,
+     "one_over_V_logLS": "0.0932613825017893"
+    }
+   ]
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "rows": [
+    {
+     "lambda": 1,
+     "LS": "1.004714117866305329150987",
+     "det_I_minus_W": "0.9892687752311580309012941",
+     "ratio_LS_over_det": "1.015612888046060337639064",
+     "abs_diff": "0.0154453426351",
+     "dim_Wmat": 54,
+     "rho_Wmat": 0.349317633,
+     "one_over_V_logLS": "0.000940608242028813"
+    },
+    {
+     "lambda": 2,
+     "LS": "1.00061834622769775929065",
+     "det_I_minus_W": "0.983312693468603257133171",
+     "ratio_LS_over_det": "1.017599338312260955326614",
+     "abs_diff": "0.0173056527591",
+     "dim_Wmat": 54,
+     "rho_Wmat": 0.348448035,
+     "one_over_V_logLS": "0.000123631026088245"
+    },
+    {
+     "lambda": 5,
+     "LS": "0.9625752020895100062632109",
+     "det_I_minus_W": "0.9816089303397785505125402",
+     "ratio_LS_over_det": "0.9806096627058189827698866",
+     "abs_diff": "0.0190337282503",
+     "dim_Wmat": 54,
+     "rho_Wmat": 0.308467974,
+     "one_over_V_logLS": "-0.00762861676625947"
+    },
+    {
+     "lambda": 20,
+     "LS": "0.7936993522773074243635118",
+     "det_I_minus_W": "0.9855261797892045454431115",
+     "ratio_LS_over_det": "0.8053559292022793281247907",
+     "abs_diff": "0.191826827512",
+     "dim_Wmat": 54,
+     "rho_Wmat": 0.308240635,
+     "one_over_V_logLS": "-0.0462101077931272"
+    }
+   ]
+  },
+  "C6": {
+   "n": 6,
+   "m": 6,
+   "rows": [
+    {
+     "lambda": 1,
+     "LS": "1.00100319808055934323958",
+     "det_I_minus_W": "0.9979951183219748698675278",
+     "ratio_LS_over_det": "1.003014122717997105074176",
+     "abs_diff": "0.00300807975858",
+     "dim_Wmat": 48,
+     "rho_Wmat": 0.282126963,
+     "one_over_V_logLS": "0.000167115868942261"
+    },
+    {
+     "lambda": 2,
+     "LS": "1.000555413245306494907237",
+     "det_I_minus_W": "0.998890074503261841960997",
+     "ratio_LS_over_det": "1.00166718919784322557963",
+     "abs_diff": "0.00166533874204",
+     "dim_Wmat": 48,
+     "rho_Wmat": 0.28575395,
+     "one_over_V_logLS": "9.25431767430323e-5"
+    },
+    {
+     "lambda": 5,
+     "LS": "1.00014783431154516561955",
+     "det_I_minus_W": "0.9997044623456206617123528",
+     "ratio_LS_over_det": "1.000443503037771997154306",
+     "abs_diff": "0.000443371965925",
+     "dim_Wmat": 48,
+     "rho_Wmat": 0.248166296,
+     "one_over_V_logLS": "2.46372308550306e-5"
+    },
+    {
+     "lambda": 20,
+     "LS": "1.060099073541770302801873",
+     "det_I_minus_W": "0.883413752282209980222399",
+     "ratio_LS_over_det": "1.200002910078218371771372",
+     "abs_diff": "0.17668532126",
+     "dim_Wmat": 48,
+     "rho_Wmat": 0.625861094,
+     "one_over_V_logLS": "0.00972706156029698"
+    }
+   ]
+  },
+  "tree_P4": {
+   "n": 4,
+   "m": 3,
+   "rows": [
+    {
+     "lambda": 1,
+     "LS": "1.0",
+     "det_I_minus_W": "1.0",
+     "ratio_LS_over_det": "1.0",
+     "abs_diff": "2.3336307292e-61",
+     "dim_Wmat": 22,
+     "rho_Wmat": 0.0,
+     "one_over_V_logLS": "-5.83407682299482e-62"
+    },
+    {
+     "lambda": 2,
+     "LS": "1.0",
+     "det_I_minus_W": "1.0",
+     "ratio_LS_over_det": "1.0",
+     "abs_diff": "1.55575381947e-61",
+     "dim_Wmat": 22,
+     "rho_Wmat": 0.0,
+     "one_over_V_logLS": "3.88938454866321e-62"
+    },
+    {
+     "lambda": 5,
+     "LS": "1.0",
+     "det_I_minus_W": "1.0",
+     "ratio_LS_over_det": "1.0",
+     "abs_diff": "7.77876909733e-61",
+     "dim_Wmat": 22,
+     "rho_Wmat": 0.0,
+     "one_over_V_logLS": "1.94469227433161e-61"
+    },
+    {
+     "lambda": 20,
+     "LS": "1.0",
+     "det_I_minus_W": "1.0",
+     "ratio_LS_over_det": "1.0",
+     "abs_diff": "7.77876909733e-62",
+     "dim_Wmat": 22,
+     "rho_Wmat": 0.0,
+     "one_over_V_logLS": "-1.94469227433161e-62"
+    }
+   ]
+  },
+  "G1_K3joinK1": {
+   "n": 4,
+   "m": 6,
+   "rows": [
+    {
+     "lambda": 1,
+     "LS": "0.9887801199728582675076303",
+     "det_I_minus_W": "1.066474305089461077434453",
+     "ratio_LS_over_det": "0.9271485634995346259890961",
+     "abs_diff": "0.0776941851166",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.419350905,
+     "one_over_V_logLS": "-0.00282082442156644"
+    },
+    {
+     "lambda": 2,
+     "LS": "1.052554710742330962856775",
+     "det_I_minus_W": "1.038128037165487711976684",
+     "ratio_LS_over_det": "1.013896815287094975852644",
+     "abs_diff": "0.0144266735768",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.416149036,
+     "one_over_V_logLS": "0.0128050667315812"
+    },
+    {
+     "lambda": 5,
+     "LS": "1.191999400854761131028586",
+     "det_I_minus_W": "1.011116627491860128868392",
+     "ratio_LS_over_det": "1.17889407457534583652512",
+     "abs_diff": "0.180882773363",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.379008545,
+     "one_over_V_logLS": "0.0439080165011021"
+    },
+    {
+     "lambda": 20,
+     "LS": "1.452150454748255458096868",
+     "det_I_minus_W": "0.9993420758221381335781595",
+     "ratio_LS_over_det": "1.453106488640139765591227",
+     "abs_diff": "0.452808378926",
+     "dim_Wmat": 60,
+     "rho_Wmat": 0.299488121,
+     "one_over_V_logLS": "0.0932613825017893"
+    }
+   ]
+  }
+ },
+ "controls": {
+  "accept_correct_LS_equals_Ztilde_over_ZB": true,
+  "reject_kappa_instead_of_eps": true,
+  "absdiff_kappa_instead_of_eps": "1.0111166",
+  "reject_C_edge_instead_of_eps": true,
+  "absdiff_C_edge_instead_of_eps": "1.5655634",
+  "reject_no_beta_weight": true,
+  "absdiff_no_beta_weight": "14.095625",
+  "reject_drop_nonbacktracking": true,
+  "absdiff_drop_nonbacktracking": "1.0110877"
+ },
+ "summary": {
+  "identity_LS_equals_det_I_minus_W": false,
+  "max_abs_diff": "0.45280838",
+  "graphs_tested": 5,
+  "lambda_points": 4,
+  "controls_rejected": 4,
+  "controls_total": 4,
+  "verdict": "NO-GO at this operator: det(I-W) != LS; the residual localizes the missing构件"
+ }
+}

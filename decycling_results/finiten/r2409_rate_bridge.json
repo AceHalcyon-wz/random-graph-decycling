@@ -1,0 +1,826 @@
+{
+ "window_convergence": [
+  {
+   "lambda": 20.0,
+   "pred_linear": 0.3479009533728803,
+   "vals": {
+    "200": {
+     "jc": 124,
+     "width_fraction": 0.245,
+     "err_linear": 0.1029009533728803,
+     "err_exact_KL": 0.0010199676202132801
+    },
+    "1000": {
+     "jc": 641,
+     "width_fraction": 0.224,
+     "err_linear": 0.12390095337288029,
+     "err_exact_KL": 0.00021530194260435676
+    },
+    "5000": {
+     "jc": 3235,
+     "width_fraction": 0.2182,
+     "err_linear": 0.1297009533728803,
+     "err_exact_KL": 3.92285878625942e-05
+    },
+    "20000": {
+     "jc": 12966,
+     "width_fraction": 0.2169,
+     "err_linear": 0.13100095337288029,
+     "err_exact_KL": 1.4558778686640794e-05
+    }
+   }
+  },
+  {
+   "lambda": 100.0,
+   "pred_linear": 0.14399476699717673,
+   "vals": {
+    "200": {
+     "jc": 144,
+     "width_fraction": 0.145,
+     "err_linear": 0.0010052330028232637,
+     "err_exact_KL": 0.002066088129388882
+    },
+    "1000": {
+     "jc": 735,
+     "width_fraction": 0.13,
+     "err_linear": 0.013994766997176722,
+     "err_exact_KL": 0.0007970871949203318
+    },
+    "5000": {
+     "jc": 3698,
+     "width_fraction": 0.1256,
+     "err_linear": 0.018394766997176737,
+     "err_exact_KL": 0.00018082759814369576
+    },
+    "20000": {
+     "jc": 14812,
+     "width_fraction": 0.1246,
+     "err_linear": 0.019394766997176724,
+     "err_exact_KL": 3.635599684011226e-05
+    }
+   }
+  },
+  {
+   "lambda": 429338.10025710246,
+   "pred_linear": 0.03558770051709199,
+   "vals": {
+    "200": {
+     "jc": 164,
+     "width_fraction": 0.045,
+     "err_linear": 0.009412299482908011,
+     "err_exact_KL": 0.0039449653741490814
+    },
+    "1000": {
+     "jc": 828,
+     "width_fraction": 0.037,
+     "err_linear": 0.001412299482908011,
+     "err_exact_KL": 0.0002950665234677449
+    },
+    "5000": {
+     "jc": 4148,
+     "width_fraction": 0.0356,
+     "err_linear": 1.2299482908012527e-05,
+     "err_exact_KL": 8.097427665657714e-05
+    },
+    "20000": {
+     "jc": 16598,
+     "width_fraction": 0.0353,
+     "err_linear": 0.00028770051709198913,
+     "err_exact_KL": 4.8333441705183944e-05
+    }
+   }
+  }
+ ],
+ "physical_point_width_heuristic": [
+  {
+   "c": 3,
+   "kappa_q": 0.865201,
+   "beta_star": 44.0,
+   "lambda_star": 6.418452659144355,
+   "window_fraction": 0.00938303078685996,
+   "status": "HEURISTIC, cavity inputs, not in proof chain"
+  },
+  {
+   "c": 4,
+   "kappa_q": 0.78711,
+   "beta_star": 23.14,
+   "lambda_star": 3.697261496547512,
+   "window_fraction": 0.023715232274387918,
+   "status": "HEURISTIC, cavity inputs, not in proof chain"
+  },
+  {
+   "c": 6,
+   "kappa_q": 0.6654800000000001,
+   "beta_star": 15.97,
+   "lambda_star": 1.9893578859261036,
+   "window_fraction": 0.04170433794770896,
+   "status": "HEURISTIC, cavity inputs, not in proof chain"
+  },
+  {
+   "c": 8,
+   "kappa_q": 0.58118,
+   "beta_star": 16.53,
+   "lambda_star": 1.3876605701733444,
+   "window_fraction": 0.04196347937341648,
+   "status": "HEURISTIC, cavity inputs, not in proof chain"
+  },
+  {
+   "c": 10,
+   "kappa_q": 0.5163,
+   "beta_star": 12.97,
+   "lambda_star": 1.067397146991937,
+   "window_fraction": 0.05367126548661522,
+   "status": "HEURISTIC, cavity inputs, not in proof chain"
+  }
+ ],
+ "cospectral_rate_separation": {
+  "charpoly_same": true,
+  "charpoly": "r**6 - 14*r**5 + 73*r**4 - 176*r**3 + 192*r**2 - 72*r",
+  "vertex_minF_G1": 0.27983922435608044,
+  "vertex_minF_G2": 0.24945229822375467,
+  "vertex_minF_difference": 0.03038692613232577,
+  "vertex_argmin_G1": 5,
+  "vertex_argmin_G2": 5,
+  "edge_minF_G1": 0.5377272424904446,
+  "edge_minF_G2": 0.5377272424904446,
+  "edge_minF_difference": 0.0,
+  "edge_argmin_G1": 5,
+  "edge_argmin_G2": 5,
+  "edge_top_atom_common": true,
+  "N_G1": [
+   1,
+   6,
+   15,
+   20,
+   15,
+   5,
+   0
+  ],
+  "N_G2": [
+   1,
+   6,
+   15,
+   20,
+   15,
+   6,
+   0
+  ],
+  "eta_G1": [
+   "0",
+   "0",
+   "0",
+   "3/35",
+   "12/35",
+   "4/7"
+  ],
+  "eta_G2": [
+   "0",
+   "0",
+   "1/35",
+   "4/35",
+   "2/7",
+   "4/7"
+  ],
+  "verdict": "Legendre minF carries graph structure invisible to the Laplacian spectrum; the variational FUNCTIONAL is shared across gradings, the rate FUNCTIONS are not"
+ },
+ "counterexample_family": [
+  {
+   "n": 6,
+   "m": 8,
+   "W": 4,
+   "K": 5,
+   "family_size": 105,
+   "U_spread": 0.09318398470930966,
+   "low": {
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    "W": 4,
+    "K": 5,
+    "U": 0.3763618212178182
+   },
+   "high": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "W": 4,
+    "K": 5,
+    "U": 0.46954580592712786
+   }
+  },
+  {
+   "n": 6,
+   "m": 9,
+   "W": 4,
+   "K": 5,
+   "family_size": 2310,
+   "U_spread": 0.08084140810709017,
+   "low": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "W": 4,
+    "K": 5,
+    "U": 0.3887043978200377
+   },
+   "high": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "W": 4,
+    "K": 5,
+    "U": 0.46954580592712786
+   }
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "W": 3,
+   "K": 5,
+   "family_size": 1560,
+   "U_spread": 0.06003718602364394,
+   "low": {
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "W": 3,
+    "K": 5,
+    "U": 0.3254948244627928
+   },
+   "high": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "W": 3,
+    "K": 5,
+    "U": 0.38553201048643676
+   }
+  },
+  {
+   "n": 6,
+   "m": 7,
+   "W": 1,
+   "K": 5,
+   "family_size": 6015,
+   "U_spread": 0.0597761057045845,
+   "low": {
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "W": 1,
+    "K": 5,
+    "U": 0.2285448983314882
+   },
+   "high": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "W": 1,
+    "K": 5,
+    "U": 0.2883210040360727
+   }
+  },
+  {
+   "n": 6,
+   "m": 9,
+   "W": 3,
+   "K": 5,
+   "family_size": 2550,
+   "U_spread": 0.05332831548184391,
+   "low": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "W": 3,
+    "K": 5,
+    "U": 0.33220369500459285
+   },
+   "high": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "W": 3,
+    "K": 5,
+    "U": 0.38553201048643676
+   }
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "W": 2,
+   "K": 5,
+   "family_size": 3330,
+   "U_spread": 0.04336077978694042,
+   "low": {
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "W": 2,
+    "K": 5,
+    "U": 0.28657648623894094
+   },
+   "high": {
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "W": 2,
+    "K": 5,
+    "U": 0.32993726602588136
+   }
+  }
+ ],
+ "kk_no_go": {
+  "max_gap": 0.34847584440938967,
+  "witness": {
+   "instance": "ER_n12_c4_s1",
+   "n": 12,
+   "k0": 5,
+   "K": 10,
+   "N_K_true": 1,
+   "N_K_KK": 65.47773314846887,
+   "ratio": 65.47773314846887,
+   "rate_gap": 0.34847584440938967,
+   "x_last": 11.995046975015999
+  },
+  "count": 26,
+  "verdict": "KK upper-shadow propagation from a mid layer loses Theta(1) exponential rate; mid-layer input + KK cannot deliver (L)"
+ },
+ "density_relaxation": {
+  "rows": [
+   {
+    "n": 200,
+    "K": 173,
+    "lambda": 20.0,
+    "admissible": true,
+    "lower_constraint": true,
+    "nonincreasing": true,
+    "mu0_is_one": true,
+    "L_n_witness": 0.0018104802675943255,
+    "L_n_Kleitman": 0.0018104802675943255,
+    "H_kappa": 0.3957821603968735,
+    "gap_to_H": 0.39397168012927913
+   },
+   {
+    "n": 2000,
+    "K": 1730,
+    "lambda": 20.0,
+    "admissible": true,
+    "lower_constraint": true,
+    "nonincreasing": true,
+    "mu0_is_one": true,
+    "L_n_witness": 0.00019177180339868016,
+    "L_n_Kleitman": 0.00019177180339868016,
+    "H_kappa": 0.3957821603968735,
+    "gap_to_H": 0.3955903885934748
+   },
+   {
+    "n": 200,
+    "K": 173,
+    "lambda": 100.0,
+    "admissible": true,
+    "lower_constraint": true,
+    "nonincreasing": true,
+    "mu0_is_one": true,
+    "L_n_witness": 0.0003180242547372458,
+    "L_n_Kleitman": 0.0003180242547372458,
+    "H_kappa": 0.3957821603968735,
+    "gap_to_H": 0.3954641361421362
+   },
+   {
+    "n": 2000,
+    "K": 1730,
+    "lambda": 100.0,
+    "admissible": true,
+    "lower_constraint": true,
+    "nonincreasing": true,
+    "mu0_is_one": true,
+    "L_n_witness": 3.297330150891753e-05,
+    "L_n_Kleitman": 3.297330150891753e-05,
+    "H_kappa": 0.3957821603968735,
+    "gap_to_H": 0.39574918709536455
+   },
+   {
+    "n": 2000,
+    "K": 1730,
+    "lambda": 429338.10025710246,
+    "admissible": true,
+    "lower_constraint": true,
+    "nonincreasing": true,
+    "mu0_is_one": true,
+    "L_n_witness": 7.4344798122183416e-09,
+    "L_n_Kleitman": 7.4344798122183416e-09,
+    "H_kappa": 0.3957821603968735,
+    "gap_to_H": 0.39578215296239366
+   },
+   {
+    "n": 20000,
+    "K": 17300,
+    "lambda": 429338.10025710246,
+    "admissible": true,
+    "lower_constraint": true,
+    "nonincreasing": true,
+    "mu0_is_one": true,
+    "L_n_witness": 7.459253538399935e-10,
+    "L_n_Kleitman": 7.459253538399935e-10,
+    "H_kappa": 0.3957821603968735,
+    "gap_to_H": 0.3957821596509481
+   }
+  ],
+  "verdict": "pure normalized-density relaxation cannot produce a positive rate lower bound on L_n in the upper phase",
+  "note": "witness is admissible for the RELAXATION (all necessary constraints), not claimed realizable by a graph; it bounds what any constraint-only method can prove"
+ },
+ "summary": {
+  "window_rows": 3,
+  "window_max_err_linear_n20000": 0.13100095337288029,
+  "window_max_err_exactKL_n20000": 4.8333441705183944e-05,
+  "cospectral_charpoly_same": true,
+  "cospectral_vertex_minF_difference": 0.03038692613232577,
+  "cospectral_edge_minF_difference": 0.0,
+  "counterexample_families": 6,
+  "counterexample_max_U_spread": 0.09318398470930966,
+  "kk_max_gap": 0.34847584440938967,
+  "density_relaxation_all_admissible": true,
+  "density_relaxation_max_Lw": 0.0018104802675943255,
+  "density_relaxation_min_gap_to_H": 0.39397168012927913
+ }
+}

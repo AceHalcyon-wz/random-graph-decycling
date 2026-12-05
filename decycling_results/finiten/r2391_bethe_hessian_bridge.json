@@ -1,0 +1,634 @@
+{
+ "meta": {
+  "claim": "M_G(u) = u^2 H(1/u,G) exactly; det M_G = u^{2n} det H(1/u,G) = degree-weighted all-minors forest sum",
+  "engines": [
+   "sympy exact matrix equality",
+   "sympy cancel determinant",
+   "2^m forest enumeration (arc A engine)",
+   "exact rational points"
+  ],
+  "no_cavity_inputs": true
+ },
+ "graphs": [
+  {
+   "name": "C4",
+   "n": 4,
+   "m": 4,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 1.0,
+   "r_star_from_u": 1.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "C5",
+   "n": 5,
+   "m": 5,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 1.0,
+   "r_star_from_u": 1.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "C6",
+   "n": 6,
+   "m": 6,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 1.0,
+   "r_star_from_u": 1.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "C7",
+   "n": 7,
+   "m": 7,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 1.0,
+   "r_star_from_u": 1.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "C8",
+   "n": 8,
+   "m": 8,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 1.0,
+   "r_star_from_u": 1.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "K4",
+   "n": 4,
+   "m": 6,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 0.5,
+   "r_star_from_u": 2.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "K33",
+   "n": 6,
+   "m": 9,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 0.5,
+   "r_star_from_u": 2.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "diamond",
+   "n": 4,
+   "m": 5,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 0.657298106,
+   "r_star_from_u": 1.521379707,
+   "detH_at_r_star_abs": 1.1715430044807743e-08
+  },
+  {
+   "name": "paw",
+   "n": 4,
+   "m": 4,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 1.0,
+   "r_star_from_u": 1.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "path5",
+   "n": 5,
+   "m": 4,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": null,
+   "r_star_from_u": null
+  },
+  {
+   "name": "star5",
+   "n": 5,
+   "m": 4,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": null,
+   "r_star_from_u": null
+  },
+  {
+   "name": "K4_plus_leaf",
+   "n": 5,
+   "m": 7,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 0.5,
+   "r_star_from_u": 2.0,
+   "detH_at_r_star_abs": 0.0
+  },
+  {
+   "name": "tree_branch",
+   "n": 6,
+   "m": 5,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": null,
+   "r_star_from_u": null
+  },
+  {
+   "name": "nonreg6",
+   "n": 6,
+   "m": 8,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 0.581637283,
+   "r_star_from_u": 1.719284561,
+   "detH_at_r_star_abs": 2.2057345363615375e-07
+  },
+  {
+   "name": "nonreg7",
+   "n": 7,
+   "m": 10,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 0.531162295,
+   "r_star_from_u": 1.882663753,
+   "detH_at_r_star_abs": 7.082296662045815e-06
+  },
+  {
+   "name": "C10",
+   "n": 10,
+   "m": 10,
+   "matrix_identity_residual_zero": true,
+   "determinant_identity_residual": "0",
+   "forest_sum_residual": "0",
+   "controls_rejected": 6,
+   "controls_detail": {
+    "H_no_minus_I": 1,
+    "H_plus_A": 1,
+    "H_wrong_r2": 1,
+    "H_scalar_u": 1,
+    "prefactor_u": 1,
+    "y_const1": 1
+   },
+   "rational_points": [
+    {
+     "u": "1/5",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    },
+    {
+     "u": "3/7",
+     "ok": true
+    }
+   ],
+   "u_star": 1.0,
+   "r_star_from_u": 1.0,
+   "detH_at_r_star_abs": 0.0
+  }
+ ],
+ "controls": {
+  "correct_identities_accepted": 16,
+  "wrong_variants_rejected_total": 96,
+  "wrong_variants_total": 96
+ },
+ "summary": {
+  "graphs_total": 16,
+  "matrix_identity_all_zero": true,
+  "determinant_identity_all_zero": true,
+  "forest_sum_all_zero": true,
+  "rational_points_all_ok": true,
+  "correct_identities_accepted": 16,
+  "wrong_variants_rejected_total": 96,
+  "wrong_variants_total": 96
+ }
+}

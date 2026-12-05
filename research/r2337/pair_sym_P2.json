@@ -1,0 +1,26 @@
+{
+ "e0": {
+  "off": {
+   "pairs": 1,
+   "neg": 0,
+   "min": 0
+  },
+  "diag": {
+   "pairs": 2,
+   "neg": 0,
+   "min": 0
+  }
+ },
+ "e1": {
+  "off": {
+   "pairs": 1,
+   "neg": 0,
+   "min": 0
+  },
+  "diag": {
+   "pairs": 2,
+   "neg": 0,
+   "min": 0
+  }
+ }
+}

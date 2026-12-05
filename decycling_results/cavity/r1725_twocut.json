@@ -1,0 +1,60 @@
+{
+ "T1": [
+  13,
+  40
+ ],
+ "T2": [
+  33,
+  59
+ ],
+ "C_structured": {
+  "K4": {
+   "nonzero": 36,
+   "coefneg": 0,
+   "valneg": 0,
+   "worst": null
+  },
+  "K33": {
+   "nonzero": 48,
+   "coefneg": 0,
+   "valneg": 0,
+   "worst": null
+  },
+  "Q3": {
+   "nonzero": 48,
+   "coefneg": 0,
+   "valneg": 0,
+   "worst": null
+  },
+  "W4": {
+   "nonzero": 48,
+   "coefneg": 0,
+   "valneg": 0,
+   "worst": null
+  },
+  "C6": {
+   "nonzero": 48,
+   "coefneg": 0,
+   "valneg": 0,
+   "worst": null
+  },
+  "Petersen": {
+   "nonzero": 48,
+   "coefneg": 0,
+   "valneg": 0,
+   "worst": null
+  }
+ },
+ "C_random": {
+  "pos": 975,
+  "neg": 0,
+  "zer": 294,
+  "ex": []
+ },
+ "K4tree": {
+  "n": 10,
+  "m": 21,
+  "bad": 0,
+  "npairs": 30
+ }
+}

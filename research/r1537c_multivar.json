@@ -1,0 +1,58 @@
+[
+ {
+  "name": "K5",
+  "n": 5,
+  "m": 10,
+  "monomials": 138,
+  "neg": 4
+ },
+ {
+  "name": "K_4+pt",
+  "n": 6,
+  "m": 11,
+  "monomials": 414,
+  "neg": 12
+ },
+ {
+  "name": "rand0",
+  "n": 6,
+  "m": 10,
+  "monomials": 717,
+  "neg": 26
+ },
+ {
+  "name": "rand1",
+  "n": 6,
+  "m": 7,
+  "monomials": 114,
+  "neg": 9
+ },
+ {
+  "name": "rand2",
+  "n": 7,
+  "m": 7,
+  "monomials": 0,
+  "neg": 0
+ },
+ {
+  "name": "rand3",
+  "n": 6,
+  "m": 10,
+  "monomials": 269,
+  "neg": 15
+ },
+ {
+  "name": "rand4",
+  "n": 6,
+  "m": 10,
+  "monomials": 1263,
+  "neg": 44
+ },
+ {
+  "name": "rand5",
+  "n": 7,
+  "m": 9,
+  "monomials": 1161,
+  "neg": 0
+ }
+]

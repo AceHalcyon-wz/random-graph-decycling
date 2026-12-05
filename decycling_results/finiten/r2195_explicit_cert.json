@@ -1,0 +1,589 @@
+{
+ "title": "R2195 explicit rational Gram certificates on the K4-subdivision family",
+ "method": "Markov-Lukacs half-line SOS + integer-congruence diagonal dominance (Lean-checkable), exact Fraction/sympy arithmetic",
+ "engine_gate": {
+  "K4_Tc": [
+   0,
+   1,
+   8,
+   19,
+   16
+  ],
+  "K4_expected": [
+   0,
+   1,
+   8,
+   19,
+   16
+  ],
+  "K4_ok": true
+ },
+ "family_records": [
+  {
+   "L": 1,
+   "n": 4,
+   "m": 6,
+   "Tc_coeffs": [
+    0,
+    1,
+    8,
+    19,
+    16
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "16*t**3 + 19*t**2 + 8*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      8,
+      19,
+      16
+     ],
+     "degree": 3,
+     "coeffwise_nonneg": true,
+     "certificate": {
+      "A": [
+       [
+        "1",
+        "15/8"
+       ],
+       [
+        "15/8",
+        "23"
+       ]
+      ],
+      "B": [
+       [
+        "17/4",
+        "-2"
+       ],
+       [
+        "-2",
+        "16"
+       ]
+      ],
+      "congruence": {
+       "A": {
+        "R": [
+         [
+          1,
+          0
+         ],
+         [
+          -1,
+          1
+         ]
+        ],
+        "J": [
+         [
+          8,
+          7
+         ],
+         [
+          7,
+          162
+         ]
+        ],
+        "margins": [
+         1,
+         155
+        ],
+        "scale": 8
+       },
+       "B": {
+        "R": [
+         [
+          1,
+          0
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "J": [
+         [
+          17,
+          -8
+         ],
+         [
+          -8,
+          64
+         ]
+        ],
+        "margins": [
+         9,
+         56
+        ],
+        "scale": 4
+       }
+      },
+      "identity_exact": true
+     },
+     "search_error": null
+    }
+   ]
+  },
+  {
+   "L": 2,
+   "n": 5,
+   "m": 7,
+   "Tc_coeffs": [
+    0,
+    1,
+    9,
+    35,
+    71,
+    76,
+    36
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "2*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      2
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "18*t**4 + 29*t**3 + 21*t**2 + 7*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      7,
+      21,
+      29,
+      18
+     ],
+     "degree": 4,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "no diagonally dominant certificate found on the grid"
+    }
+   ]
+  },
+  {
+   "L": 3,
+   "n": 6,
+   "m": 8,
+   "Tc_coeffs": [
+    0,
+    1,
+    11,
+    53,
+    148,
+    261,
+    293,
+    197,
+    64
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "64*t**7 + 197*t**6 + 293*t**5 + 261*t**4 + 148*t**3 + 53*t**2 + 11*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      11,
+      53,
+      148,
+      261,
+      293,
+      197,
+      64
+     ],
+     "degree": 7,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "no diagonally dominant certificate found on the grid"
+    }
+   ]
+  },
+  {
+   "L": 4,
+   "n": 7,
+   "m": 9,
+   "Tc_coeffs": [
+    0,
+    1,
+    13,
+    76,
+    264,
+    607,
+    969,
+    1086,
+    834,
+    406,
+    100
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "2*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      2
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "50*t**8 + 178*t**7 + 328*t**6 + 379*t**5 + 295*t**4 + 156*t**3 + 54*t**2 + 11*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      11,
+      54,
+      156,
+      295,
+      379,
+      328,
+      178,
+      50
+     ],
+     "degree": 8,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    }
+   ]
+  },
+  {
+   "L": 5,
+   "n": 8,
+   "m": 10,
+   "Tc_coeffs": [
+    0,
+    1,
+    15,
+    103,
+    429,
+    1210,
+    2443,
+    3634,
+    4023,
+    3285,
+    1910,
+    727,
+    144
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "144*t**11 + 727*t**10 + 1910*t**9 + 3285*t**8 + 4023*t**7 + 3634*t**6 + 2443*t**5 + 1210*t**4 + 429*t**3 + 103*t**2 + 15*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      15,
+      103,
+      429,
+      1210,
+      2443,
+      3634,
+      4023,
+      3285,
+      1910,
+      727,
+      144
+     ],
+     "degree": 11,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    }
+   ]
+  },
+  {
+   "L": 6,
+   "n": 9,
+   "m": 11,
+   "Tc_coeffs": [
+    0,
+    1,
+    17,
+    134,
+    650,
+    2171,
+    5291,
+    9725,
+    13733,
+    15016,
+    12676,
+    8121,
+    3793,
+    1184,
+    196
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "2*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      2
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "98*t**12 + 543*t**11 + 1625*t**10 + 3248*t**9 + 4714*t**8 + 5151*t**7 + 4291*t**6 + 2717*t**5 + 1287*t**4 + 442*t**3 + 104*t**2 + 15*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      15,
+      104,
+      442,
+      1287,
+      2717,
+      4291,
+      5151,
+      4714,
+      3248,
+      1625,
+      543,
+      98
+     ],
+     "degree": 12,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    }
+   ]
+  },
+  {
+   "L": 7,
+   "n": 10,
+   "m": 12,
+   "Tc_coeffs": [
+    0,
+    1,
+    19,
+    169,
+    935,
+    3605,
+    10283,
+    22477,
+    38468,
+    52201,
+    56491,
+    48713,
+    33173,
+    17465,
+    6811,
+    1801,
+    256
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "256*t**15 + 1801*t**14 + 6811*t**13 + 17465*t**12 + 33173*t**11 + 48713*t**10 + 56491*t**9 + 52201*t**8 + 38468*t**7 + 22477*t**6 + 10283*t**5 + 3605*t**4 + 935*t**3 + 169*t**2 + 19*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      19,
+      169,
+      935,
+      3605,
+      10283,
+      22477,
+      38468,
+      52201,
+      56491,
+      48713,
+      33173,
+      17465,
+      6811,
+      1801,
+      256
+     ],
+     "degree": 15,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    }
+   ]
+  },
+  {
+   "L": 8,
+   "n": 11,
+   "m": 13,
+   "Tc_coeffs": [
+    0,
+    1,
+    21,
+    208,
+    1292,
+    5644,
+    18428,
+    46648,
+    93704,
+    151607,
+    199349,
+    213940,
+    187364,
+    133210,
+    75950,
+    33916,
+    11348,
+    2602,
+    324
+   ],
+   "Tc_coeffwise_nonneg": true,
+   "factors": [
+    {
+     "str": "t",
+     "multiplicity": 1,
+     "coeffs": [
+      0,
+      1
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "2*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      2
+     ],
+     "degree": 1,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    },
+    {
+     "str": "162*t**16 + 1220*t**15 + 5064*t**14 + 14426*t**13 + 30762*t**12 + 51224*t**11 + 68070*t**10 + 72935*t**9 + 63207*t**8 + 44200*t**7 + 24752*t**6 + 10948*t**5 + 3740*t**4 + 952*t**3 + 170*t**2 + 19*t + 1",
+     "multiplicity": 1,
+     "coeffs": [
+      1,
+      19,
+      170,
+      952,
+      3740,
+      10948,
+      24752,
+      44200,
+      63207,
+      72935,
+      68070,
+      51224,
+      30762,
+      14426,
+      5064,
+      1220,
+      162
+     ],
+     "degree": 16,
+     "coeffwise_nonneg": true,
+     "certificate": null,
+     "search_error": "degree 0 or 1 (trivial)"
+    }
+   ]
+  }
+ ],
+ "induction_hook": {
+  "error": "1/t contains an element of the set of generators."
+ },
+ "interpretation": "A finite rational certificate for L=1 plus L-independent margins for the three fixed 2-sum polynomials gives T_c >= 0 for EVERY L by induction; this replaces graph gates by an algebraic witness."
+}

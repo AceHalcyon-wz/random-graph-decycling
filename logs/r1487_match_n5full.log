@@ -1,3 +1,0 @@
-D:\Users\15272\Desktop\AI4MATH\research\r1487_sj_injection.py:14: SyntaxWarning: invalid escape sequence '\ '
-  取 R ⊆ G \ F（保证边重数向量 ν 精确保持 ⟹ 保权），令 F* = F ∪ R，G* = G \ R。
-{"n": 5, "graphs": 1024, "instances": 48720, "SJ_pairs": 9513600, "matched": 9513600, "unmatched": 0, "instances_with_deficit": 0, "skipped_instances": 0, "worst": null}

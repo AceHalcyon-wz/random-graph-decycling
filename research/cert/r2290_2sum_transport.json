@@ -1,0 +1,77 @@
+{
+ "H_edges": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ]
+ ],
+ "H1_edges": [
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ]
+ ],
+ "M_edges": [
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   5,
+   0
+  ]
+ ],
+ "Zc_terms": 6,
+ "Zd_terms": 9,
+ "Zc_coeffs_all_nonneg": true,
+ "Zd_coeffs_all_nonneg": true,
+ "N1_terms": 9,
+ "pred_terms": 281,
+ "NH_terms": 281,
+ "transport_identity": true,
+ "NH_negative_monomials": 35
+}

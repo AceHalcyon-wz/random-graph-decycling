@@ -1,0 +1,219 @@
+{
+ "meta": {
+  "claim": "inner-point signed identity as a Gram square; parameterized rank-one construction program with formal no-go; rate-level localization (1/n)log det = (2/n)sum log g_i + o(1)",
+  "arithmetic": "sympy exact symbolic + independent Fraction polynomial engine; mpmath 50 dps only for the rate-scale DISPLAY",
+  "scope": "base-factor model of R2353/R2355 with independent multiplicities (terminal-labelled, rate-level extension). NOT the P1a domain: no (U), no (L), no Kahn, no ER 2-core, no BP fixed point. Identity (*) is an algebraic rearrangement of R2355-A(i)."
+ },
+ "gates": {
+  "A_symbolic_k1_4": [
+   {
+    "k": 1,
+    "nsymbols": 3,
+    "identity_residual_zero": true,
+    "residual": "0",
+    "direct_det_coeffwise_nonnegative": true,
+    "n_terms_direct": 4,
+    "n_terms_carrier": 4
+   },
+   {
+    "k": 2,
+    "nsymbols": 6,
+    "identity_residual_zero": true,
+    "residual": "0",
+    "direct_det_coeffwise_nonnegative": true,
+    "n_terms_direct": 90,
+    "n_terms_carrier": 90
+   },
+   {
+    "k": 3,
+    "nsymbols": 9,
+    "identity_residual_zero": true,
+    "residual": "0",
+    "direct_det_coeffwise_nonnegative": true,
+    "n_terms_direct": 1498,
+    "n_terms_carrier": 1498
+   },
+   {
+    "k": 4,
+    "nsymbols": 12,
+    "identity_residual_zero": true,
+    "residual": "0",
+    "direct_det_coeffwise_nonnegative": true,
+    "n_terms_direct": 21923,
+    "n_terms_carrier": 21923
+   }
+  ],
+  "B_three_engines_integer": {
+   "cases": 18,
+   "all_equal": true,
+   "r2355_all_equal": true,
+   "failures": []
+  },
+  "C_construction_program": [
+   {
+    "k": 2,
+    "y_equals_d_minus_x_squared": true,
+    "y_all_coeffwise_nonnegative": true,
+    "mu_rank_one": true,
+    "program_certificate_matches_direct": true
+   },
+   {
+    "k": 3,
+    "y_equals_d_minus_x_squared": true,
+    "y_all_coeffwise_nonnegative": true,
+    "mu_rank_one": true,
+    "program_certificate_matches_direct": true
+   },
+   {
+    "k": 4,
+    "y_equals_d_minus_x_squared": true,
+    "y_all_coeffwise_nonnegative": true,
+    "mu_rank_one": true,
+    "program_certificate_matches_direct": true
+   }
+  ],
+  "C_rank_one_nogo": {
+   "perturbation": "mu_12 -> gamma_1 gamma_2 + delta",
+   "exact_residual": "delta*(a0*t + b0*t + c0*t + 1)*(a1*t + b1*t + c1*t + 1)*(a2*t + b2*t + c2*t + 1)**2",
+   "residual_nonzero": true,
+   "witness_at_delta_1_t_1": "a0*a1*a2**2 + 2*a0*a1*a2*b2 + 2*a0*a1*a2*c2 + 2*a0*a1*a2 + a0*a1*b2**2 + 2*a0*a1*b2*c2 + 2*a0*a1*b2 + a0*a1*c2**2 + 2*a0*a1*c2 + a0*a1 + a0*a2**2*b1 + a0*a2**2*c1 + a0*a2**2 + 2*a0*a2*b1*b2 + 2*a0*a2*b1*c2 + 2*a0*a2*b1 + 2*a0*a2*b2*c1 + 2*a0*a2*b2 + 2*a0*a2*c1*c2 + 2*a0*a2*c1 + 2*a0*a2*c2 + 2*a0*a2 + a0*b1*b2**2 + 2*a0*b1*b2*c2 + 2*a0*b1*b2 + a0*b1*c2**2 + 2*a0*b1*c2 + a0*b1 + a0*b2**2*c1 + a0*b2**2 + 2*a0*b2*c1*c2 + 2*a0*b2*c1 + 2*a0*b2*c2 + 2*a0*b2 + a0*c1*c2**2 + 2*a0*c1*c2 + a0*c1 + a0*c2**2 + 2*a0*c2 + a0 + a1*a2**2*b0 + a1*a2**2*c0 + a1*a2**2 + 2*a1*a2*b0*b2 + 2*a1*a2*b0*c2 + 2*a1*a2*b0 + 2*a1*a2*b2*c0 + 2*a1*a2*b2 + 2*a1*a2*c0*c2 + 2*a1*a2*c0 + 2*a1*a2*c2 + 2*a1*a2 + a1*b0*b2**2 + 2*a1*b0*b2*c2 + 2*a1*b0*b2 + a1*b0*c2**2 + 2*a1*b0*c2 + a1*b0 + a1*b2**2*c0 + a1*b2**2 + 2*a1*b2*c0*c2 + 2*a1*b2*c0 + 2*a1*b2*c2 + 2*a1*b2 + a1*c0*c2**2 + 2*a1*c0*c2 + a1*c0 + a1*c2**2 + 2*a1*c2 + a1 + a2**2*b0*b1 + a2**2*b0*c1 + a2**2*b0 + a2**2*b1*c0 + a2**2*b1 + a2**2*c0*c1 + a2**2*c0 + a2**2*c1 + a2**2 + 2*a2*b0*b1*b2 + 2*a2*b0*b1*c2 + 2*a2*b0*b1 + 2*a2*b0*b2*c1 + 2*a2*b0*b2 + 2*a2*b0*c1*c2 + 2*a2*b0*c1 + 2*a2*b0*c2 + 2*a2*b0 + 2*a2*b1*b2*c0 + 2*a2*b1*b2 + 2*a2*b1*c0*c2 + 2*a2*b1*c0 + 2*a2*b1*c2 + 2*a2*b1 + 2*a2*b2*c0*c1 + 2*a2*b2*c0 + 2*a2*b2*c1 + 2*a2*b2 + 2*a2*c0*c1*c2 + 2*a2*c0*c1 + 2*a2*c0*c2 + 2*a2*c0 + 2*a2*c1*c2 + 2*a2*c1 + 2*a2*c2 + 2*a2 + b0*b1*b2**2 + 2*b0*b1*b2*c2 + 2*b0*b1*b2 + b0*b1*c2**2 + 2*b0*b1*c2 + b0*b1 + b0*b2**2*c1 + b0*b2**2 + 2*b0*b2*c1*c2 + 2*b0*b2*c1 + 2*b0*b2*c2 + 2*b0*b2 + b0*c1*c2**2 + 2*b0*c1*c2 + b0*c1 + b0*c2**2 + 2*b0*c2 + b0 + b1*b2**2*c0 + b1*b2**2 + 2*b1*b2*c0*c2 + 2*b1*b2*c0 + 2*b1*b2*c2 + 2*b1*b2 + b1*c0*c2**2 + 2*b1*c0*c2 + b1*c0 + b1*c2**2 + 2*b1*c2 + b1 + b2**2*c0*c1 + b2**2*c0 + b2**2*c1 + b2**2 + 2*b2*c0*c1*c2 + 2*b2*c0*c1 + 2*b2*c0*c2 + 2*b2*c0 + 2*b2*c1*c2 + 2*b2*c1 + 2*b2*c2 + 2*b2 + c0*c1*c2**2 + 2*c0*c1*c2 + c0*c1 + c0*c2**2 + 2*c0*c2 + c0 + c1*c2**2 + 2*c1*c2 + c1 + c2**2 + 2*c2 + 1"
+  },
+  "D_equality_characterization": {
+   "degenerate_cases": [
+    {
+     "k": 1,
+     "all_gamma_zero": true,
+     "direct_det_zero": true,
+     "carrier_zero": true
+    },
+    {
+     "k": 2,
+     "all_gamma_zero": true,
+     "direct_det_zero": true,
+     "carrier_zero": true
+    },
+    {
+     "k": 3,
+     "all_gamma_zero": true,
+     "direct_det_zero": true,
+     "carrier_zero": true
+    }
+   ],
+   "generic_single_block_det_nonzero": true,
+   "characterization": "equality iff every gamma_i = a_i c_i t^2 = 0",
+   "verified": true
+  },
+  "E_rate_localization": {
+   "homogeneous_blocks": {
+    "a": 1,
+    "b": 2,
+    "c": 1,
+    "t": 1,
+    "g": 5,
+    "gamma": 1,
+    "theta": 3
+   },
+   "exact_closed_form": "det M_F = k*gamma*g^(2k-2)*(k*gamma+theta)",
+   "rate_identity": "(1/k)log det = 2 log g + (1/k)log[k*gamma*(k*gamma+theta)/g^2]",
+   "strict_bound": "|remainder| <= 2*max(|log(k u_-)|,|log(k u_+)|)/n + W/(alpha n^2 u_-^2) = O(log n / n)",
+   "rows": [
+    {
+     "k": 1,
+     "det_exact": "4",
+     "one_over_k_log_det": "1.386294361119890618834464",
+     "two_log_g": "3.218875824868200749201519",
+     "remainder_exact_log_over_k": "-1.832581463748310130367054",
+     "identity_check": "0.0",
+     "remainder_bound_2logk_over_k": "0.0"
+    },
+    {
+     "k": 2,
+     "det_exact": "250",
+     "one_over_k_log_det": "2.760730458931123216609755",
+     "two_log_g": "3.218875824868200749201519",
+     "remainder_exact_log_over_k": "-0.4581453659370775325917636",
+     "identity_check": "6.6819118e-52",
+     "remainder_bound_2logk_over_k": "0.6931471806"
+    },
+    {
+     "k": 5,
+     "det_exact": "15625000",
+     "one_over_k_log_det": "3.312876550717347859931706",
+     "two_log_g": "3.218875824868200749201519",
+     "remainder_exact_log_over_k": "0.09400072584914711073018741",
+     "identity_check": "-2.6727647e-51",
+     "remainder_bound_2logk_over_k": "0.643775165"
+    },
+    {
+     "k": 10,
+     "det_exact": "495910644531250",
+     "one_over_k_log_det": "3.383741687426938916288515",
+     "two_log_g": "3.218875824868200749201519",
+     "remainder_exact_log_over_k": "0.164865862558738167086996",
+     "identity_check": "3.3409559e-52",
+     "remainder_bound_2logk_over_k": "0.4605170186"
+    },
+    {
+     "k": 50,
+     "det_exact": "836192559534272513736432279199753403453598821215564385056495666503906250",
+     "one_over_k_log_det": "3.312144606750442092072753",
+     "two_log_g": "3.218875824868200749201519",
+     "remainder_exact_log_over_k": "0.09326878188224134287123403",
+     "identity_check": "1.5034301e-51",
+     "remainder_bound_2logk_over_k": "0.1564809202"
+    },
+    {
+     "k": 100,
+     "det_exact": "25638822944787903833433543901574111871231838935131208588376600452933559196225779777677852671277940101862702348967104626353830099105834960937500",
+     "one_over_k_log_det": "3.279086058361696013097549",
+     "two_log_g": "3.218875824868200749201519",
+     "remainder_exact_log_over_k": "0.06021023349349526389603067",
+     "identity_check": "-3.7585754e-51",
+     "remainder_bound_2logk_over_k": "0.09210340372"
+    },
+    {
+     "k": 200,
+     "det_exact": "6289089269715292875056481748457035400454035967887236365552127016743332149310642006936995948465871705378685449032268455283938238311963576912408244514261041199011956169999342023647213630318035800643474413057842826457894382744028245407229608075760918239893726422451436519622802734375000",
+     "one_over_k_log_det": "3.25583906247180886550422",
+     "two_log_g": "3.218875824868200749201519",
+     "remainder_exact_log_over_k": "0.03696323760360811630270161",
+     "identity_check": "-4.092671e-51",
+     "remainder_bound_2logk_over_k": "0.05298317367"
+    }
+   ],
+   "all_identity_checks_zero": true
+  }
+ },
+ "controls": {
+  "accept_new_carrier": true,
+  "reject_drop_square": true,
+  "reject_drop_square_residual_degree_t": 8,
+  "reject_half_square": true,
+  "reject_half_square_residual_degree_t": 8,
+  "reject_wrong_theta": true,
+  "reject_wrong_theta_residual_degree_t": 7,
+  "reject_swap_P_for_g": true,
+  "reject_swap_P_for_g_residual_degree_t": 8,
+  "reject_use_d_instead_of_y": true,
+  "reject_use_d_instead_of_y_residual_degree_t": 8,
+  "reject_rank2_cross": true,
+  "reject_rank2_cross_residual_degree_t": 4
+ },
+ "summary": {
+  "gates": {
+   "A_all_symbolic_residual_zero": true,
+   "A_all_coeffwise_nonnegative": true,
+   "B_three_engines_all_equal": true,
+   "B_r2355_carrier_consistent": true,
+   "C_program_all_pass": true,
+   "C_rank_one_nogo": true,
+   "D_equality_verified": true,
+   "E_rate_identity_exact": true,
+   "F_controls_all_pass": true
+  },
+  "all_gates_pass": true,
+  "integer_cases": 18,
+  "verdict": "EXACT on base-factor model: inner-point Gram-square identity, parameterized rank-one construction program with formal no-go, rate-level localization with explicit o(1), and equality characterization. NO (U)/(L)/P1a claim.",
+  "status": "COMPUTATIONALLY_VERIFIED (fixed model family) + GAP (extension to cyclic blocks / P1a domain unproved)"
+ }
+}

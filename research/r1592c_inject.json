@@ -1,0 +1,19 @@
+{
+ "graphs": 0,
+ "pos": 714,
+ "inj_fail": 0,
+ "neg_fail": 0,
+ "coll": 52,
+ "U->W": {
+  "graphs": 77,
+  "pos": 455,
+  "coll": 37,
+  "negmiss": 0
+ },
+ "W->U": {
+  "graphs": 76,
+  "pos": 259,
+  "coll": 15,
+  "negmiss": 0
+ }
+}

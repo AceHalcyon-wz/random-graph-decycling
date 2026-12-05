@@ -1,0 +1,51 @@
+{
+ "sympy": "1.14.0",
+ "gram_matrix": "[[0, 1/2, 0, 0], [1/2, 0, 0, 0], [0, 0, 0, -1/2], [0, 0, -1/2, 0]]",
+ "eigenvalues": {
+  "-1/2": 2,
+  "1/2": 2
+ },
+ "signature": [
+  2,
+  2
+ ],
+ "is_lorentzian": false,
+ "witness": {
+  "A": "[[0, 2], [-1, 0]]",
+  "B": "[[0, -1], [2, 0]]",
+  "det_A": 2,
+  "det_B": 2,
+  "tr_A": 0,
+  "tr_B": 0,
+  "det_A_plus_B": -1,
+  "tr_adjA_B": -5,
+  "minkowski_residual": "9/4",
+  "det_A_plus_sI": "s**2 + 2",
+  "det_B_plus_sI": "s**2 + 2",
+  "both_in_naive_cone": true,
+  "polarization_negative": true,
+  "sum_outside": true,
+  "polarization_identity": true,
+  "candidate_polynomials_equal": true
+ },
+ "symmetric_subspace": {
+  "quadratic_form": "a*d - b**2",
+  "gram": "[[0, 1/2, 0], [1/2, 0, 0], [0, 0, -1]]",
+  "eigenvalues": {
+   "-1/2": 1,
+   "1/2": 1,
+   "-1": 1
+  },
+  "signature": [
+   1,
+   2
+  ],
+  "is_lorentzian": true,
+  "charpoly_sI": "a*d + a*s - b**2 + d*s + s**2",
+  "discriminant": "a**2 - 2*a*d + 4*b**2 + d**2"
+ },
+ "symmetric_minkowski_generic": {
+  "expression": "0"
+ },
+ "nogo": true
+}

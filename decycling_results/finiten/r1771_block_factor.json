@@ -1,0 +1,23 @@
+{
+ "cases": [
+  {
+   "tag": "C4+pend+tri",
+   "match": true,
+   "dG": "t**2*(t + 1)**4*(3*t**2 + 3*t + 1)**2",
+   "pred": "t**2*(t + 1)**4*(3*t**2 + 3*t + 1)**2"
+  },
+  {
+   "tag": "C5+tree",
+   "match": true,
+   "dG": "t**3*(t + 1)**9",
+   "pred": "t**3*(t + 1)**9"
+  },
+  {
+   "tag": "C3+C3",
+   "match": true,
+   "dG": "t*(t + 1)*(3*t**2 + 3*t + 1)**2",
+   "pred": "t*(t + 1)*(3*t**2 + 3*t + 1)**2"
+  }
+ ],
+ "cross_zero": true
+}

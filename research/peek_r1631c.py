@@ -1,0 +1,7 @@
+import sys; sys.stdout.reconfigure(encoding='utf-8')
+L=open('随机图去环数.md','rb').read().split(b'\n')
+b=L[1127].decode('utf-8')
+i=b.index('(vi)'); j=b.index('(vii)')
+print(b[i:j])
+print('---TITLE tail:', b[b.index('n$-依赖'):b.index('n$-依赖')+60])
+print('---LEDGER:',L[1509].decode('utf-8')[:200],'...',L[1509].decode('utf-8')[-120:])

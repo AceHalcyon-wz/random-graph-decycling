@@ -1,16 +1,22 @@
 # AI4MATH — 随机图去环数（最小反馈顶点集）基态密度
 
-**开工**：`AGENT.md`（行为合约）、`随机图去环数.md`（数学权威）、`README.md`（运行与数据索引）、`research/README.md`（脚本索引）四份**全文载入**后再动手（不做抽样阅读）。
+**开工**：`AGENT.md`（行为合约 + 文档更新写入规范）、`随机图去环数.md`（数学权威，含 §0.0 当前前线）、`README.md`（运行与数据索引）、`research/README.md`（脚本索引）四份**全文载入**后再动手（不做抽样阅读）。
 
 **核心纪律**：**唯一权威 = `AGENT.md` §1**（七条：不回避困难 / 深度穷尽 / 解题优先 / ≥50 轮自主持续 / 里程碑过"顶刊审稿人"对抗审查 / 交付物规范 / **简洁与去重优先**）；本文件不复制其内容，需要时直接读 `AGENT.md`。
 
-**课题单一权威文档**：`随机图去环数.md`（§1 常数与证据地图 / §2 P1a 规范形 / §3 工具库 / §4 补偿不等式 / §5–§6 下界与上界 / §7 空腔 / §8 正则图 / §9 $\Delta$ 侧 / §10 判死与 GAP / §11 工程 / §12 审稿 + 附录 A–H）　|　**手稿**：`LaTeX/decycling_ground_state.tex`　|　**文献包**：`reference/refs-decycling.bib`　|　**合约**：`AGENT.md`　|　**运行留档**：`logs/README.md`
+**当前前线**：`随机图去环数.md` §0.0（≤12 行；最新 R、主靶、两条下一动作；每轮原位更新）。开工先读它；不要在本文件或 `AGENT.md` 重建 R 列表，也不要另设前线文件。
+
+**工作流层（2026-11-04 起）**：`AGENT.md §10` 是唯一行为增补，移植 Hyra 2.0 的三层角色与 HyProver 的猜想—证明—独立复核链；研究循环为 T-1-2-3-R-1（问题转化、选路、符号、计算、新上下文复核、记录同步）。`logs/hyra/board.json` 是唯一持久化队列与协作台账，只存调度元数据与证据引用，不存数学结论、不构成第二前线文件。开工先跑 `python tools/hyra_board.py next` 与 `audit`；权威文档写入成功后跑 `python tools/doc_guard.py record`。
+
+**课题单一权威文档**：`随机图去环数.md`（§1 常数与证据地图；§2 P1a 规范形；§3 工具库；§4 补偿不等式；§5 $\Delta$ 侧；§6–§7 下界与上界；§8 空腔；§9 正则图；§10 判死与 GAP；§11 文献/撤回/踩坑（附录 A–D）；§12 当前状态与下一步）。**手稿**：`LaTeX/decycling_ground_state.tex`；**文献包**：`reference/refs-decycling.bib`；**合约**：`AGENT.md`；**运行留档**：`logs/README.md`。
 
 > 组织原则：正文按对象与证明依赖排序、**不按轮次**；历史（撤销值 / 失败路径 / 口径变更）只进附录 D；`R###` / `GAP-##` / `D-##` / `E-##` / `F##` / `H-*` 为不可变锚点（逐条原文见 `logs/backups/decycling_chronological_2026-10-17.md`）；数值唯一权威为 §1 锁定常数表；**不设独立提示词档案目录**（agent 私有目录只放一行指针）。
 
 - 复现：`python run_all.py`（快速档 ~7 分钟，实测 428 s）/ `python run_all.py --full`（完整档 ~35–45 分钟）
 - 自检：`python tests/test_decycling.py`（51 项，~6 分钟）
 - 可运行性总检：`python tools/verify_r18.py`（语法/导入/产物三层）
+- 工作流闸门：`python tools/hyra_board.py selftest`（判别性实例加反例）/ `python tools/hyra_board.py audit`（依赖环、证据包、复核闸门）/ `python tools/hyra_board.py next`（队首任务）
+- 总检护栏：`python tools/verify_r18.py --quick` 前后对权威文档取 sha256，模块级写盘脚本跳过导入层执行；总检后仍须 `python tools/doc_guard.py check`（详见 `AGENT.md §10.8`）
 - 数值计算须用系统 Python：
   `C:\Users\15272\AppData\Local\Programs\Python\Python313\python.exe`（numpy 2.4 + scipy 1.17 + sympy + mpmath + python-flint）
 
@@ -18,8 +24,8 @@
 
 ```
 AI4MATH/
-├── AGENT.md                多智能体研究合约（行为/流程/知识，与 agent 无关）
-├── 随机图去环数.md         课题单一权威（§0–§12 + 附录 A–H；附录 A R 台账、B 踩坑、D 撤销勘误）
+├── AGENT.md                研究合约（行为 + 文档更新写入规范；≤300 行）
+├── 随机图去环数.md         课题单一权威（§0.0 当前前线 + §0–§12 + 附录 A–D）
 ├── run_all.py              一键复现（流水线阶段调度器）
 ├── .gitignore              仓库忽略规则（缓存 / 编辑器状态 / 临时抓取）
 │
@@ -71,13 +77,15 @@ AI4MATH/
 │
 ├── tests/                  核心库不变量 + 常数回归自检（51 项）
 ├── tools/                  工程工具（refscan 引用扫描 / verify_r18 可运行性总检 /
+│                             doc_guard 写前指纹护栏 / hyra_board 队列与复核闸门 /
 │                             auto_loop.sh 无人值守续跑器：CLI 非交互循环）
 ├── decycling_results/      【结果输出 + 可视化】全部 JSON/图形输出
 │   （analytic/ firstmoment/ secondmoment/ cavity/ groundstate/ finiten/ figures/）
 ├── LaTeX/                  手稿（graphicspath 指向 ../decycling_results/figures/）
 ├── reference/              外部参考（Problem20_SA.m 移植源、qzz2016 论文源码）
 ├── openai_math_survey/     openai/math 全家族遍历材料（清单 + MP 公式页 + 参考 PDF）
-└── logs/                   runs/ 运行日志 · backups/ 文档存档 · manifests/ 删除清单 · notes/ 会话归档
+└── logs/                   runs/ 运行日志 · backups/ 文档存档 · manifests/ 删除清单 · notes/ 会话归档 ·
+                            hyra/ 工作流台账（board.json、selftest.json、seed_evidence.json）
 ```
 
 ## 分层约定
@@ -97,7 +105,7 @@ AI4MATH/
   u = min{r, u₁, u\*, u_∞}；窗口 c ≥ 3 为 **1.046–1.102**（R1179-A：LP 对偶
   证书 E_0 ≥ n − LP\* 升表，c=3/4 严格优于 ℓ(2核)：0.1324/0.2125 vs
   0.126757/0.200448），u(c) < 1 对一切
-  c > 1。P1a/P1b/P2 未达成；**M2-P1a 路线图成形**（R806-A 归约定理：
+  c > 1。P1a/P1b/P2 未达成；**课题表述已收紧**（R2433-A／R2434-A）：P1a $\iff gap=0\iff N_{k_{\max}}=e^{o(n)}$，$(U)$ 为同一数的上侧；可能性空间压成 $\delta_{\rm H}=o(n/\log n)$ 一条开放入口加 GAP-4 有限检查，有根／行列式载体已按顶层税整族排除；Kahn／MTP／交叉引理恢复为并行主攻（公开猜想不作停工理由，R2435-A）。**M2-P1a 路线图成形**（R806-A 归约定理：
   ⟺ CM(d) 诱导伪森林二阶矩存在性）。
 - **θ_RS 定表**：权威脚本 `research/statphys/theta_rs_authoritative.py`
   （碎片模式 `--c`），结果 `decycling_results/cavity/theta_rs*.json`；

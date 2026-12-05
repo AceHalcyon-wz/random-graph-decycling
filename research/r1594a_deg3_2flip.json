@@ -1,0 +1,14 @@
+{
+ "deg3": {
+  "tests": 363,
+  "distinct_fail": 13,
+  "repeated_fail": 0
+ },
+ "flip2": {
+  "graphs": 305,
+  "hall_fail": 7,
+  "deficit": 14,
+  "Ltot": 437,
+  "matched": 423
+ }
+}

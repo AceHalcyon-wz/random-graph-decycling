@@ -1,9 +1,0 @@
-c=3 w=0.5000  rho=0.99666  (1-rho=0.00334)
-c=3 w=0.2500  rho=1.00008  (1-rho=-0.00008)
-c=3 w=0.1000  rho=1.00000  (1-rho=-0.00000)
-c=3 w=0.0500  rho=1.00000  (1-rho=-0.00000)
-c=3 w=0.0200  rho=1.00000  (1-rho=-0.00000)
-c=3 w=0.0100  rho=1.00000  (1-rho=0.00000)
-c=3 w=0.0050  rho=1.00000  (1-rho=-0.00000)
-c=3 w=0.0020  rho=1.00000  (1-rho=-0.00000)
-saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_edge_model.json

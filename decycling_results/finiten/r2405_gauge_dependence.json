@@ -1,0 +1,607 @@
+{
+ "meta": {
+  "claim": "systematic closure of the (U) technical route space with 20 exact model instances: five qualitative no-go verdicts are robust 20/20, quantitative values vary with the surrogate; only the 2-core elimination survives",
+  "scope": "fixed finite graphs, five admissible exact-rational surrogate gauges; NOT real BP fixed points, NOT ER 2-cores, NOT a rate proof. This is an EXACT finite-graph exclusion of a whole METHODOLOGY, not of (U) itself.",
+  "arithmetic": "exact Fraction + sympy Sturm; no float in gates"
+ },
+ "graphs": {
+  "C6": {
+   "n": 6,
+   "m": 6,
+   "kcore2_vertices": 6,
+   "gauges": {
+    "uniform": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "793/531441"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "531441/532234",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-3236588143464/1156885325442289",
+     "LS": "532234/531441",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 6
+    },
+    "period2": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "7/2916"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "2916/2923",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-156762984/34831130161",
+     "LS": "2923/2916",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 6
+    },
+    "period3": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "55/26244"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "26244/26299",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-11085393000/2821294668241",
+     "LS": "26299/26244",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 6
+    },
+    "distinctA": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "19/174960"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "174960/174979",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-25530154536/125383088056681",
+     "LS": "174979/174960",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 6
+    },
+    "distinctB": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "199/97200"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "97200/97399",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-148551753576/38700828558001",
+     "LS": "97399/97200",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 6
+    }
+   },
+   "surrogate_signature": {
+    "first_negative_coefficient_degree": [
+     "None"
+    ],
+    "negative_coefficient_count": [
+     "0"
+    ],
+    "N_positive_coefficient_count": [
+     "1"
+    ],
+    "real_zeros_in_1_2": [
+     "0"
+    ],
+    "Delta_at_half": [
+     "-11085393000/2821294668241",
+     "-148551753576/38700828558001",
+     "-156762984/34831130161",
+     "-25530154536/125383088056681",
+     "-3236588143464/1156885325442289"
+    ],
+    "LS": [
+     "174979/174960",
+     "26299/26244",
+     "2923/2916",
+     "532234/531441",
+     "97399/97200"
+    ]
+   },
+   "qualitative_invariants": {
+    "core_elimination_all": true,
+    "Delta_half_negative_all": true,
+    "N_has_positive_coefficient_all": true,
+    "no_real_zero_in_1_2_all": true,
+    "LS_gt_1_all": true
+   },
+   "all_qualitative_invariants": true,
+   "quantitative_values_depend_on_surrogate": true,
+   "structural_core_elimination_gauge_invariant": true
+  },
+  "C4_tail": {
+   "n": 6,
+   "m": 6,
+   "kcore2_vertices": 4,
+   "gauges": {
+    "uniform": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "97/6561"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "6561/6658",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-488617712/11040335329",
+     "LS": "6658/6561",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "period2": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1/54"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "54/55",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-41456/748225",
+     "LS": "55/54",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "period3": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "25/1458"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "1458/1483",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-27983600/545362609",
+     "LS": "1483/1458",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "distinctA": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "31/2160"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "2160/2191",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-51409904/1196537281",
+     "LS": "2191/2160",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "distinctB": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "13/720"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "720/733",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-7185776/133010089",
+     "LS": "733/720",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    }
+   },
+   "surrogate_signature": {
+    "first_negative_coefficient_degree": [
+     "None"
+    ],
+    "negative_coefficient_count": [
+     "0"
+    ],
+    "N_positive_coefficient_count": [
+     "1"
+    ],
+    "real_zeros_in_1_2": [
+     "0"
+    ],
+    "Delta_at_half": [
+     "-27983600/545362609",
+     "-41456/748225",
+     "-488617712/11040335329",
+     "-51409904/1196537281",
+     "-7185776/133010089"
+    ],
+    "LS": [
+     "1483/1458",
+     "2191/2160",
+     "55/54",
+     "6658/6561",
+     "733/720"
+    ]
+   },
+   "qualitative_invariants": {
+    "core_elimination_all": true,
+    "Delta_half_negative_all": true,
+    "N_has_positive_coefficient_all": true,
+    "no_real_zero_in_1_2_all": true,
+    "LS_gt_1_all": true
+   },
+   "all_qualitative_invariants": true,
+   "quantitative_values_depend_on_surrogate": true,
+   "structural_core_elimination_gauge_invariant": true
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "kcore2_vertices": 4,
+   "gauges": {
+    "uniform": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "200/729",
+      "170/2187",
+      "362/19683",
+      "10/59049"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 7,
+     "cauchy_root_lower_bound": "729/929",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-3869091335880/3859806400321",
+     "LS": "80935/59049",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "period2": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "158/729",
+      "215/3888",
+      "1423/69984",
+      "5/15552"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 7,
+     "cauchy_root_lower_bound": "729/887",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-68684532401800/85328394851569",
+     "LS": "180935/139968",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "period3": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "23/162",
+      "1571/52488",
+      "17/8748",
+      "-5/104976"
+     ],
+     "first_negative_coefficient_degree": 6,
+     "negative_coefficient_count": 1,
+     "N_positive_coefficient_count": 6,
+     "cauchy_root_lower_bound": "162/185",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-23283577771688/46931638344889",
+     "LS": "123221/104976",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "distinctA": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "4/27",
+      "187/5832",
+      "1307/174960",
+      "-1/17496"
+     ],
+     "first_negative_coefficient_degree": 6,
+     "negative_coefficient_count": 1,
+     "N_positive_coefficient_count": 6,
+     "cauchy_root_lower_bound": "27/31",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-4341774717995/8165083366521",
+     "LS": "207787/174960",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    },
+    "distinctB": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "83/648",
+      "329/9720",
+      "1/200",
+      "11/145800"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 7,
+     "cauchy_root_lower_bound": "648/731",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-43050844386696/90284374272481",
+     "LS": "3403/2916",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 4
+    }
+   },
+   "surrogate_signature": {
+    "first_negative_coefficient_degree": [
+     "6",
+     "None"
+    ],
+    "negative_coefficient_count": [
+     "0",
+     "1"
+    ],
+    "N_positive_coefficient_count": [
+     "6",
+     "7"
+    ],
+    "real_zeros_in_1_2": [
+     "0"
+    ],
+    "Delta_at_half": [
+     "-23283577771688/46931638344889",
+     "-3869091335880/3859806400321",
+     "-43050844386696/90284374272481",
+     "-4341774717995/8165083366521",
+     "-68684532401800/85328394851569"
+    ],
+    "LS": [
+     "123221/104976",
+     "180935/139968",
+     "207787/174960",
+     "3403/2916",
+     "80935/59049"
+    ]
+   },
+   "qualitative_invariants": {
+    "core_elimination_all": true,
+    "Delta_half_negative_all": true,
+    "N_has_positive_coefficient_all": true,
+    "no_real_zero_in_1_2_all": true,
+    "LS_gt_1_all": true
+   },
+   "all_qualitative_invariants": true,
+   "quantitative_values_depend_on_surrogate": true,
+   "structural_core_elimination_gauge_invariant": true
+  },
+  "bowtie": {
+   "n": 5,
+   "m": 6,
+   "kcore2_vertices": 5,
+   "gauges": {
+    "uniform": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "70/729",
+      "0",
+      "0",
+      "649/177147"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "729/799",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-37687801564776/131655819894769",
+     "LS": "194806/177147",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 5
+    },
+    "period2": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "61/648",
+      "0",
+      "0",
+      "43/11664"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "648/709",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-160299271848/570512834329",
+     "LS": "12805/11664",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 5
+    },
+    "period3": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "8/81",
+      "0",
+      "0",
+      "235/104976"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "81/89",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-13481053546152/46262347499449",
+     "LS": "115579/104976",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 5
+    },
+    "distinctA": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "73/1620",
+      "0",
+      "0",
+      "13/21870"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "1620/1693",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-266279458152/1981273010929",
+     "LS": "45737/43740",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 5
+    },
+    "distinctB": {
+     "Xi_coeffs": [
+      "1",
+      "0",
+      "0",
+      "49/540",
+      "0",
+      "0",
+      "1/405"
+     ],
+     "first_negative_coefficient_degree": null,
+     "negative_coefficient_count": 0,
+     "N_positive_coefficient_count": 1,
+     "cauchy_root_lower_bound": "540/589",
+     "real_zeros_in_1_2": 0,
+     "Delta_at_half": "-184964664/687226225",
+     "LS": "1771/1620",
+     "core_elimination_exact": true,
+     "kcore2_vertices": 5
+    }
+   },
+   "surrogate_signature": {
+    "first_negative_coefficient_degree": [
+     "None"
+    ],
+    "negative_coefficient_count": [
+     "0"
+    ],
+    "N_positive_coefficient_count": [
+     "1"
+    ],
+    "real_zeros_in_1_2": [
+     "0"
+    ],
+    "Delta_at_half": [
+     "-13481053546152/46262347499449",
+     "-160299271848/570512834329",
+     "-184964664/687226225",
+     "-266279458152/1981273010929",
+     "-37687801564776/131655819894769"
+    ],
+    "LS": [
+     "115579/104976",
+     "12805/11664",
+     "1771/1620",
+     "194806/177147",
+     "45737/43740"
+    ]
+   },
+   "qualitative_invariants": {
+    "core_elimination_all": true,
+    "Delta_half_negative_all": true,
+    "N_has_positive_coefficient_all": true,
+    "no_real_zero_in_1_2_all": true,
+    "LS_gt_1_all": true
+   },
+   "all_qualitative_invariants": true,
+   "quantitative_values_depend_on_surrogate": true,
+   "structural_core_elimination_gauge_invariant": true
+  }
+ },
+ "controls": {
+  "accept_core_elimination_for_all_surrogates": true,
+  "reject_broken_zero_marginal": true,
+  "quantitative_values_vary": true,
+  "all_qualitative_invariants_on_all_graphs": true
+ },
+ "summary": {
+  "gates": {
+   "all_qualitative_invariants_20_of_20": true,
+   "structural_2core_robust": true,
+   "coefficient_level_no_go_robust": true,
+   "termwise_negative_association_no_go_robust": true,
+   "no_real_zero_in_1_2_robust": true,
+   "logLS_positive_robust": true,
+   "quantitative_dependence_established": true,
+   "broken_marginal_rejected": true,
+   "all_controls_pass": true
+  },
+  "all_gates_pass": true,
+  "graphs_tested": 4,
+  "surrogates_tested": 5,
+  "model_instances": 20,
+  "verdict": "SYSTEMATIC ROUTE CLOSURE with 20 exact model instances (4 cyclic graphs x 5 admissible surrogate BP gauges): the five QUALITATIVE verdicts hold 20/20 -- 2-core elimination, Delta(1/2)<0, N has a positive coefficient, no real zero of Xi in (1,2), LS>1 -- while the exact numeric values of Delta and LS vary with the surrogate. Hence the R2401/R2402/R2403 no-go results are ROBUST across the model family (not single-gauge accidents), and every queued technical route is consistently excluded: termwise negative association, coefficient SOS, real-zero/Cauchy/Enestrom-Kakeya bounds, 2-core splitting by bridge or articulation, and any bound using numeric Delta/LS. Only the gauge/model-independent 2-core elimination survives. The two remaining logical possibilities are an EXACT interior signed cancellation identity (section 10.4) and a rate-level analysis using true-BP-fixed-point uniqueness. NOT a proof or disproof of (U)/(L)/P1a.",
+  "status": "COMPUTATIONALLY_VERIFIED (20 exact finite-graph certificates) + GAP (real BP gauge, ER rate, P1a)"
+ }
+}

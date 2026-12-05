@@ -1,0 +1,235 @@
+{
+ "cores": [
+  {
+   "n_core": 23,
+   "nK": 16,
+   "mK": 22,
+   "nch": 6,
+   "sum_m": 7,
+   "m_max": 2,
+   "kM": 12,
+   "NkM": 38,
+   "narg": 40,
+   "qmax": 1,
+   "excs": [
+    0,
+    1
+   ],
+   "narg_pos": 2
+  },
+  {
+   "n_core": 19,
+   "nK": 13,
+   "mK": 21,
+   "nch": 5,
+   "sum_m": 6,
+   "m_max": 2,
+   "kM": 9,
+   "NkM": 36,
+   "narg": 39,
+   "qmax": 1,
+   "excs": [
+    0,
+    1
+   ],
+   "narg_pos": 3
+  },
+  {
+   "n_core": 20,
+   "nK": 13,
+   "mK": 20,
+   "nch": 6,
+   "sum_m": 7,
+   "m_max": 2,
+   "kM": 10,
+   "NkM": 1,
+   "narg": 1,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 20,
+   "nK": 15,
+   "mK": 23,
+   "nch": 5,
+   "sum_m": 5,
+   "m_max": 1,
+   "kM": 11,
+   "NkM": 18,
+   "narg": 18,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 22,
+   "nK": 14,
+   "mK": 20,
+   "nch": 6,
+   "sum_m": 8,
+   "m_max": 2,
+   "kM": 10,
+   "NkM": 27,
+   "narg": 28,
+   "qmax": 1,
+   "excs": [
+    0,
+    1
+   ],
+   "narg_pos": 1
+  },
+  {
+   "n_core": 19,
+   "nK": 14,
+   "mK": 21,
+   "nch": 5,
+   "sum_m": 5,
+   "m_max": 1,
+   "kM": 11,
+   "NkM": 1,
+   "narg": 1,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 22,
+   "nK": 11,
+   "mK": 14,
+   "nch": 9,
+   "sum_m": 11,
+   "m_max": 2,
+   "kM": 8,
+   "NkM": 2,
+   "narg": 2,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 19,
+   "nK": 14,
+   "mK": 24,
+   "nch": 4,
+   "sum_m": 5,
+   "m_max": 2,
+   "kM": 10,
+   "NkM": 8,
+   "narg": 8,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 18,
+   "nK": 14,
+   "mK": 22,
+   "nch": 4,
+   "sum_m": 4,
+   "m_max": 1,
+   "kM": 10,
+   "NkM": 40,
+   "narg": 42,
+   "qmax": 1,
+   "excs": [
+    0,
+    1
+   ],
+   "narg_pos": 2
+  },
+  {
+   "n_core": 22,
+   "nK": 11,
+   "mK": 17,
+   "nch": 7,
+   "sum_m": 11,
+   "m_max": 4,
+   "kM": 8,
+   "NkM": 4,
+   "narg": 4,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 21,
+   "nK": 16,
+   "mK": 25,
+   "nch": 4,
+   "sum_m": 5,
+   "m_max": 2,
+   "kM": 12,
+   "NkM": 1,
+   "narg": 1,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 17,
+   "nK": 11,
+   "mK": 17,
+   "nch": 6,
+   "sum_m": 6,
+   "m_max": 1,
+   "kM": 8,
+   "NkM": 1,
+   "narg": 1,
+   "qmax": 0,
+   "excs": [
+    0
+   ],
+   "narg_pos": 0
+  },
+  {
+   "n_core": 20,
+   "nK": 16,
+   "mK": 25,
+   "nch": 4,
+   "sum_m": 4,
+   "m_max": 1,
+   "kM": 12,
+   "NkM": 16,
+   "narg": 17,
+   "qmax": 1,
+   "excs": [
+    0,
+    1
+   ],
+   "narg_pos": 1
+  },
+  {
+   "n_core": 20,
+   "nK": 12,
+   "mK": 18,
+   "nch": 7,
+   "sum_m": 8,
+   "m_max": 2,
+   "kM": 8,
+   "NkM": 28,
+   "narg": 31,
+   "qmax": 1,
+   "excs": [
+    0,
+    1
+   ],
+   "narg_pos": 3
+  }
+ ],
+ "struct": []
+}

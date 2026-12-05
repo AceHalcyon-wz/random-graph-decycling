@@ -1,0 +1,29 @@
+[
+  {
+    "n": 8,
+    "m": 12,
+    "ntriples_neg": 7,
+    "GE_ok": 7,
+    "DC_ok": 7,
+    "GE_fail": 0,
+    "examples": []
+  },
+  {
+    "n": 10,
+    "m": 15,
+    "ntriples_neg": 29,
+    "GE_ok": 29,
+    "DC_ok": 28,
+    "GE_fail": 0,
+    "examples": []
+  },
+  {
+    "n": 12,
+    "m": 18,
+    "ntriples_neg": 69,
+    "GE_ok": 69,
+    "DC_ok": 69,
+    "GE_fail": 0,
+    "examples": []
+  }
+]

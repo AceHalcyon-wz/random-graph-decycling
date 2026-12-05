@@ -1,0 +1,11 @@
+progress 0 cases 60 mismatch 0
+progress 10 cases 660 mismatch 0
+progress 20 cases 1260 mismatch 0
+progress 30 cases 1860 mismatch 0
+progress 40 cases 2460 mismatch 0
+progress 50 cases 3060 mismatch 0
+progress 60 cases 3660 mismatch 0
+progress 70 cases 4260 mismatch 0
+progress 80 cases 4860 mismatch 0
+progress 90 cases 5460 mismatch 0
+n=5 sampled: cases=6000 mismatches=0

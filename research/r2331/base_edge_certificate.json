@@ -1,0 +1,30 @@
+{
+ "sympy": "1.14.0",
+ "certificates": {
+  "Lambda_factored": "2*(p0*t + p1*t + p2*t + 1)*(q0*t + q1*t + q2*t + 1)*(p0*t + p1*t + p2*t + q0*t + q1*t + q2*t + 1)",
+  "Lambda_min_coeff": 2,
+  "A_min_coeff": 1,
+  "A_n_terms": 63,
+  "B_minus_Lambda_min_coeff": 2,
+  "B_minus_Lambda_n_terms": 61,
+  "B_min_coeff": 2,
+  "eight_aggregate_monomials": 8
+ },
+ "H4_star": {
+  "expression": "m0*m2*t**2*(m0*t + m2*t + 1)",
+  "min_coeff": 1
+ },
+ "H4_bundle": [
+  "0",
+  "0",
+  "mb*t"
+ ],
+ "gates": {
+  "H3_identity_pass": 240,
+  "H5_inequality_pass": 240,
+  "star_identity_pass": 240,
+  "final_lower_bound_failures": 0,
+  "all_failures": [],
+  "checked": 240
+ }
+}

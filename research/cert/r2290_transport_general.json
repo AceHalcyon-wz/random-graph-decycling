@@ -1,0 +1,99 @@
+{
+ "summary": {
+  "profiles": 5,
+  "identity_ok": 5,
+  "all_ok": true
+ },
+ "detail": [
+  {
+   "lens": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "m": 8,
+   "N0_terms": 229,
+   "NH_terms": 229,
+   "pred_terms": 229,
+   "identity": true,
+   "NH_min": -4
+  },
+  {
+   "lens": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "m": 9,
+   "N0_terms": 229,
+   "NH_terms": 929,
+   "pred_terms": 929,
+   "identity": true,
+   "NH_min": -8
+  },
+  {
+   "lens": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "m": 10,
+   "N0_terms": 229,
+   "NH_terms": 3177,
+   "pred_terms": 3177,
+   "identity": true,
+   "NH_min": -16
+  },
+  {
+   "lens": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "m": 10,
+   "N0_terms": 229,
+   "NH_terms": 4335,
+   "pred_terms": 4335,
+   "identity": true,
+   "NH_min": -8
+  },
+  {
+   "lens": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "m": 11,
+   "N0_terms": 229,
+   "NH_terms": 18219,
+   "pred_terms": 18219,
+   "identity": true,
+   "NH_min": -20
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "meta": {
+  "claim": "det(I-uB)=(1-u^2)^{m-n} y^n det(I+(u/y)L), y=(1-u)(1-(d-1)u); cycle gauge gives sigma_inf=-log(1-u+u^2) = log(4/3)-log(1+(4/3)(u-1/2)^2)",
+  "engines": [
+   "sympy exact polynomial residual",
+   "exact rational points",
+   "independent 2^m forest-GF check",
+   "mpmath rate collision"
+  ],
+  "no_cavity_inputs": true
+ },
+ "graphs": [
+  {
+   "name": "C4",
+   "n": 4,
+   "m": 4,
+   "d": 2,
+   "residual": "0",
+   "y": "u**2 - 2*u + 1",
+   "w_of_u": "u/(u**2 - 2*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 3,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "missing_euler": "0",
+    "wrong_y_d2_on_d3": "SKIP_d2",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "C5",
+   "n": 5,
+   "m": 5,
+   "d": 2,
+   "residual": "0",
+   "y": "u**2 - 2*u + 1",
+   "w_of_u": "u/(u**2 - 2*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 3,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "missing_euler": "0",
+    "wrong_y_d2_on_d3": "SKIP_d2",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "C6",
+   "n": 6,
+   "m": 6,
+   "d": 2,
+   "residual": "0",
+   "y": "u**2 - 2*u + 1",
+   "w_of_u": "u/(u**2 - 2*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 3,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "missing_euler": "0",
+    "wrong_y_d2_on_d3": "SKIP_d2",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "C7",
+   "n": 7,
+   "m": 7,
+   "d": 2,
+   "residual": "0",
+   "y": "u**2 - 2*u + 1",
+   "w_of_u": "u/(u**2 - 2*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 3,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "missing_euler": "0",
+    "wrong_y_d2_on_d3": "SKIP_d2",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "C8",
+   "n": 8,
+   "m": 8,
+   "d": 2,
+   "residual": "0",
+   "y": "u**2 - 2*u + 1",
+   "w_of_u": "u/(u**2 - 2*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 3,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "missing_euler": "0",
+    "wrong_y_d2_on_d3": "SKIP_d2",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "C10",
+   "n": 10,
+   "m": 10,
+   "d": 2,
+   "residual": "0",
+   "y": "u**2 - 2*u + 1",
+   "w_of_u": "u/(u**2 - 2*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 3,
+   "controls_skipped": 1,
+   "controls_detail": {
+    "missing_euler": "0",
+    "wrong_y_d2_on_d3": "SKIP_d2",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "K4",
+   "n": 4,
+   "m": 6,
+   "d": 3,
+   "residual": "0",
+   "y": "2*u**2 - 3*u + 1",
+   "w_of_u": "u/(2*u**2 - 3*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 5,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "missing_euler": "1",
+    "wrong_y_d2_on_d3": "1",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "K33",
+   "n": 6,
+   "m": 9,
+   "d": 3,
+   "residual": "0",
+   "y": "2*u**2 - 3*u + 1",
+   "w_of_u": "u/(2*u**2 - 3*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 5,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "missing_euler": "1",
+    "wrong_y_d2_on_d3": "1",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  },
+  {
+   "name": "prism3",
+   "n": 6,
+   "m": 9,
+   "d": 3,
+   "residual": "0",
+   "y": "2*u**2 - 3*u + 1",
+   "w_of_u": "u/(2*u**2 - 3*u + 1)",
+   "rational_points": [
+    {
+     "u": "1/7",
+     "ok": true
+    },
+    {
+     "u": "2/7",
+     "ok": true
+    },
+    {
+     "u": "1/4",
+     "ok": true
+    },
+    {
+     "u": "1/3",
+     "ok": true
+    },
+    {
+     "u": "2/5",
+     "ok": true
+    }
+   ],
+   "controls_rejected": 5,
+   "controls_skipped": 0,
+   "controls_detail": {
+    "missing_euler": "1",
+    "wrong_y_d2_on_d3": "1",
+    "w_equals_u": "1",
+    "sign_flipped_u": "0",
+    "wrong_exponent_n_minus_1": "1",
+    "y_without_second_factor": "1"
+   }
+  }
+ ],
+ "controls": {
+  "rejected_total": 33,
+  "required_total": 48
+ },
+ "rate_collision": {
+  "1/2": {
+   "u": "0.267949192431123",
+   "sigma_R2366": "0.218345608256707",
+   "sigma_closed_form": "0.218345608256707",
+   "sigma_square_form": "0.218345608256707",
+   "residual_lit_minus_new": "0.e-173",
+   "residual_new_minus_square": "0.e-174",
+   "sigma_positive": "True",
+   "sup_attained": "False"
+  },
+  "1": {
+   "u": "0.381966011250105",
+   "sigma_R2366": "0.269276469559262",
+   "sigma_closed_form": "0.269276469559262",
+   "sigma_square_form": "0.269276469559262",
+   "residual_lit_minus_new": "0.e-173",
+   "residual_new_minus_square": "0.e-174",
+   "sigma_positive": "True",
+   "sup_attained": "False"
+  },
+  "2": {
+   "u": "0.500000000000000",
+   "sigma_R2366": "0.287682072451781",
+   "sigma_closed_form": "0.287682072451781",
+   "sigma_square_form": "0.287682072451781",
+   "residual_lit_minus_new": "0.e-173",
+   "residual_new_minus_square": "0.e-173",
+   "sigma_positive": "True",
+   "sup_attained": "True"
+  },
+  "5": {
+   "u": "0.641742430504416",
+   "sigma_R2366": "0.261246697591161",
+   "sigma_closed_form": "0.261246697591161",
+   "sigma_square_form": "0.261246697591161",
+   "residual_lit_minus_new": "0.e-173",
+   "residual_new_minus_square": "0.e-174",
+   "sigma_positive": "True",
+   "sup_attained": "False"
+  },
+  "20": {
+   "u": "0.800000000000000",
+   "sigma_R2366": "0.174353387144778",
+   "sigma_closed_form": "0.174353387144778",
+   "sigma_square_form": "0.174353387144778",
+   "residual_lit_minus_new": "0.e-173",
+   "residual_new_minus_square": "0.e-172",
+   "sigma_positive": "True",
+   "sup_attained": "False"
+  },
+  "100": {
+   "u": "0.904875078027496",
+   "sigma_R2366": "0.0900080492855292",
+   "sigma_closed_form": "0.0900080492855292",
+   "sigma_square_form": "0.0900080492855292",
+   "residual_lit_minus_new": "0.e-174",
+   "residual_new_minus_square": "0.e-173",
+   "sigma_positive": "True",
+   "sup_attained": "False"
+  }
+ },
+ "summary": {
+  "graphs_total": 9,
+  "finite_n_identity_all_exact": true,
+  "rational_points_all_ok": true,
+  "controls_rejected_total": 33,
+  "controls_required_total": 48,
+  "rate_literature_matches_closed_form": true,
+  "rate_square_form_matches": true,
+  "sup_log4over3_at_u_half": true,
+  "sigma_positive_all": true
+ }
+}

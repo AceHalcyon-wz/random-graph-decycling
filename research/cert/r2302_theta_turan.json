@@ -1,0 +1,144 @@
+{
+ "summary": {
+  "cases": 9,
+  "all_Z_closed_exact": true,
+  "all_S_coeffwise_nonnegative": true
+ },
+ "detail": [
+  {
+   "lens": [
+    1,
+    1,
+    1
+   ],
+   "m_edges": 3,
+   "nv": 2,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "6",
+   "S_terms": 1,
+   "S_factor": "6"
+  },
+  {
+   "lens": [
+    1,
+    1,
+    2
+   ],
+   "m_edges": 4,
+   "nv": 3,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "2",
+   "S_terms": 3,
+   "S_factor": "2*(12*t**2 + 10*t + 1)"
+  },
+  {
+   "lens": [
+    1,
+    2,
+    2
+   ],
+   "m_edges": 5,
+   "nv": 4,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "0",
+   "S_terms": 4,
+   "S_factor": "4*t*(19*t**3 + 32*t**2 + 18*t + 3)"
+  },
+  {
+   "lens": [
+    2,
+    2,
+    2
+   ],
+   "m_edges": 6,
+   "nv": 5,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "0",
+   "S_terms": 5,
+   "S_factor": "12*t**2*(2*t + 1)**2*(4*t**2 + 6*t + 3)"
+  },
+  {
+   "lens": [
+    1,
+    2,
+    3
+   ],
+   "m_edges": 6,
+   "nv": 5,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "0",
+   "S_terms": 6,
+   "S_factor": "2*t*(79*t**5 + 207*t**4 + 215*t**3 + 109*t**2 + 27*t + 3)"
+  },
+  {
+   "lens": [
+    2,
+    2,
+    3
+   ],
+   "m_edges": 7,
+   "nv": 6,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "0",
+   "S_terms": 7,
+   "S_factor": "4*t**2*(91*t**6 + 310*t**5 + 455*t**4 + 357*t**3 + 154*t**2 + 34*t + 3)"
+  },
+  {
+   "lens": [
+    1,
+    3,
+    3
+   ],
+   "m_edges": 7,
+   "nv": 6,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "0",
+   "S_terms": 7,
+   "S_factor": "6*t**2*(t + 1)*(53*t**5 + 135*t**4 + 151*t**3 + 89*t**2 + 28*t + 4)"
+  },
+  {
+   "lens": [
+    2,
+    3,
+    3
+   ],
+   "m_edges": 8,
+   "nv": 7,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "0",
+   "S_terms": 8,
+   "S_factor": "2*t**3*(330*t**7 + 1416*t**6 + 2733*t**5 + 3024*t**4 + 2044*t**3 + 840*t**2 + 195*t + 20)"
+  },
+  {
+   "lens": [
+    3,
+    3,
+    3
+   ],
+   "m_edges": 9,
+   "nv": 8,
+   "Z_closed_minus_brute": "0",
+   "Z_identity_exact": true,
+   "S_all_coeffs_nonnegative": true,
+   "S_min_coeff": "0",
+   "S_terms": 9,
+   "S_factor": "18*t**4*(t + 1)*(3*t**2 + 3*t + 1)**2*(7*t**3 + 15*t**2 + 15*t + 5)"
+  }
+ ]
+}

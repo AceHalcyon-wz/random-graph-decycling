@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "script": "research/r2367/port_algebra.py",
+  "sympy": "1.14.0"
+ },
+ "cases": [
+  {
+   "name": "C4=P3+P3",
+   "n_glued": 4,
+   "m_glued": 4,
+   "vec_match": true,
+   "T_match": true,
+   "T_direct": "16*u**3*y + 20*u**2*y**2 + 8*u*y**3 + y**4",
+   "CA_owner_must_fail": true,
+   "CB_bad_y_must_fail": true,
+   "CC_det_gauge_must_fail": true
+  },
+  {
+   "name": "theta122=C3+P3",
+   "n_glued": 4,
+   "m_glued": 5,
+   "vec_match": true,
+   "T_match": true,
+   "T_direct": "32*u**3*y + 32*u**2*y**2 + 10*u*y**3 + y**4",
+   "CA_owner_must_fail": true,
+   "CB_bad_y_must_fail": true,
+   "CC_det_gauge_must_fail": true
+  },
+  {
+   "name": "par2+P3",
+   "n_glued": 3,
+   "m_glued": 4,
+   "vec_match": true,
+   "T_match": true,
+   "T_direct": "15*u**2*y + 8*u*y**2 + y**3",
+   "CA_owner_must_fail": true,
+   "CB_bad_y_must_fail": true,
+   "CC_det_gauge_must_fail": true
+  },
+  {
+   "name": "K4+P3",
+   "n_glued": 5,
+   "m_glued": 8,
+   "vec_match": true,
+   "T_match": true,
+   "T_direct": "200*u**4*y + 230*u**3*y**2 + 93*u**2*y**3 + 16*u*y**4 + y**5",
+   "CA_owner_must_fail": true,
+   "CB_bad_y_must_fail": true,
+   "CC_det_gauge_must_fail": true
+  },
+  {
+   "name": "C5=par2+P4",
+   "n_glued": 4,
+   "m_glued": 4,
+   "vec_match": true,
+   "T_match": true,
+   "T_direct": "16*u**3*y + 20*u**2*y**2 + 8*u*y**3 + y**4",
+   "CA_owner_must_fail": true,
+   "CB_bad_y_must_fail": true,
+   "CC_det_gauge_must_fail": true
+  },
+  {
+   "name": "twoP4=K23? ",
+   "n_glued": 5,
+   "m_glued": 5,
+   "vec_match": true,
+   "T_match": true,
+   "T_direct": "20*u**4*y + 46*u**3*y**2 + 34*u**2*y**3 + 10*u*y**4 + y**5",
+   "CA_owner_must_fail": true,
+   "CB_bad_y_must_fail": true,
+   "CC_det_gauge_must_fail": true
+  }
+ ],
+ "all_vec": true,
+ "all_T": true,
+ "all_CA": true,
+ "all_CB": true,
+ "all_CC": true,
+ "extra": {
+  "det_slice": [
+   {
+    "name": "P3",
+    "match": true,
+    "T_y1": "3*u**2 + 4*u + 1",
+    "det": "3*u**2 + 4*u + 1"
+   },
+   {
+    "name": "C4",
+    "match": true,
+    "T_y1": "16*u**3 + 20*u**2 + 8*u + 1",
+    "det": "16*u**3 + 20*u**2 + 8*u + 1"
+   },
+   {
+    "name": "K4",
+    "match": true,
+    "T_y1": "64*u**3 + 48*u**2 + 12*u + 1",
+    "det": "64*u**3 + 48*u**2 + 12*u + 1"
+   },
+   {
+    "name": "theta",
+    "match": true,
+    "T_y1": "32*u**3 + 32*u**2 + 10*u + 1",
+    "det": "32*u**3 + 32*u**2 + 10*u + 1"
+   }
+  ],
+  "chain3": [
+   {
+    "name": "theta222=3xP3",
+    "match": true,
+    "T": "60*u**4*y + 92*u**3*y**2 + 51*u**2*y**3 + 12*u*y**4 + y**5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "instances": 1216,
+ "pairs": 6322,
+ "B_fail": 0,
+ "QY_fail": 0,
+ "M_fail": 0,
+ "B_witness": [],
+ "QY_witness": [],
+ "M_witness": [],
+ "engine_mismatch": [],
+ "delta_mismatch": [],
+ "neg_deg_profile": {
+  "B": {
+   "count": 6322,
+   "nonzero": 0,
+   "max": 0
+  },
+  "QY": {
+   "count": 6322,
+   "nonzero": 0,
+   "max": 0
+  }
+ },
+ "scope": {
+  "n4_labeled_pairs": 256
+ }
+}

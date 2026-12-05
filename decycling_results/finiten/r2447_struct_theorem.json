@@ -1,0 +1,30 @@
+{
+ "graphs": 1093,
+ "fail_a": 0,
+ "fail_b": 0,
+ "fail_c": 0,
+ "witness": [],
+ "witness_d": {
+  "E": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "alpha_multiplicities": [
+   2,
+   1,
+   0
+  ],
+  "tau": 0,
+  "bucket_cls": 4
+ }
+}

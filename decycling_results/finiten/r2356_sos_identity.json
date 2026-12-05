@@ -1,0 +1,135 @@
+{
+ "sympy": "1.14.0",
+ "rows": [
+  {
+   "mode": "symbolic",
+   "k": 1,
+   "sos_residual_zero": true,
+   "X_terms": 1,
+   "X_negative": 0,
+   "X_min": 1,
+   "Y_terms": 3,
+   "Y_negative": 0,
+   "Y_min": 1,
+   "det_terms": 4
+  },
+  {
+   "mode": "symbolic",
+   "k": 2,
+   "sos_residual_zero": true,
+   "X_terms": 8,
+   "X_negative": 0,
+   "X_min": 1,
+   "Y_terms": 59,
+   "Y_negative": 0,
+   "Y_min": 1,
+   "det_terms": 90
+  },
+  {
+   "mode": "symbolic",
+   "k": 3,
+   "sos_residual_zero": true,
+   "X_terms": 48,
+   "X_negative": 0,
+   "X_min": 1,
+   "Y_terms": 871,
+   "Y_negative": 0,
+   "Y_min": 1,
+   "det_terms": 1498
+  },
+  {
+   "mode": "integer",
+   "k": 4,
+   "seed": 0,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 10
+  },
+  {
+   "mode": "integer",
+   "k": 4,
+   "seed": 1,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 10
+  },
+  {
+   "mode": "integer",
+   "k": 4,
+   "seed": 2,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 10
+  },
+  {
+   "mode": "integer",
+   "k": 5,
+   "seed": 0,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 12
+  },
+  {
+   "mode": "integer",
+   "k": 5,
+   "seed": 1,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 12
+  },
+  {
+   "mode": "integer",
+   "k": 5,
+   "seed": 2,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 12
+  },
+  {
+   "mode": "integer",
+   "k": 6,
+   "seed": 0,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 14
+  },
+  {
+   "mode": "integer",
+   "k": 6,
+   "seed": 1,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 14
+  },
+  {
+   "mode": "integer",
+   "k": 6,
+   "seed": 2,
+   "sos_residual_zero": true,
+   "X_negative": 0,
+   "Y_negative": 0,
+   "det_negative": 0,
+   "det_max_degree": 14
+  }
+ ],
+ "all_sos_residual_zero": true,
+ "all_parts_nonneg": true,
+ "n_rows": 12,
+ "all_pass": true
+}

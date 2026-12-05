@@ -1,0 +1,163 @@
+{
+ "rows": [
+  {
+   "kind": "equal",
+   "c": 1,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 2,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 3,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 5,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 1,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 2,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 3,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 5,
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 6,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 1,
+   "n": 5,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 2,
+   "n": 5,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 3,
+   "n": 5,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 5,
+   "n": 5,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 5,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 5,
+   "ok": false
+  },
+  {
+   "kind": "unequal",
+   "n": 5,
+   "ok": false
+  },
+  {
+   "kind": "equal",
+   "c": 1,
+   "n": 4,
+   "ok": true
+  },
+  {
+   "kind": "equal",
+   "c": 2,
+   "n": 4,
+   "ok": true
+  },
+  {
+   "kind": "equal",
+   "c": 3,
+   "n": 4,
+   "ok": true
+  },
+  {
+   "kind": "equal",
+   "c": 5,
+   "n": 4,
+   "ok": true
+  },
+  {
+   "kind": "unequal",
+   "n": 4,
+   "ok": true
+  },
+  {
+   "kind": "unequal",
+   "n": 4,
+   "ok": true
+  },
+  {
+   "kind": "unequal",
+   "n": 4,
+   "ok": true
+  }
+ ],
+ "eq_fails": 12,
+ "uneq_fails": 9,
+ "cases": 12
+}

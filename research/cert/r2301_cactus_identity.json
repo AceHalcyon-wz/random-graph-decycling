@@ -1,0 +1,88 @@
+{
+ "cycles": [
+  {
+   "L": 3,
+   "RHS_minus_LHS": "6*t*(t**3 + t**2 - t - 1)",
+   "brute_Delta_matches_closed_form": true,
+   "brute_Delta": "t**2 + t",
+   "all_coeffs_nonnegative": true,
+   "E_m": "(6*t**2 + 3*t)/(3*t**2 + 3*t + 1)",
+   "Var_m": "(9*t**3 + 12*t**2 + 3*t)/(9*t**4 + 18*t**3 + 15*t**2 + 6*t + 1)"
+  },
+  {
+   "L": 4,
+   "RHS_minus_LHS": "12*t**2*(t**4 + 2*t**3 - 2*t - 1)",
+   "brute_Delta_matches_closed_form": true,
+   "brute_Delta": "t**4 + 2*t**3 + t**2",
+   "all_coeffs_nonnegative": true,
+   "E_m": "(12*t**3 + 12*t**2 + 4*t)/(4*t**3 + 6*t**2 + 4*t + 1)",
+   "Var_m": "(24*t**5 + 64*t**4 + 60*t**3 + 24*t**2 + 4*t)/(16*t**6 + 48*t**5 + 68*t**4 + 56*t**3 + 28*t**2 + 8*t + 1)"
+  },
+  {
+   "L": 5,
+   "RHS_minus_LHS": "20*t**3*(t**5 + 3*t**4 + 2*t**3 - 2*t**2 - 3*t - 1)",
+   "brute_Delta_matches_closed_form": true,
+   "brute_Delta": "t**6 + 3*t**5 + 3*t**4 + t**3",
+   "all_coeffs_nonnegative": true,
+   "E_m": "(20*t**4 + 30*t**3 + 20*t**2 + 5*t)/(5*t**4 + 10*t**3 + 10*t**2 + 5*t + 1)",
+   "Var_m": "(50*t**7 + 200*t**6 + 325*t**5 + 280*t**4 + 140*t**3 + 40*t**2 + 5*t)/(25*t**8 + 100*t**7 + 200*t**6 + 250*t**5 + 210*t**4 + 120*t**3 + 45*t**2 + 10*t + 1)"
+  },
+  {
+   "L": 6,
+   "RHS_minus_LHS": "30*t**4*(t**6 + 4*t**5 + 5*t**4 - 5*t**2 - 4*t - 1)",
+   "brute_Delta_matches_closed_form": true,
+   "brute_Delta": "t**8 + 4*t**7 + 6*t**6 + 4*t**5 + t**4",
+   "all_coeffs_nonnegative": true,
+   "E_m": "(30*t**5 + 60*t**4 + 60*t**3 + 30*t**2 + 6*t)/(6*t**5 + 15*t**4 + 20*t**3 + 15*t**2 + 6*t + 1)",
+   "Var_m": "(90*t**9 + 480*t**8 + 1110*t**7 + 1476*t**6 + 1260*t**5 + 720*t**4 + 270*t**3 + 60*t**2 + 6*t)/(36*t**10 + 180*t**9 + 465*t**8 + 780*t**7 + 922*t**6 + 792*t**5 + 495*t**4 + 220*t**3 + 66*t**2 + 12*t + 1)"
+  },
+  {
+   "L": 7,
+   "RHS_minus_LHS": "42*t**5*(t**7 + 5*t**6 + 9*t**5 + 5*t**4 - 5*t**3 - 9*t**2 - 5*t - 1)",
+   "brute_Delta_matches_closed_form": true,
+   "brute_Delta": "t**10 + 5*t**9 + 10*t**8 + 10*t**7 + 5*t**6 + t**5",
+   "all_coeffs_nonnegative": true,
+   "E_m": "(42*t**6 + 105*t**5 + 140*t**4 + 105*t**3 + 42*t**2 + 7*t)/(7*t**6 + 21*t**5 + 35*t**4 + 35*t**3 + 21*t**2 + 7*t + 1)",
+   "Var_m": "(147*t**11 + 980*t**10 + 2940*t**9 + 5292*t**8 + 6419*t**7 + 5544*t**6 + 3465*t**5 + 1540*t**4 + 462*t**3 + 84*t**2 + 7*t)/(49*t**12 + 294*t**11 + 931*t**10 + 1960*t**9 + 2989*t**8 + 3430*t**7 + 3003*t**6 + 2002*t**5 + 1001*t**4 + 364*t**3 + 91*t**2 + 14*t + 1)"
+  },
+  {
+   "L": 8,
+   "RHS_minus_LHS": "56*t**6*(t**8 + 6*t**7 + 14*t**6 + 14*t**5 - 14*t**3 - 14*t**2 - 6*t - 1)",
+   "brute_Delta_matches_closed_form": true,
+   "brute_Delta": "t**12 + 6*t**11 + 15*t**10 + 20*t**9 + 15*t**8 + 6*t**7 + t**6",
+   "all_coeffs_nonnegative": true,
+   "E_m": "(56*t**7 + 168*t**6 + 280*t**5 + 280*t**4 + 168*t**3 + 56*t**2 + 8*t)/(8*t**7 + 28*t**6 + 56*t**5 + 70*t**4 + 56*t**3 + 28*t**2 + 8*t + 1)",
+   "Var_m": "(224*t**13 + 1792*t**12 + 6608*t**11 + 15008*t**10 + 23632*t**9 + 27392*t**8 + 24024*t**7 + 16016*t**6 + 8008*t**5 + 2912*t**4 + 728*t**3 + 112*t**2 + 8*t)/(64*t**14 + 448*t**13 + 1680*t**12 + 4256*t**11 + 7952*t**10 + 11424*t**9 + 12868*t**8 + 11440*t**7 + 8008*t**6 + 4368*t**5 + 1820*t**4 + 560*t**3 + 120*t**2 + 16*t + 1)"
+  }
+ ],
+ "cacti": [
+  {
+   "L1": 3,
+   "L2": 3,
+   "nv": 5,
+   "m_edges": 6,
+   "additivity_residual": "t**2*(108*t**4 + 324*t**3 + 396*t**2 + 252*t + 72)",
+   "total_all_coeffs_nonnegative": true,
+   "predicted": "12*t**2 + 12*t"
+  },
+  {
+   "L1": 3,
+   "L2": 4,
+   "nv": 6,
+   "m_edges": 7,
+   "additivity_residual": "t**2*(204*t**6 + 816*t**5 + 1416*t**4 + 1392*t**3 + 828*t**2 + 288*t + 48)",
+   "total_all_coeffs_nonnegative": true,
+   "predicted": "12*t**4 + 24*t**3 + 18*t**2 + 6*t"
+  },
+  {
+   "L1": 4,
+   "L2": 5,
+   "nv": 8,
+   "m_edges": 9,
+   "additivity_residual": "t**3*(620*t**9 + 3720*t**8 + 10300*t**7 + 17400*t**6 + 19880*t**5 + 16040*t**4 + 9220*t**3 + 3680*t**2 + 940*t + 120)",
+   "total_all_coeffs_nonnegative": true,
+   "predicted": "20*t**6 + 60*t**5 + 72*t**4 + 44*t**3 + 12*t**2"
+  }
+ ],
+ "theorem": "For every cactus G, A(G)=sum_e Var(X_e)-Var(m)=sum_{cycle blocks B} sum_{e!=f in B} Delta^B_{ef}/Z^2 >= 0 with an all-positive-coefficient symbolic witness L(L-1)t^{L-2}(1+t)^{L-2}; equality iff G is a forest."
+}

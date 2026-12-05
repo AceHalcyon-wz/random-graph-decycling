@@ -1,0 +1,244 @@
+{
+ "F1_all_exact": true,
+ "F1_cases": 9,
+ "F1_detail": [
+  {
+   "lens": [
+    1,
+    1,
+    1
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    1,
+    1,
+    2
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    1,
+    2,
+    2
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    2,
+    2,
+    2
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    1,
+    2,
+    3
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    2,
+    3,
+    4
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    3,
+    3,
+    3
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    2,
+    4,
+    4
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  },
+  {
+   "lens": [
+    3,
+    4,
+    5
+   ],
+   "simple_vs_4term_residual": "0",
+   "simple_vs_brute_residual": "0",
+   "exact": true
+  }
+ ],
+ "F2_cases": 27,
+ "F2_all_remainders_nonnegative": true,
+ "F2_lowest_degree_pattern": [
+  [
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   2,
+   1
+  ],
+  [
+   1,
+   3,
+   2
+  ],
+  [
+   2,
+   2,
+   2
+  ],
+  [
+   2,
+   3,
+   3
+  ],
+  [
+   2,
+   4,
+   4
+  ],
+  [
+   3,
+   3,
+   4
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   3,
+   5,
+   6
+  ]
+ ],
+ "F2_sample": [
+  {
+   "lens": [
+    1,
+    1,
+    1
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "2",
+   "R_terms": 3,
+   "R_lowest_degree": 0,
+   "R_factor": "2*(9*t**2 + 7*t + 1)"
+  },
+  {
+   "lens": [
+    1,
+    1,
+    2
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "2",
+   "R_terms": 5,
+   "R_lowest_degree": 0,
+   "R_factor": "2*(15*t**4 + 26*t**3 + 16*t**2 + 5*t + 1)"
+  },
+  {
+   "lens": [
+    1,
+    1,
+    3
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "2",
+   "R_terms": 7,
+   "R_lowest_degree": 0,
+   "R_factor": "2*(21*t**6 + 57*t**5 + 65*t**4 + 43*t**3 + 21*t**2 + 7*t + 1)"
+  },
+  {
+   "lens": [
+    1,
+    1,
+    4
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "2",
+   "R_terms": 9,
+   "R_lowest_degree": 0,
+   "R_factor": "2*(27*t**8 + 100*t**7 + 168*t**6 + 174*t**5 + 136*t**4 + 84*t**3 + 36*t**2 + 9*t + 1)"
+  },
+  {
+   "lens": [
+    1,
+    1,
+    5
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "2",
+   "R_terms": 11,
+   "R_lowest_degree": 0,
+   "R_factor": "2*(33*t**10 + 155*t**9 + 345*t**8 + 490*t**7 + 532*t**6 + 474*t**5 + 330*t**4 + 165*t**3 + 55*t**2 + 11*t + 1)"
+  },
+  {
+   "lens": [
+    1,
+    2,
+    2
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "0",
+   "R_terms": 6,
+   "R_lowest_degree": 1,
+   "R_factor": "2*t*(41*t**5 + 105*t**4 + 115*t**3 + 67*t**2 + 21*t + 3)"
+  },
+  {
+   "lens": [
+    1,
+    2,
+    3
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "0",
+   "R_terms": 8,
+   "R_lowest_degree": 1,
+   "R_factor": "2*t*(56*t**7 + 198*t**6 + 322*t**5 + 312*t**4 + 201*t**3 + 88*t**2 + 24*t + 3)"
+  },
+  {
+   "lens": [
+    1,
+    2,
+    4
+   ],
+   "R_all_coeffs_nonnegative": true,
+   "R_min_coeff": "0",
+   "R_terms": 10,
+   "R_lowest_degree": 1,
+   "R_factor": "2*t*(71*t**9 + 321*t**8 + 697*t**7 + 950*t**6 + 924*t**5 + 676*t**4 + 365*t**3 + 135*t**2 + 30*t + 3)"
+  }
+ ],
+ "euler_no_go": "r2303_theta_euler.py: (Z')^2-Z''Z=(A^2-BZ)/(u^2v^2) is false because D=DU/u+DT/v has t-dependent coefficients; sympy leaves a 1/(t+1) denominator. Not used."
+}

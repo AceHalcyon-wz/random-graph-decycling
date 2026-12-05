@@ -1,0 +1,214 @@
+{
+ "script": "research/r2362/toplevel_polarization.py",
+ "C_top_layer": {
+  "cases": [
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "n": 2,
+    "m": 3,
+    "K": 1,
+    "N_K": 2,
+    "N_Km1": 1,
+    "top_layer_ratio": "1/2",
+    "maximal_at_Km1": 0,
+    "maximal_over_maximum": "None",
+    "two_engine_mismatch": 0,
+    "N_K_equals_n_for_single_theta": true
+   },
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      2
+     ]
+    ],
+    "n": 3,
+    "m": 4,
+    "K": 2,
+    "N_K": 3,
+    "N_Km1": 3,
+    "top_layer_ratio": "1",
+    "maximal_at_Km1": 0,
+    "maximal_over_maximum": "None",
+    "two_engine_mismatch": 0,
+    "N_K_equals_n_for_single_theta": true
+   },
+   {
+    "blocks": [
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    "n": 4,
+    "m": 5,
+    "K": 3,
+    "N_K": 4,
+    "N_Km1": 6,
+    "top_layer_ratio": "3/2",
+    "maximal_at_Km1": 0,
+    "maximal_over_maximum": "None",
+    "two_engine_mismatch": 0,
+    "N_K_equals_n_for_single_theta": true
+   },
+   {
+    "blocks": [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "n": 5,
+    "m": 6,
+    "K": 4,
+    "N_K": 5,
+    "N_Km1": 10,
+    "top_layer_ratio": "2",
+    "maximal_at_Km1": 0,
+    "maximal_over_maximum": "None",
+    "two_engine_mismatch": 0,
+    "N_K_equals_n_for_single_theta": true
+   },
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "n": 2,
+    "m": 6,
+    "K": 1,
+    "N_K": 2,
+    "N_Km1": 1,
+    "top_layer_ratio": "1/2",
+    "maximal_at_Km1": 0,
+    "maximal_over_maximum": "None",
+    "two_engine_mismatch": 0,
+    "N_K_equals_n_for_single_theta": false
+   },
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "n": 3,
+    "m": 7,
+    "K": 2,
+    "N_K": 2,
+    "N_Km1": 3,
+    "top_layer_ratio": "3/2",
+    "maximal_at_Km1": 0,
+    "maximal_over_maximum": "None",
+    "two_engine_mismatch": 0,
+    "N_K_equals_n_for_single_theta": false
+   },
+   {
+    "blocks": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "n": 2,
+    "m": 9,
+    "K": 1,
+    "N_K": 2,
+    "N_Km1": 1,
+    "top_layer_ratio": "1/2",
+    "maximal_at_Km1": 0,
+    "maximal_over_maximum": "None",
+    "two_engine_mismatch": 0,
+    "N_K_equals_n_for_single_theta": false
+   }
+  ],
+  "engines": [
+   "DSU component edge/vertex accounting",
+   "subset-lattice max-excess"
+  ],
+  "domain": "theta blocks and their parallel 2-sums, n<=12, all 2^n vertex subsets"
+ },
+ "C_decision": {
+  "single_block_N_K_equals_n_all": true,
+  "single_block_top_layer_ratios": [
+   [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "1/2"
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      2
+     ]
+    ],
+    "1"
+   ],
+   [
+    [
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    "3/2"
+   ],
+   [
+    [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "2"
+   ]
+  ],
+  "statement": "on a single theta block the top-layer ratio N_{K-1}/N_K is an exact integer determined by the vertex count and path lengths, whereas det M is a forest generating function in t; they are different gradings (vertex subset vs edge subset)",
+  "L3_verdict": "the SAME 2x2 object does NOT directly polarise the top-layer ratio; the missing component is the vertex-edge port conversion (section 10.5 queue item 4), i.e. an interface state space with both vertex- and edge-gradings.  Honest no-go, not a certificate.",
+  "positive_part": "the deletion-contraction polarisation identity det(A+zB)=det A+z tr(adj A B)+z^2 det B (gate B4) IS the common algebraic form: (U) loop series uses det M, the top-layer profile uses the polarisation with B the one-vertex deletion operator"
+ },
+ "all_pass": true
+}

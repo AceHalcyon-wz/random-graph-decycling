@@ -1,0 +1,10 @@
+{
+ "onesum_edges": 24,
+ "onesum_factor_fail": 0,
+ "onesum_B_fail": 0,
+ "sep_edges": 4,
+ "sep_B_fail": 0,
+ "shell_edges": 204,
+ "shell_fail": 0,
+ "witness": []
+}

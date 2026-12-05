@@ -1,0 +1,16 @@
+{
+ "sympy": "1.14.0",
+ "relation_check": {
+  "checked": 120,
+  "failures": 0,
+  "all_three_relations_hold": true
+ },
+ "symbolic": {
+  "Lambda": "2*g1*g2",
+  "B_minus_Lambda": "2*(g1*ga2 + g2*ga1)",
+  "B_minus_Lambda_equals_2_g1gamma2_plus": true,
+  "A_reduced": "-D1*g2 - D2*g1 + al1*be2 + al1*ga2 + al2*be1 + al2*ga1 + be1*ga2 + be2*ga1 - ep1*g2 - ep2*g1 + g1*ga2 + g2*ga1 + 2*ga1*ga2",
+  "vanish_(1, 1, 0, 0, 0, 0)": true,
+  "vanish_(1, 0, 1, 0, 0, 0)": true
+ }
+}

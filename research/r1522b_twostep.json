@@ -1,0 +1,295 @@
+{
+ "agg": {
+  "instances": 30,
+  "ncomp": 292,
+  "sym_bad": 0,
+  "match_bad": 218,
+  "unmatched_total": -3490,
+  "pairs": {
+   "I|T1": {
+    "comps": 46,
+    "perfect": 12,
+    "bad": 34,
+    "L": 1866,
+    "R": 1866,
+    "matched": 1046
+   },
+   "P|T2": {
+    "comps": 11,
+    "perfect": 1,
+    "bad": 10,
+    "L": 342,
+    "R": 342,
+    "matched": 136
+   },
+   "I|P": {
+    "comps": 62,
+    "perfect": 2,
+    "bad": 60,
+    "L": 2290,
+    "R": 2290,
+    "matched": 1350
+   },
+   "P|T1": {
+    "comps": 9,
+    "perfect": 1,
+    "bad": 8,
+    "L": 442,
+    "R": 442,
+    "matched": 274
+   },
+   "I|S": {
+    "comps": 72,
+    "perfect": 62,
+    "bad": 10,
+    "L": 1154,
+    "R": 1154,
+    "matched": 948
+   },
+   "I|T2": {
+    "comps": 224,
+    "perfect": 136,
+    "bad": 88,
+    "L": 1888,
+    "R": 1888,
+    "matched": 960
+   },
+   "S|T2": {
+    "comps": 2,
+    "perfect": 0,
+    "bad": 2,
+    "L": 48,
+    "R": 48,
+    "matched": 0
+   },
+   "T1|T2": {
+    "comps": 62,
+    "perfect": 57,
+    "bad": 5,
+    "L": 370,
+    "R": 370,
+    "matched": 244
+   },
+   "S|T1": {
+    "comps": 1,
+    "perfect": 0,
+    "bad": 1,
+    "L": 48,
+    "R": 48,
+    "matched": 0
+   }
+  }
+ },
+ "instances": [
+  {
+   "n": 7,
+   "m": 10,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 6
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 6
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 7,
+   "m": 10,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 5
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 1
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 7,
+   "m": 9,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 4
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncomp": 24,
+   "sym_bad": 0,
+   "match_bad": 0
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncomp": 28,
+   "sym_bad": 0,
+   "match_bad": 28
+  },
+  {
+   "n": 8,
+   "m": 12,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 6
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 5
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 7
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 4
+  },
+  {
+   "n": 8,
+   "m": 11,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 5
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncomp": 12,
+   "sym_bad": 0,
+   "match_bad": 36
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncomp": 56,
+   "sym_bad": 0,
+   "match_bad": 56
+  },
+  {
+   "n": 9,
+   "m": 14,
+   "ncomp": 136,
+   "sym_bad": 0,
+   "match_bad": 0
+  },
+  {
+   "n": 9,
+   "m": 13,
+   "ncomp": 12,
+   "sym_bad": 0,
+   "match_bad": 0
+  },
+  {
+   "n": 9,
+   "m": 13,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 5
+  },
+  {
+   "n": 9,
+   "m": 13,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 6
+  },
+  {
+   "n": 9,
+   "m": 13,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 5
+  },
+  {
+   "n": 9,
+   "m": 13,
+   "ncomp": 1,
+   "sym_bad": 0,
+   "match_bad": 3
+  }
+ ]
+}

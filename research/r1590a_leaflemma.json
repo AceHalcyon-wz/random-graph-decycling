@@ -1,0 +1,38 @@
+{
+ "G1": {
+  "tests": 360,
+  "fail": 0,
+  "rolefail": 0
+ },
+ "G2": {
+  "tests": 23,
+  "fail": 0
+ },
+ "G3": {
+  "tests": 65,
+  "fail": 0
+ },
+ "G4": {
+  "tests": 470,
+  "fail": 0
+ },
+ "G5": {
+  "tests": 539,
+  "fail": 0,
+  "fail_rep": 0
+ },
+ "G6": {
+  "tests": 450,
+  "shape_fail": 0,
+  "pipe_fail": 0
+ },
+ "G7": {
+  "tests": 300,
+  "wrong_counter_mismatches": 226
+ },
+ "G8": {
+  "tests": 150,
+  "fail": 0
+ },
+ "verdict": "PASS"
+}

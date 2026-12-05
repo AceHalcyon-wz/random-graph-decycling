@@ -1,0 +1,57 @@
+{
+ "Y": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 40
+ },
+ "Y2": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 40
+ },
+ "K4": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 40
+ },
+ "K4theta": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 170
+ },
+ "thetaK23": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 40
+ },
+ "2cut8": {
+  "n": 8,
+  "n_graphs": 0,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 1600
+ },
+ "cubic8": {
+  "n": 8,
+  "graphs": 120,
+  "nonzero": 0,
+  "examples": []
+ },
+ "parallel": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 40
+ }
+}

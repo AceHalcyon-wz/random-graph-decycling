@@ -1,4 +1,0 @@
-c=5.0: rho_A=0.9932 | c*lam_lin=-0.8329 c*lump2=0.7261 c*lump3=0.7693 c*lump4=0.7693
-c=5.5: rho_A=0.9971 | c*lam_lin=-0.9531 c*lump2=0.8340 c*lump3=0.8773 c*lump4=0.8773
-c=5.6: rho_A=1.0206 | c*lam_lin=-0.9795 c*lump2=0.8564 c*lump3=0.8996 c*lump4=0.8996
-saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_mode_diag.json

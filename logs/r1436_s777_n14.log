@@ -1,5 +1,0 @@
-== R1436 fill-step random verification ==
-    configs 50
-    contexts 169772
-   min Delta: 0
-   Delta vs A00: {'eq': 164389, 'lt': 4350, 'gt': 1033}

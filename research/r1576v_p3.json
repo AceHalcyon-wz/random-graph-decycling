@@ -1,0 +1,1512 @@
+{
+ "seeds": {
+  "A": 20261023,
+  "B1": 20261024,
+  "B2": 20261025,
+  "C1": 20261026,
+  "C2": 20261027,
+  "C3": 20261028,
+  "D": 20261029
+ },
+ "a": {
+  "label": "exhaustive n=5 m=6",
+  "tag": "a",
+  "n": 5,
+  "m": 6,
+  "n_graphs": 210,
+  "n_nonzero": 0,
+  "max_abs_delta": 0,
+  "total_double_forest_colorings": 7280,
+  "ordered_vs_symmetric_mismatch": 0,
+  "tightness_violations_at_sign_support": 0,
+  "sign_type_distribution": {
+   "I/S": 630,
+   "P/T1": 210,
+   "P/T2": 210,
+   "S/I": 630,
+   "T1/P": 210,
+   "T1/T2": 210,
+   "T2/P": 210,
+   "T2/T1": 210
+  },
+  "nonzero_examples": []
+ },
+ "b": [
+  {
+   "label": "random n=6 m=8 x300 seed=20261024",
+   "tag": "b",
+   "n": 6,
+   "m": 8,
+   "n_graphs": 300,
+   "n_nonzero": 0,
+   "max_abs_delta": 0,
+   "total_double_forest_colorings": 26884,
+   "ordered_vs_symmetric_mismatch": 0,
+   "tightness_violations_at_sign_support": 0,
+   "sign_type_distribution": {
+    "I/S": 1740,
+    "P/T1": 571,
+    "P/T2": 504,
+    "S/I": 1740,
+    "T1/P": 571,
+    "T1/T2": 665,
+    "T2/P": 504,
+    "T2/T1": 665
+   },
+   "nonzero_examples": []
+  },
+  {
+   "label": "random n=7 m=10 x300 seed=20261025",
+   "tag": "b",
+   "n": 7,
+   "m": 10,
+   "n_graphs": 300,
+   "n_nonzero": 0,
+   "max_abs_delta": 0,
+   "total_double_forest_colorings": 65728,
+   "ordered_vs_symmetric_mismatch": 0,
+   "tightness_violations_at_sign_support": 0,
+   "sign_type_distribution": {
+    "I/S": 3050,
+    "P/T1": 1105,
+    "P/T2": 987,
+    "S/I": 3050,
+    "T1/P": 1105,
+    "T1/T2": 958,
+    "T2/P": 987,
+    "T2/T1": 958
+   },
+   "nonzero_examples": []
+  }
+ ],
+ "c": [
+  {
+   "label": "random n=5 m=5 x50 seed=20261026",
+   "tag": "c",
+   "n": 5,
+   "m": 5,
+   "n_graphs": 50,
+   "n_nonzero": 4,
+   "max_abs_delta": 2,
+   "total_double_forest_colorings": 1150,
+   "ordered_vs_symmetric_mismatch": 4,
+   "tightness_violations_at_sign_support": 35,
+   "sign_type_distribution": {
+    "I/S": 150,
+    "P/T1": 48,
+    "P/T2": 46,
+    "S/I": 150,
+    "T1/P": 48,
+    "T1/T2": 48,
+    "T2/P": 46,
+    "T2/T1": 48
+   },
+   "nonzero_examples": [
+    {
+     "graph_index": 8,
+     "edges": [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 11,
+     "edges": [
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 24,
+     "edges": [
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 35,
+     "edges": [
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "delta": 2
+    }
+   ]
+  },
+  {
+   "label": "random n=6 m=7 x50 seed=20261027",
+   "tag": "c",
+   "n": 6,
+   "m": 7,
+   "n_graphs": 50,
+   "n_nonzero": 7,
+   "max_abs_delta": 4,
+   "total_double_forest_colorings": 3580,
+   "ordered_vs_symmetric_mismatch": 7,
+   "tightness_violations_at_sign_support": 41,
+   "sign_type_distribution": {
+    "I/S": 405,
+    "P/T1": 148,
+    "P/T2": 112,
+    "S/I": 405,
+    "T1/P": 148,
+    "T1/T2": 126,
+    "T2/P": 112,
+    "T2/T1": 126
+   },
+   "nonzero_examples": [
+    {
+     "graph_index": 3,
+     "edges": [
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "delta": 1
+    },
+    {
+     "graph_index": 6,
+     "edges": [
+      [
+       4,
+       5
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 13,
+     "edges": [
+      [
+       0,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "delta": 3
+    },
+    {
+     "graph_index": 20,
+     "edges": [
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "delta": 3
+    },
+    {
+     "graph_index": 21,
+     "edges": [
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     "delta": 4
+    }
+   ]
+  },
+  {
+   "label": "random n=7 m=9 x50 seed=20261028",
+   "tag": "c",
+   "n": 7,
+   "m": 9,
+   "n_graphs": 50,
+   "n_nonzero": 6,
+   "max_abs_delta": 8,
+   "total_double_forest_colorings": 9672,
+   "ordered_vs_symmetric_mismatch": 6,
+   "tightness_violations_at_sign_support": 36,
+   "sign_type_distribution": {
+    "I/S": 820,
+    "P/T1": 216,
+    "P/T2": 332,
+    "S/I": 820,
+    "T1/P": 216,
+    "T1/T2": 240,
+    "T2/P": 332,
+    "T2/T1": 240
+   },
+   "nonzero_examples": [
+    {
+     "graph_index": 4,
+     "edges": [
+      [
+       0,
+       5
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "delta": 4
+    },
+    {
+     "graph_index": 6,
+     "edges": [
+      [
+       1,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "delta": 4
+    },
+    {
+     "graph_index": 12,
+     "edges": [
+      [
+       5,
+       6
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "delta": 6
+    },
+    {
+     "graph_index": 34,
+     "edges": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "delta": 8
+    },
+    {
+     "graph_index": 38,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "delta": 2
+    }
+   ]
+  },
+  {
+   "label": "EXHAUSTIVE n=5 m=5 (all 252)",
+   "tag": "c-supp",
+   "n": 5,
+   "m": 5,
+   "n_graphs": 252,
+   "n_nonzero": 18,
+   "max_abs_delta": 2,
+   "total_double_forest_colorings": 6120,
+   "ordered_vs_symmetric_mismatch": 18,
+   "tightness_violations_at_sign_support": 207,
+   "sign_type_distribution": {
+    "I/S": 840,
+    "P/T1": 270,
+    "P/T2": 270,
+    "S/I": 840,
+    "T1/P": 270,
+    "T1/T2": 270,
+    "T2/P": 270,
+    "T2/T1": 270
+   },
+   "nonzero_examples": [
+    {
+     "graph_index": 206,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 207,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 209,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 210,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "delta": 2
+    },
+    {
+     "graph_index": 211,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "delta": 1
+    }
+   ]
+  },
+  {
+   "label": "EXHAUSTIVE n=6 m=7 (all 6435)",
+   "tag": "c-supp",
+   "n": 6,
+   "m": 7,
+   "n_graphs": 6435,
+   "n_nonzero": 540,
+   "max_abs_delta": 6,
+   "total_double_forest_colorings": 457560,
+   "ordered_vs_symmetric_mismatch": 540,
+   "tightness_violations_at_sign_support": 5097,
+   "sign_type_distribution": {
+    "I/S": 51786,
+    "P/T1": 16704,
+    "P/T2": 16704,
+    "S/I": 51786,
+    "T1/P": 16704,
+    "T1/T2": 16704,
+    "T2/P": 16704,
+    "T2/T1": 16704
+   },
+   "nonzero_examples": [
+    {
+     "graph_index": 4803,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "delta": 4
+    },
+    {
+     "graph_index": 4804,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "delta": 4
+    },
+    {
+     "graph_index": 4805,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "delta": 4
+    },
+    {
+     "graph_index": 4810,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "delta": 4
+    },
+    {
+     "graph_index": 4812,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "delta": 4
+    }
+   ]
+  },
+  {
+   "label": "random n=7 m=9 x1000 seed=20261045",
+   "tag": "c-supp",
+   "n": 7,
+   "m": 9,
+   "n_graphs": 1000,
+   "n_nonzero": 85,
+   "max_abs_delta": 12,
+   "total_double_forest_colorings": 195172,
+   "ordered_vs_symmetric_mismatch": 85,
+   "tightness_violations_at_sign_support": 749,
+   "sign_type_distribution": {
+    "I/S": 18578,
+    "P/T1": 5491,
+    "P/T2": 6181,
+    "S/I": 18578,
+    "T1/P": 5491,
+    "T1/T2": 6400,
+    "T2/P": 6181,
+    "T2/T1": 6400
+   },
+   "nonzero_examples": [
+    {
+     "graph_index": 21,
+     "edges": [
+      [
+       3,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "delta": 6
+    },
+    {
+     "graph_index": 23,
+     "edges": [
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "delta": 8
+    },
+    {
+     "graph_index": 42,
+     "edges": [
+      [
+       4,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "delta": 4
+    },
+    {
+     "graph_index": 51,
+     "edges": [
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "delta": 3
+    },
+    {
+     "graph_index": 92,
+     "edges": [
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     "delta": 4
+    }
+   ]
+  }
+ ],
+ "d": {
+  "self_proof": "For a coloring with both A and Abar forests, |A| = n-cA and |B| = n-cB, hence cA+cB = 2n-m (independent of the coloring). In every sign-supported ordered type pair the number of terminal blocks satisfies bA+bB >= 4: (S,I)->3+1, (P,T1)->2+2, (P,T2)->2+2, (T1,T2)->2+2. Since every component contains at most one terminal block, bA <= cA and bB <= cB, so 4 <= bA+bB <= cA+cB = 2n-m, i.e. m <= 2n-4. Therefore for m >= 2n-3 we get 2n-m <= 3 < 4, no double-forest coloring can have a sign-supported type pair, and Delta = 0 identically. At the boundary m = 2n-4 the same inequalities force cA = bA and cB = bB: every sign-supporting coloring is tight (each component contains a terminal).",
+  "samples": [
+   {
+    "label": "EXHAUSTIVE n=5 m=7 (all 120)",
+    "tag": "d",
+    "n": 5,
+    "m": 7,
+    "n_graphs": 120,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 4600,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "EXHAUSTIVE n=5 m=8 (all 45)",
+    "tag": "d",
+    "n": 5,
+    "m": 8,
+    "n_graphs": 45,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 1140,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "EXHAUSTIVE n=5 m=9 (all 10)",
+    "tag": "d",
+    "n": 5,
+    "m": 9,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "EXHAUSTIVE n=5 m=10 (all 1)",
+    "tag": "d",
+    "n": 5,
+    "m": 10,
+    "n_graphs": 1,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=6 m=9 x10 seed=20261029",
+    "tag": "d",
+    "n": 6,
+    "m": 9,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 812,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=6 m=10 x10 seed=20261029",
+    "tag": "d",
+    "n": 6,
+    "m": 10,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 492,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=6 m=11 x10 seed=20261029",
+    "tag": "d",
+    "n": 6,
+    "m": 11,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=6 m=12 x10 seed=20261029",
+    "tag": "d",
+    "n": 6,
+    "m": 12,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=6 m=13 x10 seed=20261029",
+    "tag": "d",
+    "n": 6,
+    "m": 13,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=6 m=14 x10 seed=20261029",
+    "tag": "d",
+    "n": 6,
+    "m": 14,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=6 m=15 x10 seed=20261029",
+    "tag": "d",
+    "n": 6,
+    "m": 15,
+    "n_graphs": 10,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=7 m=11 x5 seed=20261030",
+    "tag": "d",
+    "n": 7,
+    "m": 11,
+    "n_graphs": 5,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 932,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=7 m=12 x5 seed=20261030",
+    "tag": "d",
+    "n": 7,
+    "m": 12,
+    "n_graphs": 5,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 344,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=7 m=13 x5 seed=20261030",
+    "tag": "d",
+    "n": 7,
+    "m": 13,
+    "n_graphs": 5,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=7 m=14 x5 seed=20261030",
+    "tag": "d",
+    "n": 7,
+    "m": 14,
+    "n_graphs": 5,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=8 m=13 x3 seed=20261031",
+    "tag": "d",
+    "n": 8,
+    "m": 13,
+    "n_graphs": 3,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 2444,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=8 m=14 x3 seed=20261031",
+    "tag": "d",
+    "n": 8,
+    "m": 14,
+    "n_graphs": 3,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 384,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random n=8 m=15 x3 seed=20261031",
+    "tag": "d",
+    "n": 8,
+    "m": 15,
+    "n_graphs": 3,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 0,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random multigraph n=5 m=7 x20 seed=20261032",
+    "tag": "d",
+    "n": 5,
+    "m": 7,
+    "n_graphs": 20,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 336,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   },
+   {
+    "label": "random multigraph n=6 m=9 x20 seed=20261032",
+    "tag": "d",
+    "n": 6,
+    "m": 9,
+    "n_graphs": 20,
+    "n_nonzero": 0,
+    "max_abs_delta": 0,
+    "total_double_forest_colorings": 464,
+    "ordered_vs_symmetric_mismatch": 0,
+    "tightness_violations_at_sign_support": 0,
+    "sign_type_distribution": {},
+    "nonzero_examples": []
+   }
+  ],
+  "all_samples_zero": true
+ },
+ "verdict_a": true,
+ "verdict_b": true,
+ "verdict_c_positive_control_works": true,
+ "verdict_d": true
+}

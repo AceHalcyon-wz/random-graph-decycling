@@ -1,0 +1,21 @@
+{
+ "sympy": "1.14.0",
+ "D_four_aggregate": {
+  "n_terms": 44485,
+  "min": -36,
+  "max": 88,
+  "n_neg": 8192
+ },
+ "D1_four_aggregate": {
+  "n_terms": 44655,
+  "min": -18,
+  "max": 44,
+  "n_neg": 8558
+ },
+ "D2_four_aggregate": {
+  "n_terms": 44771,
+  "min": -18,
+  "max": 44,
+  "n_neg": 8296
+ }
+}

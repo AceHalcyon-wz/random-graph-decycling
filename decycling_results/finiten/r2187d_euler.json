@@ -1,0 +1,298 @@
+{
+ "title": "R2187d Euler cancellation and log-concavity of the weighted counts",
+ "euler": {
+  "graphs": 1216,
+  "W_minus1_zero": 666,
+  "W_minus1_nonzero": 550,
+  "multiplicity_histogram": {
+   "0": 550,
+   "1": 410,
+   "2": 53,
+   "3": 192,
+   "4": 7,
+   "5": 3
+  },
+  "by_n": {
+   "3": {
+    "count": 8,
+    "zeros": 7,
+    "min_nonzero": 2,
+    "max_nonzero": 2
+   },
+   "4": {
+    "count": 64,
+    "zeros": 39,
+    "min_nonzero": -3,
+    "max_nonzero": 1
+   },
+   "5": {
+    "count": 1024,
+    "zeros": 576,
+    "min_nonzero": -10,
+    "max_nonzero": 4
+   },
+   "6": {
+    "count": 40,
+    "zeros": 16,
+    "min_nonzero": -20,
+    "max_nonzero": 4
+   },
+   "7": {
+    "count": 40,
+    "zeros": 14,
+    "min_nonzero": -46,
+    "max_nonzero": 14
+   },
+   "8": {
+    "count": 40,
+    "zeros": 14,
+    "min_nonzero": -70,
+    "max_nonzero": 32
+   }
+  },
+  "first_nonzero": [
+   {
+    "tag": "n3_all_7",
+    "n": 3,
+    "m": 3,
+    "W_minus1": 2,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_12",
+    "n": 4,
+    "m": 2,
+    "W_minus1": 1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_15",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_18",
+    "n": 4,
+    "m": 2,
+    "W_minus1": 1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_23",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_27",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_29",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_30",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -3,
+    "mult_1plusz": 0
+   }
+  ]
+ },
+ "log_concavity": {
+  "atlas_C_graphs": 1216,
+  "W_log_concave": 1216,
+  "N_log_concave": 1216,
+  "atlas_B_graphs": 1124,
+  "W_log_concave_B": 1124,
+  "N_log_concave_B": 1124,
+  "note": "W_k log-concavity holds on every graph of both atlases, while N_k log-concavity has known K_{a,b} counterexamples (R2184-A)"
+ },
+ "closed_form_hunt": {
+  "pairs": 6281,
+  "W_eq_Dp": 2257,
+  "W_eq_D": 1139,
+  "W_eq_Q": 1285,
+  "W_eq_e_k_of_1plusd": 129,
+  "trials": 648
+ },
+ "interpretation": "A sign-reversing involution would give W(-1)=0. If W_k is log-concave for ALL graphs (unlike N_k), the orientation weight w(A) repairs the failure and W_k may be the coefficient family of a Lorentzian / real-rooted polynomial after a change of variables.",
+ "samples": {
+  "nonzero_euler": [
+   {
+    "tag": "n3_all_7",
+    "n": 3,
+    "m": 3,
+    "W_minus1": 2,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_12",
+    "n": 4,
+    "m": 2,
+    "W_minus1": 1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_15",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_18",
+    "n": 4,
+    "m": 2,
+    "W_minus1": 1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_23",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -1,
+    "mult_1plusz": 0
+   },
+   {
+    "tag": "n4_all_27",
+    "n": 4,
+    "m": 4,
+    "W_minus1": -1,
+    "mult_1plusz": 0
+   }
+  ],
+  "pairs": [
+   {
+    "tag": "n4_all_0",
+    "n": 4,
+    "k": 0,
+    "W": 1,
+    "Q": 1,
+    "D": 1,
+    "Dp": 1,
+    "N": 1
+   },
+   {
+    "tag": "n4_all_0",
+    "n": 4,
+    "k": 1,
+    "W": 4,
+    "Q": 0,
+    "D": 0,
+    "Dp": 4,
+    "N": 4
+   },
+   {
+    "tag": "n4_all_0",
+    "n": 4,
+    "k": 2,
+    "W": 6,
+    "Q": 0,
+    "D": 0,
+    "Dp": 6,
+    "N": 6
+   },
+   {
+    "tag": "n4_all_0",
+    "n": 4,
+    "k": 3,
+    "W": 4,
+    "Q": 0,
+    "D": 0,
+    "Dp": 4,
+    "N": 4
+   },
+   {
+    "tag": "n4_all_0",
+    "n": 4,
+    "k": 4,
+    "W": 1,
+    "Q": 0,
+    "D": 0,
+    "Dp": 1,
+    "N": 1
+   },
+   {
+    "tag": "n4_all_1",
+    "n": 4,
+    "k": 0,
+    "W": 1,
+    "Q": 1,
+    "D": 1,
+    "Dp": 1,
+    "N": 1
+   },
+   {
+    "tag": "n4_all_1",
+    "n": 4,
+    "k": 1,
+    "W": 4,
+    "Q": 2,
+    "D": 0,
+    "Dp": 4,
+    "N": 4
+   },
+   {
+    "tag": "n4_all_1",
+    "n": 4,
+    "k": 2,
+    "W": 7,
+    "Q": 1,
+    "D": -1,
+    "Dp": 5,
+    "N": 6
+   },
+   {
+    "tag": "n4_all_1",
+    "n": 4,
+    "k": 3,
+    "W": 6,
+    "Q": 0,
+    "D": 0,
+    "Dp": 2,
+    "N": 4
+   },
+   {
+    "tag": "n4_all_1",
+    "n": 4,
+    "k": 4,
+    "W": 2,
+    "Q": 0,
+    "D": 0,
+    "Dp": 0,
+    "N": 1
+   },
+   {
+    "tag": "n4_all_2",
+    "n": 4,
+    "k": 0,
+    "W": 1,
+    "Q": 1,
+    "D": 1,
+    "Dp": 1,
+    "N": 1
+   },
+   {
+    "tag": "n4_all_2",
+    "n": 4,
+    "k": 1,
+    "W": 4,
+    "Q": 2,
+    "D": 0,
+    "Dp": 4,
+    "N": 4
+   }
+  ]
+ }
+}

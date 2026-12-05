@@ -1,0 +1,79 @@
+{
+ "title": "R2179-C multivariate MTP certificate on the subdivided-K4 family",
+ "H1": "diamond K4-e, edges 01,02,03,12,13; terminals (0,1,2); interface (2,3)",
+ "transfer": "T_c(H_L) = s^2 Q(v) + s X B(v,Y) + X^2 Q(Y); s=prod(1+y)-prod(y), X=prod(y)",
+ "fixed_certificate": {
+  "Q_v": {
+   "n_monomials": 12,
+   "min_coeff": 1,
+   "max_coeff": 2,
+   "all_nonneg": true,
+   "expr": "x1*(x1 + 1)*(x2 + x4 + 1)**2"
+  },
+  "B_v_Y": {
+   "n_monomials": 10,
+   "min_coeff": 1,
+   "max_coeff": 4,
+   "all_nonneg": true,
+   "expr": "2*x1**2*x2 + 2*x1**2*x4 + 2*x1**2 + 2*x1*x2**2 + 2*x1*x2*x4 + 4*x1*x2 + 2*x1*x4 + 2*x1 + x2**2 + x2"
+  },
+  "Q_Y": {
+   "n_monomials": 5,
+   "min_coeff": 1,
+   "max_coeff": 2,
+   "all_nonneg": true,
+   "expr": "(x1 + x2)*(x1 + x2 + 1)"
+  },
+  "v_polys": {
+   "n": "x2 + x4 + 1",
+   "a": "x0*x2 + x0*x4 + x0 + x2*x4",
+   "b": "x3*(x2 + x4 + 1)",
+   "c": "x1*(x2 + x4 + 1)",
+   "e": "x0*x1*x2 + x0*x1*x4 + x0*x1 + x0*x2*x3 + x0*x3*x4 + x0*x3 + x1*x2*x3 + x1*x2*x4 + x1*x3*x4 + x1*x3 + x2*x3*x4"
+  },
+  "Y_polys": {
+   "n": "1",
+   "a": "x0",
+   "b": "x3 + x4",
+   "c": "x1 + x2",
+   "e": "x0*x1 + x0*x2 + x0*x3 + x0*x4 + x1*x3 + x1*x4 + x2*x3 + x2*x4"
+  }
+ },
+ "per_L": [
+  {
+   "L": 1,
+   "identity_holds": true,
+   "n_monomials": 27,
+   "min_coeff_brute": 1,
+   "all_coeffs_nonneg": true,
+   "s_all_nonneg": true
+  },
+  {
+   "L": 2,
+   "identity_holds": true,
+   "n_monomials": 99,
+   "min_coeff_brute": 1,
+   "all_coeffs_nonneg": true,
+   "s_all_nonneg": true
+  },
+  {
+   "L": 3,
+   "identity_holds": true,
+   "n_monomials": 319,
+   "min_coeff_brute": 1,
+   "all_coeffs_nonneg": true,
+   "s_all_nonneg": true
+  },
+  {
+   "L": 4,
+   "identity_holds": true,
+   "n_monomials": 979,
+   "min_coeff_brute": 1,
+   "all_coeffs_nonneg": true,
+   "s_all_nonneg": true
+  }
+ ],
+ "all_identities_hold": true,
+ "all_three_certificates_coeffwise_nonnegative": true,
+ "conclusion": "MTP (multivariate, coefficientwise) holds on K4 with one edge subdivided into a path of every length L>=1; the family contains a K4 minor, hence is outside the series-parallel closure"
+}

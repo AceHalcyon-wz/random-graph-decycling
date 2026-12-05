@@ -1,0 +1,42 @@
+{
+ "P2_shared": {
+  "n_forests": 2,
+  "neg_pairs": 0,
+  "pairs": 4,
+  "min": 4,
+  "worst": null
+ },
+ "P2b_shared": {
+  "n_forests": 2,
+  "neg_pairs": 0,
+  "pairs": 4,
+  "min": 4,
+  "worst": null
+ },
+ "P2_indep": {
+  "n_forests": 2,
+  "neg_pairs": 1,
+  "pairs": 4,
+  "min": -1,
+  "worst": [
+   -1,
+   [
+    0
+   ],
+   []
+  ]
+ },
+ "P2b_indep": {
+  "n_forests": 2,
+  "neg_pairs": 1,
+  "pairs": 4,
+  "min": -1,
+  "worst": [
+   -1,
+   [
+    0
+   ],
+   []
+  ]
+ }
+}

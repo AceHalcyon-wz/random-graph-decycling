@@ -1,0 +1,45 @@
+{
+ "sympy": "1.14.0",
+ "single_block_closed_form": true,
+ "single_block_det": "a*c*t**2*(a*t + 1)*(c*t + 1)",
+ "symbolic_k_gate": [
+  {
+   "k": 1,
+   "identity_residual_zero": true,
+   "n_t_coefficients": 5,
+   "n_negative_coefficients": 0,
+   "all_coeffs_nonneg": true,
+   "n_monomials": 4
+  },
+  {
+   "k": 2,
+   "identity_residual_zero": true,
+   "n_t_coefficients": 7,
+   "n_negative_coefficients": 0,
+   "all_coeffs_nonneg": true,
+   "n_monomials": 90
+  },
+  {
+   "k": 3,
+   "identity_residual_zero": true,
+   "n_t_coefficients": 9,
+   "n_negative_coefficients": 0,
+   "all_coeffs_nonneg": true,
+   "n_monomials": 1498
+  }
+ ],
+ "integer_k_gate": {
+  "n": 8,
+  "all_identity_zero": true,
+  "all_nonneg": true,
+  "min_coefficient": 0
+ },
+ "polarization_2term": {
+  "identity_residual_zero": true,
+  "T_expression": "-g1*w2 - g2*w1 + u1*v2 + u2*v1"
+ },
+ "polarization_3term": {
+  "identity_residual_zero": true
+ },
+ "all_gates_pass": true
+}

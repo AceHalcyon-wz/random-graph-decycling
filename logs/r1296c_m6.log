@@ -1,7 +1,0 @@
-building X0 (25 edges)...
-X0 = -398437500 (53.6s)
-building Xm (29 edges, 2^29 subsets) ...
-Xm done (1375.0s), terms=36
-m=6: all-nonneg=True odd=0 c=34 (1375.0s)
-compressed: 145*e0*e1/4 + 15*e0*s1**2/4 + 40*e0*s1 + 15*e1*s0**2/4 + 40*e1*s0 + 5*s0**2*s1**2/4 + 15*s0**2*s1 + 34*s0**2 + 15*s0*s1**2 + 123*s0*s1 + 68*s0 + 34*s1**2 + 68*s1 + 34
-saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1296c_m6.json

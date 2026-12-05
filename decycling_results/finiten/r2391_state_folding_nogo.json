@@ -1,0 +1,281 @@
+{
+ "meta": {
+  "claim": "Zt_n = a^n (1-u^n)^2 tr(S^n) impossible for any finite k: exponential-sum coefficient mass 3 (LHS) vs 0 (RHS)",
+  "invariant": "total coefficient mass sum_j c_j, unique representation on n>=1 by Vandermonde independence",
+  "no_cavity_inputs": true
+ },
+ "checks": [
+  {
+   "lam": "5",
+   "k": 1,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 1,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 1,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 2,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 2,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 2,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 3,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 3,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "5",
+   "k": 3,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 1,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 1,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 1,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 2,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 2,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 2,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 3,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 3,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "20",
+   "k": 3,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 1,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 1,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 1,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 2,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 2,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 2,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 3,
+   "u": "1/3",
+   "a": "2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 3,
+   "u": "1/2",
+   "a": "1",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  },
+  {
+   "lam": "7/2",
+   "k": 3,
+   "u": "2/5",
+   "a": "3/2",
+   "lhs_mass": 3,
+   "rhs_mass": 0,
+   "first_n_residual_nonzero": 1
+  }
+ ],
+ "controls": {
+  "rejected": 6,
+  "total": 6,
+  "detail": {
+   "claim_rhs_mass_3": 1,
+   "claim_depends_on_u": 1,
+   "counterfactual_plus_mass_nonzero": 1,
+   "single_factor_mass_zero": 1,
+   "no_zeta_mass_matchable": 1,
+   "q_zero_root_excluded": 1
+  }
+ },
+ "summary": {
+  "lhs_mass": 3,
+  "rhs_mass": 0,
+  "mass_contradiction": true,
+  "numeric_rows": 27,
+  "all_rows_contradict": true,
+  "rejected": 6,
+  "total": 6,
+  "discriminant": "lam**2*(4*lam**3 - 20*lam**2 - 4*lam - 3)",
+  "verdict": "finite-dimensional state folding between arboreal zeta and 1-oriented site-bond is formally excluded; loop tower or non-diagonalizable operator required"
+ },
+ "q_discriminant": "lam**2*(4*lam**3 - 20*lam**2 - 4*lam - 3)",
+ "lhs_mass": 3,
+ "rhs_mass": 0,
+ "mass_contradiction": true,
+ "degeneracy_discriminant": "lam**2*(4*lam**3 - 20*lam**2 - 4*lam - 3)",
+ "generic_lam": "all lam>0 with disc(q)!=0 and lam^2!=0"
+}

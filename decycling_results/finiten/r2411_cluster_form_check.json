@@ -1,0 +1,65 @@
+{
+ "instances": [
+  {
+   "name": "two_bowties",
+   "n": 10,
+   "W": 2,
+   "jmax": 10,
+   "disjoint_up_to_jmax": true,
+   "cluster_form_matches": true
+  },
+  {
+   "name": "two_diamonds",
+   "n": 8,
+   "W": 2,
+   "jmax": 8,
+   "disjoint_up_to_jmax": true,
+   "cluster_form_matches": true
+  },
+  {
+   "name": "ER_n8_c3_s1",
+   "n": 8,
+   "W": 15,
+   "jmax": 8,
+   "disjoint_up_to_jmax": false,
+   "cluster_form_matches": null
+  },
+  {
+   "name": "ER_n8_c3_s2",
+   "n": 8,
+   "W": 3,
+   "jmax": 8,
+   "disjoint_up_to_jmax": false,
+   "cluster_form_matches": null
+  },
+  {
+   "name": "ER_n8_c4_s2",
+   "n": 8,
+   "W": 15,
+   "jmax": 8,
+   "disjoint_up_to_jmax": false,
+   "cluster_form_matches": null
+  },
+  {
+   "name": "ER_n10_c3_s2",
+   "n": 10,
+   "W": 6,
+   "jmax": 9,
+   "disjoint_up_to_jmax": false,
+   "cluster_form_matches": null
+  },
+  {
+   "name": "ER_n10_c4_s1",
+   "n": 10,
+   "W": 11,
+   "jmax": 9,
+   "disjoint_up_to_jmax": false,
+   "cluster_form_matches": null
+  }
+ ],
+ "summary": {
+  "disjoint_instances": 2,
+  "cluster_form_pass": 2,
+  "all_pass": true
+ }
+}

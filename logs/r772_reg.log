@@ -1,9 +1,0 @@
-{"kind": "reg", "d": 5, "n": 80, "seed": 1, "m": 198, "E0": 31, "E0_n": 0.3875, "phi": 31, "gap": 0, "t_E0": 28.2, "status": "ok"}
-{"kind": "reg", "d": 5, "n": 80, "seed": 2, "m": 199, "E0": 31, "E0_n": 0.3875, "phi": 31, "gap": 0, "t_E0": 24.1, "status": "ok"}
-{"kind": "reg", "d": 5, "n": 80, "seed": 3, "m": 199, "E0": 31, "E0_n": 0.3875, "phi": 31, "gap": 0, "t_E0": 24.0, "status": "ok"}
-{"kind": "reg", "d": 5, "n": 120, "seed": 1, "m": 299, "E0": 46, "E0_n": 0.38333, "phi": null, "gap": null, "t_E0": 93.9, "status": "ok"}
-{"kind": "reg", "d": 5, "n": 120, "seed": 2, "m": 298, "status": "timeout", "err": "pf milp failed: Time limit reached. (HiGHS Status 13: Time l", "t_E0": 150.0}
-{"kind": "reg", "d": 5, "n": 120, "seed": 3, "m": 299, "E0": 46, "E0_n": 0.38333, "phi": null, "gap": null, "t_E0": 143.5, "status": "ok"}
-{"kind": "reg", "d": 5, "n": 160, "seed": 1, "m": 398, "status": "timeout", "err": "pf milp failed: Time limit reached. (HiGHS Status 13: Time l", "t_E0": 150.0}
-{"kind": "reg", "d": 5, "n": 160, "seed": 2, "m": 397, "status": "timeout", "err": "pf milp failed: Time limit reached. (HiGHS Status 13: Time l", "t_E0": 150.0}
-{"kind": "reg", "d": 5, "n": 160, "seed": 3, "m": 397, "status": "timeout", "err": "pf milp failed: Time limit reached. (HiGHS Status 13: Time l", "t_E0": 150.0}

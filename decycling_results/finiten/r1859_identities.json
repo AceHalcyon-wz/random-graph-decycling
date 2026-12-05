@@ -1,0 +1,1363 @@
+{
+ "named": {
+  "K4": {
+   "name": "K4",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "K33": {
+   "name": "K33",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "Petersen": {
+   "name": "Petersen",
+   "n": 10,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "house": {
+   "name": "house",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "C5": {
+   "name": "C5",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "K4ear": {
+   "name": "K4ear",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "prism": {
+   "name": "prism",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "K13": {
+   "name": "K13",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": true,
+    "B'+E": true,
+    "B+E": true,
+    "D_u": true,
+    "D_v": true,
+    "D_w": true,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "T5": {
+   "name": "T5",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "house_023": {
+   "name": "house",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "house_401": {
+   "name": "house",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "house_314": {
+   "name": "house",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "Petersen_027": {
+   "name": "Petersen",
+   "n": 10,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "Petersen_519": {
+   "name": "Petersen",
+   "n": 10,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "Petersen_360": {
+   "name": "Petersen",
+   "n": 10,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "prism_042": {
+   "name": "prism",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "prism_153": {
+   "name": "prism",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "K4ear_401": {
+   "name": "K4ear",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  "K4ear_243": {
+   "name": "K4ear",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  }
+ },
+ "battery": [
+  {
+   "name": "rnd",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": true,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": true,
+    "D_v": true,
+    "D_w": true,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": true,
+    "D_u": true,
+    "D_v": true,
+    "D_w": true,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 6,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": true,
+    "B+E": false,
+    "D_u": true,
+    "D_v": true,
+    "D_w": true,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": true,
+    "D_u": true,
+    "D_v": true,
+    "D_w": true,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 4,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 5,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  },
+  {
+   "name": "rnd",
+   "n": 7,
+   "delta_forms": {
+    "F1": true,
+    "F2": true,
+    "F3": false,
+    "F4": false
+   },
+   "N_linear_in_Delta": true,
+   "H4_relation": true,
+   "det_repr": {
+    "A": false,
+    "B+Bp": false,
+    "B'+E": false,
+    "B+E": false,
+    "D_u": false,
+    "D_v": false,
+    "D_w": false,
+    "const0": true
+   },
+   "N_coeff_nneg": true
+  }
+ ]
+}

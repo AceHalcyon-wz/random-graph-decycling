@@ -1,0 +1,12 @@
+{
+ "total": 584,
+ "ok": 584,
+ "bad": 0,
+ "by_kind": {
+  "touch": 434,
+  "touch_ok": 434,
+  "clean": 150,
+  "clean_ok": 150
+ },
+ "fails": []
+}

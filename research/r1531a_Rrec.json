@@ -1,0 +1,7 @@
+{
+ "graphs": 99,
+ "R_nonneg": 99,
+ "has_good_edge": 99,
+ "no_good": [],
+ "no_nonterm_edge": 101
+}

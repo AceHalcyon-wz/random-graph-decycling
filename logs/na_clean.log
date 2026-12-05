@@ -1,5 +1,0 @@
-cases 1132
-400 {'noXY': 308, 'pairs': 459, 'clean_ok': 374, 'any_ok': 459, 'fail': 0, 'collide': 101, 'coll_vs_psi': 0, 'mapped': 3032, 'clean_not_in_BAD': 2658}
-600 {'noXY': 404, 'pairs': 1316, 'clean_ok': 1022, 'any_ok': 1316, 'fail': 0, 'collide': 327, 'coll_vs_psi': 0, 'mapped': 7408, 'clean_not_in_BAD': 6338}
-800 {'noXY': 435, 'pairs': 10447, 'clean_ok': 8189, 'any_ok': 10447, 'fail': 0, 'collide': 2700, 'coll_vs_psi': 0, 'mapped': 41053, 'clean_not_in_BAD': 32389}
-1000 {'noXY': 539, 'pairs': 22222, 'clean_ok': 17797, 'any_ok': 22222, 'fail': 0, 'collide': 5455, 'coll_vs_psi': 0, 'mapped': 89244, 'clean_not_in_BAD': 70669}

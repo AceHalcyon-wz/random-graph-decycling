@@ -1,0 +1,19 @@
+{
+ "sympy": "1.14.0",
+ "lambda_0": {
+  "n_terms": 868,
+  "min": -2,
+  "n_neg": 340
+ },
+ "lambda_1": {
+  "n_terms": 924,
+  "min": -2,
+  "n_neg": 456
+ },
+ "lambda_2": {
+  "n_terms": 1288,
+  "min": -4,
+  "n_neg": 704
+ },
+ "A00_neg": 448
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "pure",
+  "kind": "eq",
+  "diff": "0"
+ },
+ {
+  "name": "dbl-0-1",
+  "kind": "eq",
+  "diff": "0"
+ },
+ {
+  "name": "dbl-0-5",
+  "kind": "pos",
+  "diff": "2*t**3*(t + 1)**5*(5*t + 2)"
+ },
+ {
+  "name": "dbl-1-5",
+  "kind": "pos",
+  "diff": "2*t**3*(t + 1)**5*(5*t + 2)"
+ },
+ {
+  "name": "dbl-0-2",
+  "kind": "eq",
+  "diff": "0"
+ },
+ {
+  "name": "tri-1-5",
+  "kind": "pos",
+  "diff": "8*t**3*(t + 1)**5*(3*t + 1)"
+ }
+]

@@ -1,0 +1,54 @@
+{
+ "fams": [
+  {
+   "tag": "adv_n6",
+   "graphs": 40,
+   "pairs": 574,
+   "fails": 0,
+   "trivial": 408
+  },
+  {
+   "tag": "adv_n7",
+   "graphs": 40,
+   "pairs": 719,
+   "fails": 0,
+   "trivial": 543
+  },
+  {
+   "tag": "adv_n8",
+   "graphs": 40,
+   "pairs": 800,
+   "fails": 0,
+   "trivial": 634
+  },
+  {
+   "tag": "adv_n9",
+   "graphs": 40,
+   "pairs": 917,
+   "fails": 0,
+   "trivial": 747
+  },
+  {
+   "tag": "adv_n10",
+   "graphs": 40,
+   "pairs": 989,
+   "fails": 0,
+   "trivial": 819
+  },
+  {
+   "tag": "adv_mult_6",
+   "graphs": 40,
+   "pairs": 1080,
+   "fails": 0,
+   "trivial": 720
+  },
+  {
+   "tag": "adv_mult_8",
+   "graphs": 40,
+   "pairs": 1000,
+   "fails": 0,
+   "trivial": 640
+  }
+ ],
+ "bad": []
+}

@@ -1,0 +1,14 @@
+{
+ "checked": 280,
+ "nonnegative": 280,
+ "negative": [],
+ "max_terms": 1614,
+ "max_min": 0,
+ "summary": {
+  "checked": 280,
+  "nonnegative": 280,
+  "negative_cases": 0,
+  "max_terms": 1614,
+  "worst_min_coefficient": 0
+ }
+}

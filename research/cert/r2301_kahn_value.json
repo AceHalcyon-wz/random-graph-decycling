@@ -1,0 +1,70 @@
+{
+ "detail": [
+  {
+   "N": 20000,
+   "sigma": 3.0,
+   "min_log_pos_minus_log_neg": 0.24217693207390667,
+   "min_relative_margin": 0.12050010003138567,
+   "negative_instances": 0,
+   "min_log_scale": -0.579372077027223,
+   "tag": "Q3_obstruction",
+   "e": 0,
+   "f": 5,
+   "Delta_terms": 7167,
+   "Delta_negative_terms": 750
+  },
+  {
+   "N": 20000,
+   "sigma": 3.0,
+   "min_log_pos_minus_log_neg": 0.02727882298677642,
+   "min_relative_margin": 0.013638565760294041,
+   "negative_instances": 0,
+   "min_log_scale": -0.6796007829556032,
+   "tag": "K4",
+   "e": 0,
+   "f": 5,
+   "Delta_terms": 9,
+   "Delta_negative_terms": 1
+  },
+  {
+   "N": 20000,
+   "sigma": 3.0,
+   "min_log_pos_minus_log_neg": 0.018485027320593872,
+   "min_relative_margin": 0.009242250491612702,
+   "negative_instances": 0,
+   "min_log_scale": -0.6839473783209371,
+   "tag": "K5",
+   "e": 0,
+   "f": 7,
+   "Delta_terms": 229,
+   "Delta_negative_terms": 43
+  },
+  {
+   "N": 20000,
+   "sigma": 3.0,
+   "min_log_pos_minus_log_neg": 0.13542136999835463,
+   "min_relative_margin": 0.06760739585860859,
+   "negative_instances": 0,
+   "min_log_scale": -0.6277271144798746,
+   "tag": "K33",
+   "e": 0,
+   "f": 4,
+   "Delta_terms": 411,
+   "Delta_negative_terms": 20
+  },
+  {
+   "N": 20000,
+   "sigma": 3.0,
+   "min_log_pos_minus_log_neg": 0.10632348151376902,
+   "min_relative_margin": 0.0531117159232638,
+   "negative_instances": 0,
+   "min_log_scale": -0.6413978600410175,
+   "tag": "W5",
+   "e": 0,
+   "f": 6,
+   "Delta_terms": 522,
+   "Delta_negative_terms": 26
+  }
+ ],
+ "all_nonnegative": true
+}

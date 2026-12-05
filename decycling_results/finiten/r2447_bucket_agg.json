@@ -1,0 +1,41 @@
+{
+ "graphs": 1093,
+ "agg": {
+  "(forest=True,doubled=False,cls=3)": {
+   "pos": 34148,
+   "neg": 0,
+   "zero": 0,
+   "sum": 34148
+  },
+  "(forest=False,doubled=True,cls=3)": {
+   "pos": 133680,
+   "neg": 0,
+   "zero": 0,
+   "sum": 196628
+  },
+  "(forest=True,doubled=False,cls=4)": {
+   "pos": 82046,
+   "neg": 64550,
+   "zero": 0,
+   "sum": 17496
+  },
+  "(forest=False,doubled=True,cls=4)": {
+   "pos": 270050,
+   "neg": 233580,
+   "zero": 0,
+   "sum": 57948
+  },
+  "(forest=False,doubled=False,cls=4)": {
+   "pos": 102542,
+   "neg": 90774,
+   "zero": 0,
+   "sum": 15996
+  },
+  "(forest=False,doubled=False,cls=3)": {
+   "pos": 20888,
+   "neg": 0,
+   "zero": 0,
+   "sum": 25912
+  }
+ }
+}

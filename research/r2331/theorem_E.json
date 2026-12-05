@@ -1,0 +1,61 @@
+{
+ "sympy": "1.14.0",
+ "star_0": {
+  "P": [
+   0,
+   1,
+   2
+  ],
+  "identity_residual": "0",
+  "gamma_g_minus_eps": "0",
+  "min_coeff": 0
+ },
+ "star_1": {
+  "P": [
+   1,
+   2,
+   1
+  ],
+  "identity_residual": "0",
+  "gamma_g_minus_eps": "w0*w2*(w0 + w2 + 1)",
+  "min_coeff": 1
+ },
+ "star_2": {
+  "P": [
+   2,
+   0,
+   3
+  ],
+  "identity_residual": "0",
+  "gamma_g_minus_eps": "6*w0*w2*(2*w0 + 3*w2 + 1)",
+  "min_coeff": 6
+ },
+ "star_3": {
+  "P": [
+   1,
+   1,
+   1
+  ],
+  "identity_residual": "0",
+  "gamma_g_minus_eps": "w0*w2*(w0 + w2 + 1)",
+  "min_coeff": 1
+ },
+ "star_4": {
+  "P": [
+   3,
+   2,
+   1
+  ],
+  "identity_residual": "0",
+  "gamma_g_minus_eps": "3*w0*w2*(3*w0 + w2 + 1)",
+  "min_coeff": 3
+ },
+ "two_stars": {
+  "identity_residual": "0",
+  "Tc_min_coeff": 1
+ },
+ "three_stars": {
+  "identity_residual": "0",
+  "Tc_min_coeff": 3
+ }
+}

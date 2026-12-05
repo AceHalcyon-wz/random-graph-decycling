@@ -1,0 +1,607 @@
+{
+ "title": "R2182 exact U/L cancellation identity and verdict",
+ "identity": "sum_{k<K} (beta - R_k) = beta K + log N_K, R_k=log(N_k/N_{k+1})",
+ "proof": "telescoping sum_{k<K} R_k = log N_0 - log N_K = -log N_K; N_0=1",
+ "verdict": {
+  "cancellation_is_exact": true,
+  "what_cancels": "the full Lambda_k sequence (all quenched corrections of both sides)",
+  "survivor": "log N_K (the (L) obstacle), NOT zero",
+  "consequence": "(L) <=> cumulative slope slack = beta* K + o(n); the lower bound beta* K is unconditional (N_K>=1)",
+  "single_sequence_squeeze": "(U)+(L) <=> [beta*-R_k >= 0 for k<K] AND [sum_{k<K}(beta*-R_k) <= beta*K + o(n)]",
+  "no_go": "any scheme that allows an O(n) residual on the (U) side and an O(n) residual on the (L) side and cancels them reduces exactly to log N_K = o(n); the cancellation only reparameterises the (L) obstacle, it does not remove it"
+ },
+ "A_symbolic": {
+  "all_hold": true,
+  "K_range": [
+   1,
+   14
+  ],
+  "rows": [
+   {
+    "K": 1,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 2,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 3,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 4,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 5,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 6,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 7,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 8,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 9,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 10,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 11,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 12,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 13,
+    "residual": "0",
+    "holds": true
+   },
+   {
+    "K": 14,
+    "residual": "0",
+    "holds": true
+   }
+  ]
+ },
+ "B_enumeration": {
+  "graphs": 1458,
+  "betas": [
+   "0",
+   "1",
+   "3.175",
+   "12.97",
+   "15.97",
+   "23.14",
+   "26"
+  ],
+  "all_pass": true,
+  "distinct_NK": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12,
+   14,
+   15,
+   17,
+   19
+  ],
+  "max_absdiff": 6.842277657836021e-49
+ },
+ "B_sample": [
+  {
+   "tag": "n3_all",
+   "n": 3,
+   "m": 0,
+   "K": 3,
+   "N_K": 1,
+   "N_sequence": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "comb_identity_exact": true,
+   "pi_range_ok": true,
+   "telescoping_R_ok": true,
+   "logNK_identity_ok": true,
+   "logNK": 0.0,
+   "beta_rows": [
+    {
+     "beta": "0",
+     "lhs": 0.0,
+     "rhs": 0.0,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "1",
+     "lhs": 3.0,
+     "rhs": 3.0,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "3.175",
+     "lhs": 9.525,
+     "rhs": 9.525,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "12.97",
+     "lhs": 38.91,
+     "rhs": 38.91,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "15.97",
+     "lhs": 47.91,
+     "rhs": 47.91,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "23.14",
+     "lhs": 69.42,
+     "rhs": 69.42,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "26",
+     "lhs": 78.0,
+     "rhs": 78.0,
+     "absdiff": 0.0,
+     "holds": true
+    }
+   ],
+   "all_betas_hold": true
+  },
+  {
+   "tag": "n3_all",
+   "n": 3,
+   "m": 1,
+   "K": 3,
+   "N_K": 1,
+   "N_sequence": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "comb_identity_exact": true,
+   "pi_range_ok": true,
+   "telescoping_R_ok": true,
+   "logNK_identity_ok": true,
+   "logNK": 0.0,
+   "beta_rows": [
+    {
+     "beta": "0",
+     "lhs": 0.0,
+     "rhs": 0.0,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "1",
+     "lhs": 3.0,
+     "rhs": 3.0,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "3.175",
+     "lhs": 9.525,
+     "rhs": 9.525,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "12.97",
+     "lhs": 38.91,
+     "rhs": 38.91,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "15.97",
+     "lhs": 47.91,
+     "rhs": 47.91,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "23.14",
+     "lhs": 69.42,
+     "rhs": 69.42,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "26",
+     "lhs": 78.0,
+     "rhs": 78.0,
+     "absdiff": 0.0,
+     "holds": true
+    }
+   ],
+   "all_betas_hold": true
+  },
+  {
+   "tag": "n3_all",
+   "n": 3,
+   "m": 1,
+   "K": 3,
+   "N_K": 1,
+   "N_sequence": [
+    1,
+    3,
+    3,
+    1
+   ],
+   "comb_identity_exact": true,
+   "pi_range_ok": true,
+   "telescoping_R_ok": true,
+   "logNK_identity_ok": true,
+   "logNK": 0.0,
+   "beta_rows": [
+    {
+     "beta": "0",
+     "lhs": 0.0,
+     "rhs": 0.0,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "1",
+     "lhs": 3.0,
+     "rhs": 3.0,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "3.175",
+     "lhs": 9.525,
+     "rhs": 9.525,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "12.97",
+     "lhs": 38.91,
+     "rhs": 38.91,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "15.97",
+     "lhs": 47.91,
+     "rhs": 47.91,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "23.14",
+     "lhs": 69.42,
+     "rhs": 69.42,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "26",
+     "lhs": 78.0,
+     "rhs": 78.0,
+     "absdiff": 0.0,
+     "holds": true
+    }
+   ],
+   "all_betas_hold": true
+  },
+  {
+   "tag": "n9_rand0",
+   "n": 9,
+   "m": 11,
+   "K": 8,
+   "N_K": 2,
+   "N_sequence": [
+    1,
+    9,
+    36,
+    84,
+    125,
+    118,
+    66,
+    19,
+    2
+   ],
+   "comb_identity_exact": true,
+   "pi_range_ok": true,
+   "telescoping_R_ok": true,
+   "logNK_identity_ok": true,
+   "logNK": 0.6931471805599453,
+   "beta_rows": [
+    {
+     "beta": "0",
+     "lhs": 0.6931471805599453,
+     "rhs": 0.6931471805599453,
+     "absdiff": 1.3363823550460978e-51,
+     "holds": true
+    },
+    {
+     "beta": "1",
+     "lhs": 8.693147180559945,
+     "rhs": 8.693147180559945,
+     "absdiff": 2.1382117680737565e-50,
+     "holds": true
+    },
+    {
+     "beta": "3.175",
+     "lhs": 26.093147180559946,
+     "rhs": 26.093147180559946,
+     "absdiff": 4.276423536147513e-50,
+     "holds": true
+    },
+    {
+     "beta": "12.97",
+     "lhs": 104.45314718055995,
+     "rhs": 104.45314718055995,
+     "absdiff": 1.7105694144590052e-49,
+     "holds": true
+    },
+    {
+     "beta": "15.97",
+     "lhs": 128.45314718055994,
+     "rhs": 128.45314718055994,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "23.14",
+     "lhs": 185.81314718055995,
+     "rhs": 185.81314718055995,
+     "absdiff": 3.4211388289180104e-49,
+     "holds": true
+    },
+    {
+     "beta": "26",
+     "lhs": 208.69314718055995,
+     "rhs": 208.69314718055995,
+     "absdiff": 0.0,
+     "holds": true
+    }
+   ],
+   "all_betas_hold": true
+  },
+  {
+   "tag": "n9_rand1",
+   "n": 9,
+   "m": 8,
+   "K": 8,
+   "N_K": 4,
+   "N_sequence": [
+    1,
+    9,
+    36,
+    84,
+    125,
+    121,
+    74,
+    26,
+    4
+   ],
+   "comb_identity_exact": true,
+   "pi_range_ok": true,
+   "telescoping_R_ok": true,
+   "logNK_identity_ok": true,
+   "logNK": 1.3862943611198906,
+   "beta_rows": [
+    {
+     "beta": "0",
+     "lhs": 1.3862943611198906,
+     "rhs": 1.3862943611198906,
+     "absdiff": 2.6727647100921956e-51,
+     "holds": true
+    },
+    {
+     "beta": "1",
+     "lhs": 9.38629436111989,
+     "rhs": 9.38629436111989,
+     "absdiff": 2.1382117680737565e-50,
+     "holds": true
+    },
+    {
+     "beta": "3.175",
+     "lhs": 26.78629436111989,
+     "rhs": 26.78629436111989,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "12.97",
+     "lhs": 105.14629436111989,
+     "rhs": 105.14629436111989,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "15.97",
+     "lhs": 129.14629436111989,
+     "rhs": 129.14629436111989,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "23.14",
+     "lhs": 186.5062943611199,
+     "rhs": 186.5062943611199,
+     "absdiff": 0.0,
+     "holds": true
+    },
+    {
+     "beta": "26",
+     "lhs": 209.3862943611199,
+     "rhs": 209.3862943611199,
+     "absdiff": 3.4211388289180104e-49,
+     "holds": true
+    }
+   ],
+   "all_betas_hold": true
+  }
+ ],
+ "D_windows": [
+  {
+   "c": 4,
+   "kappa_q": 0.78711,
+   "beta_star": 23.14,
+   "H_kappa_q": 0.5177606171167262,
+   "lower_slack_per_vertex": 18.2137254,
+   "trivial_upper_per_vertex": 18.731486017116726,
+   "window_width": 0.5177606171167262,
+   "Delta_c": 0.032904,
+   "rho_delta_example": {
+    "rho": "0.1",
+    "delta": "0.05",
+    "implied_logNK_per_n": 0.005
+   }
+  },
+  {
+   "c": 6,
+   "kappa_q": 0.66548,
+   "beta_star": 15.97,
+   "H_kappa_q": 0.6373335364239842,
+   "lower_slack_per_vertex": 10.6277156,
+   "trivial_upper_per_vertex": 11.265049136423984,
+   "window_width": 0.6373335364239842,
+   "Delta_c": 0.018635,
+   "rho_delta_example": {
+    "rho": "0.1",
+    "delta": "0.05",
+    "implied_logNK_per_n": 0.005
+   }
+  },
+  {
+   "c": 8,
+   "kappa_q": 0.58118,
+   "beta_star": 16.53,
+   "H_kappa_q": 0.67990826888405,
+   "lower_slack_per_vertex": 9.6069054,
+   "trivial_upper_per_vertex": 10.28681366888405,
+   "window_width": 0.67990826888405,
+   "Delta_c": 0.029562,
+   "rho_delta_example": {
+    "rho": "0.1",
+    "delta": "0.05",
+    "implied_logNK_per_n": 0.005
+   }
+  },
+  {
+   "c": 10,
+   "kappa_q": 0.5163,
+   "beta_star": 12.97,
+   "H_kappa_q": 0.6926157063983429,
+   "lower_slack_per_vertex": 6.696411,
+   "trivial_upper_per_vertex": 7.389026706398343,
+   "window_width": 0.6926157063983429,
+   "Delta_c": 0.035732,
+   "rho_delta_example": {
+    "rho": "0.1",
+    "delta": "0.05",
+    "implied_logNK_per_n": 0.005
+   }
+  }
+ ],
+ "E_layer_pair_probe": [
+  {
+   "c": 4,
+   "K": 1574,
+   "n": 2000,
+   "min_pair": 46.819479449110766,
+   "max_pair": 51.576578249306834,
+   "mean_pair": 47.055402978169674,
+   "min_single": 20.836175914806432,
+   "max_single": 30.7404023345004,
+   "all_pairs_near_zero": false
+  },
+  {
+   "c": 6,
+   "K": 1331,
+   "n": 2000,
+   "min_pair": 32.64811137343659,
+   "max_pair": 37.24853705657139,
+   "mean_pair": 32.87717246040038,
+   "min_single": 13.678134722070984,
+   "max_single": 23.5704023345004,
+   "all_pairs_near_zero": false
+  },
+  {
+   "c": 8,
+   "K": 1162,
+   "n": 2000,
+   "min_pair": 33.8247229676681,
+   "max_pair": 38.227152123105355,
+   "mean_pair": 34.0356437208639,
+   "min_single": 14.09674978860496,
+   "max_single": 24.1304023345004,
+   "all_pairs_near_zero": false
+  },
+  {
+   "c": 10,
+   "K": 1033,
+   "n": 2000,
+   "min_pair": 26.734282780180834,
+   "max_pair": 30.95731705522894,
+   "mean_pair": 26.928653765179163,
+   "min_single": 10.38691472072854,
+   "max_single": 20.5704023345004,
+   "all_pairs_near_zero": false
+  }
+ ],
+ "provenance": {
+  "theta_RS": "doc 1.1 locked",
+  "beta_star": "doc 8.2 crisis temperatures, NON-RIGOROUS, used only as a numeric window reading",
+  "Delta_c": "R2179-A(ii) recomputed",
+  "KILL_GATE": "no hit: R2173-A(ii) layer-sum no-go concerns Markov bounds E[sum_{k in W} N_k]/t with W spanning delta*n layers; this block sums R_k (log layer ratios) on ONE graph, a telescoping identity with no probability input"
+ },
+ "sufficiency_not_necessity_witness": {
+  "c": 3,
+  "kappa_q": 0.8652,
+  "f_const": "0.5",
+  "H_kappa_q": 0.3954104981102073,
+  "int_Lam_ref_f05": 0.15218852320677914,
+  "gap_to_H": 0.24322197490342817,
+  "note": "with S/slack carrying the gap, (L) can hold while the reference profile law is unsaturated"
+ }
+}

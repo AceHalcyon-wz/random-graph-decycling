@@ -1,0 +1,134 @@
+[
+ {
+  "n": 17,
+  "c": [
+   3,
+   3
+  ],
+  "K": 15,
+  "K1": 9,
+  "K2": 7,
+  "k1_vout": 8,
+  "k2_vout": 6,
+  "pred": 15,
+  "formula_ok": true,
+  "N": 16,
+  "N1": 1,
+  "N2": 16,
+  "N_mult": true,
+  "dG": 2,
+  "d1": 0,
+  "d2": 2,
+  "subadd": true
+ },
+ {
+  "n": 17,
+  "c": [
+   4,
+   3
+  ],
+  "K": 15,
+  "K1": 8,
+  "K2": 8,
+  "k1_vout": 7,
+  "k2_vout": 7,
+  "pred": 15,
+  "formula_ok": true,
+  "N": 3,
+  "N1": 1,
+  "N2": 5,
+  "N_mult": false,
+  "dG": 1,
+  "d1": 0,
+  "d2": 1,
+  "subadd": true
+ },
+ {
+  "n": 17,
+  "c": [
+   4,
+   4
+  ],
+  "K": 13,
+  "K1": 7,
+  "K2": 6,
+  "k1_vout": 7,
+  "k2_vout": 6,
+  "pred": 13,
+  "formula_ok": true,
+  "N": 1,
+  "N1": 1,
+  "N2": 3,
+  "N_mult": false,
+  "dG": 0,
+  "d1": 0,
+  "d2": 1,
+  "subadd": true
+ },
+ {
+  "n": 15,
+  "c": [
+   3,
+   5
+  ],
+  "K": 12,
+  "K1": 7,
+  "K2": 5,
+  "k1_vout": 7,
+  "k2_vout": 5,
+  "pred": 12,
+  "formula_ok": true,
+  "N": 2,
+  "N1": 6,
+  "N2": 2,
+  "N_mult": false,
+  "dG": 1,
+  "d1": 1,
+  "d2": 1,
+  "subadd": true
+ },
+ {
+  "n": 19,
+  "c": [
+   3,
+   4
+  ],
+  "K": 17,
+  "K1": 9,
+  "K2": 8,
+  "k1_vout": 9,
+  "k2_vout": 8,
+  "pred": 17,
+  "formula_ok": true,
+  "N": 1,
+  "N1": 6,
+  "N2": 2,
+  "N_mult": false,
+  "dG": 0,
+  "d1": 1,
+  "d2": 1,
+  "subadd": true
+ },
+ {
+  "n": 16,
+  "c": [
+   5,
+   4
+  ],
+  "K": 11,
+  "K1": 5,
+  "K2": 7,
+  "k1_vout": 5,
+  "k2_vout": 6,
+  "pred": 11,
+  "formula_ok": true,
+  "N": 57,
+  "N1": 17,
+  "N2": 1,
+  "N_mult": false,
+  "dG": 4,
+  "d1": 3,
+  "d2": 0,
+  "subadd": false
+ }
+]

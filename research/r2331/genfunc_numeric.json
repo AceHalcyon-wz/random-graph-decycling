@@ -1,0 +1,10 @@
+{
+ "checked": 120,
+ "all_nonnegative": 120,
+ "violations": [],
+ "summary": {
+  "checked": 120,
+  "all_z_coeffs_nonnegative": 120,
+  "violations": 0
+ }
+}

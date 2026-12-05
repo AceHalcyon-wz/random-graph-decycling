@@ -1,0 +1,15 @@
+{
+ "sympy": "1.14.0",
+ "P1": {
+  "n_terms": 3,
+  "negative": 0,
+  "worst": "None",
+  "seconds": 0.1935725212097168
+ },
+ "P2": {
+  "n_terms": 9,
+  "negative": 0,
+  "worst": "None",
+  "seconds": 22.21242332458496
+ }
+}

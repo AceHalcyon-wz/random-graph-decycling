@@ -1,0 +1,60 @@
+{
+ "detail": [
+  {
+   "name": "K4",
+   "e": 0,
+   "f": 5,
+   "Delta_terms": 9,
+   "Delta_neg": 1,
+   "S_groups": 7,
+   "spins": 8,
+   "cross_pairs": 1,
+   "C1_failures": 0,
+   "C2_consistent": true,
+   "gf2_rank": 1,
+   "contradiction": null
+  },
+  {
+   "name": "K5",
+   "e": 0,
+   "f": 7,
+   "Delta_terms": 229,
+   "Delta_neg": 43,
+   "S_groups": 27,
+   "spins": 104,
+   "cross_pairs": 487,
+   "C1_failures": 234,
+   "C2_consistent": false,
+   "gf2_rank": 24,
+   "contradiction": "(0, 1)"
+  },
+  {
+   "name": "K33",
+   "e": 0,
+   "f": 4,
+   "Delta_terms": 411,
+   "Delta_neg": 20,
+   "S_groups": 40,
+   "spins": 144,
+   "cross_pairs": 1234,
+   "C1_failures": 370,
+   "C2_consistent": false,
+   "gf2_rank": 29,
+   "contradiction": "(0, 1)"
+  },
+  {
+   "name": "Q3",
+   "e": 0,
+   "f": 5,
+   "Delta_terms": 7167,
+   "Delta_neg": 750,
+   "S_groups": 191,
+   "spins": 1728,
+   "cross_pairs": 28488,
+   "C1_failures": 6502,
+   "C2_consistent": false,
+   "gf2_rank": 196,
+   "contradiction": "(0, 1)"
+  }
+ ]
+}

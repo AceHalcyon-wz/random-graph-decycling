@@ -1,4 +1,0 @@
-c=5.5: mu=0.1811 rho_Q=0.5244 top|g0|=0.000 sum_g=-9.88e-15 spec_dev=8.8e-15 dist_to_specQ11=2.1e-09 cond=9.6e+08 F_range=[-1.579,10.212]
-c=5.75: mu=0.1828 rho_Q=0.5110 top|g0|=0.988 sum_g=-1.61e-15 spec_dev=4.2e-15 dist_to_specQ11=1.0e-02 cond=7.3e+01 F_range=[-0.768,3.804]
-c=6.0: mu=0.1839 rho_Q=0.4979 top|g0|=0.988 sum_g=-1.78e-15 spec_dev=7.9e-15 dist_to_specQ11=1.8e-02 cond=3.7e+01 F_range=[-0.82,-0.588]
-saved D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\census_blockid_diag.json

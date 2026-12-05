@@ -1,0 +1,821 @@
+{
+ "sympy": "1.14.0",
+ "cases": [
+  {
+   "name": "P3_shared",
+   "U": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "mode": "shared",
+   "n_forests": 8,
+   "n_z_coefficients": 27,
+   "total_terms": 1431,
+   "total_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "K3_shared",
+   "U": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "mode": "shared",
+   "n_forests": 7,
+   "n_z_coefficients": 23,
+   "total_terms": 506,
+   "total_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  },
+  {
+   "name": "K3_partial",
+   "U": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "mode": "partial",
+   "n_forests": 7,
+   "n_z_coefficients": 23,
+   "total_terms": 3144,
+   "total_negative": 0,
+   "all_nonneg": true,
+   "first_negative": null
+  }
+ ],
+ "rows": {
+  "P3_shared": [
+   {
+    "z_monomial": [
+     0,
+     0,
+     0
+    ],
+    "n_terms": 149,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     1
+    ],
+    "n_terms": 106,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     2
+    ],
+    "n_terms": 72,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     0
+    ],
+    "n_terms": 106,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     1
+    ],
+    "n_terms": 72,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     2
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     0
+    ],
+    "n_terms": 72,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     1
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     2
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     0
+    ],
+    "n_terms": 106,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     1
+    ],
+    "n_terms": 72,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     2
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     0
+    ],
+    "n_terms": 72,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     1
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     2
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     0
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     1
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     2
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     0
+    ],
+    "n_terms": 72,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     1
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     2
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     0
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     1
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     2
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     2,
+     0
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     2,
+     1
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     2,
+     2
+    ],
+    "n_terms": 6,
+    "n_negative": 0,
+    "nonneg": true
+   }
+  ],
+  "K3_shared": [
+   {
+    "z_monomial": [
+     0,
+     0,
+     0
+    ],
+    "n_terms": 72,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     1
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     2
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     0
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     1
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     2
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     0
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     1
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     2
+    ],
+    "n_terms": 6,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     0
+    ],
+    "n_terms": 46,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     1
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     2
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     0
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     1
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     2
+    ],
+    "n_terms": 6,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     0
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     1
+    ],
+    "n_terms": 6,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     0
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     1
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     2
+    ],
+    "n_terms": 6,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     0
+    ],
+    "n_terms": 14,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     1
+    ],
+    "n_terms": 6,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     2,
+     0
+    ],
+    "n_terms": 6,
+    "n_negative": 0,
+    "nonneg": true
+   }
+  ],
+  "K3_partial": [
+   {
+    "z_monomial": [
+     0,
+     0,
+     0
+    ],
+    "n_terms": 423,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     1
+    ],
+    "n_terms": 348,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     0,
+     2
+    ],
+    "n_terms": 208,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     0
+    ],
+    "n_terms": 348,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     1
+    ],
+    "n_terms": 203,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     1,
+     2
+    ],
+    "n_terms": 91,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     0
+    ],
+    "n_terms": 208,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     1
+    ],
+    "n_terms": 91,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     0,
+     2,
+     2
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     0
+    ],
+    "n_terms": 221,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     1
+    ],
+    "n_terms": 173,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     0,
+     2
+    ],
+    "n_terms": 91,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     0
+    ],
+    "n_terms": 173,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     1
+    ],
+    "n_terms": 91,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     1,
+     2
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     0
+    ],
+    "n_terms": 91,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     1,
+     2,
+     1
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     0
+    ],
+    "n_terms": 92,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     1
+    ],
+    "n_terms": 65,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     0,
+     2
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     0
+    ],
+    "n_terms": 65,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     1,
+     1
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   },
+   {
+    "z_monomial": [
+     2,
+     2,
+     0
+    ],
+    "n_terms": 27,
+    "n_negative": 0,
+    "nonneg": true
+   }
+  ]
+ },
+ "all_cases_nonneg": true,
+ "mutation": {
+  "n": 40,
+  "all_nonneg": true,
+  "n_fail": 0
+ }
+}

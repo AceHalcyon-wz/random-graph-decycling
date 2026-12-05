@@ -1,0 +1,24 @@
+{
+ "straddle": {
+  "bad": 25,
+  "tested": 30,
+  "opp": 0,
+  "zero": 48,
+  "n": 60
+ },
+ "k4_bad": 0,
+ "k4_tree": [
+  {
+   "n": 10,
+   "m": 21,
+   "bad": 0,
+   "npairs": 25
+  }
+ ],
+ "C_signs": {
+  "pos": 408,
+  "neg": 0,
+  "zer": 138,
+  "ex": []
+ }
+}

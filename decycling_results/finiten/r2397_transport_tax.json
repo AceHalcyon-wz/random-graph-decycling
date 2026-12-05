@@ -1,0 +1,409 @@
+{
+ "meta": {
+  "claim": "exact cross-model transport tax: rooted-forest side = site-bond side times a component-local unicyclic product",
+  "identity": "SF(A) = M(A) * prod_{unicyclic C} ell(C)*|C|/2",
+  "prior_art": "Chebotarev-Shamis forest theorem / all-minors matrix tree theorem (Knill 2014; Holzer Lemma 2.3.4); the identity itself is a known specialization",
+  "arithmetic": "exact fractions.Fraction + sympy; no floating point in any gate; mpmath-free",
+  "scope": "fixed finite graphs, exact enumeration over all 2^n vertex subsets. Side A is the ROOTED spanning-forest generating function (Chebotarev-Shamis / all-minors), NOT the arboreal-gas edge-forest GF Z_G(w): one rooting tax sigma_inf (R2366-A(iv)) still separates them. Side B is the EXACT site-bond partition function; the BETHE reference Z_B does not appear. NO (U), NO (L), NO P1a, NO ER-2-core asymptotics, NO BP fixed point. The Theta(n)-not-o(n) rate remark is HEURISTIC (uses only nu=O(n/log n)) and does NOT resolve or touch the Bethe-layer o(n) cancellation."
+ },
+ "graphs": {
+  "C3": {
+   "n": 3,
+   "m": 3,
+   "pseudoforest_subsets": 8,
+   "SF_all_minors_gate_pass": 8,
+   "M_orientation_gate_pass": 8,
+   "star_identity_failures": "0",
+   "lambda_polynomial_degree": 3,
+   "lhs_coeffs": [
+    "1",
+    "3",
+    "6",
+    "9"
+   ],
+   "tildeZ_coeffs": [
+    "1",
+    "3",
+    "6",
+    "2"
+   ],
+   "residual_all_zero": true,
+   "tax_ratio_at_lambda": {
+    "1": "19/12",
+    "2": "103/47",
+    "5": "1291/416"
+   },
+   "exact_lower_bound_holds": true,
+   "lower_bound_control_rejects_5": true,
+   "E_q_and_lower_ratio": {
+    "1": {
+     "E_q_exact": "1/6",
+     "lower_ratio_exact": "19/12"
+    },
+    "2": {
+     "E_q_exact": "16/47",
+     "lower_ratio_exact": "103/47"
+    },
+    "5": {
+     "E_q_exact": "125/208",
+     "lower_ratio_exact": "1291/416"
+    }
+   },
+   "Ztilde_zeta_coeffs": [
+    "1",
+    "3",
+    "6",
+    "9"
+   ]
+  },
+  "P4": {
+   "n": 4,
+   "m": 3,
+   "pseudoforest_subsets": 16,
+   "SF_all_minors_gate_pass": 16,
+   "M_orientation_gate_pass": 16,
+   "star_identity_failures": "0",
+   "lambda_polynomial_degree": 4,
+   "lhs_coeffs": [
+    "1",
+    "4",
+    "9",
+    "10",
+    "4"
+   ],
+   "tildeZ_coeffs": [
+    "1",
+    "4",
+    "9",
+    "10",
+    "4"
+   ],
+   "residual_all_zero": true,
+   "tax_ratio_at_lambda": {
+    "1": "1",
+    "2": "1",
+    "5": "1"
+   },
+   "exact_lower_bound_holds": true,
+   "lower_bound_control_rejects_5": false,
+   "E_q_and_lower_ratio": {
+    "1": {
+     "E_q_exact": "0",
+     "lower_ratio_exact": "1"
+    },
+    "2": {
+     "E_q_exact": "0",
+     "lower_ratio_exact": "1"
+    },
+    "5": {
+     "E_q_exact": "0",
+     "lower_ratio_exact": "1"
+    }
+   },
+   "Ztilde_zeta_coeffs": [
+    "1",
+    "4",
+    "9",
+    "10",
+    "4"
+   ]
+  },
+  "C4": {
+   "n": 4,
+   "m": 4,
+   "pseudoforest_subsets": 16,
+   "SF_all_minors_gate_pass": 16,
+   "M_orientation_gate_pass": 16,
+   "star_identity_failures": "0",
+   "lambda_polynomial_degree": 4,
+   "lhs_coeffs": [
+    "1",
+    "4",
+    "10",
+    "12",
+    "16"
+   ],
+   "tildeZ_coeffs": [
+    "1",
+    "4",
+    "10",
+    "12",
+    "2"
+   ],
+   "residual_all_zero": true,
+   "tax_ratio_at_lambda": {
+    "1": "43/29",
+    "2": "401/177",
+    "5": "11771/3021"
+   },
+   "exact_lower_bound_holds": true,
+   "lower_bound_control_rejects_5": false,
+   "E_q_and_lower_ratio": {
+    "1": {
+     "E_q_exact": "2/29",
+     "lower_ratio_exact": "36/29"
+    },
+    "2": {
+     "E_q_exact": "32/177",
+     "lower_ratio_exact": "289/177"
+    },
+    "5": {
+     "E_q_exact": "1250/3021",
+     "lower_ratio_exact": "7396/3021"
+    }
+   },
+   "Ztilde_zeta_coeffs": [
+    "1",
+    "4",
+    "10",
+    "12",
+    "9"
+   ]
+  },
+  "C6": {
+   "n": 6,
+   "m": 6,
+   "pseudoforest_subsets": 64,
+   "SF_all_minors_gate_pass": 64,
+   "M_orientation_gate_pass": 64,
+   "star_identity_failures": "0",
+   "lambda_polynomial_degree": 6,
+   "lhs_coeffs": [
+    "1",
+    "6",
+    "21",
+    "44",
+    "54",
+    "30",
+    "36"
+   ],
+   "tildeZ_coeffs": [
+    "1",
+    "6",
+    "21",
+    "44",
+    "54",
+    "30",
+    "2"
+   ],
+   "residual_all_zero": true,
+   "tax_ratio_at_lambda": {
+    "1": "96/79",
+    "2": "4577/2401",
+    "5": "348028/82403"
+   },
+   "exact_lower_bound_holds": true,
+   "lower_bound_control_rejects_5": false,
+   "E_q_and_lower_ratio": {
+    "1": {
+     "E_q_exact": "1/79",
+     "lower_ratio_exact": "165/158"
+    },
+    "2": {
+     "E_q_exact": "128/2401",
+     "lower_ratio_exact": "407/343"
+    },
+    "5": {
+     "E_q_exact": "15625/82403",
+     "lower_ratio_exact": "274181/164806"
+    }
+   },
+   "Ztilde_zeta_coeffs": [
+    "1",
+    "6",
+    "21",
+    "44",
+    "54",
+    "30",
+    "9"
+   ]
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "pseudoforest_subsets": 15,
+   "SF_all_minors_gate_pass": 15,
+   "M_orientation_gate_pass": 15,
+   "star_identity_failures": "0",
+   "lambda_polynomial_degree": 3,
+   "lhs_coeffs": [
+    "1",
+    "4",
+    "12",
+    "36"
+   ],
+   "tildeZ_coeffs": [
+    "1",
+    "4",
+    "12",
+    "8"
+   ],
+   "residual_all_zero": true,
+   "tax_ratio_at_lambda": {
+    "1": "53/25",
+    "2": "345/121",
+    "5": "4821/1321"
+   },
+   "exact_lower_bound_holds": true,
+   "lower_bound_control_rejects_5": true,
+   "E_q_and_lower_ratio": {
+    "1": {
+     "E_q_exact": "8/25",
+     "lower_ratio_exact": "53/25"
+    },
+    "2": {
+     "E_q_exact": "64/121",
+     "lower_ratio_exact": "345/121"
+    },
+    "5": {
+     "E_q_exact": "1000/1321",
+     "lower_ratio_exact": "4821/1321"
+    }
+   },
+   "Ztilde_zeta_coeffs": [
+    "1",
+    "4",
+    "12",
+    "36"
+   ]
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "pseudoforest_subsets": 31,
+   "SF_all_minors_gate_pass": 31,
+   "M_orientation_gate_pass": 31,
+   "star_identity_failures": "0",
+   "lambda_polynomial_degree": 4,
+   "lhs_coeffs": [
+    "1",
+    "5",
+    "16",
+    "28",
+    "56"
+   ],
+   "tildeZ_coeffs": [
+    "1",
+    "5",
+    "16",
+    "28",
+    "14"
+   ],
+   "residual_all_zero": true,
+   "tax_ratio_at_lambda": {
+    "1": "53/32",
+    "2": "1195/523",
+    "5": "19463/6338"
+   },
+   "exact_lower_bound_holds": true,
+   "lower_bound_control_rejects_5": false,
+   "E_q_and_lower_ratio": {
+    "1": {
+     "E_q_exact": "3/32",
+     "lower_ratio_exact": "85/64"
+    },
+    "2": {
+     "E_q_exact": "96/523",
+     "lower_ratio_exact": "859/523"
+    },
+    "5": {
+     "E_q_exact": "1875/6338",
+     "lower_ratio_exact": "25801/12676"
+    }
+   },
+   "Ztilde_zeta_coeffs": [
+    "1",
+    "5",
+    "16",
+    "28",
+    "35"
+   ]
+  },
+  "K33": {
+   "n": 6,
+   "m": 9,
+   "pseudoforest_subsets": 57,
+   "SF_all_minors_gate_pass": 57,
+   "M_orientation_gate_pass": 57,
+   "star_identity_failures": "0",
+   "lambda_polynomial_degree": 4,
+   "lhs_coeffs": [
+    "1",
+    "6",
+    "24",
+    "56",
+    "168"
+   ],
+   "tildeZ_coeffs": [
+    "1",
+    "6",
+    "24",
+    "56",
+    "42"
+   ],
+   "residual_all_zero": true,
+   "tax_ratio_at_lambda": {
+    "1": "85/43",
+    "2": "3245/1229",
+    "5": "112631/33881"
+   },
+   "exact_lower_bound_holds": true,
+   "lower_bound_control_rejects_5": false,
+   "E_q_and_lower_ratio": {
+    "1": {
+     "E_q_exact": "6/43",
+     "lower_ratio_exact": "64/43"
+    },
+    "2": {
+     "E_q_exact": "288/1229",
+     "lower_ratio_exact": "2237/1229"
+    },
+    "5": {
+     "E_q_exact": "11250/33881",
+     "lower_ratio_exact": "73256/33881"
+    }
+   },
+   "Ztilde_zeta_coeffs": [
+    "1",
+    "6",
+    "24",
+    "56",
+    "105"
+   ]
+  }
+ },
+ "controls": {
+  "accept_correct": true,
+  "residual_degree_correct": -1,
+  "reject_unit": true,
+  "residual_degree_unit": 3,
+  "reject_s": true,
+  "residual_degree_s": 3,
+  "reject_two": true,
+  "residual_degree_two": 3,
+  "reject_ell_times_s": true,
+  "residual_degree_ell_times_s": 3,
+  "reject_s3_over_2": true,
+  "residual_degree_s3_over_2": 3,
+  "reject_also_trees": true,
+  "residual_degree_also_trees": 2
+ },
+ "summary": {
+  "gates": {
+   "all_SF_all_minors_gates": true,
+   "all_M_orientation_gates": true,
+   "all_star_identities": true,
+   "all_lambda_polynomial_residuals_zero": true,
+   "cyclic_graph_has_nontrivial_tax": true,
+   "forest_graph_has_unit_tax": true,
+   "all_exact_lower_bounds": true,
+   "lower_bound_tight_on_C3": true,
+   "controls_all_pass": true
+  },
+  "all_gates_pass": true,
+  "graphs_tested": 7,
+  "total_pseudoforest_subsets": 207,
+  "verdict": "NARROWED: exact ROOTED-forest to site-bond transport identity on 7 fixed finite graphs (207 pseudoforest subsets, four exact engines), with a component-local tax carrier prod ell(C)|C|/2 and an exact tight lower bound. This is a specialization of known all-minors / Chebotarev-Shamis identities, NOT a new lemma. One rooting tax and the whole Bethe layer remain unresolved. The Theta(n)-not-o(n) rate remark is HEURISTIC/GAP. NO (U)/(L)/P1a claim.",
+  "status": "COMPUTATIONALLY_VERIFIED (fixed graphs) + GAP (ER 2-core rate, Bethe-layer o(n) cancellation, section 2.1 interface)"
+ }
+}

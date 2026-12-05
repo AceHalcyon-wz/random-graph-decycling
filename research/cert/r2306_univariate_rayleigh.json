@@ -1,0 +1,363 @@
+{
+ "crosscheck": [
+  {
+   "graph": "C4",
+   "e": 0,
+   "f": 1,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "C4",
+   "e": 0,
+   "f": 2,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "C4",
+   "e": 0,
+   "f": 3,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "C4",
+   "e": 1,
+   "f": 2,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "C4",
+   "e": 1,
+   "f": 3,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "C4",
+   "e": 2,
+   "f": 3,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K4",
+   "e": 0,
+   "f": 1,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K4",
+   "e": 0,
+   "f": 2,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K4",
+   "e": 0,
+   "f": 3,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K4",
+   "e": 0,
+   "f": 4,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K4",
+   "e": 0,
+   "f": 5,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K4",
+   "e": 1,
+   "f": 2,
+   "agree": true,
+   "deg": 4,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K5",
+   "e": 0,
+   "f": 1,
+   "agree": true,
+   "deg": 6,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K5",
+   "e": 0,
+   "f": 2,
+   "agree": true,
+   "deg": 6,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K5",
+   "e": 0,
+   "f": 3,
+   "agree": true,
+   "deg": 6,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K5",
+   "e": 0,
+   "f": 4,
+   "agree": true,
+   "deg": 6,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K5",
+   "e": 0,
+   "f": 5,
+   "agree": true,
+   "deg": 6,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K5",
+   "e": 0,
+   "f": 6,
+   "agree": true,
+   "deg": 6,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K33",
+   "e": 0,
+   "f": 1,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K33",
+   "e": 0,
+   "f": 2,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K33",
+   "e": 0,
+   "f": 3,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K33",
+   "e": 0,
+   "f": 4,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K33",
+   "e": 0,
+   "f": 5,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "K33",
+   "e": 0,
+   "f": 6,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "W5",
+   "e": 0,
+   "f": 1,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "W5",
+   "e": 0,
+   "f": 2,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "W5",
+   "e": 0,
+   "f": 3,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "W5",
+   "e": 0,
+   "f": 4,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "W5",
+   "e": 0,
+   "f": 5,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "W5",
+   "e": 0,
+   "f": 6,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "prism",
+   "e": 0,
+   "f": 1,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "prism",
+   "e": 0,
+   "f": 2,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "prism",
+   "e": 0,
+   "f": 3,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "prism",
+   "e": 0,
+   "f": 4,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "prism",
+   "e": 0,
+   "f": 5,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  },
+  {
+   "graph": "prism",
+   "e": 0,
+   "f": 6,
+   "agree": true,
+   "deg": 8,
+   "min_coeff": 0
+  }
+ ],
+ "exhaustive": {
+  "n4": {
+   "graphs": 57,
+   "pairs": 240,
+   "pairs_with_negative_coefficient": 0,
+   "worst_coefficient": 0,
+   "first_negative": null
+  },
+  "n5": {
+   "graphs": 1013,
+   "pairs": 11520,
+   "pairs_with_negative_coefficient": 0,
+   "worst_coefficient": 0,
+   "first_negative": null
+  }
+ },
+ "random": {
+  "n6": {
+   "graphs": 80,
+   "pairs": 4945,
+   "neg": 0,
+   "worst": 0,
+   "value_grid_neg": 0,
+   "value_grid": 29670
+  },
+  "n7": {
+   "graphs": 160,
+   "pairs": 12805,
+   "neg": 0,
+   "worst": 0,
+   "value_grid_neg": 0,
+   "value_grid": 76830
+  },
+  "n8": {
+   "graphs": 240,
+   "pairs": 21602,
+   "neg": 0,
+   "worst": 0,
+   "value_grid_neg": 0,
+   "value_grid": 129612
+  },
+  "n9": {
+   "graphs": 320,
+   "pairs": 30982,
+   "neg": 0,
+   "worst": 0,
+   "value_grid_neg": 0,
+   "value_grid": 185892
+  },
+  "n10": {
+   "graphs": 400,
+   "pairs": 40480,
+   "neg": 0,
+   "worst": 0,
+   "value_grid_neg": 0,
+   "value_grid": 242880
+  }
+ },
+ "named": [],
+ "counterexamples": [],
+ "crosscheck_all_agree": true,
+ "random_total": {
+  "graphs": 400,
+  "pairs": 40480,
+  "neg": 0,
+  "worst": 0,
+  "value_grid_neg": 0,
+  "value_grid": 242880
+ },
+ "memo_states": 697101,
+ "seconds": 12.96
+}

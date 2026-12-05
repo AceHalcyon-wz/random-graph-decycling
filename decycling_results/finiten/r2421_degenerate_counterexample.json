@@ -1,0 +1,672 @@
+{
+ "A_symbolic": {
+  "K4_truncated_binomial": true,
+  "K4_p1": true,
+  "K4_p2": true,
+  "K4_squaresum": true,
+  "nu_delta_iff_all_mu_one": true,
+  "muK1_not_NK1": true
+ },
+ "A_K4": {
+  "polynomial": "4*z**3 + 6*z**2 + 4*z + 1",
+  "y_roots": [
+   "-2",
+   "-1 + I",
+   "-1 - I"
+  ],
+  "p1": "-4",
+  "p2": "4",
+  "squaresum": "-1"
+ },
+ "B_rows": [
+  {
+   "name": "K4",
+   "n": 4,
+   "m": 6,
+   "K": 3,
+   "E0": 1,
+   "N": [
+    1,
+    4,
+    6,
+    4
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 4,
+   "binom_nK": 4,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K5",
+   "n": 5,
+   "m": 10,
+   "K": 3,
+   "E0": 2,
+   "N": [
+    1,
+    5,
+    10,
+    10
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 10,
+   "binom_nK": 10,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K6",
+   "n": 6,
+   "m": 15,
+   "K": 3,
+   "E0": 3,
+   "N": [
+    1,
+    6,
+    15,
+    20
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 20,
+   "binom_nK": 20,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K7",
+   "n": 7,
+   "m": 21,
+   "K": 3,
+   "E0": 4,
+   "N": [
+    1,
+    7,
+    21,
+    35
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 35,
+   "binom_nK": 35,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K8",
+   "n": 8,
+   "m": 28,
+   "K": 3,
+   "E0": 5,
+   "N": [
+    1,
+    8,
+    28,
+    56
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 56,
+   "binom_nK": 56,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K9",
+   "n": 9,
+   "m": 36,
+   "K": 3,
+   "E0": 6,
+   "N": [
+    1,
+    9,
+    36,
+    84
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 84,
+   "binom_nK": 84,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K10",
+   "n": 10,
+   "m": 45,
+   "K": 3,
+   "E0": 7,
+   "N": [
+    1,
+    10,
+    45,
+    120
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 120,
+   "binom_nK": 120,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K11",
+   "n": 11,
+   "m": 55,
+   "K": 3,
+   "E0": 8,
+   "N": [
+    1,
+    11,
+    55,
+    165
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 165,
+   "binom_nK": 165,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K12",
+   "n": 12,
+   "m": 66,
+   "K": 3,
+   "E0": 9,
+   "N": [
+    1,
+    12,
+    66,
+    220
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 220,
+   "binom_nK": 220,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K4_plus_0_leaves",
+   "n": 4,
+   "m": 6,
+   "K": 3,
+   "E0": 1,
+   "N": [
+    1,
+    4,
+    6,
+    4
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "smin": 4,
+   "NK": 4,
+   "binom_nK": 4,
+   "muK": "1",
+   "nu_is_delta": true,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": true,
+   "chain_all_equivalent": false,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K4_plus_1_leaves",
+   "n": 5,
+   "m": 7,
+   "K": 4,
+   "E0": 1,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    4
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1/5",
+    "4/5"
+   ],
+   "smin": 4,
+   "NK": 4,
+   "binom_nK": 5,
+   "muK": "4/5",
+   "nu_is_delta": false,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": false,
+   "chain_all_equivalent": true,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K4_plus_2_leaves",
+   "n": 6,
+   "m": 8,
+   "K": 5,
+   "E0": 1,
+   "N": [
+    1,
+    6,
+    15,
+    20,
+    14,
+    4
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1/15",
+    "4/15",
+    "2/3"
+   ],
+   "smin": 4,
+   "NK": 4,
+   "binom_nK": 6,
+   "muK": "2/3",
+   "nu_is_delta": false,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": false,
+   "chain_all_equivalent": true,
+   "corrected_equiv": true
+  },
+  {
+   "name": "K4_plus_3_leaves",
+   "n": 7,
+   "m": 9,
+   "K": 6,
+   "E0": 1,
+   "N": [
+    1,
+    7,
+    21,
+    35,
+    34,
+    18,
+    4
+   ],
+   "nu": [
+    "0",
+    "0",
+    "0",
+    "1/35",
+    "4/35",
+    "2/7",
+    "4/7"
+   ],
+   "smin": 4,
+   "NK": 4,
+   "binom_nK": 7,
+   "muK": "4/7",
+   "nu_is_delta": false,
+   "K_eq_n": false,
+   "G_is_pf": false,
+   "NK_eq_1": false,
+   "muK_eq_1": false,
+   "chain_all_equivalent": true,
+   "corrected_equiv": true
+  }
+ ],
+ "B_needle": {
+  "count": 3252,
+  "example": {
+   "n": 5,
+   "m": 8,
+   "K": 4,
+   "N": [
+    1,
+    5,
+    10,
+    10,
+    1
+   ],
+   "nu_delta": false,
+   "muK1": false
+  }
+ },
+ "B_summary": {
+  "Kt_counterexamples": 10,
+  "all_nu_delta_iff_muK1": true,
+  "all_corrected_equiv": true,
+  "chain_broken_count": 10,
+  "total": 13
+ },
+ "C_r2420_on_counterexamples": {
+  "rows": [
+   {
+    "name": "K4",
+    "n": 4,
+    "K": 3,
+    "E0": 1,
+    "p1": -4,
+    "p2": 4,
+    "squaresum": -1,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K5",
+    "n": 5,
+    "K": 3,
+    "E0": 2,
+    "p1": -5,
+    "p2": 5,
+    "squaresum": -2,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K6",
+    "n": 6,
+    "K": 3,
+    "E0": 3,
+    "p1": -6,
+    "p2": 6,
+    "squaresum": -3,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K7",
+    "n": 7,
+    "K": 3,
+    "E0": 4,
+    "p1": -7,
+    "p2": 7,
+    "squaresum": -4,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K8",
+    "n": 8,
+    "K": 3,
+    "E0": 5,
+    "p1": -8,
+    "p2": 8,
+    "squaresum": -5,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K9",
+    "n": 9,
+    "K": 3,
+    "E0": 6,
+    "p1": -9,
+    "p2": 9,
+    "squaresum": -6,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K10",
+    "n": 10,
+    "K": 3,
+    "E0": 7,
+    "p1": -10,
+    "p2": 10,
+    "squaresum": -7,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K11",
+    "n": 11,
+    "K": 3,
+    "E0": 8,
+    "p1": -11,
+    "p2": 11,
+    "squaresum": -8,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K12",
+    "n": 12,
+    "K": 3,
+    "E0": 9,
+    "p1": -12,
+    "p2": 12,
+    "squaresum": -9,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K4_plus_0_leaves",
+    "n": 4,
+    "K": 3,
+    "E0": 1,
+    "p1": -4,
+    "p2": 4,
+    "squaresum": -1,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K4_plus_1_leaves",
+    "n": 5,
+    "K": 4,
+    "E0": 1,
+    "p1": -5,
+    "p2": 5,
+    "squaresum": -1,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K4_plus_2_leaves",
+    "n": 6,
+    "K": 5,
+    "E0": 1,
+    "p1": -6,
+    "p2": 6,
+    "squaresum": -1,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   },
+   {
+    "name": "K4_plus_3_leaves",
+    "n": 7,
+    "K": 6,
+    "E0": 1,
+    "p1": -7,
+    "p2": 7,
+    "squaresum": -1,
+    "equals_minus_E0": true,
+    "N3_eq_binom": true
+   }
+  ],
+  "all_squaresum": true,
+  "all_N3": true
+ },
+ "D_control": [
+  {
+   "name": "CORRECT: sympy K4 零点 / 平方和 / nu-delta 恒等式",
+   "verifier_output": true,
+   "expected": true,
+   "discriminating": true,
+   "detail": "{'K4_truncated_binomial': True, 'K4_p1': True, 'K4_p2': True, 'K4_squaresum': True, 'nu_delta_iff_all_mu_one': True, 'muK1_not_NK1': True}"
+  },
+  {
+   "name": "CORRECT: 真图上 nu_delta <=> muK=1 <=> NK=binom(n,K) 全称",
+   "verifier_output": true,
+   "expected": true,
+   "discriminating": true,
+   "detail": "{'Kt_counterexamples': 10, 'all_nu_delta_iff_muK1': True, 'all_corrected_equiv': True, 'chain_broken_count': 10, 'total': 13}"
+  },
+  {
+   "name": "WRONG: nu_delta => K=n (R2408-A(iii))",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "K4: nu=delta_3, K=3<n=4"
+  },
+  {
+   "name": "WRONG: nu_delta => N_K=1 (R2408-A(iii))",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "K4: N_3=4"
+  },
+  {
+   "name": "WRONG: N_K=1 => K=n",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "needle example {'n': 5, 'm': 8, 'K': 4, 'N': [1, 5, 10, 10, 1], 'nu_delta': False, 'muK1': False}"
+  },
+  {
+   "name": "WRONG: R2408-A(iii) 五段等价链全称成立",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "broken on 10/13 graphs"
+  },
+  {
+   "name": "WRONG: muK=1 <=> N_K=1",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "K4: mu_3=1 but N_3=4"
+  },
+  {
+   "name": "WRONG: K4 上 R2420 平方和失效",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "squaresum holds on all counterexamples; R2420 unaffected"
+  },
+  {
+   "name": "WRONG: K4 违反 N_3=binom(n,3)",
+   "verifier_output": false,
+   "expected": false,
+   "discriminating": true,
+   "detail": "N_3=binom(4,3)=4 holds; rigidity untouched"
+  }
+ ],
+ "D_all_discriminating": true,
+ "meta": {
+  "script": "research/r2421/degenerate_counterexample.py",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "elapsed_s": 9.46,
+  "float_usage": "none; all exact integer/Fraction/sympy",
+  "domain": "finite simple graphs (complete graphs, K4 plus leaves; full 2^n enumeration)"
+ }
+}

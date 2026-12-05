@@ -1,9 +1,0 @@
-{'inst': 0, 'n_conv': 17, 'theta_n_min': 0.40923, 'frac_at_top': 0.0, 'triangles': 24, 'girth_est': 3}
-{'inst': 1, 'n_conv': 20, 'theta_n_min': 0.41399, 'frac_at_top': 0.0, 'triangles': 17, 'girth_est': 3}
-{'inst': 2, 'n_conv': 20, 'theta_n_min': 0.4, 'frac_at_top': 1.0, 'triangles': 23, 'girth_est': 3}
-{'inst': 3, 'n_conv': 20, 'theta_n_min': 0.4, 'frac_at_top': 1.0, 'triangles': 19, 'girth_est': 3}
-{'inst': 4, 'n_conv': 1, 'theta_n_min': 0.40013, 'frac_at_top': 0.0, 'triangles': 14, 'girth_est': 3}
-{'inst': 5, 'n_conv': 3, 'theta_n_min': 0.40058, 'frac_at_top': 0.0, 'triangles': 21, 'girth_est': 3}
-{'inst': 6, 'n_conv': 12, 'theta_n_min': 0.41731, 'frac_at_top': 0.0, 'triangles': 25, 'girth_est': 3}
-{'inst': 7, 'n_conv': 9, 'theta_n_min': 0.40007, 'frac_at_top': 0.0, 'triangles': 26, 'girth_est': 3}
-DONE

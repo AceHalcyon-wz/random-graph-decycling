@@ -1,0 +1,16 @@
+{
+ "Y": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 40
+ },
+ "Y2": {
+  "n": 11,
+  "n_graphs": 40,
+  "nonzero": 0,
+  "examples": [],
+  "tries": 40
+ }
+}

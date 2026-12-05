@@ -1,0 +1,16 @@
+{
+ "name": "Q3",
+ "e": 0,
+ "f": 5,
+ "Delta_terms": 7167,
+ "Delta_negative_terms": 750,
+ "S_groups": 191,
+ "N_gram_diag": 1120,
+ "P_gram_offdiag": 10368,
+ "constraints": 29023,
+ "lp_status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+ "verification": {
+  "lp_success": false,
+  "reason": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+ }
+}

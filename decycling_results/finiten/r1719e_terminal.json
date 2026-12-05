@@ -1,0 +1,72 @@
+[
+  {
+    "label": "dense",
+    "n": 10,
+    "m": 15,
+    "k": 5,
+    "neg": 28,
+    "good_at_gamma": 6,
+    "good_at_a": 28,
+    "good_at_b": 28
+  },
+  {
+    "label": "dense",
+    "n": 11,
+    "m": 17,
+    "k": 5,
+    "neg": 42,
+    "good_at_gamma": 5,
+    "good_at_a": 42,
+    "good_at_b": 42
+  },
+  {
+    "label": "dense",
+    "n": 12,
+    "m": 19,
+    "k": 5,
+    "neg": 71,
+    "good_at_gamma": 0,
+    "good_at_a": 71,
+    "good_at_b": 71
+  },
+  {
+    "label": "dense",
+    "n": 12,
+    "m": 18,
+    "k": 6,
+    "neg": 75,
+    "good_at_gamma": 13,
+    "good_at_a": 75,
+    "good_at_b": 75
+  },
+  {
+    "label": "cubic",
+    "n": 10,
+    "m": 15,
+    "k": 5,
+    "neg": 29,
+    "good_at_gamma": 4,
+    "good_at_a": 29,
+    "good_at_b": 29
+  },
+  {
+    "label": "cubic",
+    "n": 12,
+    "m": 18,
+    "k": 6,
+    "neg": 75,
+    "good_at_gamma": 11,
+    "good_at_a": 75,
+    "good_at_b": 75
+  },
+  {
+    "label": "cubic",
+    "n": 14,
+    "m": 21,
+    "k": 7,
+    "neg": 152,
+    "good_at_gamma": 53,
+    "good_at_a": 152,
+    "good_at_b": 152
+  }
+]

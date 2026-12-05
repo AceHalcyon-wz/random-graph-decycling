@@ -1,0 +1,23 @@
+{
+ "tests": 275,
+ "idfail": 0,
+ "ineq_fail": 0,
+ "margin_min": 0,
+ "byrole": {
+  "0": {
+   "tests": 94,
+   "idfail": 0,
+   "ineq_fail": 0
+  },
+  "1": {
+   "tests": 76,
+   "idfail": 0,
+   "ineq_fail": 0
+  },
+  "2": {
+   "tests": 105,
+   "idfail": 0,
+   "ineq_fail": 0
+  }
+ }
+}

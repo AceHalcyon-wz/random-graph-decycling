@@ -1,9 +1,0 @@
-POSITIVE FOUND m=3: C_m=129600
-   graph: [(0, 2), (1, 4), (2, 5), (3, 4), (0, 4), (1, 2)] [3, 1, 3, 3, 3, 2]
-   x0: ['1/4', '1/4', '4', '4']
-total evals: 53228
-m=1 positive cases: 0
-m=2 positive cases: 0
-m=3 positive cases: 398
-m=4 positive cases: 0
-saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\r1304_c3_scan.json

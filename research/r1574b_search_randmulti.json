@@ -1,0 +1,34 @@
+{
+ "random_multi": {
+  "rand_core_multi_n7": {
+   "n_graphs": 150,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 225
+  },
+  "rand_core_multi_n8": {
+   "n_graphs": 150,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 173
+  },
+  "rand_core_multi_n9": {
+   "n_graphs": 120,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 124
+  },
+  "rand_core_multi_n10": {
+   "n_graphs": 100,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 100
+  },
+  "rand_core_multi_n11": {
+   "n_graphs": 80,
+   "nonzero": 0,
+   "examples": [],
+   "tries": 80
+  }
+ }
+}

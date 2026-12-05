@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "claim": "R2417-A",
+  "exact": "sympy + Fraction + networkx",
+  "float": "none"
+ },
+ "T1_triviality": {
+  "groups": 145,
+  "largest_group": 60,
+  "groups_with_multiple_exact_iso": 0,
+  "groups_with_multiple_IH": 0,
+  "witness_noniso_same_bg": null,
+  "verdict": "TRIVIAL: bigraded forest count determines isomorphism class"
+ },
+ "T2_checks": 9,
+ "T2_all_ok": true,
+ "T2_examples": [
+  {
+   "n": 4,
+   "m": 5,
+   "K": 3,
+   "E0": 1,
+   "nz": 1,
+   "lead_deg": 3,
+   "exp": 0,
+   "lead_coeff": 32,
+   "N_K": 4
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "K": 3,
+   "E0": 1,
+   "nz": 1,
+   "lead_deg": 3,
+   "exp": 0,
+   "lead_coeff": 32,
+   "N_K": 4
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "K": 3,
+   "E0": 1,
+   "nz": 1,
+   "lead_deg": 3,
+   "exp": 0,
+   "lead_coeff": 32,
+   "N_K": 4
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "K": 3,
+   "E0": 1,
+   "nz": 1,
+   "lead_deg": 3,
+   "exp": 0,
+   "lead_coeff": 32,
+   "N_K": 4
+  },
+  {
+   "n": 4,
+   "m": 5,
+   "K": 3,
+   "E0": 1,
+   "nz": 1,
+   "lead_deg": 3,
+   "exp": 0,
+   "lead_coeff": 32,
+   "N_K": 4
+  }
+ ],
+ "control": {
+  "CORRECT_connected_lead_deg_n_minus_1": {
+   "pass": 9,
+   "total": 9,
+   "accepted": true
+  },
+  "CORRECT_deficit_exponent_E0_minus_1": {
+   "pass": 9,
+   "total": 9,
+   "accepted": true
+  },
+  "CORRECT_E0_equals_n_minus_K": {
+   "pass": 9,
+   "total": 9,
+   "accepted": true
+  },
+  "CORRECT_tax_positive": {
+   "pass": 9,
+   "total": 9,
+   "accepted": true
+  },
+  "WRONG_lead_deg_equals_n": {
+   "pass": 0,
+   "total": 9,
+   "accepted": false
+  },
+  "WRONG_deficit_exponent_E0": {
+   "pass": 0,
+   "total": 9,
+   "accepted": false
+  },
+  "WRONG_no_tax": {
+   "pass": 0,
+   "total": 9,
+   "accepted": false
+  },
+  "WRONG_K_equals_n": {
+   "pass": 0,
+   "total": 9,
+   "accepted": false
+  },
+  "WRONG_spectral_determines_NK": {
+   "pass": 0,
+   "total": 9,
+   "accepted": false
+  }
+ },
+ "control_verdict": {
+  "accept_correct": 4,
+  "n_correct": 4,
+  "reject_wrong": 5,
+  "n_wrong": 5
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "cases": [
+  {
+   "case": 0,
+   "m": 1,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "collisions": 0
+  },
+  {
+   "case": 1,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 616,
+   "covered": 616,
+   "collisions": 8
+  },
+  {
+   "case": 4,
+   "m": 6,
+   "n": 2,
+   "ne": 1,
+   "bad": 108,
+   "covered": 108,
+   "collisions": 0
+  },
+  {
+   "case": 5,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 2475,
+   "covered": 2475,
+   "collisions": 72
+  },
+  {
+   "case": 6,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 2040,
+   "covered": 2040,
+   "collisions": 32
+  },
+  {
+   "case": 9,
+   "m": 4,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "collisions": 0
+  },
+  {
+   "case": 11,
+   "m": 11,
+   "n": 4,
+   "ne": 3,
+   "bad": 36432,
+   "covered": 36432,
+   "collisions": 1380
+  },
+  {
+   "case": 12,
+   "m": 4,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "collisions": 0
+  },
+  {
+   "case": 13,
+   "m": 11,
+   "n": 4,
+   "ne": 3,
+   "bad": 97464,
+   "covered": 97464,
+   "collisions": 3162
+  },
+  {
+   "case": 14,
+   "m": 6,
+   "n": 2,
+   "ne": 1,
+   "bad": 224,
+   "covered": 224,
+   "collisions": 0
+  },
+  {
+   "case": 15,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 2856,
+   "covered": 2856,
+   "collisions": 70
+  },
+  {
+   "case": 17,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 528,
+   "covered": 528,
+   "collisions": 0
+  },
+  {
+   "case": 19,
+   "m": 10,
+   "n": 2,
+   "ne": 1,
+   "bad": 4480,
+   "covered": 4480,
+   "collisions": 92
+  },
+  {
+   "case": 21,
+   "m": 7,
+   "n": 4,
+   "ne": 2,
+   "bad": 1536,
+   "covered": 1536,
+   "collisions": 0
+  },
+  {
+   "case": 22,
+   "m": 10,
+   "n": 2,
+   "ne": 1,
+   "bad": 3572,
+   "covered": 3572,
+   "collisions": 0
+  },
+  {
+   "case": 23,
+   "m": 3,
+   "n": 2,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "collisions": 0
+  },
+  {
+   "case": 24,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 2244,
+   "covered": 2244,
+   "collisions": 0
+  },
+  {
+   "case": 25,
+   "m": 10,
+   "n": 3,
+   "ne": 3,
+   "bad": 15264,
+   "covered": 15264,
+   "collisions": 88
+  },
+  {
+   "case": 26,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 1800,
+   "covered": 1800,
+   "collisions": 0
+  },
+  {
+   "case": 29,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 1848,
+   "covered": 1848,
+   "collisions": 0
+  },
+  {
+   "case": 30,
+   "m": 11,
+   "n": 4,
+   "ne": 2,
+   "bad": 58824,
+   "covered": 58824,
+   "collisions": 540
+  },
+  {
+   "case": 32,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 440,
+   "covered": 440,
+   "collisions": 0
+  },
+  {
+   "case": 33,
+   "m": 9,
+   "n": 2,
+   "ne": 1,
+   "bad": 2040,
+   "covered": 2040,
+   "collisions": 48
+  },
+  {
+   "case": 34,
+   "m": 7,
+   "n": 2,
+   "ne": 1,
+   "bad": 460,
+   "covered": 460,
+   "collisions": 0
+  },
+  {
+   "case": 35,
+   "m": 7,
+   "n": 3,
+   "ne": 2,
+   "bad": 1260,
+   "covered": 1260,
+   "collisions": 4
+  },
+  {
+   "case": 36,
+   "m": 10,
+   "n": 3,
+   "ne": 2,
+   "bad": 16512,
+   "covered": 16512,
+   "collisions": 476
+  },
+  {
+   "case": 40,
+   "m": 4,
+   "n": 2,
+   "ne": 1,
+   "bad": 20,
+   "covered": 20,
+   "collisions": 0
+  },
+  {
+   "case": 41,
+   "m": 5,
+   "n": 2,
+   "ne": 1,
+   "bad": 104,
+   "covered": 104,
+   "collisions": 0
+  },
+  {
+   "case": 45,
+   "m": 6,
+   "n": 3,
+   "ne": 1,
+   "bad": 0,
+   "covered": 0,
+   "collisions": 0
+  },
+  {
+   "case": 48,
+   "m": 11,
+   "n": 3,
+   "ne": 1,
+   "bad": 23180,
+   "covered": 23180,
+   "collisions": 20
+  }
+ ],
+ "summary": {
+  "cases": 30,
+  "total_bad": 276327,
+  "total_covered_by_rule": 276327,
+  "total_collisions": 5992,
+  "all_covered_no_collision": false
+ }
+}

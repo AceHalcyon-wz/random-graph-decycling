@@ -1,0 +1,686 @@
+{
+ "meta": {
+  "claim": "exact 2-core elimination of the section-2.1 loop series; rigorous reduction of (U) to the ER 2-core; TWO exact no-go witnesses showing the 2-core cannot be split by bridges or articulation points",
+  "theorem": "Xi_G(u) = Xi_{C_2(G)}(u) for every finite graph; Xi_G != prod_j Xi_{B_j} over bridge blocks; Xi_G != prod_j Xi_{B_j} over biconnected blocks",
+  "rate_consequence": "(1/n) log LS_G = (n_2/n) (1/n_2) log LS_{C_2}; all hanging trees contribute exactly 0",
+  "scope": "fixed finite graphs, exact-rational surrogate gauge (uniform beta, zero marginals, rank<=2, kappa>0). NOT a real BP fixed point, NOT the ER 2-core, NOT a proof of (U)/(L)/P1a; rate statement is a rigorous REDUCTION only.",
+  "arithmetic": "exact fractions.Fraction polynomial in u; networkx only for bridges/components/k-core"
+ },
+ "graphs": {
+  "P4": {
+   "n": 4,
+   "m": 3,
+   "n_bridges": 3,
+   "n_bridge_blocks": 4,
+   "block_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "n_nontrivial_blocks": 0,
+   "kcore2_vertices": 0,
+   "Xi_G_coeffs": [
+    "1"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "3",
+    "3",
+    "1"
+   ],
+   "wrong_gauge_2core": [
+    "1"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": true,
+    "reject_wrong_gauge_breaks_bridge_factorization": true,
+    "reject_keep_only_bridges": false,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": true
+   }
+  },
+  "C3": {
+   "n": 3,
+   "m": 3,
+   "n_bridges": 0,
+   "n_bridge_blocks": 1,
+   "block_sizes": [
+    3
+   ],
+   "n_nontrivial_blocks": 1,
+   "kcore2_vertices": 3,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "3",
+    "3",
+    "382/375"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "3",
+    "3",
+    "382/375"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": false,
+    "reject_wrong_gauge_breaks_bridge_factorization": null,
+    "reject_keep_only_bridges": null,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": false
+   }
+  },
+  "C4": {
+   "n": 4,
+   "m": 4,
+   "n_bridges": 0,
+   "n_bridge_blocks": 1,
+   "block_sizes": [
+    4
+   ],
+   "n_nontrivial_blocks": 1,
+   "kcore2_vertices": 4,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "31/5625"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "31/5625"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "31/5625"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "4",
+    "6",
+    "4",
+    "5656/5625"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "4",
+    "6",
+    "4",
+    "5656/5625"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": false,
+    "reject_wrong_gauge_breaks_bridge_factorization": null,
+    "reject_keep_only_bridges": null,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": false
+   }
+  },
+  "K4": {
+   "n": 4,
+   "m": 6,
+   "n_bridges": 0,
+   "n_bridge_blocks": 1,
+   "block_sizes": [
+    4
+   ],
+   "n_nontrivial_blocks": 1,
+   "kcore2_vertices": 4,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "6",
+    "15",
+    "22568/1125",
+    "256312/16875",
+    "1568866/253125",
+    "270734/253125"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "6",
+    "15",
+    "22568/1125",
+    "256312/16875",
+    "1568866/253125",
+    "270734/253125"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": false,
+    "reject_wrong_gauge_breaks_bridge_factorization": null,
+    "reject_keep_only_bridges": null,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": false
+   }
+  },
+  "Theta222": {
+   "n": 5,
+   "m": 6,
+   "n_bridges": 0,
+   "n_bridge_blocks": 1,
+   "block_sizes": [
+    5
+   ],
+   "n_nontrivial_blocks": 1,
+   "kcore2_vertices": 5,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "128/16875",
+    "0",
+    "16/253125"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "128/16875",
+    "0",
+    "16/253125"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "128/16875",
+    "0",
+    "16/253125"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "6",
+    "15",
+    "20",
+    "253253/16875",
+    "101506/16875",
+    "255061/253125"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "6",
+    "15",
+    "20",
+    "253253/16875",
+    "101506/16875",
+    "255061/253125"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": false,
+    "reject_wrong_gauge_breaks_bridge_factorization": null,
+    "reject_keep_only_bridges": null,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": false
+   }
+  },
+  "two_C3_bridge": {
+   "n": 7,
+   "m": 7,
+   "n_bridges": 1,
+   "n_bridge_blocks": 3,
+   "block_sizes": [
+    1,
+    3,
+    3
+   ],
+   "n_nontrivial_blocks": 2,
+   "kcore2_vertices": 6,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "14/375",
+    "0",
+    "0",
+    "49/140625"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "14/375",
+    "0",
+    "0",
+    "49/140625"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "14/375",
+    "0",
+    "0",
+    "49/140625"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "7",
+    "21",
+    "13139/375",
+    "13181/375",
+    "2653/125",
+    "1005424/140625",
+    "145924/140625"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "6",
+    "15",
+    "7514/375",
+    "1889/125",
+    "764/125",
+    "145924/140625"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": true,
+    "reject_wrong_gauge_breaks_bridge_factorization": true,
+    "reject_keep_only_bridges": true,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": true
+   }
+  },
+  "C3_tail": {
+   "n": 5,
+   "m": 5,
+   "n_bridges": 2,
+   "n_bridge_blocks": 3,
+   "block_sizes": [
+    1,
+    1,
+    3
+   ],
+   "n_nontrivial_blocks": 1,
+   "kcore2_vertices": 3,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "7/375"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "5",
+    "10",
+    "3757/375",
+    "1889/375",
+    "382/375"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "3",
+    "3",
+    "382/375"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": true,
+    "reject_wrong_gauge_breaks_bridge_factorization": true,
+    "reject_keep_only_bridges": true,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": true
+   }
+  },
+  "bowtie": {
+   "n": 5,
+   "m": 6,
+   "n_bridges": 0,
+   "n_bridge_blocks": 1,
+   "block_sizes": [
+    5
+   ],
+   "n_nontrivial_blocks": 1,
+   "kcore2_vertices": 5,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "23/1125",
+    "0",
+    "0",
+    "104/1265625"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "23/1125",
+    "0",
+    "0",
+    "104/1265625"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "23/1125",
+    "0",
+    "0",
+    "14/421875"
+   ],
+   "articulation_factorization_fails": true,
+   "wrong_gauge_full": [
+    "1",
+    "6",
+    "15",
+    "22523/1125",
+    "5648/375",
+    "2273/375",
+    "1291604/1265625"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "6",
+    "15",
+    "22523/1125",
+    "5648/375",
+    "2273/375",
+    "1291604/1265625"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": false,
+    "reject_wrong_gauge_breaks_bridge_factorization": null,
+    "reject_keep_only_bridges": null,
+    "reject_articulation_product": true,
+    "reject_sum_instead_of_prod": false
+   }
+  },
+  "barbell_C4": {
+   "n": 8,
+   "m": 9,
+   "n_bridges": 1,
+   "n_bridge_blocks": 2,
+   "block_sizes": [
+    4,
+    4
+   ],
+   "n_nontrivial_blocks": 2,
+   "kcore2_vertices": 8,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "58/5625",
+    "0",
+    "0",
+    "0",
+    "31/1171875",
+    "-763/474609375"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "58/5625",
+    "0",
+    "0",
+    "0",
+    "31/1171875"
+   ],
+   "factorization_exact": false,
+   "bridge_elimination_exact": false,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "58/5625",
+    "0",
+    "0",
+    "0",
+    "31/1171875"
+   ],
+   "articulation_factorization_fails": true,
+   "wrong_gauge_full": [
+    "1",
+    "9",
+    "36",
+    "84",
+    "708808/5625",
+    "141808/1125",
+    "94616/1125",
+    "40616/1125",
+    "31821968/3515625",
+    "479514917/474609375"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "9",
+    "36",
+    "84",
+    "708808/5625",
+    "141808/1125",
+    "94616/1125",
+    "40616/1125",
+    "31821968/3515625",
+    "479514917/474609375"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": false,
+    "reject_wrong_gauge_breaks_2core": false,
+    "reject_wrong_gauge_breaks_bridge_factorization": true,
+    "reject_keep_only_bridges": true,
+    "reject_articulation_product": true,
+    "reject_sum_instead_of_prod": true
+   }
+  },
+  "K4_tail": {
+   "n": 6,
+   "m": 8,
+   "n_bridges": 2,
+   "n_bridge_blocks": 3,
+   "block_sizes": [
+    1,
+    1,
+    4
+   ],
+   "n_nontrivial_blocks": 1,
+   "kcore2_vertices": 4,
+   "Xi_G_coeffs": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "prod_Xi_blocks_coeffs": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "factorization_exact": true,
+   "bridge_elimination_exact": true,
+   "kcore2_equals_full": true,
+   "articulation_product": [
+    "1",
+    "0",
+    "0",
+    "68/1125",
+    "127/16875",
+    "406/253125",
+    "-2/253125"
+   ],
+   "articulation_factorization_fails": false,
+   "wrong_gauge_full": [
+    "1",
+    "8",
+    "28",
+    "63068/1125",
+    "1186477/16875",
+    "14336026/253125",
+    "7253146/253125",
+    "2110334/253125",
+    "270734/253125"
+   ],
+   "wrong_gauge_2core": [
+    "1",
+    "6",
+    "15",
+    "22568/1125",
+    "256312/16875",
+    "1568866/253125",
+    "270734/253125"
+   ],
+   "controls": {
+    "accept_2core_elimination": true,
+    "bridge_factorization_holds": true,
+    "reject_wrong_gauge_breaks_2core": true,
+    "reject_wrong_gauge_breaks_bridge_factorization": true,
+    "reject_keep_only_bridges": true,
+    "reject_articulation_product": false,
+    "reject_sum_instead_of_prod": true
+   }
+  }
+ },
+ "controls": {
+  "all_2core_eliminations_exact": true,
+  "tree_part_exactly_zero": true,
+  "wrong_gauge_breaks_2core_on_strict_subcore": true,
+  "wrong_gauge_breaks_bridge_factorization_on_multiblock": true,
+  "sum_instead_of_prod_rejected_on_multiblock": true,
+  "keep_only_bridges_rejected_on_partial_bridge": true
+ },
+ "summary": {
+  "gates": {
+   "all_2core_eliminations_exact": true,
+   "tree_part_exactly_zero": true,
+   "all_wrong_gauge_rejected": true,
+   "all_other_controls_reject": true,
+   "N1_bridge_factorization_fails_on_barbell": true,
+   "N1_exact_residual_nonzero": true,
+   "N2_articulation_factorization_fails_on_bowtie": true,
+   "2core_refined_by_bridge_blocks": true
+  },
+  "all_gates_pass": true,
+  "graphs_tested": 10,
+  "verdict": "EXACT 2-core elimination Xi_G = Xi_{C_2(G)} in the correct section-2.1 gauge on 10 fixed graphs: the whole hanging-tree part contributes EXACTLY ZERO to (1/n) log LS, giving the rigorous rate reduction (1/n)log LS_G = (n_2/n)(1/n_2)log LS_{C_2}. TWO formal no-go results with exact residuals: bridge-block factorization fails on the barbell (nonzero u^9 term), articulation-block factorization fails on the bowtie; hence the 2-core cannot be split further and the residual hard core is the cyclic structure of the whole 2-core / 3-connected R nodes. This is a REDUCTION, not a proof of (U)/(L)/P1a.",
+  "status": "PROVED (finite-graph identity) + GAP (ER 2-core rate, real BP gauge, 3-connected R-node LS_R certificate)"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "exh7_simple": {
+  "n": 7,
+  "kind": "simple",
+  "cores": 3150,
+  "counterexamples": [],
+  "n_counter": 0
+ }
+}

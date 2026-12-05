@@ -1,0 +1,53 @@
+{
+ "title": "R2183 exact equivalences for R_k monotonicity",
+ "E1": "R_{k+1}>=R_k <=> N_{k+1}^2 >= N_k N_{k+2}",
+ "E2": "R_{k+1}>=R_k <=> gbar_{k+1}/(k+2) <= gbar_k/(k+1) = N_{k+1}/N_k",
+ "E3": "R_{k+1}>=R_k <=> pi_{k+1}/pi_k <= (k+2)(n-k)/((k+1)(n-k-1))",
+ "E4": "ULC (pi_{k+1}<=pi_k) => R_{k+1}>=R_k because the E3 factor > 1; the converse fails on 2 atlas graphs (top layer only)",
+ "consequence": "if R_k increases whp on k<K, the (U) slope half-side R_k<=beta* collapses to R_{K-1}<=beta* <=> gbar_{K-1} >= K e^{-beta*} (R2173-A(iv))",
+ "summary": {
+  "atlases": 34554,
+  "layer_pairs": 143785,
+  "E1_violations": 0,
+  "E2_violations": 0,
+  "E3_violations": 0,
+  "E4_violations": 0,
+  "symbolic_E3_rearrangement_exact": true,
+  "factor_min": 1.4,
+  "factor_argmin": {
+   "n": 11,
+   "K": 11,
+   "k": 4,
+   "factor": "7/5"
+  },
+  "factor_mean_bulk": 2.1009618269240375,
+  "factor_mean_top": 1.9138206531575606,
+  "ULC_but_R_increasing_examples": [
+   {
+    "tag": "n7_rand247",
+    "n": 7,
+    "m": 12,
+    "K": 6,
+    "k": 4,
+    "pi_k": "7/18",
+    "pi_k1": "3/7",
+    "factor": "9/5",
+    "ratio": "54/49",
+    "R_increasing": true
+   },
+   {
+    "tag": "n11_rand25",
+    "n": 11,
+    "m": 16,
+    "K": 10,
+    "k": 8,
+    "pi_k": "3/7",
+    "pi_k1": "1/2",
+    "factor": "5/3",
+    "ratio": "7/6",
+    "R_increasing": true
+   }
+  ],
+  "R_increasing_exhaustive_violations": 0
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "count": 78864,
+ "graphs": 1228,
+ "A_viol": [],
+ "B_viol": [],
+ "CS_viol": [],
+ "by_kind": {
+  "none": {
+   "n": 13662,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 6,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  },
+  "ga": {
+   "n": 9648,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 0,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  },
+  "gb": {
+   "n": 9648,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 0,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  },
+  "ab": {
+   "n": 9648,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 0,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  },
+  "ga+gb": {
+   "n": 9114,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 0,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  },
+  "ga+ab": {
+   "n": 9114,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 0,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  },
+  "gb+ab": {
+   "n": 9114,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 0,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  },
+  "ga+gb+ab": {
+   "n": 8916,
+   "A_viol": 0,
+   "B_viol": 0,
+   "CS_viol": 0,
+   "max_delta": 0,
+   "max_S_plus_cPP": 0,
+   "max_delta_minus_cPS": 0
+  }
+ },
+ "identity_bad": []
+}

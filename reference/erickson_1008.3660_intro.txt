@@ -1,0 +1,432 @@
+arXiv:1008.3660v3  [math.CO]  24 Oct 2011
+SUMS OF SQUARES AND NEGA TIVE CORRELA TION
+FOR SP ANNING FORESTS OF SERIES P ARALLEL
+GRAPHS
+ALEJANDRO ERICKSON
+University of Victoria
+ate@uvic.ca
+Abstract
+We provide new evidence that spanning forests of graphs sati sfy the
+same negative correlation properties as spanning trees, de rived from Lord
+Rayleigh’s monotonicity property for electrical networks . The main result
+of this paper is that the Rayleigh diﬀerence for the spanning f orest gener-
+ating polynomial of a series parallel graph can be expressed as a certain
+positive sum of monomials times squares of polynomials. We a lso show
+that every regular matroid is independent-set-Rayleigh if and only if every
+basis-Rayleigh binary matroid is also independent-set-Ra yleigh.
+1. Introduction
+The well-known theorem of Fortuin, Ginibre, and Kasteleyn i n [4] gives
+a locally veriﬁable suﬃcient condition for identifying pos itively associated
+measures. Unlike its well explored counterpart, no such con dition is known
+for negatively associated measures, as deﬁned by Kahn in [7] , nor is there
+one for the following special case. Consider a measure on a co llection of sets
+so that the probability of an event A occurring is P (A). We say the measure
+is negatively correlated if
+P ({X : e, f ∈ X}) ≤ P ({X : e ∈ X})P ({X : f ∈ X})(1.1)
+for every pair of distinct elements e and f .
+We are concerned with a certain family of measures that are po sitive for
+bases, independent sets and spanning sets of matroids, repr esented here by
+the letters B, I and S, respectively. Let M be a matroid and let ( yg : g ∈ E)
+be a weighting of its ground set so that the polynomial
+Z =
+∑
+X
+yX ,
+is a sum over Z-sets where Z ∈ { B, I, S } and yX =
+( ∏
+x∈ X yx
+)
+.
+1
+2 NEGATIVE CORRELATION FOR SPANNING FORESTS OF GRAPHS
+Let Ze indicate the partial derivative ∂Z
+∂ye . For a given positive evaluation
+of the ygs, suppose the term yX is selected with probability P ({X}) := yX
+Z .
+The monomials yeZe are precisely those of Z which contain ye, so that
+yeZe
+Z = P ({X : e ∈ X}). The diﬀerence
+∆Z {e, f} := ZeZf − ZZ ef(1.2)
+is called the Z-Rayleigh diﬀerence and it is non-negative for every positive
+evaluation of the ygs if and only if (1.1) holds for the corresponding measures.
+If ∆ Z {e, f} ≥ 0 for every pair of distinct edges e and f and every positive
+evaluation of the ygs, then M is Z-Rayleigh.
+Graphs are B-Rayleigh as a result of Kirchhoﬀ’s laws for electrical re-
+sistor networks ([8]) and the intuitive property, due to Lor d Rayleigh, that
+increasing the conductance of any resistor in the circuit do es not decrease
+the conductance between any two nodes. Most of our eﬀorts are s pent on the
+spanning forest analogue ﬁrst circulated by Kahn in the earl y 1990s ([7]).
+Conjecture 1.1. ([10], [5], [11], [14], [6]) Graphs are I-Rayleigh.
+Independent eﬀorts by Cocks in [2], Semple and Welsh in [11] an d work
+by Wagner, especially [14], prove that two-sums of I-Rayleigh graphs are
+I-Rayleigh. Grimmett and Winkler show in [5] that graphs on at most
+eight vertices and nine vertices with at most 18 edges have a n on-negative
+I-Rayleigh diﬀerence when the variables are evaluated at 1. Co cks ([2])
+and Erickson ([3]) prove independently that if all graphs sa tisfy this last
+condition, then they are all I-Rayleigh as well.
+Let G := (V, E) be a graph with distinct edges e and f and let G denote
+the generating polynomial for edge sets of its spanning fore sts, the I-sets.
+Wagner conjectures that the I-Rayleigh diﬀerence for G has the form
+∆G {e, f} =
+∑
+S⊆ E
+ySA(S)2,(1.3)
+where the sum is over sets S which are contained in cycles through both e
+and f . For each S, the polynomial A(S), equal to ∑
+A c(S, e, f, C)yA− S , is a
+sum over all spanning forests A such that A ∪ { e, f} contains a unique cycle
+C which contains S. The signs c(S, e, f, C), however, are not known. The
+main result is that the I-Rayleigh diﬀerence for any series-parallel graph can
+be expressed this way.
+Theorem 1.2. If G is a series-parallel graph, then G satisﬁes (1.3) for some
+choice of signs c(S, e, f, C).
+In Section 2 we prove that if (1.3) holds for graphs G and H, then it holds
+for minors and direct sums of these and in Section 3.1 we prese nt evidence
+that it also holds by taking two-sums.
+Regular matroids are closely related to graphic matroids th rough decom-
+position. In Section 4 we prove the following relationship b etween regular
+and binary matroids.
+NEGATIVE CORRELATION FOR SPANNING FORESTS OF GRAPHS 3
+Theorem 1.3. The following are equivalent.
+(i) Regular matroids are I-Rayleigh.
+(ii) Every B-Rayleigh binary matroid is also I-Rayleigh.
+2. Conjecture: Graphs are I-Rayleigh
+Let G := ( V, E) be a graph whose spanning forests are denoted F (G).
+More precisely, F (G) is the collection of acyclic subsets of E. Their gener-
+ating polynomial is
+F (G; y) :=
+∑
+X∈ F (G)
+yX ,
+where y := ( yg : g ∈ E) are indeterminates. Write G := F (G; y) and
+H := F (H; y) and K := F (K; y). Braces and commas are dropped from
+small sets of elements, as in ef g instead of {e, f, g}. We deﬁne the notation
+used in Conjecture 2.2.
+Deﬁnition 2.1 (S-sets, A-sets) . Let G be a graph. Let S be the collection
+of those sets S ⊆ E − ef such that S ∪ ef is contained in some cycle of
+G. For each S in S , let A (S) be the collection of those spanning forests A
+such that A ⊆ E − ef and S ∪ ef ⊆ C ⊆ A ∪ ef for a unique cycle, C.
+Use a subscripted G wherever the graph G needs to be speciﬁed, as in
+AG(S). We refer to the elements of S and A (S) as S-sets and A-sets,
+respectively. Throughout the rest of this paper, given an S- set S and one
+of its A-sets A, the cycle C is the unique cycle described in the above
+deﬁnition unless otherwise noted. The signs c(S, e, f, C), used below, are
+written c(S, C) when e and f are understood.
+Conjecture 2.2 (Wagner (private communication), Sum of Squares) . Let
+G be a graph with distinct edges e and f . Then for some choice of signs
+c(S, C) = ± 1,
+∆G{e, f} =
+∑
+S∈ S
+yS
+
+ ∑
+A∈ A (S)
+c(S, C)yA− S
+
+
+2
+.(2.1)
+When G and e and f satisfy the above we say ∆ G {e, f} is SOS. If G
+satisﬁes the above for every pair of distinct edges e and f we say G is SOS.
+Conjecture 2.2 holds for the complete graph K7, the cube and the M¨ obius
+ladder on eight vertices (Wagner, personal communication) . Other similarly
+sized graphs for which correct signs have not yet been found, exhibit dis-
+crepancies on the order of tens out of tens of thousands of ter ms.
+Recall that Gg is the partial derivative ∂G
+∂yg . When g is not a loop, Gg
+describes the spanning forests of G contract g. The analogue for deletion,
+denoted Gg, is the evaluation at yg = 0. We disclaim certain omissions by
+remarking that loops have no more than a trivial eﬀect on our di scussion of
+4 NEGATIVE CORRELATION FOR SPANNING FORESTS OF GRAPHS
+spanning forests and for the same reason we are not concerned with whether
+or not G is connected.
+Lemma 2.3. Let G be a graph with distinct edges e, f and g. If ∆G{e, f}
+is SOS then so are ∆Gg{e, f} and ∆Gg{e, f}.
+Proof. From Section 4.4 of [14], ∆ Gg{e, f} = lim yg→ 0 ∆G{e, f}. To show
+that this satisﬁes the sum-of-squares form for ∆ Gg {e, f} use
+lim
+yg− → 0
+∆G{e, f} =
+∑
+S∈ SG
+g̸∈ S
+yS
+
+
+
+
+∑
+A∈ AG(S)
+g̸∈ A
+cG(S, C)yA− S
+
+
+
+
+2
+.(2.2)
+A cycle containing a set X is called an X-cycle. An S-set of G\g is contained
+in an ef -cycle of G\g. Clearly SG\ g ⊆ { S : S ∈ SG, g ̸∈ S}, the set indexing
+the outer sum of (2.2). On the other hand, given a set ˜S in {S : S ∈ SG, g ̸∈
+S} − SG\ g, there are no ef -cycles containing ˜S and not g. Thus, there are
+no A-sets for ˜S which do not contain g and the inner sum of (2.2) for these
+is empty. Therefore, together, the sets indexing the sums in (2.2) are the
+S-sets and A-sets of G \g.
+The proof for ∆ Gg {e, f} is slightly trickier due to the fact that when g is
+contracted, two cycles may be created from one. Using lim yg→∞ y− 2
+g ∆G{e, f} =
+∆Gg{e, f} from [14], terms of ∆ G {e, f} without y2
+g disappear, so we are left
+with
+lim
+yg− →∞
+y− 2
+g ∆G{e, f} =
+∑
+S∈ SG
+g̸∈ S
+yS
+
+
+
+
+∑
+A∈ AG(S)
+g∈ A
+cG(S, C)yA− (S∪ g)
+
+
+
+
+2
+.(2.3)
+Observe that g is not a chord of C because the cycle C is unique in A ∪ ef .
+Thus, if every cycle containing S has g as a chord, there are no A-sets in
+A (S) containing g. Therefore we are summing over S-sets not containing g
+for which there is a cycle C containing S and g is not a chord of C. This is
+equal to SG/g.
+It remains to be shown that for an S-set S of SG/g, the inner sum of (2.3)
+is indexed by the desired A-sets. Let A′ be an element of AG/g(S) and let
+A := A′∪ g. By deﬁnition A′∪ e and A′∪ f are forests of G/g and therefore
+A ∪ e and A ∪ f are forests of G. Furthermore there is a unique cycle C such
+that S ∪ ef ⊆ C ⊆ A ∪ ef containing S, so A ∈ AG(S) and g ∈ A.
+Conversely, suppose A ∈ AG(S) and g ∈ A. Clearly A − g ∈ AG/g(S),
+since g cannot be a chord of C. Therefore the S-sets and A-sets of G/g are
+exactly those sets indexed by (2.3).
+For graphs H and K, let the direct sum be any graph whose spanning
+forests are generated by HK . The sum-of-squares form also holds by taking
+direct sums.
+NEGATIVE CORRELATION FOR SPANNING FORESTS OF GRAPHS 5
+Proposition 2.4. If H and K are SOS graphs and G is their direct sum,
+then G is SOS.
+Proof. If e ∈ E(H) and f ∈ E(K), then there are no cycles through e and
+f and hence no S-sets. In this case ∆ G {e, f} = 0. Since H and K are both
+SOS, the case where {e, f} ⊆ E(K) is eliminated by symmetry.
+Let e and f be distinct edges in E(H). Since G = HK , it is easy to show
+that ∆ G {e, f} = K 2∆H {e, f}, so that
+∆G {e, f} =
+∑
+S∈ SH
+yS
+
+ ∑
+A∈ AH (S)
+cH (S, C)yA− SK
+
+
+2
+.(2.4)
+The S-sets of G are equal to those of H, since an ef -cycle of G cannot
+contain an edge of K. Let A and B be collections of subsets of a set X and
+deﬁne A ∨ B := {A ∪ B : A ∈ A , B ∈ B} . Now, if S is an S-set of G, then
+AG(S) = AH(S) ∨ F (K), as required.
+3. Series-Parallel Graphs
+Let H and K be graphs. The two-sum, deﬁned in [12], of H and K along
+a common edge g is denoted H ⊕ g K. In general there are up to two, non-
+isomorphic ways of two-summing along g. In spite of this fact the spanning
+forests of two-sums are unique, so we do not make this distinc tion.
+Denote the complete graph on three vertices by K3 and let a superscript
+∗ indicate matroid dual. The graph ( K3)∗ consists of three mutually parallel
+edges. Deﬁne a parallel extension of G to be G ⊕ g (K3)∗ for some edge g.
+Similarly G ⊕ g K3 is called a series extension . A graph H is a series-parallel
+extension of G if it can be obtained by a sequence of series and parallel
+extensions, starting with G. A graph is called series-parallel if it is a minor
+of a series-parallel extension of K3 or ( K3)∗.
+We set out to prove Theorem 1.2, that every series-parallel g raph is SOS.
+By Lemma 2.3 we need not consider proper minors of series-par allel exten-
+sions of K3 or ( K3)∗. Let G := H ⊕ g K for SOS graphs H and K and let
+e and f be distinct edges of G. We prove that if H and K are SOS and if
+(H g − Hg)Hg and ( K g − Kg)Kg each satisfy a similar sum-of-squares iden-
+tity, then G is SOS and ( Gh − Gh)Gh satisﬁes the same identity for every
+edge h ∈ E(G). The above mentioned identity is proved for all series-par allel
+graphs in Lemma 3.4.
+There are three cases with respect to the locations of e and f . Either
+e ∈ E(H) − g and f ∈ E(K) − g or they are both in H or in K. The
+last case is omitted by symmetry. The ﬁrst holds for two-sums without any
+assumptions on ( H g − Hg)Hg or ( K g − Kg)Kg.
+Lemma 3.1. Let G = H ⊕ g K. If e ∈ E(H) − g and f ∈ E(K) − g, then
+∆G {e, f} is SOS.
+6 NEGATIVE CORRELATION FOR SPANNING FORESTS OF GRAPHS
+Proof. From Theorem 5.8 of [14], ∆ G{e, f} = ∆H{e, g}∆K{g, f }. Since H
+and K are SOS,
+∆H{e, g}∆K{g, f }
+=
+∑
+SH ∈ SH
+SK ∈ SK
+ySH ∪ SK
+
+
+
+
+∑
+AH ∈ AH (SH )
+AK ∈ AK (SK )
+cG(SG, CG)y(AH ∪ AK )− (SH ∪ SK )
+
+
+
+
+2
+(3.1)
+where we set cG(SG, CG) := cH (SH, CH )cK (SK, CK ).
+Notice that a cycle is an ef -cycle of G if and only if it is the symmetric
+diﬀerence of an eg-cycle in H and a gf -cycle in K. It is straightforward to
+show that (3.1) is the sum of squares we are expecting by showi ng that the
+outer and inner sums index the S-sets and A-sets of G, respectively.
+The proof of the case where {e, f} ⊆ E(H) − g reduces to proving a
+sum-of-squares form for ( K g − Kg)Kg. For any graph G and an edge e let
+ΦG{e} := (Ge − Ge)Ge.
+The proof of the following lemma is straight forward and simi lar to Section
+4.4 and Theorem 5.8 of [14].
+Lemma 3.2. Let G be a graph with distinct edges e and f . Then
+ΦG{e} = ΦGf {e} + yf ΨG{e|f } + y2
+f ΦGf {e},(3.2)
+where
+ΨG{e|f } = Ge
+f Gf
+e + Gef Gef − 2Gf
+e Gef .(3.3)
+If G = H ⊕ g K and e ∈ E(H), then by setting yg := K g/Kg − 1,
+ΦG{e} = (Kg)2ΦH{e}.(3.4)
+To express the sum-of-squares form for Φ G{e} we need some notation
+similar to that deﬁned for Conjecture 2.2. Note, however, th at Q-sets are
+required to be non-empty, unlike S-sets. The signiﬁcance of this becomes
+clear later.
+Deﬁnition 3.3 (Q-sets, B-sets) . Let G be a graph. Let Q be the collection
+of those sets Q such that ∅ ⊂ Q ⊆ E − e and Q ∪ e is contained in a cycle
+of G. For each Q in Q let B(Q) be the collection of those spanning forests
+B such that B ⊆ E − e and Q ∪ e ⊆ D ⊆ B ∪ e for a unique cycle, D.
+Use a subscripted G wherever the graph G needs to be speciﬁed, as in
+BG(Q). We refer to elements of Q and B(Q) as Q-sets and B-sets, respec-
+tively. Given a Q-set Q and one of its B-sets B, the cycle D is the unique
+cycle described above. To avoid ambiguity, the qualiﬁcatio n, SOS, becomes
+∆-SOS. If a graph G and an edge e satisfy the conclusion of the following
+lemma we say Φ G {e} is Φ-SOS. If Φ G {e} is Φ-SOS for every edge e, then
+G is Φ-SOS.
+NEGATIVE CORRELATION FOR SPANNING FORESTS OF GRAPHS 7
+Lemma 3.4. Let G be a series-parallel graph with an edge e. With the above
+notation
+ΦG{e} =
+∑
+Q∈ Q
+yQ
+
+ ∑
+B∈ B(Q)
+d(Q, D)yB− Q
+
+
+2
+(3.5)
+for some choice of signs d(Q, D) = ± 1.
+Proof. Recall that series-parallel graphs are minors of series par allel exten-
+sions of K3 and ( K3)∗.
+Let E(K3) := {e, f, g} so that Φ K3{e} = (1+ yf +yg +yf yg)(1+ yf +yg)−
+(1 +yf + yg)2 = yf (yg)2 + yg(yf )2 + yf yg and Φ(K3)∗ {e} = (1 +yf + yg)(1)−
+(1)2 = yf + yg. Thus both K3 and ( K3)∗ are Φ-SOS. Furthermore, small
+modiﬁcations of Lemma 2.3 and Proposition 2.4 serve to prove that the Φ-
+sum-of-squares form holds by taking minors and direct sums. Therefore, by
+induction, it is enough to show that two-sums of Φ-SOS graphs are Φ-SOS.
+Let H and K be Φ-SOS graphs such that e ∈ E(H) − g. By Lemma 3.2
+we have Φ G{e} = (Kg)2ΦH {e} and by the inductive hypothesis,
+(Kg)2ΦH {e} = (Kg)2 ∑
+Q∈ QH
+yQ
+
+ ∑
+B∈ BH (Q)
+dH (Q, D)yB− Q
+
+
+2
+,(3.6)
+in which yg = K g/Kg − 1.
+A Q-set of (3.5) is contained in H or it is not. Table 1, which is divided
+according to this, shows the bijections between index sets o f (3.5) and (3.6),
+highlighting the way they factor over the two-sum. The case w here g ̸∈ QH
+uses the fact that dH (Q, D) does not depend on B − D, so we are able to
+group some B-sets of H (see Table 1). The case where g ∈ QH gives
+ΦK{g}
+∑
+Q:g∈ Q
+yQ− g
+
+ ∑
+B∈ BH (Q)
+dH(Q, D)yB− Q
+
+
+2
+and it corresponds to Q-sets of G with edges in both factors. For this reason
+Q-sets cannot be empty. See Figure 1 and Table 1.
+We use Lemma 3.4 to prove in a similar way, that the ∆-sum-of-s quares
+conjecture holds over two-sums when {e, f} ⊆ E(H) and K is Φ-SOS.
+Lemma 3.5. Let G := H ⊕ g K and let e and f be distinct edges in E(H)− g.
+If K is Φ-SOS and H is ∆-SOS, then ∆G {e, f} satisﬁes the ∆-sum-of-
+squares form for some choice of signs cG(S, C).
+Proof. From Theorem 5.8 of [14], ∆ G{e, f} = (Kg)2∆H{e, f}, where yg =
+K g/Kg − 1. By assumption we have
+(Kg)2∆H{e, f} = (Kg)2 ∑
+S∈ SH
+yS
+
+ ∑
+A∈ AH (S)
+cH(S, C)yA− S
+
+
+2
+.(3.7)
+8 NEGATIVE CORRELATION FOR SPANNING FORESTS OF GRAPHS
+notes (3.6), ( Kg)2ΦH {e} (3.5), Φ G {e}
+H-part K-part G-part
+Q-sets QH : g ̸∈ QH none QG : QG ∩ E(K) = ∅
+below, BH ∈ BH(QG)
+B-sets BH − g : g ∈ D K g − Kg {BH − g : g ∈ D}
+∨ (F (K \g) − F (K/g))
+group
+terms
+BH − g : g ∈ BH − D K g − Kg {BH : g ̸∈ BH , g ̸∈ cl(BH )}
+∨ F (K \g)BH : g ̸∈ BH, g ̸∈ cl(BH ) Kg
+BH : g ̸∈ B, g ∈ cl(BH) Kg {BH : g ̸∈ BH , g ∈ cl(BH )}
+∨ F (K/g)
+Q-sets QH − g : g ∈ QH QK QG : QG ∩ E(K) ̸= ∅
+B-sets BH − g : BH ∈ BH(QH ) BK (QK) BG ∈ BG(QG)
+Table 1. Explicit bijections on the index sets of (3.5) and
+(3.6). The K-part column accounts for yg and the ( Kg)2
+factor. Write g ∈ cl(X) if and only if g completes a cy-
+cle in the set of edges X and recall the notation A ∨ B =
+{A ∪ B : A ∈ A , B ∈ B}. Finally, sets have been labelled
+naturally so that QH ∈ QH, et cetera.
+e g
+H K
+Figure 1. An element of BG(QG) may look like this. Thin
+dashed lines represent edges of QG = ( QH − g) ∪ QK, thick
+solid lines complete a cycle DG containing QG ∪ e.
+An S-set of (2.1) is contained in H or it is not. Table 2, which is divided
+according to this, shows the bijections between index sets o f (2.1) and (3.7),
+highlighting the way they factor over the two-sum. The case w here g ̸∈ SH
+uses the fact that cH(S, C) does not depend on A − C, so we are able to
+group some A-sets of H (see Table 2).

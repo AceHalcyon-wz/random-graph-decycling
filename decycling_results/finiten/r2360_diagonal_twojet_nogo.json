@@ -1,0 +1,52 @@
+{
+ "sympy": "1.14.0",
+ "A": "[[t*(a0 + b0 + c0) + z + 1, z + 1], [z, t*(a1 + b1 + c1) + z + 1]]",
+ "adjA": "[[t*(a1 + b1 + c1) + z + 1, -z - 1], [-z, t*(a0 + b0 + c0) + z + 1]]",
+ "detA_minus_G": "0",
+ "rhs": "-t**2*(a0**2*b0*t + a0**2*b1*t + a0**2*c0*t + a0**2*c1*t + a0*b0**2*t + 2*a0*b0*c0*t + a0*b1 + a0*c0**2*t + a0*c1 + a1*b0**2*t + 2*a1*b0*c0*t + a1*b0 + a1*c0**2*t + a1*c0)",
+ "denominator": "-t*(a0 - a1 + b0 - b1 + c0 - c1)",
+ "polynomial_division_remainder": "-a0**2*b0*t**3 - a0**2*b1*t**3 - a0**2*c0*t**3 - a0**2*c1*t**3 - a0*b0**2*t**3 - 2*a0*b0*c0*t**3 - a0*b1*t**2 - a0*c0**2*t**3 - a0*c1*t**2 - a1*b0**2*t**3 - 2*a1*b0*c0*t**3 - a1*b0*t**2 - a1*c0**2*t**3 - a1*c0*t**2",
+ "remainder_is_zero": false,
+ "beta0_denominator": "a0 - a1 + b0 - b1 + c0 - c1",
+ "beta0_has_denominator": true,
+ "beta0": "t*(a0**2*b0*t + a0**2*b1*t + a0**2*c0*t + a0**2*c1*t + a0*b0**2*t + 2*a0*b0*c0*t + a0*b1 + a0*c0**2*t + a0*c1 + a1*b0**2*t + 2*a1*b0*c0*t + a1*b0 + a1*c0**2*t + a1*c0)/(a0 - a1 + b0 - b1 + c0 - c1)",
+ "numeric_spot": [
+  {
+   "data": "[3, 3, 0, 1, 2, 1]",
+   "den": "-2*t",
+   "rhs": "-90*t**3 - 12*t**2",
+   "ratio_is_polynomial_in_t": "True"
+  },
+  {
+   "data": "[1, 0, 2, 0, 1, 1]",
+   "den": "-t",
+   "rhs": "-8*t**3 - 2*t**2",
+   "ratio_is_polynomial_in_t": "True"
+  },
+  {
+   "data": "[3, 0, 2, 1, 2, 1]",
+   "den": "-t",
+   "rhs": "-61*t**3 - 11*t**2",
+   "ratio_is_polynomial_in_t": "True"
+  },
+  {
+   "data": "[1, 2, 1, 3, 0, 0]",
+   "den": "-t",
+   "rhs": "-39*t**3 - 9*t**2",
+   "ratio_is_polynomial_in_t": "True"
+  },
+  {
+   "data": "[1, 1, 0, 3, 0, 3]",
+   "den": "4*t",
+   "rhs": "-8*t**3 - 6*t**2",
+   "ratio_is_polynomial_in_t": "True"
+  },
+  {
+   "data": "[1, 1, 1, 0, 3, 3]",
+   "den": "3*t",
+   "rhs": "-12*t**3 - 6*t**2",
+   "ratio_is_polynomial_in_t": "True"
+  }
+ ],
+ "diagonal_twojet_nogo": true
+}

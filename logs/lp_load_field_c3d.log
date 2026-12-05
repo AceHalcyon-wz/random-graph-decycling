@@ -1,4 +1,0 @@
-c=3.0 n=12800 sd=0 LP*=11075.208 dens=0.86525 1-th=0.86520 floor=0.81441 tax=0.05084 sat=0.308 t=976.4s
-c=3.0 n=12800 sd=1 LP*=11114.389 dens=0.86831 1-th=0.86520 floor=0.81779 tax=0.05052 sat=0.301 t=1617.3s
-c=3.0 n=12800 sd=2 LP*=11141.894 dens=0.87046 1-th=0.86520 floor=0.81854 tax=0.05193 sat=0.299 t=2228.3s
-saved: D:\Users\15272\Desktop\AI4MATH\decycling_results\finiten\lp_load_field_c3d.json

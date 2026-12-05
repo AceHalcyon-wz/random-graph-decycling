@@ -1,0 +1,7 @@
+{
+ "cases": 798,
+ "negative_monomials": 4722,
+ "exact_midpoint_witness": 4722,
+ "without_midpoint_witness": 0,
+ "failures": []
+}

@@ -1,0 +1,221 @@
+{
+ "meta": {
+  "claim": "-log det(I-xC) = sum_{k>=1} x^k Zt_k/k exactly; det(I-R^n)/det(I-R) quotient form is NOT LS_n",
+  "engines": [
+   "sympy companion trace",
+   "sympy -log det series",
+   "exact q-root numeric at lam=5,20"
+  ],
+  "no_cavity_inputs": true
+ },
+ "fredholm": [
+  {
+   "k": 1,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 1
+  },
+  {
+   "k": 2,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 2
+  },
+  {
+   "k": 3,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 3
+  },
+  {
+   "k": 4,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 4
+  },
+  {
+   "k": 5,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 5
+  },
+  {
+   "k": 6,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 6
+  },
+  {
+   "k": 7,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 7
+  },
+  {
+   "k": 8,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 8
+  },
+  {
+   "k": 9,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 9
+  },
+  {
+   "k": 10,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 10
+  },
+  {
+   "k": 11,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 11
+  },
+  {
+   "k": 12,
+   "coeff_equals_Zt_over_k": true,
+   "Zt_degree": 12
+  }
+ ],
+ "quotient_nogo": {
+  "5": {
+   "lam_1_abs": 7.404313580736185,
+   "r2_r3": [
+    "(0.242810247-0.051280548j)",
+    "(0.242810247+0.051280548j)"
+   ],
+   "rows": [
+    {
+     "n": 3,
+     "LS": 1.024799537377269,
+     "quotient": 1.6935618176837828,
+     "residual": 0.6687622803065139
+    },
+    {
+     "n": 4,
+     "LS": 1.0051051818603818,
+     "quotient": 1.727374837309666,
+     "residual": 0.7222696554492842
+    },
+    {
+     "n": 5,
+     "LS": 1.000951863964272,
+     "quotient": 1.7345624450636739,
+     "residual": 0.7336105810994018
+    },
+    {
+     "n": 6,
+     "LS": 1.000147834311545,
+     "quotient": 1.7359569687095058,
+     "residual": 0.7358091343979607
+    },
+    {
+     "n": 7,
+     "LS": 1.0000131693912295,
+     "quotient": 1.7361906868664303,
+     "residual": 0.7361775174752008
+    },
+    {
+     "n": 8,
+     "LS": 0.9999972907268716,
+     "quotient": 1.7362182501434225,
+     "residual": 0.7362209594165509
+    },
+    {
+     "n": 9,
+     "LS": 0.9999978732645914,
+     "quotient": 1.7362172383963466,
+     "residual": 0.7362193651317551
+    },
+    {
+     "n": 10,
+     "LS": 0.9999991340683786,
+     "quotient": 1.7362150493509658,
+     "residual": 0.7362159152825872
+    }
+   ],
+   "all_residuals_nonzero": true
+  },
+  "20": {
+   "lam_1_abs": 24.566035373082904,
+   "r2_r3": [
+    "(0.04310988+0j)",
+    "(0.625861094+0j)"
+   ],
+   "rows": [
+    {
+     "n": 3,
+     "LS": 1.2452312288578458,
+     "quotient": 2.1082896760845466,
+     "residual": 0.8630584472267009
+    },
+    {
+     "n": 4,
+     "LS": 1.1534339963476583,
+     "quotient": 2.364646110198122,
+     "residual": 1.211212113850464
+    },
+    {
+     "n": 5,
+     "LS": 1.0960263561027765,
+     "quotient": 2.5249968074282214,
+     "residual": 1.4289704513254449
+    },
+    {
+     "n": 6,
+     "LS": 1.0600990735417704,
+     "quotient": 2.625349553125495,
+     "residual": 1.5652504795837248
+    },
+    {
+     "n": 7,
+     "LS": 1.0376136681921317,
+     "quotient": 2.68815622371713,
+     "residual": 1.6505425555249982
+    },
+    {
+     "n": 8,
+     "LS": 1.023540931373786,
+     "quotient": 2.7274644659323655,
+     "residual": 1.7039235345585795
+    },
+    {
+     "n": 9,
+     "LS": 1.0147333530632863,
+     "quotient": 2.7520659650057975,
+     "residual": 1.7373326119425112
+    },
+    {
+     "n": 10,
+     "LS": 1.0092210324704713,
+     "quotient": 2.767463086118983,
+     "residual": 1.7582420536485115
+    }
+   ],
+   "all_residuals_nonzero": true
+  }
+ },
+ "controls": {
+  "correct_fredholm_accepted": true,
+  "wrong_forms_rejected": 4,
+  "wrong_forms_total": 4,
+  "degenerate_skipped": 1,
+  "detail": {
+   "missing_minus": "1",
+   "plus_xC": "1",
+   "zeta_minus_1": "1",
+   "drop_1_over_k": "1",
+   "four_state_T": "SKIP_degenerate_zero_root"
+  }
+ },
+ "summary": {
+  "fredholm_all_k_equal": true,
+  "k_range": [
+   1,
+   12
+  ],
+  "correct_fredholm_accepted": true,
+  "wrong_forms_rejected": 4,
+  "wrong_forms_total": 4,
+  "degenerate_skipped": 1,
+  "quotient_form_rejected_at": [
+   "5",
+   "20"
+  ],
+  "quotient_form_all_rejected": true
+ },
+ "quotient_nogo_n1_residual_symbolic": "r2 + r3"
+}
