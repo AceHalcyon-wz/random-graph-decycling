@@ -1,0 +1,14 @@
+{
+ "family": "disjoint union of q copies of K4 minus edge (2,3)",
+ "block_n": 4,
+ "block_Kpf": 3,
+ "block_Kf": 3,
+ "block_Npf": 4,
+ "E0_over_n": 0.25,
+ "phi_over_n": 0.25,
+ "phi_minus_E0": 0,
+ "N_K_formula": "4^q",
+ "gamma": 0.34657359027997264,
+ "conclusion": "General graph sequences can have phi=E0 and exponential N_K; the ER fixed-physical-point/Bethe equivalence is not a universal density-vs-top-entropy identity.",
+ "ER_typical_counterexample": false
+}

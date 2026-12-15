@@ -1,0 +1,22 @@
+[
+  {
+    "n": 200,
+    "lp": 173.15909090909085,
+    "embeddings_checked": 0,
+    "best_sum": -1,
+    "image": null,
+    "mapping": null,
+    "sec": 1.9293646812438965,
+    "H_e0": 2
+  },
+  {
+    "n": 400,
+    "lp": 344.36283728536387,
+    "embeddings_checked": 0,
+    "best_sum": -1,
+    "image": null,
+    "mapping": null,
+    "sec": 3.7219741344451904,
+    "H_e0": 2
+  }
+]

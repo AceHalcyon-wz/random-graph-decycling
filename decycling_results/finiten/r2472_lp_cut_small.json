@@ -1,0 +1,112 @@
+[
+  {
+    "n": 10,
+    "K": 8,
+    "final_lp": 8.0,
+    "gap": 0.0,
+    "cuts": 1,
+    "rounds": [
+      {
+        "round": 0,
+        "lp": 8.0,
+        "new_cuts": 1,
+        "max_violation": 0.5
+      },
+      {
+        "round": 1,
+        "lp": 8.0,
+        "new_cuts": 0
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "K": 10,
+    "final_lp": 10.0,
+    "gap": 0.0,
+    "cuts": 2,
+    "rounds": [
+      {
+        "round": 0,
+        "lp": 10.5,
+        "new_cuts": 1,
+        "max_violation": 0.5
+      },
+      {
+        "round": 1,
+        "lp": 10.5,
+        "new_cuts": 1,
+        "max_violation": 0.5
+      },
+      {
+        "round": 2,
+        "lp": 10.0,
+        "new_cuts": 0
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "K": 11,
+    "final_lp": 11.0,
+    "gap": 0.0,
+    "cuts": 6,
+    "rounds": [
+      {
+        "round": 0,
+        "lp": 11.5,
+        "new_cuts": 1,
+        "max_violation": 0.5
+      },
+      {
+        "round": 1,
+        "lp": 11.5,
+        "new_cuts": 5,
+        "max_violation": 0.5
+      },
+      {
+        "round": 2,
+        "lp": 11.0,
+        "new_cuts": 0
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "K": 13,
+    "final_lp": 13.0,
+    "gap": 0.0,
+    "cuts": 84,
+    "rounds": [
+      {
+        "round": 0,
+        "lp": 13.333333333333332,
+        "new_cuts": 63,
+        "max_violation": 0.33333333333333304
+      },
+      {
+        "round": 1,
+        "lp": 13.333333333333334,
+        "new_cuts": 3,
+        "max_violation": 0.3333333333333339
+      },
+      {
+        "round": 2,
+        "lp": 13.333333333333332,
+        "new_cuts": 8,
+        "max_violation": 0.3333333333333339
+      },
+      {
+        "round": 3,
+        "lp": 13.25,
+        "new_cuts": 10,
+        "max_violation": 0.25
+      },
+      {
+        "round": 4,
+        "lp": 13.0,
+        "new_cuts": 0
+      }
+    ]
+  }
+]

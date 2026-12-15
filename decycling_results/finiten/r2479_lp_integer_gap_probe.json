@@ -1,0 +1,32 @@
+[
+  {
+    "n": 100,
+    "cuts": 1631,
+    "lp": 85.68888888888888,
+    "ip_success": true,
+    "ip_K": 84.99999999999999,
+    "gap": 0.6888888888888971,
+    "sec": 0.42374110221862793,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  {
+    "n": 200,
+    "cuts": 3000,
+    "lp": 172.70370370370372,
+    "ip_success": true,
+    "ip_K": 172.0000000000002,
+    "gap": 0.7037037037035248,
+    "sec": 1.6759960651397705,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  {
+    "n": 500,
+    "cuts": 3000,
+    "lp": 434.1257287705957,
+    "ip_success": true,
+    "ip_K": 433.0,
+    "gap": 1.1257287705956855,
+    "sec": 7.24134373664856,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  }
+]

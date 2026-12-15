@@ -1,0 +1,17 @@
+{
+  "checked": 137375,
+  "failures": [],
+  "bound_failures": [],
+  "control": {
+    "r0": 2,
+    "total": 2,
+    "r_final": 0,
+    "unicyclic": 0
+  },
+  "component_tax_control": {
+    "r0": 4,
+    "total": 2,
+    "r_final": 2,
+    "unicyclic": 2
+  }
+}

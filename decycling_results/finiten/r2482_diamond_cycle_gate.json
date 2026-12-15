@@ -1,0 +1,105 @@
+{
+  "all_pass": true,
+  "symbolic_lp": {
+    "primal": "7/3",
+    "dual": "7/3",
+    "primal_slack": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "dual_slack": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "rows": [
+    {
+      "q": 3,
+      "n": 9,
+      "m": 15,
+      "delta": 4,
+      "biconnected": true,
+      "K": 6,
+      "LP": "7",
+      "gap": "1",
+      "counting_subsets": 409
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "m": 20,
+      "delta": 4,
+      "biconnected": true,
+      "K": 8,
+      "LP": "28/3",
+      "gap": "4/3",
+      "counting_subsets": 3043
+    },
+    {
+      "q": 5,
+      "n": 15,
+      "m": 25,
+      "delta": 4,
+      "biconnected": true,
+      "K": 10,
+      "LP": "35/3",
+      "gap": "5/3",
+      "counting_subsets": 22617
+    },
+    {
+      "q": 6,
+      "n": 18,
+      "m": 30,
+      "delta": 4,
+      "biconnected": true,
+      "K": 12,
+      "LP": "14",
+      "gap": "2",
+      "counting_subsets": 168043
+    },
+    {
+      "q": 7,
+      "n": 21,
+      "K": 14.0,
+      "LP": "49/3",
+      "gap": "7/3",
+      "engine": "MILP"
+    },
+    {
+      "q": 8,
+      "n": 24,
+      "K": 16.0,
+      "LP": "56/3",
+      "gap": "8/3",
+      "engine": "MILP"
+    },
+    {
+      "q": 9,
+      "n": 27,
+      "K": 18.0,
+      "LP": "21",
+      "gap": "3",
+      "engine": "MILP"
+    },
+    {
+      "q": 10,
+      "n": 30,
+      "K": 20.0,
+      "LP": "70/3",
+      "gap": "10/3",
+      "engine": "MILP"
+    }
+  ],
+  "no_go": "gamma(D_q)=q/3 is unbounded for 2-connected graphs with Delta=4",
+  "controls": {
+    "correct_LP": "accepted",
+    "wrong_K_plus_1": "rejected",
+    "Delta_over_2_bound": "rejected by q=7"
+  },
+  "sec": 6.882951736450195
+}

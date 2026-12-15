@@ -1,0 +1,38 @@
+{
+  "graphs": 960,
+  "balanced_value_mismatches": 0,
+  "worst_degree2_load_difference": 0.5,
+  "worst_witness": {
+    "n": 5,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "vertex": 1,
+    "loads": [
+      0.5,
+      -0.0
+    ],
+    "lp": 5.0
+  },
+  "max_abs_value_gap": 0.0,
+  "note": "screening only; floating LP optima are not proof evidence"
+}

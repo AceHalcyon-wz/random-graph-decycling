@@ -1,0 +1,203 @@
+{
+  "all_pass": true,
+  "symbolic": {
+    "lower_bound": "d*n/(2*(d - 1))",
+    "edge_slack": "1",
+    "capacity_slack": "0",
+    "x": "d/(2*d - 2)",
+    "w": "1/(2*d - 2)"
+  },
+  "regular_rows": [
+    {
+      "d": 3,
+      "n": 12,
+      "LP": 9.0,
+      "formula": "9"
+    },
+    {
+      "d": 3,
+      "n": 14,
+      "LP": 10.5,
+      "formula": "21/2"
+    },
+    {
+      "d": 4,
+      "n": 16,
+      "LP": 10.666666666666666,
+      "formula": "32/3"
+    },
+    {
+      "d": 4,
+      "n": 18,
+      "LP": 12.0,
+      "formula": "12"
+    },
+    {
+      "d": 5,
+      "n": 20,
+      "LP": 12.500000000000004,
+      "formula": "25/2"
+    },
+    {
+      "d": 5,
+      "n": 22,
+      "LP": 13.749999999999998,
+      "formula": "55/4"
+    },
+    {
+      "d": 6,
+      "n": 24,
+      "LP": 14.400000000000002,
+      "formula": "72/5"
+    },
+    {
+      "d": 6,
+      "n": 26,
+      "LP": 15.6,
+      "formula": "78/5"
+    },
+    {
+      "d": 7,
+      "n": 28,
+      "LP": 16.333333333333332,
+      "formula": "49/3"
+    },
+    {
+      "d": 7,
+      "n": 30,
+      "LP": 17.499999999999993,
+      "formula": "35/2"
+    },
+    {
+      "d": 8,
+      "n": 32,
+      "LP": 18.28571428571428,
+      "formula": "128/7"
+    },
+    {
+      "d": 8,
+      "n": 34,
+      "LP": 19.42857142857143,
+      "formula": "136/7"
+    }
+  ],
+  "cubic_floor_rows": [
+    {
+      "n": 10,
+      "LP": "15/2",
+      "K_upper": 7,
+      "gap_floor": "1/2"
+    },
+    {
+      "n": 14,
+      "LP": "21/2",
+      "K_upper": 10,
+      "gap_floor": "1/2"
+    },
+    {
+      "n": 30,
+      "LP": "45/2",
+      "K_upper": 22,
+      "gap_floor": "1/2"
+    },
+    {
+      "n": 70,
+      "LP": "105/2",
+      "K_upper": 52,
+      "gap_floor": "1/2"
+    },
+    {
+      "n": 126,
+      "LP": "189/2",
+      "K_upper": 94,
+      "gap_floor": "1/2"
+    },
+    {
+      "n": 202,
+      "LP": "303/2",
+      "K_upper": 151,
+      "gap_floor": "1/2"
+    }
+  ],
+  "cycle_bounds": [
+    {
+      "ell": 3,
+      "cubic_expected_upper": "4/3"
+    },
+    {
+      "ell": 4,
+      "cubic_expected_upper": "2"
+    },
+    {
+      "ell": 5,
+      "cubic_expected_upper": "16/5"
+    },
+    {
+      "ell": 6,
+      "cubic_expected_upper": "16/3"
+    },
+    {
+      "ell": 7,
+      "cubic_expected_upper": "64/7"
+    },
+    {
+      "ell": 8,
+      "cubic_expected_upper": "16"
+    },
+    {
+      "ell": 9,
+      "cubic_expected_upper": "256/9"
+    },
+    {
+      "ell": 10,
+      "cubic_expected_upper": "256/5"
+    },
+    {
+      "ell": 11,
+      "cubic_expected_upper": "1024/11"
+    },
+    {
+      "ell": 12,
+      "cubic_expected_upper": "512/3"
+    },
+    {
+      "ell": 13,
+      "cubic_expected_upper": "4096/13"
+    },
+    {
+      "ell": 14,
+      "cubic_expected_upper": "4096/7"
+    },
+    {
+      "ell": 15,
+      "cubic_expected_upper": "16384/15"
+    },
+    {
+      "ell": 16,
+      "cubic_expected_upper": "2048"
+    },
+    {
+      "ell": 17,
+      "cubic_expected_upper": "65536/17"
+    },
+    {
+      "ell": 18,
+      "cubic_expected_upper": "65536/9"
+    },
+    {
+      "ell": 19,
+      "cubic_expected_upper": "262144/19"
+    },
+    {
+      "ell": 20,
+      "cubic_expected_upper": "131072/5"
+    }
+  ],
+  "no_go": "GAP-109 is false: cubic graphs with n=2 mod 4 have gamma>=1/2, and random cubic girth tends to infinity",
+  "controls": {
+    "correct_regular_formula": "accepted",
+    "wrong_LP_equals_n": "rejected",
+    "wrong_zero_gap": "rejected by cubic parity"
+  },
+  "sec": 0.13115906715393066
+}

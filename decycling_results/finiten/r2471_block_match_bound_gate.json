@@ -1,0 +1,58 @@
+{
+  "checked": 28744,
+  "failures": [],
+  "naive_failures": 742,
+  "old_tax_failures": 0,
+  "controls": [
+    {
+      "name": "figure8",
+      "e0": 1,
+      "bounds": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "K4",
+      "e0": 1,
+      "bounds": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "K33",
+      "e0": 2,
+      "bounds": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "three_cycle_path",
+      "e0": 1,
+      "bounds": [
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "four_cycle_star",
+      "e0": 1,
+      "bounds": [
+        2,
+        3,
+        0,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "all_pass": true,
+  "simple_cycles": 179,
+  "lambda": "9/20",
+  "rho": "3/7",
+  "worst_cycle_residual": "0",
+  "symbolic_lp": {
+    "alpha": "4/7",
+    "edge_weight": "1/14",
+    "capacity_residual": "0",
+    "bound_residual": "7*a - 4",
+    "objective_per_vertex": "4/7"
+  },
+  "rows": [
+    {
+      "q": 9,
+      "K": 3,
+      "LP": "36/7",
+      "gap": "15/7",
+      "pattern": "111000000"
+    },
+    {
+      "q": 11,
+      "K": 4,
+      "LP": "44/7",
+      "gap": "16/7",
+      "pattern": "11100010000"
+    },
+    {
+      "q": 12,
+      "K": 5,
+      "LP": "48/7",
+      "gap": "13/7",
+      "pattern": "111000110000"
+    },
+    {
+      "q": 13,
+      "K": 5,
+      "LP": "52/7",
+      "gap": "17/7",
+      "pattern": "1110001100000"
+    },
+    {
+      "q": 14,
+      "K": 6,
+      "LP": "8",
+      "gap": "2",
+      "pattern": "11100001110000"
+    },
+    {
+      "q": 15,
+      "K": 6,
+      "LP": "60/7",
+      "gap": "18/7",
+      "pattern": "111000011100000"
+    },
+    {
+      "q": 17,
+      "K": 7,
+      "LP": "68/7",
+      "gap": "19/7",
+      "pattern": "11100011000110000"
+    }
+  ],
+  "connectivity_rows": [
+    {
+      "q": 9,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 5.0
+    },
+    {
+      "q": 10,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 4.0
+    },
+    {
+      "q": 11,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 4.0
+    },
+    {
+      "q": 12,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 3.3333333333333335
+    },
+    {
+      "q": 13,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 3.3333333333333335
+    },
+    {
+      "q": 14,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.857142857142857
+    },
+    {
+      "q": 15,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.857142857142857
+    },
+    {
+      "q": 16,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.5
+    },
+    {
+      "q": 17,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.5
+    },
+    {
+      "q": 18,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.2222222222222223
+    },
+    {
+      "q": 19,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.2222222222222223
+    },
+    {
+      "q": 20,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.0
+    },
+    {
+      "q": 21,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 2.0
+    },
+    {
+      "q": 22,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.8181818181818181
+    },
+    {
+      "q": 23,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.8181818181818181
+    },
+    {
+      "q": 24,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.6666666666666667
+    },
+    {
+      "q": 25,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.6666666666666667
+    },
+    {
+      "q": 26,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.5384615384615385
+    },
+    {
+      "q": 27,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.5384615384615385
+    },
+    {
+      "q": 28,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.4285714285714286
+    },
+    {
+      "q": 29,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.4285714285714286
+    },
+    {
+      "q": 30,
+      "delta": 8,
+      "connectivity": 8,
+      "interval_boundary": 20,
+      "h_upper": 1.3333333333333333
+    }
+  ],
+  "K_formula": "floor(3q/7)",
+  "LP_formula": "4q/7",
+  "gap_asymptotic": "q/7+O(1)",
+  "no_go": "Gamma_Delta is infinite already for Delta=8; C_q^4 is 8-regular and 8-connected",
+  "controls": {
+    "correct_LP": "accepted",
+    "wrong_K_plus_1": "rejected by transfer certificate",
+    "wrong_connectivity_bound": "rejected by q>=9"
+  },
+  "sec": 3.232393503189087
+}

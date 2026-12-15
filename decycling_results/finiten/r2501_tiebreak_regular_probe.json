@@ -1,0 +1,245 @@
+[
+ {
+  "n": 20,
+  "d": 3,
+  "seed": 1,
+  "min": 7,
+  "max": 7,
+  "random": 7,
+  "spread": 0
+ },
+ {
+  "n": 20,
+  "d": 3,
+  "seed": 2,
+  "min": 6,
+  "max": 7,
+  "random": 6,
+  "spread": 1
+ },
+ {
+  "n": 20,
+  "d": 3,
+  "seed": 3,
+  "min": 6,
+  "max": 6,
+  "random": 6,
+  "spread": 0
+ },
+ {
+  "n": 20,
+  "d": 4,
+  "seed": 1,
+  "min": 8,
+  "max": 8,
+  "random": 8,
+  "spread": 0
+ },
+ {
+  "n": 20,
+  "d": 4,
+  "seed": 2,
+  "min": 7,
+  "max": 8,
+  "random": 9,
+  "spread": 2
+ },
+ {
+  "n": 20,
+  "d": 4,
+  "seed": 3,
+  "min": 8,
+  "max": 9,
+  "random": 8,
+  "spread": 1
+ },
+ {
+  "n": 20,
+  "d": 5,
+  "seed": 1,
+  "min": 9,
+  "max": 9,
+  "random": 9,
+  "spread": 0
+ },
+ {
+  "n": 20,
+  "d": 5,
+  "seed": 2,
+  "min": 9,
+  "max": 9,
+  "random": 9,
+  "spread": 0
+ },
+ {
+  "n": 20,
+  "d": 5,
+  "seed": 3,
+  "min": 10,
+  "max": 10,
+  "random": 10,
+  "spread": 0
+ },
+ {
+  "n": 50,
+  "d": 3,
+  "seed": 1,
+  "min": 14,
+  "max": 13,
+  "random": 13,
+  "spread": 1
+ },
+ {
+  "n": 50,
+  "d": 3,
+  "seed": 2,
+  "min": 14,
+  "max": 13,
+  "random": 15,
+  "spread": 2
+ },
+ {
+  "n": 50,
+  "d": 3,
+  "seed": 3,
+  "min": 13,
+  "max": 14,
+  "random": 14,
+  "spread": 1
+ },
+ {
+  "n": 50,
+  "d": 4,
+  "seed": 1,
+  "min": 18,
+  "max": 18,
+  "random": 19,
+  "spread": 1
+ },
+ {
+  "n": 50,
+  "d": 4,
+  "seed": 2,
+  "min": 18,
+  "max": 20,
+  "random": 18,
+  "spread": 2
+ },
+ {
+  "n": 50,
+  "d": 4,
+  "seed": 3,
+  "min": 18,
+  "max": 18,
+  "random": 18,
+  "spread": 0
+ },
+ {
+  "n": 50,
+  "d": 5,
+  "seed": 1,
+  "min": 21,
+  "max": 21,
+  "random": 21,
+  "spread": 0
+ },
+ {
+  "n": 50,
+  "d": 5,
+  "seed": 2,
+  "min": 23,
+  "max": 21,
+  "random": 22,
+  "spread": 2
+ },
+ {
+  "n": 50,
+  "d": 5,
+  "seed": 3,
+  "min": 22,
+  "max": 22,
+  "random": 20,
+  "spread": 2
+ },
+ {
+  "n": 100,
+  "d": 3,
+  "seed": 1,
+  "min": 27,
+  "max": 26,
+  "random": 27,
+  "spread": 1
+ },
+ {
+  "n": 100,
+  "d": 3,
+  "seed": 2,
+  "min": 27,
+  "max": 26,
+  "random": 27,
+  "spread": 1
+ },
+ {
+  "n": 100,
+  "d": 3,
+  "seed": 3,
+  "min": 27,
+  "max": 28,
+  "random": 28,
+  "spread": 1
+ },
+ {
+  "n": 100,
+  "d": 4,
+  "seed": 1,
+  "min": 35,
+  "max": 38,
+  "random": 37,
+  "spread": 3
+ },
+ {
+  "n": 100,
+  "d": 4,
+  "seed": 2,
+  "min": 37,
+  "max": 35,
+  "random": 36,
+  "spread": 2
+ },
+ {
+  "n": 100,
+  "d": 4,
+  "seed": 3,
+  "min": 36,
+  "max": 36,
+  "random": 37,
+  "spread": 1
+ },
+ {
+  "n": 100,
+  "d": 5,
+  "seed": 1,
+  "min": 44,
+  "max": 43,
+  "random": 44,
+  "spread": 1
+ },
+ {
+  "n": 100,
+  "d": 5,
+  "seed": 2,
+  "min": 42,
+  "max": 42,
+  "random": 42,
+  "spread": 0
+ },
+ {
+  "n": 100,
+  "d": 5,
+  "seed": 3,
+  "min": 42,
+  "max": 44,
+  "random": 43,
+  "spread": 2
+ }
+]

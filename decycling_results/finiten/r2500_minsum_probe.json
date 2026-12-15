@@ -1,0 +1,18 @@
+[
+ {
+  "n": 1000,
+  "m": 1508,
+  "seed": 2000,
+  "minsum_seeds": 0,
+  "repair_extra": 138,
+  "deleted": 138,
+  "density": 0.138,
+  "sec": 111.0939290523529,
+  "core_n": 789,
+  "core_m": 1357,
+  "iterations": 1000,
+  "stable": 999,
+  "err": 11957.855208821595,
+  "seeds": 0
+ }
+]

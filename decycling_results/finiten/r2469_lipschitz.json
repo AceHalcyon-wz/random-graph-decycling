@@ -1,0 +1,7 @@
+{
+ "n_max": 6,
+ "edge_toggle_checks": 12093,
+ "max_edge_jump": 1,
+ "max_vertex_jump": 1,
+ "azuma_exponent": "P(|K-EK|>=eps n)<=2 exp(-2 eps^2 n^2/m) for m exposed edge slots; vertex-star version gives 2 exp(-eps^2 n/2)"
+}

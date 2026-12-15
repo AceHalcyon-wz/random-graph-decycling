@@ -1,0 +1,18 @@
+[
+ {
+  "n": 5000,
+  "spectral": 700,
+  "degree": 704,
+  "gain": 4,
+  "inversions": 0,
+  "sec": 30.45608425140381
+ },
+ {
+  "n": 10000,
+  "spectral": 1373,
+  "degree": 1381,
+  "gain": 8,
+  "inversions": 0,
+  "sec": 125.61632776260376
+ }
+]

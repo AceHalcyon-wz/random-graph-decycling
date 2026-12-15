@@ -1,0 +1,76 @@
+{
+  "all_pass": true,
+  "degenerate_graphs": 26341,
+  "degree2_steps": 1992,
+  "leaf_steps": 1726,
+  "worst_gap": 0.666666666666667,
+  "witness": {
+    "n": 5,
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "gap": 0.666666666666667,
+    "blocks": 2
+  },
+  "H7_gap": 0.6666666666666661,
+  "H7_blocks": 1,
+  "er_c3": [
+    {
+      "n": 200,
+      "core2": 140,
+      "core3": 0,
+      "cutvertices": 0,
+      "cyclic_components": 1,
+      "blocks2": 1
+    },
+    {
+      "n": 1000,
+      "core2": 741,
+      "core3": 0,
+      "cutvertices": 0,
+      "cyclic_components": 1,
+      "blocks2": 1
+    },
+    {
+      "n": 5000,
+      "core2": 3922,
+      "core3": 0,
+      "cutvertices": 0,
+      "cyclic_components": 1,
+      "blocks2": 1
+    }
+  ],
+  "c3_screen": {
+    "x": "1.79328213290076100755755336390104240079849501135284484018737",
+    "c3": "3.35091887151167277315681440498709807619062659090935600532811",
+    "note": "screening; theorem uses the standard k-core threshold criterion"
+  },
+  "controls": {
+    "correct_block_bound": "accepted",
+    "blocks_minus_one": "rejected by H7"
+  },
+  "sec": 43.079835653305054
+}

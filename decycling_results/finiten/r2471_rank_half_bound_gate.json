@@ -1,0 +1,38 @@
+{
+  "checked": 28338,
+  "failures": [],
+  "controls": [
+    {
+      "name": "K4",
+      "e0": 1,
+      "bounds": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "K33",
+      "e0": 2,
+      "bounds": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "dumbbell",
+      "e0": 1,
+      "bounds": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "three_cycle_path",
+      "e0": 1,
+      "bounds": [
+        1,
+        1
+      ]
+    }
+  ]
+}

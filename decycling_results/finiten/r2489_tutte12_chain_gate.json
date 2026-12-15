@@ -1,0 +1,80 @@
+{
+  "all_pass": true,
+  "base_n": 126,
+  "base_m": 189,
+  "base_girth": 12,
+  "base_LP": "189/2",
+  "base_K": 94,
+  "base_delete": [
+    0,
+    7,
+    12,
+    16,
+    20,
+    26,
+    32,
+    42,
+    43,
+    46,
+    49,
+    51,
+    56,
+    60,
+    61,
+    64,
+    67,
+    72,
+    75,
+    79,
+    81,
+    83,
+    85,
+    87,
+    88,
+    90,
+    93,
+    99,
+    101,
+    103,
+    119,
+    122
+  ],
+  "rows": [
+    {
+      "q": 2,
+      "n": 252,
+      "m": 379,
+      "delta": 4,
+      "girth": 12,
+      "K": 188,
+      "LP_lower": "189",
+      "gap_lower": "1"
+    },
+    {
+      "q": 3,
+      "n": 378,
+      "m": 569,
+      "delta": 4,
+      "girth": 12,
+      "K": 282,
+      "LP_lower": "567/2",
+      "gap_lower": "3/2"
+    },
+    {
+      "q": 4,
+      "n": 504,
+      "m": 759,
+      "delta": 4,
+      "girth": 12,
+      "K": 376,
+      "LP_lower": "378",
+      "gap_lower": "2"
+    }
+  ],
+  "threshold_bound": "g(3) >= 13 for the high-girth cubic integrality target",
+  "controls": {
+    "correct_half_integral_certificate": "accepted",
+    "wrong_constant_gap": "rejected by q=2,3,4"
+  },
+  "sec": 0.08559584617614746
+}

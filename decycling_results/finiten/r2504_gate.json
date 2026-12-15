@@ -1,0 +1,52 @@
+{
+ "all_pass": true,
+ "gate": {
+  "probe": [
+   {
+    "n": 1000,
+    "steps": 139,
+    "mean_scaled_range": 0.0121621484604312,
+    "max_scaled_range": 0.05938917893490954,
+    "mean_scaled_L": 0.011314494632005833,
+    "max_scaled_L": 0.05938917893490952,
+    "sec": 0.8212924003601074
+   },
+   {
+    "n": 5000,
+    "steps": 698,
+    "mean_scaled_range": 0.010232765567054065,
+    "max_scaled_range": 0.12156080712768577,
+    "mean_scaled_L": 0.009690492582115155,
+    "max_scaled_L": 0.052352700845549466,
+    "sec": 33.368783712387085
+   },
+   {
+    "n": 10000,
+    "steps": 1373,
+    "mean_scaled_range": 0.009158061539764721,
+    "max_scaled_range": 0.08029581297324587,
+    "mean_scaled_L": 0.009025349160109067,
+    "max_scaled_L": 0.08029581297324587,
+    "sec": 199.81219673156738
+   }
+  ],
+  "scaled_bias": "2/D",
+  "wrong_scaling_control": "2/sqrt(D)",
+  "natural_targets": [
+   "score range O_p(n^(-1/2) Delta^(-1/2))",
+   "neighbor-law Lipschitz constant O_p(n^(-1/2) Delta^(1/2))"
+  ],
+  "conditional_consequence": "The two natural targets give selection bias O_p(1/Delta), hence spectral balance and no rate-level improvement of u_inf."
+ },
+ "document": {
+  "lines": 1935,
+  "bytes": 733025,
+  "delta_lines": 16,
+  "delta_bytes": 2342,
+  "sha256": "117a0dba4c7d95a7ef05f006a75d7da6a286df244cad97571402ce16c3a9ee9f"
+ },
+ "doc_guard_record": "recorded {'lines': 1935, 'bytes': 733025, 'maxR': 2504, 'distinctR': 870, 'sha256': '117a0dba4c7d95a7ef05f006a75d7da6a286df244cad97571402ce16c3a9ee9f'}",
+ "doc_guard_check": "fingerprint OK {'lines': 1935, 'bytes': 733025, 'maxR': 2504, 'distinctR': 870, 'sha256': '117a0dba4c7d95a7ef05f006a75d7da6a286df244cad97571402ce16c3a9ee9f'}",
+ "quick_verify_tail": "待检 4202 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4160 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 44.65611267089844
+}

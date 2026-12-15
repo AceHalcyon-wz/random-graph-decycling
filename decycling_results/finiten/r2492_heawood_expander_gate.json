@@ -1,0 +1,63 @@
+{
+  "all_pass": true,
+  "base_n": 14,
+  "base_m": 21,
+  "base_girth": 6,
+  "base_LP": "21/2",
+  "base_K": 10,
+  "ports": [
+    0,
+    6,
+    8
+  ],
+  "delete": [
+    0,
+    1,
+    6,
+    8
+  ],
+  "rows": [
+    {
+      "q": 4,
+      "n": 56,
+      "m": 90,
+      "delta": 4,
+      "H_expansion": 2.0,
+      "H_witness": 3,
+      "LP": 42.0,
+      "K": 40,
+      "gap_lower": 2.0,
+      "expansion_lower": 0.07142857142857142
+    },
+    {
+      "q": 8,
+      "n": 112,
+      "m": 180,
+      "delta": 4,
+      "H_expansion": 1.0,
+      "H_witness": 27,
+      "LP": 84.0,
+      "K": 80,
+      "gap_lower": 4.0,
+      "expansion_lower": 0.03571428571428571
+    },
+    {
+      "q": 12,
+      "n": 168,
+      "m": 270,
+      "delta": 4,
+      "H_expansion": 0.6666666666666666,
+      "H_witness": 363,
+      "LP": 126.0,
+      "K": 120,
+      "gap_lower": 6.0,
+      "expansion_lower": 0.023809523809523808
+    }
+  ],
+  "no_go": "degree-mixed bounded-degree expanders built from fixed 14-vertex blocks can have linear LP gap",
+  "controls": {
+    "correct_three_port_certificate": "accepted",
+    "wrong_constant_gap": "rejected by q=4,8,12"
+  },
+  "sec": 0.03449821472167969
+}

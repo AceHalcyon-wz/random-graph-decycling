@@ -1,0 +1,25 @@
+{
+  "all_pass": true,
+  "graphs": 1099,
+  "gluings": 98929,
+  "strict_controls": 97867,
+  "worst_slack": 0.0,
+  "witness": {
+    "n": 2,
+    "edges": [],
+    "assignment": [
+      1,
+      2
+    ],
+    "gamma": 0.0,
+    "gamma1": 0.0,
+    "gamma2": 0.0,
+    "k": 0
+  },
+  "symbolic_residual": 1,
+  "controls": {
+    "correct_subadditivity": "accepted",
+    "wrong_superadditivity": "rejected by exhaustive search"
+  },
+  "sec": 36.27880382537842
+}

@@ -1,0 +1,22 @@
+{
+ "all_pass": true,
+ "gate": {
+  "variance_of_average": "sigma**2/(d*lam**2)",
+  "chebyshev_radius": "sqrt(2)*sigma*sqrt(log(m))/(sqrt(d)*sqrt(delta)*lam)",
+  "exact_message_variance": "3235684/33350625",
+  "correlation_control": "perfect correlation rejected; independent average variance decreases as 1/d",
+  "cavity_target": "For the ER 2-core universal cover, prove cavity-message variance sigma_d^2 <= C/d after projecting out the Perron mode; then the score range is O_p(n^(-1/2) Delta^(-1/2)).",
+  "conditional_chain": "Cavity variance bound -> R2504-A score range; random-lift Green law -> R2505-A localized response; R2503-A -> spectral balance. ER still needs the nonperiodic local law from GAP-126."
+ },
+ "document": {
+  "lines": 2003,
+  "bytes": 743512,
+  "delta_lines": 17,
+  "delta_bytes": 2557,
+  "sha256": "612a4e105f2fa70730ff95689872d8ba07292735e0f6ed861f58f0351eab04c5"
+ },
+ "doc_guard_record": "recorded {'lines': 2003, 'bytes': 743512, 'maxR': 2508, 'distinctR': 874, 'sha256': '612a4e105f2fa70730ff95689872d8ba07292735e0f6ed861f58f0351eab04c5'}",
+ "doc_guard_check": "fingerprint OK {'lines': 2003, 'bytes': 743512, 'maxR': 2508, 'distinctR': 874, 'sha256': '612a4e105f2fa70730ff95689872d8ba07292735e0f6ed861f58f0351eab04c5'}",
+ "quick_verify_tail": "待检 4206 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4164 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 44.66078996658325
+}

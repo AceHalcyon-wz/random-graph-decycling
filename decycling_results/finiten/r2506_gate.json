@@ -1,0 +1,42 @@
+{
+ "all_pass": true,
+ "gate": {
+  "poisson_tail": [
+   {
+    "K": 5,
+    "tail_mass": 0.0867207470169764
+   },
+   {
+    "K": 10,
+    "tail_mass": 0.00022609748685998963
+   },
+   {
+    "K": 20,
+    "tail_mass": 4.982980816528072e-12
+   },
+   {
+    "K": 40,
+    "tail_mass": 7.273759741968272e-33
+   },
+   {
+    "K": 80,
+    "tail_mass": 4.235014118301596e-86
+   }
+  ],
+  "atlas_truncation_checks": 624,
+  "deterministic_inequality": "phi(G)-\\lvert H_K\rvert <= phi(G-H_K) <= phi(G)",
+  "fluid_consequence": "For K→∞ slowly, the high-degree mass is o(1), so bounded-degree truncation preserves the CoreHD fluid limit; the deletion-number tax is o(n).",
+  "literature": "Alt-Ducatez-Knowles arXiv:2109.03227 Theorem 1.1 requires d >= b log N; it does not cover fixed average degree c=3. The optimal sqrt(log n/n) all-eigenvector bound is open. A bounded-degree irregular-core local law is still required."
+ },
+ "document": {
+  "lines": 1969,
+  "bytes": 738188,
+  "delta_lines": 17,
+  "delta_bytes": 2487,
+  "sha256": "0738769245e2add9b82727c59eac7829bf80a5ac9426ea8f53a94e38d9453c44"
+ },
+ "doc_guard_record": "recorded {'lines': 1969, 'bytes': 738188, 'maxR': 2506, 'distinctR': 872, 'sha256': '0738769245e2add9b82727c59eac7829bf80a5ac9426ea8f53a94e38d9453c44'}",
+ "doc_guard_check": "fingerprint OK {'lines': 1969, 'bytes': 738188, 'maxR': 2506, 'distinctR': 872, 'sha256': '0738769245e2add9b82727c59eac7829bf80a5ac9426ea8f53a94e38d9453c44'}",
+ "quick_verify_tail": "待检 4204 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4162 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 45.357725620269775
+}

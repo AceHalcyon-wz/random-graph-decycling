@@ -1,0 +1,10 @@
+{
+  "checked": 1076,
+  "bad": [],
+  "control": {
+    "n": 9,
+    "E0": 1,
+    "minFpsi": 1,
+    "minFr2": 1.5
+  }
+}

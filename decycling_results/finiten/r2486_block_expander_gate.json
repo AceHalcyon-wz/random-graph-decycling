@@ -1,0 +1,59 @@
+{
+  "all_pass": true,
+  "Q": 40,
+  "base_LP": "22.857142857142858",
+  "base_K": 17,
+  "rows": [
+    {
+      "q": 8,
+      "seed": 1,
+      "n": 320,
+      "m": 1264,
+      "delta": 8,
+      "H_expansion": 1.5,
+      "H_witness": 101,
+      "LP": 183.85054945054927,
+      "K_upper": 136,
+      "gap_lower": 47.850549450549266,
+      "target_lower": 14.857142857142861,
+      "block_lp_sum": 171.42857142857142,
+      "expansion_lower_formula": "min(4/Q, h/(2Q))"
+    },
+    {
+      "q": 12,
+      "seed": 1,
+      "n": 480,
+      "m": 1896,
+      "delta": 8,
+      "H_expansion": 1.0,
+      "H_witness": 726,
+      "LP": 275.77728937728955,
+      "K_upper": 204,
+      "gap_lower": 71.77728937728955,
+      "target_lower": 22.285714285714292,
+      "block_lp_sum": 257.1428571428571,
+      "expansion_lower_formula": "min(4/Q, h/(2Q))"
+    },
+    {
+      "q": 16,
+      "seed": 1,
+      "n": 640,
+      "m": 2528,
+      "delta": 8,
+      "H_expansion": 1.0,
+      "H_witness": 17309,
+      "LP": 367.70215710215734,
+      "K_upper": 272,
+      "gap_lower": 95.70215710215734,
+      "target_lower": 29.714285714285722,
+      "block_lp_sum": 342.85714285714283,
+      "expansion_lower_formula": "min(4/Q, h/(2Q))"
+    }
+  ],
+  "no_go": "bounded-degree expanders can have linear ownership-LP gap; gamma <= C Delta^2/h is false",
+  "controls": {
+    "correct_gap_lower": "accepted",
+    "wrong_constant_gap": "rejected by growth in q"
+  },
+  "sec": 0.9780840873718262
+}

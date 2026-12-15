@@ -1,0 +1,143 @@
+{
+ "graph_n": 8,
+ "edges": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   7
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   3,
+   7
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   4,
+   7
+  ],
+  [
+   6,
+   7
+  ]
+ ],
+ "S": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "T": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "E0": 4,
+ "d": 4,
+ "pfds_smaller_than_4": 0,
+ "n_minimal_witnesses": 36,
+ "beta_witness_packing": 1,
+ "nu_true_cycle_packing_lower_bound": 2,
+ "disjoint_witness_pairs": 0,
+ "four_disjoint_ST_edges": [
+  [
+   0,
+   7
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   3,
+   5
+  ]
+ ],
+ "independent_pf_engine": "component edge count plus inclusion-minimality",
+ "entropy_examples": [
+  {
+   "n": 10000,
+   "d": 384,
+   "exponent_per_vertex_upper": 0.3271447925290334,
+   "d_over_n": 0.0384
+  },
+  {
+   "n": 1000000,
+   "d": 26315,
+   "exponent_per_vertex_upper": 0.24407773851008363,
+   "d_over_n": 0.026315
+  }
+ ],
+ "controls": {
+  "S_is_pf": true,
+  "T_is_pf": true,
+  "empty_graph_pf_engine": true,
+  "K4_nonpf_engine": true
+ }
+}

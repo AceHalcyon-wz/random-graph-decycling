@@ -1,0 +1,107 @@
+{
+ "all_pass": true,
+ "cut_control": {
+  "accepted": 5860,
+  "corrupted_cap_rejected": true,
+  "domain": "all sequences of length <=4 over {0,1/4,1/2,3/4,1}"
+ },
+ "exact_engine": {
+  "engine": "Fraction sequence enumeration versus count-vector grouping",
+  "rows": [
+   {
+    "d": 1,
+    "beta": "0"
+   },
+   {
+    "d": 2,
+    "beta": "3/8"
+   },
+   {
+    "d": 3,
+    "beta": "331/432"
+   },
+   {
+    "d": 4,
+    "beta": "35/36"
+   }
+  ],
+  "all_exact": true
+ },
+ "certificate": {
+  "K": 10,
+  "S": 20000,
+  "variables": 1890,
+  "constraints": 6690,
+  "types": 60,
+  "control_positive_dual_rejected": true,
+  "lambda_interval": [
+   "2.821439372122078",
+   "2.821439372122079"
+  ],
+  "nu_branch_upper": "0.535641216647535389761003443709",
+  "mu_upper": "4.06931882423067570186958619161",
+  "tau_upper": "0.000326096944872019604659552083348",
+  "sigma_upper": "0.000904806565749973639757597343447",
+  "best": {
+   "threshold": 1e-07,
+   "dual_entries": 1034,
+   "dual_objective": "-0.236574277208848251319348150074",
+   "negative_violation": "-0.00000292999689292730434582771099872",
+   "B_K_upper": "0.236577207205741178623693977785",
+   "B_full_upper": "0.242728600110050853581394063151",
+   "decycling_upper": "0.130015442678100731712580393815"
+  },
+  "trials": [
+   {
+    "threshold": 1e-08,
+    "dual_entries": 1133,
+    "dual_objective": "-0.23657595292892474390703752461",
+    "negative_violation": "-0.00000693920183697922030345747409067",
+    "B_K_upper": "0.236582892130761723127340982084",
+    "B_full_upper": "0.242734283181234717058975143231",
+    "decycling_upper": "0.130018486765263950895003994852"
+   },
+   {
+    "threshold": 1e-07,
+    "dual_entries": 1034,
+    "dual_objective": "-0.236574277208848251319348150074",
+    "negative_violation": "-0.00000292999689292730434582771099872",
+    "B_K_upper": "0.236577207205741178623693977785",
+    "B_full_upper": "0.242728600110050853581394063151",
+    "decycling_upper": "0.130015442678100731712580393815"
+   },
+   {
+    "threshold": 1e-06,
+    "dual_entries": 876,
+    "dual_objective": "-0.236546838612954322228507537498",
+    "negative_violation": "-0.0000695090417636145231070185790547",
+    "B_K_upper": "0.236616347654717936751614556078",
+    "B_full_upper": "0.242767727795446779469323256472",
+    "decycling_upper": "0.13003640107911080745764996344"
+   },
+   {
+    "threshold": 1e-05,
+    "dual_entries": 661,
+    "dual_objective": "-0.236128409109098191490679831321",
+    "negative_violation": "-0.000950514878174573050393049586796",
+    "B_K_upper": "0.237078923987272764541072880908",
+    "B_full_upper": "0.243230153283272791026096353341",
+    "decycling_upper": "0.130284095230018762352844796629"
+   }
+  ],
+  "certified_decycling_upper": "0.1300154426781007317125803938154001067281",
+  "target": "0.13480",
+  "margin": "0.0047845573218992682874196061846"
+ },
+ "document": {
+  "lines": 1769,
+  "bytes": 704920,
+  "delta_lines": 18,
+  "delta_bytes": 4000,
+  "sha256": "13eefd93298bfd18fa0e0856a364a2d037928b28276f8ea7d3468d0e88bf0fe3"
+ },
+ "doc_guard_record": "recorded {'lines': 1769, 'bytes': 704920, 'maxR': 2494, 'distinctR': 860, 'sha256': '13eefd93298bfd18fa0e0856a364a2d037928b28276f8ea7d3468d0e88bf0fe3'}",
+ "doc_guard_check": "fingerprint OK {'lines': 1769, 'bytes': 704920, 'maxR': 2494, 'distinctR': 860, 'sha256': '13eefd93298bfd18fa0e0856a364a2d037928b28276f8ea7d3468d0e88bf0fe3'}",
+ "quick_verify_tail": "待检 4155 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4113 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 48.80701518058777
+}

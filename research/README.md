@@ -1088,3 +1088,310 @@ ho$ 的总定义率/碰撞数/紧桶双射（圈族 $C_4$--$C_9$ 零碰撞）。
 - `r2464/r2464_section_test.py` — 诊断：最大移动回退截面在 n=5 抽样 532 图 19968 桶上 5 源无原像、161 源仅并列。JSON `decycling_results/finiten/r2464_section_test.json`。
 - `r2464/doc_update_r2464.py` — 文档写入脚本（备份加单次原子脚本加锚点断言）。
 - 口径：该门只否证"五元终端格上的原子对重写／Möbius 约化"，不否证任何全顶点计数路线；D2（twin-exchange 轨道加权检验）待做；库外六篇全部 UNVERIFIED，只迁移 M1–M6 证书／验证格式，不入证明链、不写判死清单；未证 K／(L)／P1a。
+
+### R2466-A 脚本（2026-12-06；Hamming 熵阈值与交错区分隔）
+
+- `r2466/key_gates.py` — 独立 DSU／逐分量边数复核：$d=4,\beta=1,\nu_{\rm cyc}=2$ 的 8 点显式图；小于 4 的删集 0、36 个极小见证、不交见证对 0、4 条不交 $S$–$T$ 边。JSON `decycling_results/finiten/r2466_delta_packing_witness.json`。
+- `r2466/hamming_entropy.py`、`beta_packing.py`、`true_cycle_packing.py`、`per_pair_beta.py` — 球覆盖熵阈值、见证 packing、真简单环 packing 与逐最优对扫描；日志 `logs/r2466_*.log`。
+- `r2466/exact_separator.py` — $H=G-(B\cap B')$ 上 $S$–$T$ 分隔数至少 $d$ 的精确核验。
+- `r2466/graph_realization_ilp.py`、`critical_hypergraph_ilp.py` — 图实现与抽象横贯的 0–1 判定；第一版图 ILP 符号错误已修正并用 $d=3$ 已知实例回归，旧空图解作废。
+- 口径：$d=o(n)$ 已足以给 $\log N_K=o(n)$；$d\le3\beta$ 与 $d\le2\beta+1$ 被显式图反例否证；$d\le\nu_{\rm cyc}+2$ 仅为有限门候选；标准 EP 的 $O(\nu\log\nu)$ 不足以推出 $(L)$；未证 $(L)$／P1a。
+
+### R2471-A 脚本（2026-12-11；总圈秩半界与奇秩块匹配税）
+
+- `r2471/verify_block_match_bound.py` — 主门：$E_0(G)\le\sum_C\lfloor r(C)/2\rfloor$ 与块匹配公式；$n\le6$ 连通图全穷举加 $n\le12$ 随机共 28744 例零违例，742 个朴素块级反例；control 接受 $K_4,K_{3,3}$ 与三圈路径，拒绝 figure-eight 漏税式 0。JSON `decycling_results/finiten/r2471_block_match_bound_gate.json`。
+- `r2471/verify_rank_half_bound.py` — 独立总圈秩门：28338 例零违例；JSON `decycling_results/finiten/r2471_rank_half_bound_gate.json`。
+- `r2471/verify_marked_tree_pairing.py` — 标记块树配对税门：$n\le6$ 全部 Prüfer 树与全部非空标记集共 85787 例零违例；JSON `decycling_results/finiten/r2471_marked_tree_pairing_gate.json`。
+- `r2471/test_avgdeg_bound.py` — 平均度候选反例门：$K_7-e$ 上 $r=14,\mu=40/7$ 给候选上界 3而精确 $E_0=4$；JSON `decycling_results/finiten/r2471_avgdeg_bound_gate.json`。
+- `r2471/core_rank_threshold.py`、`block_threshold.py`、`threshold_fraction.py`、`block_potential_greedy.py` — 块／度阈值上界探针；只作机制诊断，未改进现行 ER 窗口。
+- 口径：R2471-A 为 PROOF_CANDIDATE；总圈秩半界弱于现行 $u_\infty$，不证明 P1a；块树配对构造仍待独立审计。
+
+### R2472-A 脚本（2026-12-11；固定模式稀疏、非秩 cut 与拓扑子式）
+
+- `r2472/verify_pattern_sparsity.py` — 固定 $v,e$ 模式在 $\mathbb G(n,c/n)$ 的期望拷贝 $O(n^{v-e})$；sympy 32 个参数点与树／单圈／双圈 control 的归一化极限比全为 1。JSON `decycling_results/finiten/r2472_pattern_sparsity_gate.json`。
+- `r2472/verify_nonrank_cut.py` — 六点分数点满足全部 64 个子集秩约束，却违反 $x_0+2x_1+2x_2+x_3+x_4\le5$；56 个伪森林精确枚举，错误右端 4 被拒。JSON `decycling_results/finiten/r2472_nonrank_cut_gate.json`。
+- `r2472/cg_triple_cuts.py` — 三电路 rank-1 CG cut 生成器；在六点控制图上复现 $11/2>5$。JSON `decycling_results/finiten/r2472_cg_triple_cuts.json`。
+- `r2472/verify_topological_cuts.py` — 细分保持 $E_0$ 的 218493 次精确门；$K_{3,3}$ 与细分均 $E_0=2$。JSON `decycling_results/finiten/r2472_topological_cut_gate.json`。
+- `r2472/lp_floor_extend_large.py`、`lp_floor_milp.py`、`lp_residual_structure.py` — LP floor-set 扩展与残差 MILP 诊断；有限样本，不作渐近结论。
+- 口径：固定有限循环模式 cut 对 ER 率级无效；R2472-A 不证明 P1a，下一步须 $\Theta(n)$ 支撑或率级 global cut。
+
+### R2473-A 脚本（2026-12-11；rank-1 电路打包 CG 屏障）
+
+- `r2473/verify_cg_packing_barrier.py` — 主门：负载恒等式、$K_{3,3}$ 六电路 $lambda=1/5$ 打包、十四点有理打包与真电路 LP 可行点；JSON `decycling_results/finiten/r2473_cg_packing_barrier_gate.json`。
+- `r2473/true_circuit_lp.py` — 真电路 LP（全部极小非伪森林约束）与精确 $K$ 对照；JSON `decycling_results/finiten/r2473_true_circuit_lp.json`。
+- `r2473/circuit_packing_control.py` — 十四点控制的最大分数电路打包值 $2$；JSON `decycling_results/finiten/r2473_circuit_packing_control.json`。
+- `r2473/rank2_closure_control.py`、`subset_packing_control.py` — 极小子集 cut 闭包与七点子集打包 $4/3$；JSON `decycling_results/finiten/r2473_rank2_closure_control.json`、`r2473_subset_packing_control.json`。
+- 口径：不交支撑 rank-1 打包 cut 总赤字 $O(n/\log n)$，不能证明 P1a；加权、重叠、higher-rank CG cut 仍开放。
+
+### R2474-A 脚本（2026-12-11；动态删除记账与分量税）
+
+- `r2474/verify_deletion_accounting.py` — 主门：$sum_i(d_i-k_i)=r(G)-r(G-S)$ 的 $137375$ 个删除序列、$Psi$ 上界穷举、双三角与双 theta 分量税 control。JSON `decycling_results/finiten/r2474_deletion_accounting_gate.json`。
+- `r2474/psi_greedy.py`、`retention_rank_bound.py`、`spanning_tree_cover.py`、`independent_repair.py` — 超额势、度保留、生成树覆盖与独立集修复的诊断探针；均未改进现行 ER 窗口，不作证明链输入。
+- 口径：R2474-A 为正面守恒律与构造势函数；$Psi$ 界弱于现行 $u_\infty$，不证明 P1a。
+
+### R2475-A 脚本（2026-12-11；仙人掌精确块树 DP）
+
+- `r2475/cactus_dp.py` — 主门：割点保留／删除与块父接口状态、圈块首删点扫描；$3000$ 个随机仙人掌零失配，路径 $b=2..5$ 与五星 control 全命中。JSON `decycling_results/finiten/r2475_cactus_dp_gate.json`。
+- `r2475/verify_cactus_exhaustive.py` — networkx 图集全部 $103$ 个连通仙人掌独立穷举零失配；JSON `decycling_results/finiten/r2475_cactus_exhaustive_gate.json`。
+- 口径：R2475-A 为 PROOF_CANDIDATE；只覆盖仙人掌，未迁移到 ER 复杂巨块，不证明 P1a。
+
+### R2476-A 脚本（2026-12-11；超额势精确变分恒等式）
+
+- `r2476/verify_variational_identity.py` — 主门：$E_0=\min_A(n-\vert A\vert+\Psi(G[A]))$ 的 $1076$ 个连通图；三圈路径 control 接受 $\Psi$、拒绝 $r/2$。JSON `decycling_results/finiten/r2476_variational_identity_gate.json`。
+- `r2476/verify_psi_submodularity.py` — $\Psi$ 次模性图集门：$996$ 图、$14457492$ 子集对零违例；JSON `decycling_results/finiten/r2476_psi_submodularity_gate.json`。
+- `r2476/psi_structured_search.py`、`search_psi_nonsubmodular.py`、`evolve_psi_nonsubmodular.py` — 非次模显式见证搜索；当前只到诊断，未找到见证，不作证明链输入。
+- 口径：R2476-A 为精确变分表示；若 $\Psi$ 全局次模则伪森林删除落入 P，故该路线有 NP-hard 复杂度障碍。P1a 未证。
+
+### R2477-A 脚本（2026-12-11；全局密度 LP 与认证边界）
+
+- `r2477/verify_density_lp_small.py` — 主门：$996$ 个连通图集图的完全密度 LP，最大 integrality gap $1.375$；$K_4-e$ control $K=3$、LP $3.5$。JSON `decycling_results/finiten/r2477_density_lp_atlas.json`。
+- `r2477/vertex_density_construct.py` — floor 集独立 DSU 验证与贪心扩展；$n=100,200$ 分别得可行伪森林 $84,169$ 点。JSON `decycling_results/finiten/r2477_density_construct.json`。
+- `r2477/vertex_density_lp.py`、`density_lp.py` — 启发式 cut 生成与分离诊断；受限 LP 值超过可行构造，未配平，不作严格下界。
+- 口径：R2477-A 给全局密度松弛的整数刻画；完全分离或 primal–dual 配平仍 OPEN，P1a 未证。
+
+### R2478-A 脚本（2026-12-11；ER 期望密度的分割模连续性与插值 no-go）
+
+- `r2478/verify_splitting_modulus.py` — 主门：不交并加性、单边／单顶点 Lipschitz 的确定性分割比较；$n\le6$ 全图与全划分穷举、sympy 耦合残差、Fraction 精确核对、漏跨边代价与“模连续性推出收敛”判别性 control。JSON `decycling_results/finiten/r2478_splitting_modulus_gate.json`。
+- 口径：证明期望密度的两点模连续性；显式有界非收敛序列满足同一界，故不以该界宣称 $\mathbb EK/n$ 极限存在，也不证明 P1a。
+
+### R2479-A 脚本（2026-12-11；完整 PFDS LP 的完全图值与块余量反例）
+
+- `r2479/verify_full_lp_counterexample.py` — 精确门：完全图对称 LP 闭式、$n=3..10$ 精确有理复核、七点反例 $28/5$ 对 $K=5$、块余量 $4/7$ 与判别性 control。JSON `decycling_results/finiten/r2479_full_lp_counterexample_gate.json`。
+- `r2479/twopt_cuts_probe.py` — 正确口径的所有权＋2PT-cover cut 诊断；有限 ER 读数仅作筛查。JSON `decycling_results/finiten/r2479_twopt_cuts_probe.json`。
+- `r2479/lp_integer_gap_probe.py` — 受限 LP 与 MILP 的有限间隙诊断；不作率级证据。JSON `decycling_results/finiten/r2479_lp_integer_gap_probe.json`。
+- 口径：R2479-A 否证锐 $C=1$ 块余量界，不证明 P1a；有限 LP／MILP 值不得入渐近证明链。
+
+### R2480-A 脚本（2026-12-11；2-退化块间隙与 ER c=3 紧性）
+
+- `r2480/verify_degenerate_gap.py` — 主门：$n\\le6$ 全部 2-退化图的块间隙、叶点／度 2 归纳步、七点紧例、$c=3$ 核结构筛查与 $b_2-1$ control。JSON `decycling_results/finiten/r2480_degenerate_gap_gate.json`。
+- 口径：证明 $K=LP^*+O(\\log^2n)$ whp（$c=3$），不识别 $LP^*/n$ 的极限，不证明 P1a。
+
+### R2481-A 脚本（2026-12-11；度 1／度 2 精确级归约）
+
+- `r2481/verify_series_reduction.py` — 主门：度 2 抑制的符号变量投影、有理等价、$n\\le5$ 全图精确 $K$／LP 差、七点图与判别性 control。JSON `decycling_results/finiten/r2481_series_reduction_gate.json`。
+- 口径：证明 $K,LP^*$ 在删叶／抑制度 2 点时各减 1；不识别约化最小度 3 多重图的 LP 极限，不证明 P1a。
+
+### R2482-A 脚本（2026-12-11；菱形环 LP 间隙族）
+
+- `r2482/verify_diamond_cycle.py` — 主门：对称 LP 原始／对偶 $7/3$、$q=3..6$ 全子集与计数不等式、$q=7..10$ MILP、$\\Delta/2$ 反例 control。JSON `decycling_results/finiten/r2482_diamond_cycle_gate.json`。
+- 口径：证明 $\gamma(D_q)=q/3$，否证最大度／树宽单独取整；不证明 P1a。
+
+### R2483-A 脚本（2026-12-11；三连通菱形环加链）
+
+- `r2483/verify_augmented_diamond.py` — 主门：对称 LP 原始／对偶 $13/6$、$q=3..6$ 全子集、三连通／平均度检查、$q=7,10,13$ MILP 与 $\\bar d-2$ control。JSON `decycling_results/finiten/r2483_augmented_diamond_gate.json`。
+- 口径：证明三连通、平均度 4 时 $\gamma=q/6$ 无界；不证明 P1a。
+
+### R2484-A 脚本（2026-12-11；团和粘合间隙税）
+
+- `r2484/verify_gluing_gap.py` — 主门：$n\\le5$ 全部图与合法团和、$K$／LP 中间界、$3k$ 税恒等式、严格反向 control。JSON `decycling_results/finiten/r2484_gluing_gap_gate.json`。
+- 口径：粘合税引理仍成立；$\Gamma_\Delta$ 有限性已由 R2485-A 否证，不证明 P1a。
+
+### R2485-A 脚本（2026-12-11；循环图四次幂间隙族）
+
+- `r2485/verify_cycle4_gap.py` — 主门：对称 LP $4q/7$、179 个 de Bruijn 简单圈 Exact Fraction、$K=\\lfloor3q/7\\rfloor$ 基式／归纳、八连通与扩张诊断。JSON `decycling_results/finiten/r2485_cycle4_gap_gate.json`。
+- 口径：否证 $\\Gamma_\\Delta$ 有限性及连通度／最大度单独取整；不证明 P1a。
+
+### R2486-A 脚本（2026-12-11；块扩张线性间隙）
+
+- `r2486/verify_block_expander.py` — 主门：$C_{40}^4$ 块、四正则扩张图、边界置零 LP 可行解、$K\\le17q$ 与 $\\gamma\\ge13q/7$。JSON `decycling_results/finiten/r2486_block_expander_gate.json`。
+- 口径：否证单尺度扩张界；不证明 P1a。
+
+### R2487-A 脚本（2026-12-11；高 girth 桥链线性间隙）
+
+- `r2487/verify_high_girth_chain.py` — 主门：显式 30 点三正则 girth-5 块、半整数 LP、八点删除森林证书、$q=2..4$ 桥链。JSON `decycling_results/finiten/r2487_high_girth_chain_gate.json`。
+- 口径：否证最大度＋girth 单独取整；不证明 P1a。
+
+### R2488-A 脚本（2026-12-11；细分笼桥链局部树似反例）
+
+- `r2488/verify_subdivided_cage_chain.py` — 主门：Balaban 10-cage Graph6、半整数 LP、18 点删除、$s=2..4$ 细分与 $q=2,3$ 桥链。JSON `decycling_results/finiten/r2488_subdivided_cage_chain_gate.json`。
+- 口径：否证局部树似间隙界；不证明 P1a。
+
+### R2489-A 脚本（2026-12-11；Tutte 12-cage 零边界桥链）
+
+- `r2489/verify_tutte12_chain.py` — 主门：Tutte 12-cage Graph6、半整数 LP、32 点删除、$q=2..4$ 桥链与 $g(3)\\ge13$。JSON `decycling_results/finiten/r2489_tutte12_chain_gate.json`。
+- 口径：证明 girth-12 正间隙块；GAP-109 已由 R2490-A 否证。
+
+### R2490-A 脚本（2026-12-11；正则图 LP 闭式）
+
+- `r2490/verify_regular_lp.py` — 主门：正则 LP 符号证书、$d=3..8$ 对照、三次半整数地板、短圈期望。JSON `decycling_results/finiten/r2490_regular_lp_gate.json`。
+- 口径：否证 GAP-109；不证明 P1a。
+
+### R2491-A 脚本（2026-12-11；完全二部图 LP 闭式）
+
+- `r2491/verify_bipartite_lp.py` — 主门：sympy 聚合 LP、$2\\le a\\le b\\le8$ 完整 LP 与全子集 $K$、度地板 control。JSON `decycling_results/finiten/r2491_bipartite_lp_gate.json`。
+- 口径：证明 $\\gamma(K_{a,b})=1/(\\max(a,b)-1)$（$M\\ge3$）；不证明 P1a。
+
+### R2492-A 脚本（2026-12-11；Heawood 三端口小块扩张）
+
+- `r2492/verify_heawood_expander.py` — 主门：Heawood 半整数 LP、三端口、$q=4,8,12$ 三正则扩张块图与 $\\gamma=q/2$。JSON `decycling_results/finiten/r2492_heawood_expander_gate.json`。
+- 口径：否证“度混合＋无大块”；不证明 P1a。
+
+### R2493-A 脚本（2026-12-11；对偶级归约与度对负载 no-go）
+
+- r2493/probe_series_load.py — 度对均场 LP、区间对偶、Poisson 尾校正与有理对偶证书。
+- r2493/finalize_r2493.py — 符号链恒等式、SymPy 精确有理独立引擎、证书复跑、原子文档更新与总检。
+- JSON decycling_results/finiten/r2493_degree_pair_dual_certificate.json 与 decycling_results/finiten/r2493_gate.json。
+- 口径：排除 ER $c=3$ 的度对负载坐标，不声称真实图 LP 最优值或 P1a 已证。
+
+### R2494-A 脚本（2026-12-11；$(d,m)$ 类型负载 no-go）
+
+- r2494/typed_meanfield.py — 类型分布、帽感知割与精确收益／梯度。
+- r2494/typed_sampled_certify.py — $K=10$ 采样割 LP、矩阵与对偶缓存。
+- r2494/certify_cached.py — 尾一致重求解、90 位区间对偶与 Poisson 尾校正。
+- r2494/finalize_r2494.py — 精确双引擎、control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2494_typed_dual_certificate_k10.json 与 decycling_results/finiten/r2494_gate.json。
+- 口径：排除 ER $c=3$ 的 $(d,m)$ 类型坐标，不声称真实图 LP 最优值或 P1a 已证。
+
+### R2495-A 脚本（2026-12-11；自由边界树消息 no-go）
+
+- r2495/tree_message_probe.py — 无限正则树归一化消息固定点筛查。
+- r2495/tree_policy_probe.py — 自由边界策略迭代筛查。
+- r2495/finalize_r2495.py — 常数负载相／零固定点精确门、原子文档更新与总检。
+- JSON decycling_results/finiten/r2495_gate.json。
+- 口径：排除自由边界树 DP 作为无限体证书，不排除所有局部负载场。
+
+### R2496-A 脚本（2026-12-11；加权 theta 下界）
+
+- r2496/theta_bound_probe.py — ER 2-核完全 theta-LP 筛查。
+- r2496/theta_atlas_check.py — 图集非半权见证筛查。
+- r2496/finalize_r2496.py — 支撑线符号门、七点图 Fraction 原／对偶、原子文档更新与总检。
+- JSON decycling_results/finiten/r2496_theta_bound_probe.json、r2496_theta_atlas_check.json、r2496_gate.json。
+- 口径：theta 是 LP 下界，须经 R2480-A 舍入；有限 ER 筛查不升率级结论。
+
+### R2497-A 脚本（2026-12-11；同度序列率级分离）
+
+- r2497/degree_sequence_probe.py — 图集度序列依赖筛查。
+- r2497/amplify_product_gap.py — 张量／笛卡尔积放大筛查。
+- r2497/verify_tensor_bounds.py — 显式低侧负载与高侧 θ 下界验证。
+- r2497/finalize_r2497.py — 符号间隙、Fraction 精确族、control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2497_tensor_bounds_verify.json、r2497_product_gap_amplification.json、r2497_gate.json。
+- 口径：率级排除度序列公式；张量积族非 ER 典型。
+
+### R2498-A 脚本（2026-12-11；张量积 LP 极限）
+
+- r2498/finalize_r2498.py — 分数独立数原／对偶证书、有限 s 双侧界、原子文档更新与总检。
+- JSON decycling_results/finiten/r2498_gate.json。
+- 口径：极限为基图分数独立数；尚无 ER 实例化，工具归档。
+
+### R2499-A 脚本（2026-12-11；流体 HJB 最优性判据）
+
+- r2499/fluid_optimality_probe.py — 最高度流体轨迹的有限差分值梯度与 Hamilton 系数筛查。
+- r2499/degree_biased_probe.py — 随机度偏删除筛查。
+- r2499/addback_probe.py — 删除后加回筛查。
+- r2499/finalize_r2499.py — sympy Hamilton 系数、干净采样 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2499_fluid_optimality_probe.json、r2499_degree_biased_probe.json、r2499_addback_probe.json、r2499_gate.json。
+- 口径：HJB 系数全轨迹证明尚未完成；流体最优性不等于 K/n 最优性。
+
+### R2500-A 脚本（2026-12-11；归一化谱删除）
+
+- r2500/spectral_deletion_probe.py — 归一化主特征向量删除与最高度对照。
+- r2500/spectral_atlas_probe.py — ≤6 点图集支配性扫描。
+- r2500/spectral_dominance_scan.py — 7–12 点随机图扫描与显式反例。
+- r2500/spectral_hybrid_probe.py — 谱／度混合删除筛查。
+- r2500/finalize_r2500.py — 反例序列、二分移位 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2500_spectral_atlas.json、r2500_spectral_dominance_scan.json、r2500_spectral_probe.json、r2500_gate.json。
+- 口径：谱删除无普遍支配性；ER 有限改进未证率级。
+
+### R2501-A 脚本（2026-12-12；并列拆法稳定性）
+
+- r2501/spectral_inversion_probe.py — 谱删除每步度逆计数。
+- r2501/spectral_scale_probe.py — 谱删除增益尺度筛查。
+- r2501/tiebreak_exact_scan.py — 连通图最高度拆法精确 min–max 决策树。
+- r2501/tiebreak_connected_gadgets.py — 六点 gadget 与精确 extrema。
+- r2501/finalize_r2501.py — 不交并反例、条件定理、原子文档更新与总检。
+- JSON decycling_results/finiten/r2501_spectral_inversion_probe.json、r2501_tiebreak_exact_scan.json、r2501_gate.json。
+- 口径：一般 R≤Δ 已被否证；ER 的 R(G_n)=o(n) 仍待证明。
+
+### R2502-A 脚本（2026-12-12；平衡拆法扩展）
+
+- r2502/spectral_balance_probe.py — 谱拆法邻居度律 TV 筛查。
+- r2502/spectral_balance_refined.py — 谱／候选平均 TV 与度加权偏差。
+- r2502/finalize_r2502.py — sympy 邻居更新、错律 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2502_spectral_balance_probe.json、r2502_spectral_balance_refined.json、r2502_gate.json。
+- 口径：CoreHD 均匀随机拆法不自动覆盖偏置拆法；谱平衡仍待证明。
+
+### R2503-A 脚本（2026-12-12；候选选择偏差）
+
+- r2503/finalize_r2503.py — Fraction 候选选择偏差引理、Lipschitz control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2503_gate.json。
+- 口径：谱分数范围与邻居律 Lipschitz 两条解析引理尚未证明。
+
+### R2504-A 脚本（2026-12-12；谱平衡自然尺度）
+
+- r2504/spectral_scale_condition_probe.py — 实际谱轨迹的缩放范围与 Lipschitz 筛查。
+- r2504/finalize_r2504.py — sympy 缩放偏差、错尺度 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2504_spectral_scale_condition.json、r2504_gate.json。
+- 口径：自然尺度有有限支持；统一集中与谱隙扰动引理尚未证明。
+
+### R2505-A 脚本（2026-12-12；谱扰动预算）
+
+- r2505/finalize_r2505.py — 行和扰动界、星图算子范数、Davis–Kahan control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2505_gate.json。
+- 口径：扰动预算严格；ER 2-核特征向量离域仍待证明。
+
+### R2506-A 脚本（2026-12-12；离域文献边界与截断税）
+
+- r2506/finalize_r2506.py — Poisson 高度尾、图集 φ 截断精确验证、原子文档更新与总检。
+- JSON decycling_results/finiten/r2506_gate.json。
+- 口径：固定 c 的最优离域界开放；改用有界度局部律加 o(n) 截断税。
+
+### R2507-A 脚本（2026-12-12；随机提升局部律转移）
+
+- r2507/finalize_r2507.py — Green 函数转移尺度、错尺度 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2507_gate.json。
+- 口径：随机提升定理不直接覆盖 ER；非周期配置模型局部律仍开放。
+
+### R2508-A 脚本（2026-12-12；空腔平均范围）
+
+- r2508/finalize_r2508.py — sympy 平均方差、Fraction 独立／相关 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2508_gate.json。
+- 口径：空腔方差 σ_d^2≤C/d 与非周期 Green 局部律仍待证明。
+
+### R2509-A 脚本（2026-12-12；树空腔方差收缩）
+
+- r2509/finalize_r2509.py — sympy 方差收缩、Fraction 树递归、η>2 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2509_gate.json。
+- 口径：树方差界已证；有限 ER 空腔边界／环噪声方差仍待控制。
+
+### R2510-A 脚本（2026-12-12；环误差传播）
+
+- r2510/finalize_r2510.py — sympy 几何级数、Fraction 有限和、ρ=1 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2510_gate.json。
+- 口径：动态最高度候选局部无环距离与非背迹谱隙仍待证明。
+
+### R2511-A 脚本（2026-12-12；weak-neighbor 均值度序）
+
+- r2511/weak_neighbor_probe.py — weak-neighbor 与最高度删除对照。
+- r2511/weak_inversion_probe.py — 低于最高度选择计数。
+- r2511/finalize_r2511.py — stub 配对全枚举、错均值 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2511_weak_neighbor_probe.json、r2511_weak_inversion_probe.json、r2511_gate.json。
+- 口径：条件期望度序成立；一致波动与流体比较仍待审计。
+
+### R2512-A 脚本（2026-12-12；weak-neighbor 极值包络）
+
+- r2512/finalize_r2512.py — stub 配对极值包络、不足 stub control、ER 一阶矩、原子文档更新与总检。
+- JSON decycling_results/finiten/r2512_gate.json。
+- 口径：逐顶点一致波动条件过强；动态两区极值包络仍待证明。
+
+### R2513-A 脚本（2026-12-12；weak-neighbor 截断定理）
+
+- r2513/finalize_r2513.py — 分数包络、K(n) 双条件、最小度 3 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2513_gate.json。
+- 口径：率级 CoreHD 等价骨架已给出；简单图条件与动态更新仍待审计。
+
+### R2514-A 脚本（2026-12-12；静态包络动态反例）
+
+- r2514/static_dynamic_probe.py — 图集／随机图静态包络与动态度逆筛查。
+- r2514/witness_fluid_probe.py — 见证删除流体理想化。
+- r2514/witness_hybrid_probe.py — 见证阶段加 CoreHD 回退。
+- r2514/finalize_r2514.py — 24 点显式反例、去块 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2514_static_dynamic_counterexample.json、r2514_gate.json。
+- 口径：静态包络不推出动态最高度；weak-neighbor 率级收益待判定。
+
+### R2515-A 脚本（2026-12-12；动态见证储量）
+
+- r2515/reservoir_compare_probe.py — 初始见证储量与 CoreHD 度删除量比较。
+- r2515/two_species_fluid_probe.py — 见证／非见证双物种流体近似。
+- r2515/finalize_r2515.py — sympy／Fraction 储量 control、原子文档更新与总检。
+- JSON decycling_results/finiten/r2515_reservoir_compare_probe.json、r2515_two_species_fluid_probe.json、r2515_gate.json。
+- 口径：动态补给率／重叠破坏仍待严格估计。

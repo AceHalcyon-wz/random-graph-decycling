@@ -1,0 +1,44 @@
+[
+  {
+    "n": 800,
+    "lp": 691.3040260394534,
+    "success": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "fun": -689.0,
+    "sec": 13.288529872894287,
+    "K": 689,
+    "K_n": 0.86125,
+    "E0_n": 0.13875000000000004,
+    "gap_to_kappa": 0.003951000000000038,
+    "ip_gap": 2.304026039453447
+  },
+  {
+    "n": 1600,
+    "lp": 1391.7942779135929,
+    "success": false,
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "fun": -1389.0,
+    "sec": 120.03657817840576,
+    "K": 1389,
+    "K_n": 0.868125,
+    "E0_n": 0.13187499999999996,
+    "gap_to_kappa": -0.0029240000000000377,
+    "ip_gap": 2.7942779135928504
+  },
+  {
+    "n": 3200,
+    "lp": 2769.1777319394537,
+    "success": false,
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "fun": -2757.0,
+    "sec": 120.07958674430847,
+    "K": 2757,
+    "K_n": 0.8615625,
+    "E0_n": 0.1384375,
+    "gap_to_kappa": 0.003638499999999989,
+    "ip_gap": 12.177731939453679
+  }
+]

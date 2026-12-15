@@ -1,0 +1,135 @@
+{
+ "all_pass": true,
+ "gate": {
+  "regime_rows": [
+   {
+    "K": 10,
+    "n": 100000000000000000000,
+    "min_low_degree_event_count": 2236354782.154704,
+    "high_degree_vertices": 1.7408513794516696e+16,
+    "high_fraction": 0.00017408513794516696
+   },
+   {
+    "K": 12,
+    "n": 100000000000000000000,
+    "min_low_degree_event_count": 4300110.590877888,
+    "high_degree_vertices": 888338618617901.2,
+    "high_fraction": 8.883386186179013e-06
+   },
+   {
+    "K": 14,
+    "n": 100000000000000000000,
+    "min_low_degree_event_count": 5996.821068653701,
+    "high_degree_vertices": 33674464077439.17,
+    "high_fraction": 3.367446407743917e-07
+   }
+  ],
+  "exact_score_checks": [
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "0",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "0",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "0",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "0",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "0",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "0",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 3,
+    "score": "1",
+    "upper": "1"
+   },
+   {
+    "edges": 6,
+    "degree": 3,
+    "score": "1",
+    "upper": "1"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "-1",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "-1",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 2,
+    "score": "-1",
+    "upper": "0"
+   },
+   {
+    "edges": 6,
+    "degree": 3,
+    "score": "0",
+    "upper": "1"
+   },
+   {
+    "edges": 6,
+    "degree": 3,
+    "score": "0",
+    "upper": "1"
+   },
+   {
+    "edges": 6,
+    "degree": 3,
+    "score": "0",
+    "upper": "1"
+   },
+   {
+    "edges": 6,
+    "degree": 3,
+    "score": "0",
+    "upper": "1"
+   }
+  ],
+  "min_degree_three_control": "0",
+  "theorem": "Choose K=K(n)->infty with n mu_{K+1}=o(n) and n mu_k p_k->infty for every fixed k<=K. Whp, high-degree vertices are o(n), and every degree k<=K has a vertex with all neighbors of degree 2. Hence the weak-neighbor score envelope is exactly k-2 and is maximized at the largest retained degree.",
+  "rate_level_consequence": "The weak-neighbor deletion count differs from the max-degree rule on the K-truncated core by o(n); R2506-A truncation and the CoreHD fluid limit give the same deletion density u_inf. Weak-neighbor cannot improve the strict upper bound at rate level.",
+  "remaining": "Audit the configuration-model events under the simple-graph 2-core conditioning and the dynamic core update; the first-moment and truncation proof skeleton is explicit."
+ },
+ "document": {
+  "lines": 2088,
+  "bytes": 756595,
+  "delta_lines": 17,
+  "delta_bytes": 2490,
+  "sha256": "ab9018f4842ed8e9937d56a23a121e7a7c1f66eac8e6d5825ffaafb2cb96f1e1"
+ },
+ "doc_guard_record": "recorded {'lines': 2088, 'bytes': 756595, 'maxR': 2513, 'distinctR': 879, 'sha256': 'ab9018f4842ed8e9937d56a23a121e7a7c1f66eac8e6d5825ffaafb2cb96f1e1'}",
+ "doc_guard_check": "fingerprint OK {'lines': 2088, 'bytes': 756595, 'maxR': 2513, 'distinctR': 879, 'sha256': 'ab9018f4842ed8e9937d56a23a121e7a7c1f66eac8e6d5825ffaafb2cb96f1e1'}",
+ "quick_verify_tail": "待检 4213 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4171 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 44.76577067375183
+}

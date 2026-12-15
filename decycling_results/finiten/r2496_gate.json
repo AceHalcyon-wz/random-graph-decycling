@@ -1,0 +1,84 @@
+{
+ "all_pass": true,
+ "gate": {
+  "symbolic": {
+   "low": "0",
+   "knee": "0",
+   "high": "0"
+  },
+  "witness": {
+   "degrees": [
+    3,
+    3,
+    3,
+    6,
+    6,
+    6,
+    3
+   ],
+   "primal": "26/5",
+   "half": "24/5",
+   "dual": "26/5",
+   "theta": [
+    "2/3",
+    "2/3",
+    "2/3",
+    "1/3",
+    "1/3",
+    "1/3",
+    "2/3"
+   ],
+   "z": [
+    "3/10",
+    "3/10",
+    "3/10",
+    "0",
+    "0",
+    "0",
+    "3/2"
+   ]
+  },
+  "er_probe": [
+   {
+    "n": 2000,
+    "core_n": 1551,
+    "core_m": 2623,
+    "core_density": 0.7755,
+    "theta_opt_core": 0.7874324552516043,
+    "theta_opt_total": 0.8351538690476192,
+    "half_core": 0.7874324552516042,
+    "inv_core": 0.6798673017992928,
+    "target_core": 0.8255135577110463,
+    "theta_min": 0.5,
+    "theta_max": 0.5,
+    "active_edges": 2623
+   },
+   {
+    "n": 10000,
+    "core_n": 7758,
+    "core_m": 13333,
+    "core_density": 0.7758,
+    "theta_opt_core": 0.7823740828719556,
+    "theta_opt_total": 0.8311658134920632,
+    "half_core": 0.7823740828719561,
+    "inv_core": 0.6682289090062901,
+    "target_core": 0.8255135577110463,
+    "theta_min": 0.5,
+    "theta_max": 0.5,
+    "active_edges": 13333
+   }
+  ],
+  "control": "uniform half accepted as feasible and rejected as optimal on witness"
+ },
+ "document": {
+  "lines": 1802,
+  "bytes": 710745,
+  "delta_lines": 17,
+  "delta_bytes": 3158,
+  "sha256": "ed8c155ccfe877554f669ff5bfdf68f4a1358726c48ccbae421e1a139c591e51"
+ },
+ "doc_guard_record": "recorded {'lines': 1802, 'bytes': 710745, 'maxR': 2496, 'distinctR': 862, 'sha256': 'ed8c155ccfe877554f669ff5bfdf68f4a1358726c48ccbae421e1a139c591e51'}",
+ "doc_guard_check": "fingerprint OK {'lines': 1802, 'bytes': 710745, 'maxR': 2496, 'distinctR': 862, 'sha256': 'ed8c155ccfe877554f669ff5bfdf68f4a1358726c48ccbae421e1a139c591e51'}",
+ "quick_verify_tail": "待检 4163 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4121 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 44.88639163970947
+}

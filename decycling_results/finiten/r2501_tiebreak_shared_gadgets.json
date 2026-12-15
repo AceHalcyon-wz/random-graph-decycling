@@ -1,0 +1,38 @@
+[
+ {
+  "k": 1,
+  "n": 6,
+  "delta": 4,
+  "min": 2,
+  "max": 3,
+  "spread": 1,
+  "core_components": 1
+ },
+ {
+  "k": 2,
+  "n": 11,
+  "delta": 6,
+  "min": 5,
+  "max": 5,
+  "spread": 0,
+  "core_components": 1
+ },
+ {
+  "k": 3,
+  "n": 16,
+  "delta": 9,
+  "min": 7,
+  "max": 7,
+  "spread": 0,
+  "core_components": 1
+ },
+ {
+  "k": 4,
+  "n": 21,
+  "delta": 12,
+  "min": 9,
+  "max": 9,
+  "spread": 0,
+  "core_components": 1
+ }
+]

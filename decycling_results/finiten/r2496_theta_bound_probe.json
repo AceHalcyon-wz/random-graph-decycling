@@ -1,0 +1,30 @@
+[
+ {
+  "n": 2000,
+  "core_n": 1551,
+  "core_m": 2623,
+  "core_density": 0.7755,
+  "theta_opt_core": 0.7874324552516043,
+  "theta_opt_total": 0.8351538690476192,
+  "half_core": 0.7874324552516042,
+  "inv_core": 0.6798673017992928,
+  "target_core": 0.8255135577110463,
+  "theta_min": 0.5,
+  "theta_max": 0.5,
+  "active_edges": 2623
+ },
+ {
+  "n": 10000,
+  "core_n": 7758,
+  "core_m": 13333,
+  "core_density": 0.7758,
+  "theta_opt_core": 0.7823740828719556,
+  "theta_opt_total": 0.8311658134920632,
+  "half_core": 0.7823740828719561,
+  "inv_core": 0.6682289090062901,
+  "target_core": 0.8255135577110463,
+  "theta_min": 0.5,
+  "theta_max": 0.5,
+  "active_edges": 13333
+ }
+]

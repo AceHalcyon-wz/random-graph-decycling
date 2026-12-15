@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "dfs",
+    "mode": "deg",
+    "tree_edges": 18922,
+    "cotree_edges": 10944,
+    "cover": 11263,
+    "frac": 0.56315,
+    "forest_ok": true,
+    "sec": 0.058823585510253906
+  },
+  {
+    "kind": "dfs",
+    "mode": "static",
+    "tree_edges": 18922,
+    "cotree_edges": 10944,
+    "cover": 4769,
+    "frac": 0.23845,
+    "forest_ok": true,
+    "sec": 0.03436112403869629
+  },
+  {
+    "kind": "bfs",
+    "mode": "deg",
+    "tree_edges": 18922,
+    "cotree_edges": 10944,
+    "cover": 12207,
+    "frac": 0.61035,
+    "forest_ok": true,
+    "sec": 0.053481101989746094
+  },
+  {
+    "kind": "bfs",
+    "mode": "static",
+    "tree_edges": 18922,
+    "cotree_edges": 10944,
+    "cover": 5829,
+    "frac": 0.29145,
+    "forest_ok": true,
+    "sec": 0.03784751892089844
+  },
+  {
+    "kind": "prim",
+    "mode": "deg",
+    "tree_edges": 18922,
+    "cotree_edges": 10944,
+    "cover": 12571,
+    "frac": 0.62855,
+    "forest_ok": true,
+    "sec": 0.04825949668884277
+  },
+  {
+    "kind": "prim",
+    "mode": "static",
+    "tree_edges": 18922,
+    "cotree_edges": 10944,
+    "cover": 5924,
+    "frac": 0.2962,
+    "forest_ok": true,
+    "sec": 0.054920196533203125
+  }
+]

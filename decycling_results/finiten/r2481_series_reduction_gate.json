@@ -1,0 +1,99 @@
+{
+  "all_pass": true,
+  "graphs_checked": 2022,
+  "worst_error": 8.881784197001252e-16,
+  "witness": {
+    "n": 5,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "v": 3,
+    "suppressed": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "dK": 1,
+    "dLP": 1.0000000000000009
+  },
+  "H7": [
+    {
+      "v": 2,
+      "dK": 1,
+      "dLP": 1.0,
+      "suppressed_edges": 10
+    },
+    {
+      "v": 5,
+      "dK": 1,
+      "dLP": 1.0,
+      "suppressed_edges": 10
+    }
+  ],
+  "symbolic": {
+    "extension_residuals": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rational_equivalence_checks": 324,
+    "restriction_derived_expression": "-A - B + r + s + t + u"
+  },
+  "controls": {
+    "correct_series_identity": "accepted",
+    "gap_changes": "rejected",
+    "K_preserved": "rejected by P3"
+  },
+  "sec": 4.917500257492065
+}

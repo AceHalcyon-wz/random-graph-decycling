@@ -1,0 +1,23 @@
+{
+ "all_pass": true,
+ "gate": {
+  "green_scale": "C*log(N)**C/sqrt(N)",
+  "localized_response": "C*log(N)**C/(sqrt(D)*sqrt(N))",
+  "selection_bias": "2/(C*log(N)**C)",
+  "wrong_green_control": "2/(C*sqrt(N))",
+  "verified_literature": "Huang-Xu, arXiv:2610.37463, abstract: quantitative local law for random N-lifts of a fixed finite connected simple base graph with minimum degree at least three; entrywise Green estimates down to (log N)^C/N and eigenvector delocalization (log N)^C/sqrt(N) away from singular energies.",
+  "transfer": "At the principal spectral parameter, the random-lift Green estimate supplies the localized response missing in R2505-A; combined with the R2504-A range target it gives spectral balance on random lifts.",
+  "er_gap": "The ER 2-core has a nonperiodic Poisson-Galton-Watson local limit, not the universal cover of a fixed finite base graph. The targeted search found no configuration-model local law with the required entrywise Green estimates."
+ },
+ "document": {
+  "lines": 1986,
+  "bytes": 740955,
+  "delta_lines": 17,
+  "delta_bytes": 2767,
+  "sha256": "1514b6a0c48fe8398fcc0744d43128f47bd17f5c2c76710ebb1e3bbce274a08a"
+ },
+ "doc_guard_record": "recorded {'lines': 1986, 'bytes': 740955, 'maxR': 2507, 'distinctR': 873, 'sha256': '1514b6a0c48fe8398fcc0744d43128f47bd17f5c2c76710ebb1e3bbce274a08a'}",
+ "doc_guard_check": "fingerprint OK {'lines': 1986, 'bytes': 740955, 'maxR': 2507, 'distinctR': 873, 'sha256': '1514b6a0c48fe8398fcc0744d43128f47bd17f5c2c76710ebb1e3bbce274a08a'}",
+ "quick_verify_tail": "待检 4205 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4163 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 44.65603971481323
+}

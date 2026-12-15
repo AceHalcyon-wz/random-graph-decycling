@@ -1,0 +1,36 @@
+{
+  "checked": 3000,
+  "bad": [],
+  "controls": [
+    {
+      "name": "path2",
+      "n": 6,
+      "exact": 1,
+      "dp": 1
+    },
+    {
+      "name": "path3",
+      "n": 9,
+      "exact": 1,
+      "dp": 1
+    },
+    {
+      "name": "path4",
+      "n": 12,
+      "exact": 2,
+      "dp": 2
+    },
+    {
+      "name": "path5",
+      "n": 15,
+      "exact": 2,
+      "dp": 2
+    },
+    {
+      "name": "star5",
+      "n": 11,
+      "exact": 1,
+      "dp": 1
+    }
+  ]
+}

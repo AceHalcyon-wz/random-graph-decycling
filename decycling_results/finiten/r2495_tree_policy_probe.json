@@ -1,0 +1,14 @@
+{
+ "N": 121,
+ "iterations": 1,
+ "changed_last": 0,
+ "root_excess": 0.5,
+ "cost_density": 1.5,
+ "regular_LP": 0.75,
+ "benefit": -0.5,
+ "G_min": 0.0,
+ "G_max": 0.5,
+ "sec": 0.0363926887512207,
+ "policy_y_unique": 1,
+ "policy_z_unique": 1
+}

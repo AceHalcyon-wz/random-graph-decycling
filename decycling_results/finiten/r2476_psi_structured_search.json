@@ -1,0 +1,130 @@
+[
+  {
+    "family": "Kmn",
+    "m": 3,
+    "n": 3,
+    "N": 6,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 3,
+    "n": 4,
+    "N": 7,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 3,
+    "n": 5,
+    "N": 8,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 3,
+    "n": 6,
+    "N": 9,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 4,
+    "n": 4,
+    "N": 8,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 4,
+    "n": 5,
+    "N": 9,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 4,
+    "n": 6,
+    "N": 10,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 5,
+    "n": 5,
+    "N": 10,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 5,
+    "n": 6,
+    "N": 11,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "Kmn",
+    "m": 6,
+    "n": 6,
+    "N": 12,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "multipartite",
+    "q": 3,
+    "s": 2,
+    "N": 6,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "multipartite",
+    "q": 3,
+    "s": 3,
+    "N": 9,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "multipartite",
+    "q": 3,
+    "s": 4,
+    "N": 12,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "multipartite",
+    "q": 4,
+    "s": 2,
+    "N": 8,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "multipartite",
+    "q": 4,
+    "s": 3,
+    "N": 12,
+    "best": 0,
+    "pair": null
+  },
+  {
+    "family": "multipartite",
+    "q": 5,
+    "s": 2,
+    "N": 10,
+    "best": 0,
+    "pair": null
+  }
+]

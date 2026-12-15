@@ -1,0 +1,58 @@
+{
+  "connected_graphs": 3,
+  "subset_pairs": 99,
+  "submodularity_failures": [
+    {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "a": 1,
+      "b": 6
+    }
+  ],
+  "unit_gap_failures": [],
+  "max_unit_gap": "0",
+  "rho_control": {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "a": 23,
+    "b": 30,
+    "difference": -1
+  }
+}

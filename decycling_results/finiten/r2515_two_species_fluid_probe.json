@@ -1,0 +1,8 @@
+{
+ "cost": 0.1409813386428949,
+ "witness_deletions": 0.00028710951395082257,
+ "nonwitness_deletions": 0.14069422912894408,
+ "remaining": 0.00022259821333622077,
+ "baseline": 0.14072,
+ "theta_rs": 0.1348
+}

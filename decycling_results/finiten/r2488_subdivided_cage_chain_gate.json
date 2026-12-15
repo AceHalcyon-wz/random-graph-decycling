@@ -1,0 +1,96 @@
+{
+  "all_pass": true,
+  "base_n": 70,
+  "base_m": 105,
+  "base_girth": 10,
+  "base_LP": "105/2",
+  "base_K": 52,
+  "base_delete": [
+    0,
+    6,
+    10,
+    12,
+    18,
+    21,
+    25,
+    28,
+    33,
+    39,
+    42,
+    50,
+    51,
+    57,
+    59,
+    60,
+    64,
+    65
+  ],
+  "rows": [
+    {
+      "s": 2,
+      "q": 2,
+      "n": 350,
+      "girth": 20,
+      "delta": 4,
+      "K": 314,
+      "LP_lower": "315",
+      "gap_lower": "1"
+    },
+    {
+      "s": 2,
+      "q": 3,
+      "n": 525,
+      "girth": 20,
+      "delta": 4,
+      "K": 471,
+      "LP_lower": "945/2",
+      "gap_lower": "3/2"
+    },
+    {
+      "s": 3,
+      "q": 2,
+      "n": 560,
+      "girth": 30,
+      "delta": 4,
+      "K": 524,
+      "LP_lower": "525",
+      "gap_lower": "1"
+    },
+    {
+      "s": 3,
+      "q": 3,
+      "n": 840,
+      "girth": 30,
+      "delta": 4,
+      "K": 786,
+      "LP_lower": "1575/2",
+      "gap_lower": "3/2"
+    },
+    {
+      "s": 4,
+      "q": 2,
+      "n": 770,
+      "girth": 40,
+      "delta": 4,
+      "K": 734,
+      "LP_lower": "735",
+      "gap_lower": "1"
+    },
+    {
+      "s": 4,
+      "q": 3,
+      "n": 1155,
+      "girth": 40,
+      "delta": 4,
+      "K": 1101,
+      "LP_lower": "2205/2",
+      "gap_lower": "3/2"
+    }
+  ],
+  "no_go": "locally tree-like bounded-degree graphs can have unbounded ownership-LP gap",
+  "controls": {
+    "correct_half_integral_certificate": "accepted",
+    "wrong_constant_gap": "rejected by s=q -> infinity"
+  },
+  "sec": 0.48647046089172363
+}

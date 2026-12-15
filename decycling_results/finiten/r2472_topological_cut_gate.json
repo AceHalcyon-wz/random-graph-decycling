@@ -1,0 +1,14 @@
+{
+  "subdivision_checks": 218493,
+  "failures": [],
+  "controls": [
+    {
+      "name": "K33",
+      "e0": 2
+    },
+    {
+      "name": "K33_subdivision",
+      "e0": 2
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "connected_graphs_checked": 27475,
+  "failures": [],
+  "naive_failures": 735,
+  "equality_cases": 19011,
+  "controls": [
+    {
+      "name": "figure8",
+      "e0": 1,
+      "phi": 1,
+      "naive": 0
+    },
+    {
+      "name": "K4",
+      "e0": 1,
+      "phi": 1,
+      "naive": 1
+    },
+    {
+      "name": "C6",
+      "e0": 0,
+      "phi": 0,
+      "naive": 0
+    }
+  ],
+  "max_phi_minus_e0": 2
+}

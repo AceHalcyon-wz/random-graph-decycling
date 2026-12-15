@@ -1,0 +1,219 @@
+{
+  "rows": [
+    {
+      "v": 3,
+      "e": 2,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 3,
+      "e": 3,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 3,
+      "e": 4,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 3,
+      "e": 5,
+      "exponent": -2,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 4,
+      "e": 3,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 4,
+      "e": 4,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 4,
+      "e": 5,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 4,
+      "e": 6,
+      "exponent": -2,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 5,
+      "e": 4,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 5,
+      "e": 5,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 5,
+      "e": 6,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 5,
+      "e": 7,
+      "exponent": -2,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 6,
+      "e": 5,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 6,
+      "e": 6,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 6,
+      "e": 7,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 6,
+      "e": 8,
+      "exponent": -2,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 7,
+      "e": 6,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 7,
+      "e": 7,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 7,
+      "e": 8,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 7,
+      "e": 9,
+      "exponent": -2,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 8,
+      "e": 7,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 8,
+      "e": 8,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 8,
+      "e": 9,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 8,
+      "e": 10,
+      "exponent": -2,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 9,
+      "e": 8,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 9,
+      "e": 9,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 9,
+      "e": 10,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 9,
+      "e": 11,
+      "exponent": -2,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 10,
+      "e": 9,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 10,
+      "e": 10,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 10,
+      "e": 11,
+      "exponent": -1,
+      "limit_ratio": "1"
+    },
+    {
+      "v": 10,
+      "e": 12,
+      "exponent": -2,
+      "limit_ratio": "1"
+    }
+  ],
+  "controls": [
+    {
+      "name": "tree",
+      "v": 5,
+      "e": 4,
+      "exponent": 1,
+      "limit_ratio": "1"
+    },
+    {
+      "name": "unicyclic",
+      "v": 5,
+      "e": 5,
+      "exponent": 0,
+      "limit_ratio": "1"
+    },
+    {
+      "name": "bicyclic",
+      "v": 5,
+      "e": 6,
+      "exponent": -1,
+      "limit_ratio": "1"
+    }
+  ]
+}

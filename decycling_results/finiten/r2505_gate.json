@@ -1,0 +1,122 @@
+{
+ "all_pass": true,
+ "gate": {
+  "row_bound": "2/sqrt(a)",
+  "star_checks": [
+   {
+    "a": 2,
+    "norm": 0.18350341907227377,
+    "bound": 1.4142135623730951
+   },
+   {
+    "a": 3,
+    "norm": 0.1339745962155615,
+    "bound": 1.1547005383792515
+   },
+   {
+    "a": 4,
+    "norm": 0.10557280900008414,
+    "bound": 1.0
+   },
+   {
+    "a": 5,
+    "norm": 0.08712907082472299,
+    "bound": 0.8944271909999159
+   },
+   {
+    "a": 6,
+    "norm": 0.07417990022744878,
+    "bound": 0.816496580927726
+   },
+   {
+    "a": 7,
+    "norm": 0.06458565330651467,
+    "bound": 0.7559289460184545
+   },
+   {
+    "a": 8,
+    "norm": 0.057190958417936595,
+    "bound": 0.7071067811865476
+   },
+   {
+    "a": 9,
+    "norm": 0.051316701949486114,
+    "bound": 0.6666666666666666
+   },
+   {
+    "a": 10,
+    "norm": 0.04653741075440769,
+    "bound": 0.6324555320336759
+   },
+   {
+    "a": 11,
+    "norm": 0.04257289224366178,
+    "bound": 0.6030226891555273
+   },
+   {
+    "a": 12,
+    "norm": 0.03923107716947728,
+    "bound": 0.5773502691896257
+   },
+   {
+    "a": 13,
+    "norm": 0.036375888340568485,
+    "bound": 0.5547001962252291
+   },
+   {
+    "a": 14,
+    "norm": 0.03390821692070425,
+    "bound": 0.5345224838248488
+   },
+   {
+    "a": 15,
+    "norm": 0.031754163448145675,
+    "bound": 0.5163977794943222
+   },
+   {
+    "a": 16,
+    "norm": 0.02985749985466813,
+    "bound": 0.5
+   },
+   {
+    "a": 17,
+    "norm": 0.0281746841924498,
+    "bound": 0.48507125007266594
+   },
+   {
+    "a": 18,
+    "norm": 0.02667147321542497,
+    "bound": 0.4714045207910317
+   },
+   {
+    "a": 19,
+    "norm": 0.025320565519103548,
+    "bound": 0.45883146774112354
+   },
+   {
+    "a": 20,
+    "norm": 0.024099927051466765,
+    "bound": 0.4472135954999579
+   }
+  ],
+  "davis_kahan": {
+   "change": 0.1899663826500799,
+   "budget": 0.39999999999999997,
+   "wrong_gap_change": 0.1899663826500799,
+   "wrong_gap_budget": 0.02
+  },
+  "localized_route": "If every normalized-adjacency eigenvector has sup norm O_p(sqrt(log n/n)), the spectral decomposition gives a localized score response O_p(||E|| sqrt(log n)/(gamma sqrt n)); with ||E||=O(a^(-1/2)) this yields the R2504 Lipschitz scale.",
+  "remaining": "Prove the eigenvector delocalization bound for the ER 2-core normalized adjacency; the perturbation budget itself is rigorous."
+ },
+ "document": {
+  "lines": 1952,
+  "bytes": 735701,
+  "delta_lines": 17,
+  "delta_bytes": 2676,
+  "sha256": "2fcd02730e90a27f4121ef18a0be8ebc555f0def202b0d61fe47295865d0b072"
+ },
+ "doc_guard_record": "recorded {'lines': 1952, 'bytes': 735701, 'maxR': 2505, 'distinctR': 871, 'sha256': '2fcd02730e90a27f4121ef18a0be8ebc555f0def202b0d61fe47295865d0b072'}",
+ "doc_guard_check": "fingerprint OK {'lines': 1952, 'bytes': 735701, 'maxR': 2505, 'distinctR': 871, 'sha256': '2fcd02730e90a27f4121ef18a0be8ebc555f0def202b0d61fe47295865d0b072'}",
+ "quick_verify_tail": "待检 4203 个 Python 文件（quick=True；本档语法/导入层 42 个）\n\n  quick 跳过探索留档（research/、logs/）语法与导入层: 4161 个\n\n[1/3] 语法层\n  42/42 通过\n\n[2/3] 导入层（模块级致命错误）\n  超时(进入长计算, 视为导入通过): 1 个\n  跳过模块级写盘脚本: 0 个（仍经语法层）\n  42/42 通过\n\n[3/3] 产物层\n  0 缺失 / 0 不可解析\n\n============================================================\n总判定: PASS",
+ "sec": 44.636394023895264
+}

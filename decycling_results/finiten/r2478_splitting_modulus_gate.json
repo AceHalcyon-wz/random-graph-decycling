@@ -1,0 +1,50 @@
+{
+  "all_pass": true,
+  "graphs": {
+    "graphs": 33867,
+    "partitions": 2131018,
+    "pf": 2131018,
+    "forest": 2131018,
+    "wrong_pf_rejected": 1334924,
+    "wrong_forest_rejected": 1464880
+  },
+  "symbolic": {
+    "coupling_residual": 1,
+    "modulus_gap_residual": 1,
+    "sequence_derivative_residual": 1
+  },
+  "fraction": {
+    "exact_fraction_checks": 12636
+  },
+  "sequence_control": {
+    "high_tail": [
+      0.9915138702056219,
+      0.9999999645015072,
+      0.9999999999999345,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "low_tail": [
+      2.0431530546316523e-06,
+      3.86834453358631e-11,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "worst_ratio_float_screen": 0.679353959890656,
+    "note": "float values are screening only; nonconvergence and modulus are analytic"
+  },
+  "sec": 6.457041501998901,
+  "controls": {
+    "correct_comparison": "accepted",
+    "wrong_omitted_cross_cost": "rejected",
+    "zero_modulus_constant": "rejected symbolically",
+    "modulus_implies_convergence": "rejected by two subsequences"
+  }
+}
